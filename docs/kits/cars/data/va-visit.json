@@ -1,0 +1,27 @@
+{
+  "app": "Vạch Đỏ",
+  "blocks": [
+    {
+      "block": "lst-visit",
+      "style": "vehicle",
+      "title": "Đăng ký lái thử",
+      "description": "Chọn mẫu xe và khung giờ bạn muốn đến showroom. Bạn có thể dùng dữ liệu mẫu để thử luồng đăng ký.",
+      "contextTitle": "Mẫu xe",
+      "image": "va-cars/coupe.webp",
+      "locations": [
+        "Quartz GT",
+        "Tidal X",
+        "Lumen S"
+      ],
+      "slots": [
+        "Thứ Sáu · 04/12 · 09:30",
+        "Thứ Bảy · 05/12 · 10:00",
+        "Chủ Nhật · 06/12 · 15:30"
+      ],
+      "submit": {
+        "label": "Xác nhận lịch",
+        "href": "va-confirmed"
+      }
+    }
+  ]
+}

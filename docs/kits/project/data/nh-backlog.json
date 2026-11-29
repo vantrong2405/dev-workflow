@@ -1,0 +1,295 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "pj-toolbar",
+      "title": "Mây v2.0",
+      "code": "NH",
+      "sprint": "Sprint 14",
+      "views": [
+        {
+          "label": "Tổng quan",
+          "icon": "LayoutDashboard",
+          "href": "nh-overview"
+        },
+        {
+          "label": "Bảng",
+          "icon": "SquareKanban",
+          "href": "nh-board"
+        },
+        {
+          "label": "Backlog",
+          "icon": "ListTodo",
+          "href": "nh-backlog",
+          "current": true
+        },
+        {
+          "label": "Lộ trình",
+          "icon": "Route",
+          "href": "nh-roadmap"
+        },
+        {
+          "label": "Báo cáo",
+          "icon": "ChartColumn",
+          "href": "nh-report"
+        }
+      ],
+      "people": [
+        {
+          "initials": "LA",
+          "hue": "violet"
+        },
+        {
+          "initials": "MQ",
+          "hue": "blue"
+        },
+        {
+          "initials": "TH",
+          "hue": "green"
+        },
+        {
+          "initials": "ĐA",
+          "hue": "amber"
+        },
+        {
+          "initials": "BC",
+          "hue": "red"
+        }
+      ],
+      "more": "+2",
+      "filters": [
+        "Epic"
+      ],
+      "action": {
+        "label": "Tạo công việc",
+        "icon": "Plus"
+      }
+    },
+    {
+      "block": "pj-backlog",
+      "search": "Tìm công việc, mã NH-…",
+      "groups": [
+        {
+          "title": "Sprint 14",
+          "dates": "18/11 – 01/12",
+          "goal": "Mục tiêu: giỏ hàng gộp đơn và thanh toán một chạm chạy được trên beta nội bộ",
+          "points": "46 điểm",
+          "tag": "Đang chạy",
+          "tagTone": "accent",
+          "items": [
+            {
+              "key": "NH-142",
+              "title": "Gộp đơn nhiều cửa hàng trong giỏ hàng",
+              "href": "nh-task",
+              "type": "story",
+              "labels": [
+                {
+                  "text": "Giỏ hàng",
+                  "hue": "blue"
+                }
+              ],
+              "priority": "urgent",
+              "initials": "TH",
+              "hue": "green",
+              "points": "8",
+              "status": "Đang làm",
+              "statusTone": "accent"
+            },
+            {
+              "key": "NH-149",
+              "title": "Thanh toán một chạm bằng vân tay",
+              "href": "nh-task",
+              "type": "story",
+              "labels": [
+                {
+                  "text": "Thanh toán",
+                  "hue": "violet"
+                }
+              ],
+              "priority": "high",
+              "initials": "MQ",
+              "hue": "blue",
+              "points": "5",
+              "status": "Đang làm",
+              "statusTone": "accent"
+            },
+            {
+              "key": "NH-151",
+              "title": "Màn xác nhận thanh toán (thiết kế mới)",
+              "href": "nh-task",
+              "type": "task",
+              "priority": "high",
+              "initials": "BC",
+              "hue": "red",
+              "points": "5",
+              "status": "Review",
+              "statusTone": "warning"
+            },
+            {
+              "key": "NH-153",
+              "title": "Thông báo đẩy khi giá giảm",
+              "href": "nh-task",
+              "type": "story",
+              "priority": "medium",
+              "initials": "TK",
+              "hue": "blue",
+              "points": "5",
+              "status": "Đang làm",
+              "statusTone": "accent"
+            },
+            {
+              "key": "NH-158",
+              "title": "Crash khi xoay màn hình ở bước voucher",
+              "href": "nh-task",
+              "type": "bug",
+              "labels": [
+                {
+                  "text": "Lỗi",
+                  "hue": "red"
+                }
+              ],
+              "priority": "urgent",
+              "initials": "TK",
+              "hue": "blue",
+              "points": "2",
+              "status": "Đang làm",
+              "statusTone": "accent"
+            },
+            {
+              "key": "NH-139",
+              "title": "Màn hình đăng nhập mới",
+              "href": "nh-task",
+              "type": "story",
+              "priority": "medium",
+              "initials": "MQ",
+              "hue": "blue",
+              "points": "5",
+              "status": "Xong",
+              "statusTone": "success"
+            }
+          ]
+        },
+        {
+          "title": "Sprint 15",
+          "dates": "02/12 – 15/12",
+          "goal": "Mục tiêu: hoàn tất thiết kế kỹ thuật cổng thanh toán và lịch sử đơn hàng",
+          "points": "38 / 44 điểm",
+          "tag": "Đã lên kế hoạch",
+          "tagTone": "neutral",
+          "items": [
+            {
+              "key": "NH-164",
+              "title": "Spike: tài liệu và sandbox cổng thanh toán",
+              "href": "nh-task",
+              "type": "epic",
+              "priority": "high",
+              "initials": "TH",
+              "hue": "green",
+              "points": "13",
+              "status": "Chưa làm",
+              "statusTone": "neutral"
+            },
+            {
+              "key": "NH-165",
+              "title": "Lưu thẻ và token hóa thông tin",
+              "href": "nh-task",
+              "type": "story",
+              "labels": [
+                {
+                  "text": "Bảo mật",
+                  "hue": "red"
+                }
+              ],
+              "priority": "high",
+              "initials": "TH",
+              "hue": "green",
+              "points": "8",
+              "status": "Chưa làm",
+              "statusTone": "neutral"
+            },
+            {
+              "key": "NH-166",
+              "title": "Trang lịch sử đơn hàng trên di động",
+              "href": "nh-task",
+              "type": "story",
+              "priority": "medium",
+              "initials": "MQ",
+              "hue": "blue",
+              "points": "8",
+              "status": "Chưa làm",
+              "statusTone": "neutral"
+            },
+            {
+              "key": "NH-167",
+              "title": "Kiểm thử tải 2.000 người dùng đồng thời",
+              "href": "nh-task",
+              "type": "task",
+              "priority": "medium",
+              "initials": "ĐA",
+              "hue": "amber",
+              "points": "5",
+              "status": "Chưa làm",
+              "statusTone": "neutral"
+            },
+            {
+              "key": "NH-168",
+              "title": "Đồng bộ giỏ hàng giữa các thiết bị",
+              "href": "nh-task",
+              "type": "story",
+              "priority": "medium",
+              "initials": "TH",
+              "hue": "green",
+              "points": "8",
+              "status": "Chưa làm",
+              "statusTone": "neutral"
+            }
+          ]
+        },
+        {
+          "title": "Backlog",
+          "goal": "28 việc chưa xếp sprint",
+          "points": "96 điểm",
+          "open": false,
+          "items": [
+            {
+              "key": "NH-160",
+              "title": "Chế độ tối cho toàn bộ màn hình",
+              "href": "nh-task",
+              "type": "story",
+              "priority": "low",
+              "initials": "MQ",
+              "hue": "blue",
+              "points": "3",
+              "status": "Chưa làm",
+              "statusTone": "neutral"
+            },
+            {
+              "key": "NH-163",
+              "title": "Tìm kiếm theo giọng nói",
+              "href": "nh-task",
+              "type": "story",
+              "priority": "low",
+              "initials": "BC",
+              "hue": "red",
+              "points": "5",
+              "status": "Chưa làm",
+              "statusTone": "neutral"
+            },
+            {
+              "key": "NH-169",
+              "title": "Rút gọn form địa chỉ giao hàng",
+              "href": "nh-task",
+              "type": "task",
+              "priority": "medium",
+              "initials": "BC",
+              "hue": "red",
+              "points": "3",
+              "status": "Chưa làm",
+              "statusTone": "neutral"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

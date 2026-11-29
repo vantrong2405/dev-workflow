@@ -1,0 +1,63 @@
+{
+  "app": "Mạch Phố",
+  "blocks": [
+    {
+      "kind": "folded-edition",
+      "block": "fx-stage",
+      "eyebrow": "Ấn bản cuối tuần · 27/11/2026",
+      "title": "Đọc thành phố, từ những điều gần nhất",
+      "description": "Góc nhìn về đô thị, văn hóa và đời sống qua các câu chuyện quanh mình.",
+      "actions": [
+        {
+          "label": "Đọc câu chuyện chính",
+          "href": "news-river",
+          "primary": true
+        },
+        {
+          "label": "Xem chuyên mục đô thị",
+          "href": "news-urban"
+        }
+      ],
+      "height": 510
+    },
+    {
+      "block": "press-edition",
+      "title": "Trong ấn bản",
+      "date": "Thứ Sáu, 27/11/2026",
+      "lead": {
+        "title": "Thành phố gần hơn từ lối đi ven sông",
+        "desk": "Đô thị",
+        "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
+        "time": "27/11/2026 · 6 phút đọc",
+        "image": "ho-chi-minh/skyline-02.webp",
+        "href": "news-river"
+      },
+      "items": [
+        {
+          "title": "Một buổi sáng cùng những người giữ phố cũ",
+          "desk": "Văn hóa",
+          "summary": "Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.",
+          "time": "27/11/2026 · 4 phút đọc",
+          "image": "ha-noi/old-quarter-01.webp",
+          "href": "news-old-town"
+        },
+        {
+          "title": "Từ hạt đến ly ở một xưởng rang nhỏ",
+          "desk": "Đời sống",
+          "summary": "Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.",
+          "time": "26/11/2026 · 5 phút đọc",
+          "image": "coffee/coffee-06.webp",
+          "href": "news-coffee"
+        },
+        {
+          "title": "Đà Nẵng qua những nhịp cầu",
+          "desk": "Đô thị",
+          "summary": "Quan sát thành phố từ những cây cầu nối khu dân cư với bờ biển và trung tâm.",
+          "time": "25/11/2026 · 6 phút đọc",
+          "image": "da-nang/dragon-bridge-02.webp",
+          "href": "news-bridges"
+        }
+      ]
+    }
+  ]
+}

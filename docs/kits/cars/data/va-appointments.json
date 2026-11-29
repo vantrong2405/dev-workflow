@@ -1,0 +1,30 @@
+{
+  "app": "Vạch Đỏ",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "1:2",
+      "children": [
+        {
+          "kind": "cars-turntable",
+          "config": {
+            "scale": 1.6,
+            "y": -1
+          },
+          "block": "fx-panel",
+          "height": 420
+        },
+        {
+          "block": "lst-status",
+          "title": "Bạn chưa có lịch lái thử",
+          "description": "Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.",
+          "icon": "CalendarDays",
+          "action": {
+            "label": "Lái thử",
+            "href": "va-visit"
+          }
+        }
+      ]
+    }
+  ]
+}

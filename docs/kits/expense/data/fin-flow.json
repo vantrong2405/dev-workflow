@@ -1,0 +1,241 @@
+{
+  "app": "Túi Tiền",
+  "blocks": [
+    {
+      "block": "chips",
+      "items": [
+        "Tuần",
+        "Tháng",
+        "Quý",
+        "Năm",
+        "Tùy chọn"
+      ],
+      "active": 1
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "chart",
+          "title": "Thu chi theo tuần",
+          "icon": "ChartPie",
+          "hue": "blue",
+          "range": "Tháng 11",
+          "legend": [
+            {
+              "label": "Thu",
+              "hue": "green"
+            },
+            {
+              "label": "Chi",
+              "hue": "red"
+            }
+          ],
+          "kind": "bar",
+          "stacked": true,
+          "series": [
+            {
+              "key": "thu",
+              "label": "Thu",
+              "hue": "green"
+            },
+            {
+              "key": "chi",
+              "label": "Chi",
+              "hue": "red"
+            }
+          ],
+          "data": [
+            {
+              "tuan": "Tuần 1",
+              "thu": 31,
+              "chi": 6.2
+            },
+            {
+              "tuan": "Tuần 2",
+              "thu": 1.5,
+              "chi": 8.4
+            },
+            {
+              "tuan": "Tuần 3",
+              "thu": 2.8,
+              "chi": 7.1
+            },
+            {
+              "tuan": "Tuần 4",
+              "thu": 3.4,
+              "chi": 5.9
+            },
+            {
+              "tuan": "Tuần 5",
+              "thu": 0.9,
+              "chi": 3.7
+            }
+          ]
+        },
+        {
+          "block": "rank-bars",
+          "title": "Nguồn thu",
+          "icon": "TrendingUp",
+          "hue": "green",
+          "range": "Tháng 11",
+          "items": [
+            {
+              "label": "Lương",
+              "icon": "Banknote",
+              "amount": "31 tr",
+              "share": 90,
+              "hue": "green"
+            },
+            {
+              "label": "Freelance",
+              "icon": "Laptop",
+              "amount": "4,2 tr",
+              "share": 28,
+              "hue": "blue"
+            },
+            {
+              "label": "Hoàn tiền & lãi",
+              "icon": "Coins",
+              "amount": "0,6 tr",
+              "share": 10,
+              "hue": "amber"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:2",
+      "children": [
+        {
+          "block": "rank-bars",
+          "title": "Chi nhiều nhất tháng này",
+          "icon": "ChartPie",
+          "hue": "red",
+          "range": "Tháng 11",
+          "items": [
+            {
+              "label": "Nhà ở",
+              "icon": "House",
+              "amount": "9,7 tr",
+              "share": 88,
+              "hue": "blue"
+            },
+            {
+              "label": "Ăn uống",
+              "icon": "Utensils",
+              "amount": "6,2 tr",
+              "share": 62,
+              "hue": "amber"
+            },
+            {
+              "label": "Di chuyển",
+              "icon": "Car",
+              "amount": "2,1 tr",
+              "share": 30,
+              "hue": "violet"
+            },
+            {
+              "label": "Giải trí",
+              "icon": "Film",
+              "amount": "2,65 tr",
+              "share": 34,
+              "hue": "red"
+            },
+            {
+              "label": "Sức khỏe",
+              "icon": "HeartPulse",
+              "amount": "0,5 tr",
+              "share": 12,
+              "hue": "green"
+            }
+          ]
+        },
+        {
+          "block": "day-groups",
+          "title": "Giao dịch gần đây",
+          "icon": "Receipt",
+          "hue": "blue",
+          "range": "3 ngày",
+          "groups": [
+            {
+              "label": "Hôm nay · 27/11",
+              "total": "-145.000₫",
+              "items": [
+                {
+                  "title": "Cà phê Phúc Long",
+                  "meta": "Techcombank · 08:12",
+                  "amount": "-65.000₫",
+                  "amountTone": "error",
+                  "icon": "Coffee",
+                  "tone": "warning",
+                  "chip": "Ăn uống"
+                },
+                {
+                  "title": "Gửi xe tháng",
+                  "meta": "Tiền mặt · 07:50",
+                  "amount": "-80.000₫",
+                  "amountTone": "error",
+                  "icon": "Car",
+                  "tone": "chart",
+                  "chip": "Di chuyển"
+                }
+              ]
+            },
+            {
+              "label": "Hôm qua · 26/11",
+              "total": "+30.760.000₫",
+              "items": [
+                {
+                  "title": "Lương tháng 11",
+                  "meta": "Techcombank · 09:00",
+                  "amount": "+31.000.000₫",
+                  "amountTone": "success",
+                  "icon": "Banknote",
+                  "tone": "success",
+                  "chip": "Thu nhập"
+                },
+                {
+                  "title": "Siêu thị Co.opmart",
+                  "meta": "Thẻ Visa · 18:20",
+                  "amount": "-240.000₫",
+                  "amountTone": "error",
+                  "icon": "ShoppingBag",
+                  "tone": "accent",
+                  "chip": "Ăn uống"
+                }
+              ]
+            },
+            {
+              "label": "25/11",
+              "total": "-1.482.000₫",
+              "items": [
+                {
+                  "title": "Tiền điện tháng 11",
+                  "meta": "Chuyển khoản · 10:05",
+                  "amount": "-1.240.000₫",
+                  "amountTone": "error",
+                  "icon": "Zap",
+                  "tone": "accent",
+                  "chip": "Nhà ở"
+                },
+                {
+                  "title": "Netflix",
+                  "meta": "Thẻ Visa · 03:00",
+                  "amount": "-242.000₫",
+                  "amountTone": "error",
+                  "icon": "Film",
+                  "tone": "neutral",
+                  "chip": "Giải trí"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

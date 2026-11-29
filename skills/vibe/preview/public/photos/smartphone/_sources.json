@@ -1,0 +1,50 @@
+[
+ {
+  "file": "smartphone/smartphone-01.webp",
+  "set": "smartphone",
+  "pexels": 30930310,
+  "url": "https://www.pexels.com/photo/30930310/",
+  "w": 640,
+  "h": 800
+ },
+ {
+  "file": "smartphone/smartphone-02.webp",
+  "set": "smartphone",
+  "pexels": 6373168,
+  "url": "https://www.pexels.com/photo/6373168/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "smartphone/smartphone-03.webp",
+  "set": "smartphone",
+  "pexels": 6373126,
+  "url": "https://www.pexels.com/photo/6373126/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "smartphone/smartphone-04.webp",
+  "set": "smartphone",
+  "pexels": 4884123,
+  "url": "https://www.pexels.com/photo/4884123/",
+  "w": 640,
+  "h": 1138
+ },
+ {
+  "file": "smartphone/smartphone-05.webp",
+  "set": "smartphone",
+  "pexels": 12935035,
+  "url": "https://www.pexels.com/photo/12935035/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "smartphone/smartphone-06.webp",
+  "set": "smartphone",
+  "pexels": 6373210,
+  "url": "https://www.pexels.com/photo/6373210/",
+  "w": 640,
+  "h": 427
+ }
+]

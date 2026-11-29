@@ -1,0 +1,56 @@
+{
+  "app": "Hỗ Trợ Nhanh",
+  "blocks": [
+    {
+      "block": "tabs",
+      "items": [
+        "Tất cả 0",
+        "Của tôi 0",
+        "Chưa gán 0",
+        "Quá hạn 0"
+      ],
+      "active": 0
+    },
+    {
+      "block": "empty",
+      "icon": "CircleCheck",
+      "title": "Hộp thư trống, hết ticket rồi!",
+      "description": "Bạn đã xử lý hết yêu cầu. Thời gian phản hồi trung bình hôm nay là 9 phút, nhanh nhất tuần này.",
+      "action": "Xem ticket đã đóng",
+      "effect": {
+        "kind": "ui-success"
+      }
+    },
+    {
+      "block": "hd-articles",
+      "title": "Lúc rảnh, bạn có thể",
+      "layout": "list",
+      "items": [
+        {
+          "title": "3 bài hướng dẫn đang chờ duyệt",
+          "excerpt": "Đọc lại và xuất bản các bài do đồng nghiệp soạn.",
+          "category": "Trung tâm trợ giúp",
+          "updated": "Hôm nay",
+          "icon": "NotebookPen",
+          "tone": "accent"
+        },
+        {
+          "title": "Ticket đã giải quyết có CSAT dưới 3",
+          "excerpt": "Xem lại cách xử lý để rút kinh nghiệm cho cả nhóm.",
+          "category": "Chất lượng",
+          "updated": "Tuần này",
+          "icon": "Search",
+          "tone": "warning"
+        },
+        {
+          "title": "Câu hỏi lặp lại nhiều lần chưa có bài viết",
+          "excerpt": "Biến câu trả lời hay thành macro hoặc bài hướng dẫn.",
+          "category": "Tự động hóa",
+          "updated": "Tuần này",
+          "icon": "Lightbulb",
+          "tone": "success"
+        }
+      ]
+    }
+  ]
+}

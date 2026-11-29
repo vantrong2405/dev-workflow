@@ -1,0 +1,90 @@
+{
+  "theme": "fin-rose",
+  "mode": "dark",
+  "font": "Be Vietnam Pro",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "va-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Showroom",
+      "file": "va-home.html"
+    },
+    {
+      "id": "va-inventory",
+      "label": "Khám phá dòng xe",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Dòng xe",
+      "file": "va-inventory.html"
+    },
+    {
+      "id": "va-quartz",
+      "label": "Quartz GT",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Dòng xe",
+      "file": "va-quartz.html"
+    },
+    {
+      "id": "va-tidal",
+      "label": "Tidal X",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Dòng xe",
+      "file": "va-tidal.html"
+    },
+    {
+      "id": "va-lumen",
+      "label": "Lumen S",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Dòng xe",
+      "file": "va-lumen.html"
+    },
+    {
+      "id": "va-compare",
+      "label": "So sánh dòng xe",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "So sánh",
+      "file": "va-compare.html"
+    },
+    {
+      "id": "va-visit",
+      "label": "Đăng ký lái thử",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Lái thử",
+      "file": "va-visit.html"
+    },
+    {
+      "id": "va-confirmed",
+      "label": "Xác nhận",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Lái thử",
+      "file": "va-confirmed.html"
+    },
+    {
+      "id": "va-appointments",
+      "label": "Lịch hẹn của tôi",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Lái thử",
+      "file": "va-appointments.html"
+    }
+  ]
+}

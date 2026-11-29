@@ -1,0 +1,42 @@
+[
+ {
+  "file": "bangkok/wat-arun-02.webp",
+  "set": "bangkok",
+  "pexels": 17746130,
+  "url": "https://www.pexels.com/photo/17746130/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "bangkok/wat-arun-03.webp",
+  "set": "bangkok",
+  "pexels": 7060071,
+  "url": "https://www.pexels.com/photo/7060071/",
+  "w": 1200,
+  "h": 718
+ },
+ {
+  "file": "bangkok/wat-01.webp",
+  "set": "bangkok",
+  "pexels": 28969271,
+  "url": "https://www.pexels.com/photo/28969271/",
+  "w": 1200,
+  "h": 797
+ },
+ {
+  "file": "bangkok/aerial-01.webp",
+  "set": "bangkok",
+  "pexels": 31651923,
+  "url": "https://www.pexels.com/photo/31651923/",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "file": "bangkok/mahanakhon-01.webp",
+  "set": "bangkok",
+  "pexels": 12768830,
+  "url": "https://www.pexels.com/photo/12768830/",
+  "w": 1200,
+  "h": 800
+ }
+]

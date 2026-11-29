@@ -1,0 +1,37 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Studio Plus",
+      "description": "1.290.000₫ / tháng",
+      "effect": {
+        "kind": "ui-orbit"
+      }
+    },
+    {
+      "block": "kv",
+      "title": "Quyền lợi",
+      "items": [
+        {
+          "label": "Toàn bộ quyền lợi Studio",
+          "value": "Bao gồm"
+        },
+        {
+          "label": "Hai buổi huấn luyện cá nhân",
+          "value": "Bao gồm"
+        }
+      ]
+    },
+    {
+      "block": "care-notice",
+      "title": "Xem lớp trước khi chọn gói",
+      "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
+      "icon": "CalendarDays",
+      "action": {
+        "label": "Xem lịch lớp",
+        "href": "gym-schedule"
+      }
+    }
+  ]
+}

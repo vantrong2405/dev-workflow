@@ -1,0 +1,42 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Giãn cơ và phục hồi",
+      "description": "Buổi tập tốc độ nhẹ, tập trung vào chuyển động hông, lưng và vai."
+    },
+    {
+      "block": "kv",
+      "title": "Chi tiết buổi tập",
+      "items": [
+        {
+          "label": "Giờ tập",
+          "value": "07/12 · 18:30 · 50 phút"
+        },
+        {
+          "label": "Địa điểm",
+          "value": "Studio 3 · Tầng 2"
+        },
+        {
+          "label": "Huấn luyện viên",
+          "value": "HLV Bảo Linh"
+        },
+        {
+          "label": "Cấp độ",
+          "value": "Mọi cấp độ"
+        }
+      ]
+    },
+    {
+      "block": "care-notice",
+      "title": "Giữ chỗ buổi tập",
+      "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
+      "icon": "CalendarDays",
+      "action": {
+        "label": "Xem xác nhận",
+        "href": "gym-mobility-confirmed"
+      }
+    }
+  ]
+}

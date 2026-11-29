@@ -1,0 +1,141 @@
+{
+  "app": "Túi Tiền",
+  "blocks": [
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Techcombank",
+          "value": "52.400.000₫",
+          "badge": "Đã đồng bộ 08:15",
+          "icon": "Landmark",
+          "hue": "red"
+        },
+        {
+          "label": "Ví MoMo",
+          "value": "8.100.000₫",
+          "badge": "Đã đồng bộ 07:50",
+          "icon": "Smartphone",
+          "hue": "violet"
+        },
+        {
+          "label": "Tiền mặt",
+          "value": "3.200.000₫",
+          "badge": "Cập nhật tay 24/11",
+          "icon": "Banknote",
+          "hue": "green"
+        },
+        {
+          "label": "Thẻ Visa",
+          "value": "-4.760.000₫",
+          "badge": "Dư nợ thẻ",
+          "icon": "CreditCard",
+          "hue": "amber"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "table",
+          "icon": "Wallet",
+          "hue": "blue",
+          "title": "Nguồn tiền",
+          "primary": {
+            "label": "Thêm ví",
+            "icon": "Plus"
+          },
+          "columns": [
+            "Tên",
+            "Loại",
+            "Số dư",
+            "Đồng bộ lần cuối",
+            "Trạng thái"
+          ],
+          "rows": [
+            [
+              "Techcombank",
+              "Ngân hàng",
+              "52.400.000₫",
+              "Hôm nay 08:15",
+              "Đã kết nối"
+            ],
+            [
+              "Ví MoMo",
+              "Ví điện tử",
+              "8.100.000₫",
+              "Hôm nay 07:50",
+              "Đã kết nối"
+            ],
+            [
+              "Tiền mặt",
+              "Tiền mặt",
+              "3.200.000₫",
+              "24/11",
+              "Thủ công"
+            ],
+            [
+              "Thẻ Visa",
+              "Thẻ tín dụng",
+              "-4.760.000₫",
+              "22/11",
+              "Cần xác thực"
+            ],
+            [
+              "Tiết kiệm VPBank",
+              "Tiết kiệm",
+              "64.900.000₫",
+              "Hôm nay 06:00",
+              "Đã kết nối"
+            ]
+          ],
+          "statusColumn": 4,
+          "statusTones": {
+            "Đã kết nối": "success",
+            "Thủ công": "neutral",
+            "Cần xác thực": "warning"
+          },
+          "amountColumn": 2
+        },
+        {
+          "kind": "ui-donut",
+          "config": {
+            "values": [
+              50,
+              41,
+              6,
+              3
+            ],
+            "center": "128,6 tr",
+            "caption": "tổng tài sản"
+          },
+          "block": "fx-panel",
+          "title": "Cơ cấu tài sản",
+          "description": "Tỉ trọng theo nguồn tiền",
+          "height": 230,
+          "legend": [
+            {
+              "label": "Tiết kiệm",
+              "value": "50%"
+            },
+            {
+              "label": "Techcombank",
+              "value": "41%"
+            },
+            {
+              "label": "Ví MoMo",
+              "value": "6%"
+            },
+            {
+              "label": "Tiền mặt",
+              "value": "3%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

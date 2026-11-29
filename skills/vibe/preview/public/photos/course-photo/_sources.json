@@ -1,0 +1,34 @@
+[
+ {
+  "file": "course-photo/course-photo-01.webp",
+  "set": "course-photo",
+  "pexels": 7386013,
+  "url": "https://www.pexels.com/photo/7386013/",
+  "w": 1000,
+  "h": 1250
+ },
+ {
+  "file": "course-photo/course-photo-02.webp",
+  "set": "course-photo",
+  "pexels": 17731256,
+  "url": "https://www.pexels.com/photo/17731256/",
+  "w": 1000,
+  "h": 1500
+ },
+ {
+  "file": "course-photo/course-photo-03.webp",
+  "set": "course-photo",
+  "pexels": 12166119,
+  "url": "https://www.pexels.com/photo/12166119/",
+  "w": 1000,
+  "h": 1500
+ },
+ {
+  "file": "course-photo/course-photo-04.webp",
+  "set": "course-photo",
+  "pexels": 1214543,
+  "url": "https://www.pexels.com/photo/1214543/",
+  "w": 1000,
+  "h": 1500
+ }
+]

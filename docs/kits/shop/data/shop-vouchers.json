@@ -1,0 +1,75 @@
+{
+  "app": "Chợ Xinh",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "1:5",
+      "children": [
+        {
+          "block": "account-menu",
+          "user": {
+            "name": "minh.an",
+            "sub": "Sửa hồ sơ",
+            "image": "portrait-man/portrait-man-04.webp"
+          },
+          "items": [
+            {
+              "label": "Tài khoản của tôi",
+              "icon": "User",
+              "active": false,
+              "href": "shop-account"
+            },
+            {
+              "label": "Đơn mua",
+              "icon": "Receipt",
+              "active": false,
+              "href": "shop-orders"
+            },
+            {
+              "label": "Thông báo",
+              "icon": "Bell",
+              "badge": "5"
+            },
+            {
+              "label": "Kho voucher",
+              "icon": "Ticket",
+              "active": true,
+              "href": "shop-vouchers"
+            },
+            {
+              "label": "Điểm thưởng",
+              "icon": "Banknote"
+            }
+          ]
+        },
+        {
+          "block": "vouchers",
+          "title": "Kho voucher của tôi",
+          "items": [
+            {
+              "value": "Giảm 20k",
+              "condition": "Đơn tối thiểu 199k",
+              "expires": "HSD: 30/11/2026",
+              "action": "Lưu",
+              "tag": "CHỢ XINH"
+            },
+            {
+              "value": "Giảm 10%",
+              "condition": "Tối đa 50k · Đơn từ 99k",
+              "expires": "HSD: 05/12/2026",
+              "action": "Lưu",
+              "tag": "FREESHIP"
+            },
+            {
+              "value": "Hoàn 15% điểm",
+              "condition": "Tối đa 100k điểm · Đơn từ 0Đ",
+              "expires": "HSD: 31/12/2026",
+              "action": "Lưu",
+              "tag": "HOÀN XU"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

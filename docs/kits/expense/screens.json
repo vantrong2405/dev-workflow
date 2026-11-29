@@ -1,0 +1,90 @@
+{
+  "theme": "fin-teal",
+  "mode": "light",
+  "font": "Plus Jakarta Sans",
+  "shell": "icon-hover",
+  "style": "dense",
+  "screens": [
+    {
+      "id": "fin-home",
+      "label": "Hôm nay",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Hôm nay",
+      "file": "fin-home.html"
+    },
+    {
+      "id": "fin-flow",
+      "label": "Dòng tiền",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Dòng tiền",
+      "file": "fin-flow.html"
+    },
+    {
+      "id": "fin-jars",
+      "label": "Hũ ngân sách",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Hũ ngân sách",
+      "file": "fin-jars.html"
+    },
+    {
+      "id": "fin-goals",
+      "label": "Mục tiêu",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Mục tiêu",
+      "file": "fin-goals.html"
+    },
+    {
+      "id": "fin-debts",
+      "label": "Nợ và vay",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Nợ và vay",
+      "file": "fin-debts.html"
+    },
+    {
+      "id": "fin-wallets",
+      "label": "Ví và thẻ",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Ví và thẻ",
+      "file": "fin-wallets.html"
+    },
+    {
+      "id": "fin-report",
+      "label": "Báo cáo",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Báo cáo",
+      "file": "fin-report.html"
+    },
+    {
+      "id": "fin-quick",
+      "label": "Ghi nhanh",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Hôm nay",
+      "file": "fin-quick.html"
+    },
+    {
+      "id": "fin-empty",
+      "label": "Mục tiêu / Chưa có",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Mục tiêu",
+      "file": "fin-empty.html"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "theme": "fin-rose",
+  "mode": "light",
+  "font": "Merriweather",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "news-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Trang chủ",
+      "file": "news-home.html"
+    },
+    {
+      "id": "news-urban",
+      "label": "Đô thị",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Đô thị",
+      "file": "news-urban.html"
+    },
+    {
+      "id": "news-culture",
+      "label": "Văn hóa",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Văn hóa",
+      "file": "news-culture.html"
+    },
+    {
+      "id": "news-life",
+      "label": "Đời sống",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Đời sống",
+      "file": "news-life.html"
+    },
+    {
+      "id": "news-river",
+      "label": "Thành phố gần hơn từ lối đi ven sông",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Đô thị",
+      "file": "news-river.html"
+    },
+    {
+      "id": "news-old-town",
+      "label": "Một buổi sáng cùng những người giữ phố cũ",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Văn hóa",
+      "file": "news-old-town.html"
+    },
+    {
+      "id": "news-coffee",
+      "label": "Từ hạt đến ly ở một xưởng rang nhỏ",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Đời sống",
+      "file": "news-coffee.html"
+    },
+    {
+      "id": "news-bridges",
+      "label": "Đà Nẵng qua những nhịp cầu",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Đô thị",
+      "file": "news-bridges.html"
+    },
+    {
+      "id": "news-saved",
+      "label": "Bài đã lưu · trống",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Đã lưu",
+      "file": "news-saved.html"
+    }
+  ]
+}

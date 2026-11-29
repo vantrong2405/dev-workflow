@@ -1,0 +1,20 @@
+[
+  {
+    "file": "va-cars/coupe.webp",
+    "set": "va-cars",
+    "source": "OpenAI ImageGen (built-in)",
+    "prompt": "Use case: product-mockup. A photorealistic 3:2 landscape automotive catalog photograph of one original fictional brand-free car: low volcanic red all-electric fastback coupe, athletic proportions, thin single-piece blade headlights, bespoke silver multi-spoke wheels, charcoal concrete studio with a soft box reflection overhead. Full car, grounded, clean three-quarter front perspective with the front at the left; keep 12% clear margins all around the entire car so a website can crop it. Refined international motorsport magazine styling, precise surfaces, dark realistic rubber tires. No badges, no apparent make or model logos, no writing, no people, no watermarks. This is a single still photo, not a web mockup."
+  },
+  {
+    "file": "va-cars/suv.webp",
+    "set": "va-cars",
+    "source": "OpenAI ImageGen (built-in)",
+    "prompt": "Use case: product-mockup. A photorealistic 3:2 landscape automotive catalog photograph of one original fictional brand-free car: deep glacier blue premium all-electric compact crossover, elegant proportions, dark machine-cut wheels and a glass roof, architectural pale concrete garage with skylight at dusk. Full car, grounded, clean three-quarter front perspective with the front at the left; keep 12% clear margins all around the entire car so a website can crop it. Refined international motorsport magazine styling, precise surfaces, dark realistic rubber tires. No badges, no apparent make or model logos, no writing, no people, no watermarks. This is a single still photo, not a web mockup."
+  },
+  {
+    "file": "va-cars/sedan.webp",
+    "set": "va-cars",
+    "source": "OpenAI ImageGen (built-in)",
+    "prompt": "Use case: product-mockup. A photorealistic 3:2 landscape automotive catalog photograph of one original fictional brand-free car: satin champagne silver electric executive sedan, long subtly curved silhouette, black multi-spoke wheels, spacious warm gray warehouse cyclorama. Full car, grounded, clean three-quarter front perspective with the front at the left; keep 12% clear margins all around the entire car so a website can crop it. Refined international motorsport magazine styling, precise surfaces, dark realistic rubber tires. No badges, no apparent make or model logos, no writing, no people, no watermarks. This is a single still photo, not a web mockup."
+  }
+]

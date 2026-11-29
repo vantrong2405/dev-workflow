@@ -1,0 +1,72 @@
+{
+  "app": "Mây Stay",
+  "blocks": [
+    {
+      "block": "ho-confirm",
+      "title": "Đặt phòng thành công!",
+      "description": "Xác nhận đã gửi đến lananh.nguyen@mail.vn. Hãy đưa mã đặt phòng dưới đây khi nhận phòng.",
+      "booking": "MS48K2",
+      "image": "pool/pool-05.webp",
+      "tone": "success",
+      "name": "Đồi Thông Retreat & Spa",
+      "location": "18 Hoàng Hoa Thám, Phường 3, Đà Lạt",
+      "checkIn": {
+        "label": "Nhận phòng",
+        "date": "T7, 05/12/2026",
+        "time": "Từ 14:00"
+      },
+      "checkOut": {
+        "label": "Trả phòng",
+        "date": "T2, 07/12/2026",
+        "time": "Trước 12:00"
+      },
+      "nights": "2 đêm",
+      "details": [
+        {
+          "label": "Phòng",
+          "value": "Deluxe Giường Đôi x 1"
+        },
+        {
+          "label": "Khách",
+          "value": "2 người lớn"
+        },
+        {
+          "label": "Bữa sáng",
+          "value": "Gồm cho 2 người"
+        },
+        {
+          "label": "Thanh toán",
+          "value": "Visa •••• 8841"
+        },
+        {
+          "label": "Tổng cộng",
+          "value": "3.546.000₫"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Xem đặt phòng của tôi",
+          "primary": true,
+          "icon": "Ticket",
+          "href": "ho-bookings"
+        },
+        {
+          "label": "Chỉ đường",
+          "icon": "Navigation"
+        },
+        {
+          "label": "Tải xác nhận",
+          "icon": "Download"
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "Info",
+      "title": "Cần đổi hoặc hủy?",
+      "description": "Bạn được hủy miễn phí đến 23:59 ngày 03/12/2026 trong mục Đặt phòng của tôi.",
+      "action": "Quản lý đặt phòng"
+    }
+  ]
+}

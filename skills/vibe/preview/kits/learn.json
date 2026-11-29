@@ -1,0 +1,2275 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "violet-bloom",
+  "font": "Lexend",
+  "workspace": {
+    "mark": "H",
+    "shell": "top-nav",
+    "style": "market",
+    "search": "Tìm khóa học, chủ đề hoặc giảng viên",
+    "user": {
+      "name": "minh.an"
+    },
+    "market": {
+      "menu": [
+        {
+          "label": "Khám phá",
+          "href": "ln-catalog"
+        },
+        {
+          "label": "Lộ trình",
+          "href": "ln-home"
+        },
+        {
+          "label": "Giảng viên",
+          "href": "ln-instructor"
+        },
+        {
+          "label": "Học tập của tôi",
+          "href": "ln-my"
+        },
+        {
+          "label": "Doanh nghiệp",
+          "href": "ln-home"
+        }
+      ],
+      "menuHref": "ln-catalog",
+      "home": "ln-home",
+      "cart": "ln-checkout",
+      "cartBadge": "1",
+      "logoIcon": "GraduationCap",
+      "category": {
+        "label": "Chủ đề",
+        "icon": "LayoutGrid"
+      },
+      "account": "ln-my",
+      "actions": [
+        {
+          "icon": "Bell",
+          "label": "Thông báo",
+          "badge": "2"
+        },
+        {
+          "icon": "BookOpen",
+          "label": "Khóa học của tôi",
+          "href": "ln-my"
+        },
+        {
+          "icon": "ShoppingCart",
+          "label": "Giỏ hàng",
+          "href": "ln-checkout",
+          "badge": "1"
+        },
+        {
+          "icon": "User",
+          "label": "Tài khoản",
+          "href": "ln-my"
+        }
+      ],
+      "blurb": "Học thực hành, tiến bộ mỗi ngày.",
+      "footer": [
+        {
+          "title": "Khám phá",
+          "links": [
+            "Tất cả khóa học",
+            "Lộ trình học",
+            "Giảng viên",
+            "Khóa học miễn phí"
+          ]
+        },
+        {
+          "title": "Học Hay",
+          "links": [
+            "Giới thiệu",
+            "Tuyển dụng",
+            "Blog",
+            "Liên hệ"
+          ]
+        },
+        {
+          "title": "Hỗ trợ",
+          "links": [
+            "Trung tâm trợ giúp",
+            "Chính sách hoàn tiền",
+            "Điều khoản",
+            "Bảo mật"
+          ]
+        }
+      ]
+    },
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "current": true
+      }
+    ],
+    "logo": {
+      "mark": "book"
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "ln-home",
+      "label": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "ln-hero",
+            "eyebrow": "Học kỳ mới, kỹ năng mới",
+            "title": "Học điều bạn cần, ngay khi bạn cần",
+            "description": "Hơn 1.200 khóa học thực hành từ giảng viên đang làm nghề. Học theo lịch của bạn, nhận chứng chỉ khi hoàn thành.",
+            "search": "Bạn muốn học gì hôm nay?",
+            "searchHref": "ln-catalog",
+            "popularLabel": "Phổ biến:",
+            "popular": [
+              "Python",
+              "Figma",
+              "Excel",
+              "Tiếng Anh",
+              "Marketing"
+            ],
+            "stats": [
+              {
+                "value": "1.200+",
+                "label": "Khóa học"
+              },
+              {
+                "value": "320k",
+                "label": "Học viên"
+              },
+              {
+                "value": "4,8/5",
+                "label": "Đánh giá trung bình"
+              }
+            ],
+            "tone": "accent",
+            "floats": [
+              {
+                "title": "Chuỗi 12 ngày",
+                "subtitle": "Giữ vững nhịp học",
+                "icon": "Flame"
+              },
+              {
+                "title": "Hoàn thành 82%",
+                "subtitle": "Python từ con số 0",
+                "icon": "CircleCheck"
+              },
+              {
+                "title": "Chứng chỉ mới",
+                "subtitle": "Thiết kế UI/UX",
+                "icon": "Award"
+              }
+            ],
+            "image": "classroom/classroom-01.webp",
+            "effect": {
+              "kind": "study-stack"
+            }
+          },
+          {
+            "block": "category-grid",
+            "title": "Khám phá theo chủ đề",
+            "items": [
+              {
+                "label": "Lập trình",
+                "tone": "accent",
+                "href": "ln-catalog",
+                "image": "course-coding/course-coding-04.webp"
+              },
+              {
+                "label": "Thiết kế",
+                "tone": "chart",
+                "href": "ln-catalog",
+                "image": "course-design/course-design-03.webp"
+              },
+              {
+                "label": "Dữ liệu",
+                "tone": "warning",
+                "href": "ln-catalog",
+                "image": "course-data/course-data-05.webp"
+              },
+              {
+                "label": "Ngoại ngữ",
+                "tone": "success",
+                "href": "ln-catalog",
+                "image": "course-language/course-language-01.webp"
+              },
+              {
+                "label": "Marketing",
+                "tone": "accent",
+                "href": "ln-catalog",
+                "image": "course-marketing/course-marketing-04.webp"
+              },
+              {
+                "label": "Kinh doanh",
+                "tone": "chart",
+                "href": "ln-catalog",
+                "image": "course-business/course-business-02.webp"
+              },
+              {
+                "label": "Kỹ năng mềm",
+                "tone": "warning",
+                "href": "ln-catalog",
+                "image": "team/team-03.webp"
+              },
+              {
+                "label": "Nhiếp ảnh",
+                "tone": "success",
+                "href": "ln-catalog",
+                "image": "course-photo/course-photo-04.webp"
+              },
+              {
+                "label": "Tài chính",
+                "tone": "accent",
+                "href": "ln-catalog",
+                "image": "course-finance/course-finance-01.webp"
+              },
+              {
+                "label": "Âm nhạc",
+                "tone": "chart",
+                "href": "ln-catalog",
+                "image": "course-music/course-music-04.webp"
+              }
+            ]
+          },
+          {
+            "block": "ln-courses",
+            "title": "Khóa học nổi bật",
+            "link": "Xem tất cả",
+            "columns": 4,
+            "items": [
+              {
+                "title": "Lập trình Python từ con số 0",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "success",
+                "level": "Cơ bản",
+                "duration": "32 giờ",
+                "lessons": "148 bài",
+                "rating": 4.8,
+                "reviews": "(12,4k)",
+                "students": "58k học viên",
+                "price": "399.000₫",
+                "href": "ln-course",
+                "oldPrice": "799.000₫",
+                "tag": "Bán chạy",
+                "image": "course-coding/course-coding-01.webp"
+              },
+              {
+                "title": "Thiết kế giao diện UI/UX với Figma",
+                "instructor": "Lê Minh Quân",
+                "tone": "chart",
+                "level": "Trung cấp",
+                "duration": "18 giờ",
+                "lessons": "96 bài",
+                "rating": 4.7,
+                "reviews": "(6,2k)",
+                "students": "24k học viên",
+                "price": "349.000₫",
+                "href": "ln-course",
+                "oldPrice": "690.000₫",
+                "tag": "Mới",
+                "image": "course-design/course-design-02.webp"
+              },
+              {
+                "title": "Phân tích dữ liệu với Excel và Power BI",
+                "instructor": "Phạm Thu Trang",
+                "tone": "warning",
+                "level": "Cơ bản",
+                "duration": "24 giờ",
+                "lessons": "112 bài",
+                "rating": 4.8,
+                "reviews": "(9,1k)",
+                "students": "41k học viên",
+                "price": "299.000₫",
+                "href": "ln-course",
+                "oldPrice": "590.000₫",
+                "image": "course-data/course-data-02.webp"
+              },
+              {
+                "title": "Tiếng Anh giao tiếp công sở",
+                "instructor": "Trần Bảo Châu",
+                "tone": "accent",
+                "level": "Cơ bản",
+                "duration": "20 giờ",
+                "lessons": "84 bài",
+                "rating": 4.6,
+                "reviews": "(7,5k)",
+                "students": "33k học viên",
+                "price": "249.000₫",
+                "href": "ln-course",
+                "tag": "Bán chạy",
+                "image": "course-language/course-language-03.webp"
+              },
+              {
+                "title": "Digital Marketing căn bản cho người mới",
+                "instructor": "Đỗ Hoàng Long",
+                "tone": "accent",
+                "level": "Cơ bản",
+                "duration": "16 giờ",
+                "lessons": "72 bài",
+                "rating": 4.5,
+                "reviews": "(5,3k)",
+                "students": "27k học viên",
+                "price": "279.000₫",
+                "href": "ln-course",
+                "oldPrice": "550.000₫",
+                "image": "course-marketing/course-marketing-01.webp"
+              },
+              {
+                "title": "Nhiếp ảnh bằng điện thoại",
+                "instructor": "Võ Gia Huy",
+                "tone": "neutral",
+                "level": "Mọi trình độ",
+                "duration": "8 giờ",
+                "lessons": "40 bài",
+                "rating": 4.9,
+                "reviews": "(2,8k)",
+                "students": "12k học viên",
+                "price": "199.000₫",
+                "href": "ln-course",
+                "image": "course-photo/course-photo-02.webp"
+              },
+              {
+                "title": "Machine Learning cơ bản với Python",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "chart",
+                "level": "Nâng cao",
+                "duration": "40 giờ",
+                "lessons": "160 bài",
+                "rating": 4.8,
+                "reviews": "(4,6k)",
+                "students": "19k học viên",
+                "price": "699.000₫",
+                "href": "ln-course",
+                "oldPrice": "1.290.000₫",
+                "image": "course-data/course-data-03.webp"
+              },
+              {
+                "title": "Quản lý thời gian và làm việc hiệu quả",
+                "instructor": "Hoàng Ngọc Mai",
+                "tone": "warning",
+                "level": "Mọi trình độ",
+                "duration": "6 giờ",
+                "lessons": "30 bài",
+                "rating": 4.7,
+                "reviews": "(3,9k)",
+                "students": "21k học viên",
+                "price": "149.000₫",
+                "href": "ln-course",
+                "image": "course-business/course-business-01.webp"
+              }
+            ]
+          },
+          {
+            "block": "ln-paths",
+            "title": "Lộ trình học theo nghề",
+            "link": "Tất cả lộ trình",
+            "items": [
+              {
+                "title": "Lập trình viên Python",
+                "description": "Từ cú pháp đầu tiên đến dự án web và dữ liệu đầu tiên của bạn.",
+                "tone": "success",
+                "courses": "6 khóa",
+                "hours": "96 giờ",
+                "level": "Cơ bản đến Trung cấp",
+                "steps": [
+                  "Python căn bản",
+                  "Cấu trúc dữ liệu",
+                  "Web với Flask",
+                  "Dự án cuối khóa"
+                ],
+                "href": "ln-catalog",
+                "image": "course-coding/course-coding-02.webp"
+              },
+              {
+                "title": "Nhà thiết kế sản phẩm",
+                "description": "Học tư duy thiết kế, Figma và cách trình bày dự án với nhà tuyển dụng.",
+                "tone": "chart",
+                "courses": "5 khóa",
+                "hours": "64 giờ",
+                "level": "Cơ bản đến Trung cấp",
+                "steps": [
+                  "Nguyên lý thiết kế",
+                  "UI với Figma",
+                  "UX research",
+                  "Portfolio"
+                ],
+                "href": "ln-catalog",
+                "image": "course-design/course-design-03.webp"
+              },
+              {
+                "title": "Chuyên viên phân tích dữ liệu",
+                "description": "Làm sạch, trực quan hóa và kể chuyện bằng dữ liệu thật.",
+                "tone": "warning",
+                "courses": "7 khóa",
+                "hours": "110 giờ",
+                "level": "Cơ bản đến Nâng cao",
+                "steps": [
+                  "Excel nâng cao",
+                  "SQL căn bản",
+                  "Power BI",
+                  "Báo cáo kinh doanh"
+                ],
+                "href": "ln-catalog",
+                "image": "course-data/course-data-04.webp"
+              }
+            ]
+          },
+          {
+            "block": "ln-instructors",
+            "title": "Giảng viên được yêu thích",
+            "link": "Xem tất cả",
+            "items": [
+              {
+                "name": "Nguyễn Thanh Hà",
+                "role": "Kỹ sư phần mềm, 12 năm kinh nghiệm",
+                "tone": "accent",
+                "students": "110k học viên",
+                "courses": "8 khóa",
+                "rating": 4.8,
+                "href": "ln-instructor",
+                "image": "instructor/instructor-03.webp"
+              },
+              {
+                "name": "Lê Minh Quân",
+                "role": "Trưởng nhóm thiết kế sản phẩm",
+                "tone": "chart",
+                "students": "42k học viên",
+                "courses": "5 khóa",
+                "rating": 4.7,
+                "href": "ln-instructor",
+                "image": "portrait-man/portrait-man-08.webp"
+              },
+              {
+                "name": "Phạm Thu Trang",
+                "role": "Chuyên gia phân tích dữ liệu",
+                "tone": "warning",
+                "students": "61k học viên",
+                "courses": "6 khóa",
+                "rating": 4.8,
+                "href": "ln-instructor",
+                "image": "portrait-woman/portrait-woman-08.webp"
+              },
+              {
+                "name": "Trần Bảo Châu",
+                "role": "Giảng viên tiếng Anh thương mại",
+                "tone": "success",
+                "students": "33k học viên",
+                "courses": "4 khóa",
+                "rating": 4.6,
+                "href": "ln-instructor",
+                "image": "portrait-woman/portrait-woman-07.webp"
+              },
+              {
+                "name": "Đỗ Hoàng Long",
+                "role": "Giám đốc marketing số",
+                "tone": "accent",
+                "students": "27k học viên",
+                "courses": "3 khóa",
+                "rating": 4.5,
+                "href": "ln-instructor",
+                "image": "portrait-man/portrait-man-10.webp"
+              }
+            ]
+          },
+          {
+            "block": "stats",
+            "variant": "plain",
+            "items": [
+              {
+                "label": "Giờ video bài giảng",
+                "value": "18.400"
+              },
+              {
+                "label": "Chứng chỉ đã cấp",
+                "value": "94.000"
+              },
+              {
+                "label": "Doanh nghiệp đối tác",
+                "value": "260"
+              },
+              {
+                "label": "Học viên có việc mới sau khóa",
+                "value": "73%"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln-catalog",
+      "label": "Danh sách khóa học",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Học Hay",
+              "Khám phá",
+              "Lập trình"
+            ]
+          },
+          {
+            "block": "heading",
+            "title": "Khóa học Lập trình",
+            "description": "236 khóa học, cập nhật mỗi tuần"
+          },
+          {
+            "block": "chips",
+            "items": [
+              "Tất cả",
+              "Python",
+              "JavaScript",
+              "Web",
+              "Dữ liệu",
+              "Di động",
+              "Cơ sở dữ liệu",
+              "Game"
+            ],
+            "active": 1
+          },
+          {
+            "block": "sortbar",
+            "label": "Sắp xếp",
+            "items": [
+              "Phù hợp nhất",
+              "Phổ biến",
+              "Mới nhất",
+              "Học phí"
+            ],
+            "active": 0,
+            "page": "1/20"
+          },
+          {
+            "block": "row",
+            "widths": "1:3",
+            "children": [
+              {
+                "block": "facets",
+                "groups": [
+                  {
+                    "title": "Trình độ",
+                    "options": [
+                      {
+                        "label": "Cơ bản",
+                        "count": 112,
+                        "checked": true
+                      },
+                      {
+                        "label": "Trung cấp",
+                        "count": 84
+                      },
+                      {
+                        "label": "Nâng cao",
+                        "count": 40
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Thời lượng",
+                    "options": [
+                      {
+                        "label": "Dưới 5 giờ",
+                        "count": 38
+                      },
+                      {
+                        "label": "5 - 20 giờ",
+                        "count": 96,
+                        "checked": true
+                      },
+                      {
+                        "label": "Trên 20 giờ",
+                        "count": 102
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Đánh giá",
+                    "options": [
+                      {
+                        "label": "Từ 4,5 sao",
+                        "count": 180,
+                        "checked": true
+                      },
+                      {
+                        "label": "Từ 4,0 sao",
+                        "count": 224
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Ngôn ngữ",
+                    "options": [
+                      {
+                        "label": "Tiếng Việt",
+                        "count": 198
+                      },
+                      {
+                        "label": "Có phụ đề tiếng Việt",
+                        "count": 38
+                      }
+                    ]
+                  }
+                ],
+                "price": {
+                  "title": "Học phí",
+                  "min": "₫ TỪ",
+                  "max": "₫ ĐẾN",
+                  "from": 5,
+                  "to": 60
+                }
+              },
+              {
+                "block": "ln-courses",
+                "columns": 3,
+                "items": [
+                  {
+                    "title": "Lập trình Python từ con số 0",
+                    "instructor": "Nguyễn Thanh Hà",
+                    "tone": "success",
+                    "level": "Cơ bản",
+                    "duration": "32 giờ",
+                    "lessons": "148 bài",
+                    "rating": 4.8,
+                    "reviews": "(12,4k)",
+                    "students": "58k học viên",
+                    "price": "399.000₫",
+                    "href": "ln-course",
+                    "oldPrice": "799.000₫",
+                    "tag": "Bán chạy",
+                    "image": "course-coding/course-coding-01.webp"
+                  },
+                  {
+                    "title": "Machine Learning cơ bản với Python",
+                    "instructor": "Nguyễn Thanh Hà",
+                    "tone": "chart",
+                    "level": "Nâng cao",
+                    "duration": "40 giờ",
+                    "lessons": "160 bài",
+                    "rating": 4.8,
+                    "reviews": "(4,6k)",
+                    "students": "19k học viên",
+                    "price": "699.000₫",
+                    "href": "ln-course",
+                    "oldPrice": "1.290.000₫",
+                    "image": "course-data/course-data-03.webp"
+                  },
+                  {
+                    "title": "JavaScript hiện đại từ đầu",
+                    "instructor": "Vũ Đức Thịnh",
+                    "tone": "warning",
+                    "level": "Cơ bản",
+                    "duration": "28 giờ",
+                    "lessons": "132 bài",
+                    "rating": 4.7,
+                    "reviews": "(8,2k)",
+                    "students": "36k học viên",
+                    "price": "379.000₫",
+                    "href": "ln-course",
+                    "oldPrice": "750.000₫",
+                    "image": "course-coding/course-coding-03.webp"
+                  },
+                  {
+                    "title": "Xây dựng web với Flask",
+                    "instructor": "Nguyễn Thanh Hà",
+                    "tone": "chart",
+                    "level": "Trung cấp",
+                    "duration": "14 giờ",
+                    "lessons": "68 bài",
+                    "rating": 4.7,
+                    "reviews": "(3,1k)",
+                    "students": "15k học viên",
+                    "price": "329.000₫",
+                    "href": "ln-course",
+                    "image": "course-coding/course-coding-02.webp"
+                  },
+                  {
+                    "title": "SQL cho người mới bắt đầu",
+                    "instructor": "Phạm Thu Trang",
+                    "tone": "accent",
+                    "level": "Cơ bản",
+                    "duration": "12 giờ",
+                    "lessons": "58 bài",
+                    "rating": 4.8,
+                    "reviews": "(5,7k)",
+                    "students": "26k học viên",
+                    "price": "249.000₫",
+                    "href": "ln-course",
+                    "oldPrice": "490.000₫",
+                    "image": "course-data/course-data-01.webp"
+                  },
+                  {
+                    "title": "Git và GitHub trong 1 ngày",
+                    "instructor": "Vũ Đức Thịnh",
+                    "tone": "success",
+                    "level": "Cơ bản",
+                    "duration": "4 giờ",
+                    "lessons": "22 bài",
+                    "rating": 4.6,
+                    "reviews": "(2,4k)",
+                    "students": "14k học viên",
+                    "price": "99.000₫",
+                    "href": "ln-course",
+                    "tag": "Mới",
+                    "image": "course-coding/course-coding-04.webp"
+                  },
+                  {
+                    "title": "Cấu trúc dữ liệu và giải thuật",
+                    "instructor": "Lê Hải Đăng",
+                    "tone": "chart",
+                    "level": "Nâng cao",
+                    "duration": "36 giờ",
+                    "lessons": "150 bài",
+                    "rating": 4.9,
+                    "reviews": "(3,3k)",
+                    "students": "11k học viên",
+                    "price": "599.000₫",
+                    "href": "ln-course",
+                    "oldPrice": "990.000₫",
+                    "image": "course-coding/course-coding-05.webp"
+                  },
+                  {
+                    "title": "Lập trình ứng dụng di động Flutter",
+                    "instructor": "Trương Gia Bảo",
+                    "tone": "accent",
+                    "level": "Trung cấp",
+                    "duration": "26 giờ",
+                    "lessons": "118 bài",
+                    "rating": 4.6,
+                    "reviews": "(2,0k)",
+                    "students": "9k học viên",
+                    "price": "459.000₫",
+                    "href": "ln-course",
+                    "image": "course-data/course-data-04.webp"
+                  },
+                  {
+                    "title": "Kiểm thử phần mềm căn bản",
+                    "instructor": "Hoàng Ngọc Mai",
+                    "tone": "success",
+                    "level": "Cơ bản",
+                    "duration": "10 giờ",
+                    "lessons": "50 bài",
+                    "rating": 4.5,
+                    "reviews": "(1,2k)",
+                    "students": "6k học viên",
+                    "price": "199.000₫",
+                    "href": "ln-course",
+                    "image": "course-data/course-data-05.webp"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln-course",
+      "label": "Chi tiết khóa học",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "ln-course-hero",
+            "crumbs": [
+              "Khám phá",
+              "Lập trình",
+              "Python"
+            ],
+            "tag": "Bán chạy nhất",
+            "title": "Lập trình Python từ con số 0",
+            "description": "Học Python qua 40 bài thực hành và 5 dự án nhỏ. Sau khóa, bạn tự viết được công cụ tự động hóa, xử lý dữ liệu và một trò chơi đơn giản.",
+            "rating": 4.8,
+            "ratingCount": "12.402 đánh giá",
+            "students": "58.317 học viên",
+            "instructor": "Nguyễn Thanh Hà",
+            "instructorHref": "ln-instructor",
+            "updated": "Cập nhật 10/2026",
+            "language": "Tiếng Việt, có phụ đề",
+            "badges": [
+              "Chứng chỉ hoàn thành",
+              "Học trọn đời"
+            ],
+            "tone": "success",
+            "price": "399.000₫",
+            "oldPrice": "799.000₫",
+            "discount": "Giảm 50%",
+            "deadline": "Còn 2 ngày ở mức giá này",
+            "primary": "Thêm vào giỏ hàng",
+            "primaryHref": "ln-checkout",
+            "secondary": "Học thử 2 bài miễn phí",
+            "includes": [
+              {
+                "icon": "Video",
+                "label": "32 giờ video theo yêu cầu"
+              },
+              {
+                "icon": "FileText",
+                "label": "42 tài liệu và bài đọc"
+              },
+              {
+                "icon": "Code",
+                "label": "5 dự án thực hành"
+              },
+              {
+                "icon": "Award",
+                "label": "Chứng chỉ hoàn thành"
+              },
+              {
+                "icon": "Globe",
+                "label": "Học trên điện thoại và máy tính"
+              }
+            ],
+            "guarantee": "Hoàn tiền trong 14 ngày nếu chưa hài lòng",
+            "image": "course-coding/course-coding-01.webp"
+          },
+          {
+            "block": "ln-learn",
+            "title": "Bạn sẽ học được gì",
+            "columns": 2,
+            "items": [
+              "Viết chương trình Python hoàn chỉnh từ đầu",
+              "Dùng vòng lặp, hàm và cấu trúc dữ liệu thành thạo",
+              "Đọc, ghi tệp CSV và Excel bằng mã",
+              "Tự động hóa công việc lặp lại hằng ngày",
+              "Xử lý lỗi và gỡ lỗi như lập trình viên",
+              "Làm quen lập trình hướng đối tượng",
+              "Dùng Git để quản lý mã nguồn",
+              "Hoàn thành 5 dự án đưa vào hồ sơ cá nhân"
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "ln-syllabus",
+                "title": "Nội dung khóa học",
+                "summary": "12 chương · 148 bài · 32 giờ học",
+                "expand": "Mở rộng tất cả",
+                "sections": [
+                  {
+                    "title": "Chương 1: Làm quen với Python",
+                    "meta": "5 bài · 38 phút",
+                    "lessons": [
+                      {
+                        "title": "Giới thiệu khóa học",
+                        "duration": "04:20",
+                        "kind": "video",
+                        "preview": true
+                      },
+                      {
+                        "title": "Cài đặt Python và VS Code",
+                        "duration": "09:15",
+                        "kind": "video",
+                        "preview": true
+                      },
+                      {
+                        "title": "Biến và kiểu dữ liệu",
+                        "duration": "12:40",
+                        "kind": "video"
+                      },
+                      {
+                        "title": "Bài kiểm tra: Kiểu dữ liệu",
+                        "duration": "10 câu",
+                        "kind": "quiz"
+                      },
+                      {
+                        "title": "Đọc thêm: Quy ước đặt tên",
+                        "duration": "05:00",
+                        "kind": "read"
+                      }
+                    ],
+                    "open": true
+                  },
+                  {
+                    "title": "Chương 2: Cấu trúc điều khiển",
+                    "meta": "8 bài · 1 giờ 12 phút",
+                    "lessons": [
+                      {
+                        "title": "Câu lệnh if và else",
+                        "duration": "10:05",
+                        "kind": "video"
+                      },
+                      {
+                        "title": "Vòng lặp for và range()",
+                        "duration": "11:36",
+                        "kind": "video"
+                      },
+                      {
+                        "title": "Vòng lặp while",
+                        "duration": "08:48",
+                        "kind": "video"
+                      },
+                      {
+                        "title": "Thực hành: Trò chơi đoán số",
+                        "duration": "18:20",
+                        "kind": "code"
+                      }
+                    ],
+                    "open": true
+                  },
+                  {
+                    "title": "Chương 3: Hàm và mô-đun",
+                    "meta": "9 bài · 1 giờ 25 phút",
+                    "lessons": [
+                      {
+                        "title": "Bài học trong chương này",
+                        "duration": "10:00",
+                        "kind": "video"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Chương 4: Danh sách, từ điển và tập hợp",
+                    "meta": "12 bài · 2 giờ 05 phút",
+                    "lessons": [
+                      {
+                        "title": "Bài học trong chương này",
+                        "duration": "10:00",
+                        "kind": "video"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Chương 5: Làm việc với tệp và lỗi",
+                    "meta": "7 bài · 58 phút",
+                    "lessons": [
+                      {
+                        "title": "Bài học trong chương này",
+                        "duration": "10:00",
+                        "kind": "video"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Chương 6: Lập trình hướng đối tượng",
+                    "meta": "14 bài · 2 giờ 40 phút",
+                    "lessons": [
+                      {
+                        "title": "Bài học trong chương này",
+                        "duration": "10:00",
+                        "kind": "video"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "block": "ln-instructor",
+                "name": "Nguyễn Thanh Hà",
+                "role": "Kỹ sư phần mềm, 12 năm kinh nghiệm",
+                "tone": "accent",
+                "bio": [
+                  "Chị từng làm việc tại các công ty công nghệ và đã hướng dẫn hơn 110.000 học viên bước vào nghề."
+                ],
+                "stats": [
+                  {
+                    "label": "Đánh giá",
+                    "value": "4,8"
+                  },
+                  {
+                    "label": "Học viên",
+                    "value": "110k"
+                  },
+                  {
+                    "label": "Khóa học",
+                    "value": "8"
+                  }
+                ],
+                "compact": true,
+                "action": "Xem hồ sơ giảng viên",
+                "href": "ln-instructor",
+                "image": "instructor/instructor-03.webp"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "reviews",
+                "title": "Đánh giá của học viên",
+                "rating": "4,8",
+                "stars": 4.8,
+                "filters": [
+                  {
+                    "label": "Tất cả",
+                    "active": true
+                  },
+                  {
+                    "label": "5 sao"
+                  },
+                  {
+                    "label": "4 sao"
+                  },
+                  {
+                    "label": "Có bình luận"
+                  },
+                  {
+                    "label": "Có hình ảnh"
+                  }
+                ],
+                "items": [
+                  {
+                    "user": "Hoàng Anh",
+                    "stars": 5,
+                    "text": "Giảng viên giải thích rất dễ hiểu, bài tập vừa sức. Sau 3 tuần mình đã tự viết được script gộp file Excel cho công việc.",
+                    "date": "2 tuần trước",
+                    "likes": "128"
+                  },
+                  {
+                    "user": "Ngọc Lan",
+                    "stars": 5,
+                    "text": "Lộ trình mạch lạc, có dự án nhỏ sau mỗi chương nên không bị nản. Rất đáng tiền.",
+                    "date": "1 tháng trước",
+                    "likes": "96"
+                  },
+                  {
+                    "user": "Quốc Việt",
+                    "stars": 4,
+                    "text": "Nội dung tốt, mong có thêm phần Python cho web ở chương cuối.",
+                    "date": "1 tháng trước",
+                    "likes": "41"
+                  }
+                ]
+              },
+              {
+                "block": "ln-learn",
+                "title": "Yêu cầu trước khi học",
+                "columns": 1,
+                "bullet": "dot",
+                "items": [
+                  "Biết sử dụng máy tính cơ bản",
+                  "Máy tính Windows, macOS hoặc Linux",
+                  "Không cần kinh nghiệm lập trình",
+                  "Tinh thần thực hành mỗi ngày 30 phút"
+                ]
+              }
+            ]
+          },
+          {
+            "block": "ln-courses",
+            "title": "Khóa học liên quan",
+            "link": "Xem tất cả",
+            "columns": 4,
+            "items": [
+              {
+                "title": "Machine Learning cơ bản với Python",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "chart",
+                "level": "Nâng cao",
+                "duration": "40 giờ",
+                "lessons": "160 bài",
+                "rating": 4.8,
+                "reviews": "(4,6k)",
+                "students": "19k học viên",
+                "price": "699.000₫",
+                "href": "ln-course",
+                "oldPrice": "1.290.000₫",
+                "image": "course-data/course-data-03.webp"
+              },
+              {
+                "title": "Phân tích dữ liệu với Excel và Power BI",
+                "instructor": "Phạm Thu Trang",
+                "tone": "warning",
+                "level": "Cơ bản",
+                "duration": "24 giờ",
+                "lessons": "112 bài",
+                "rating": 4.8,
+                "reviews": "(9,1k)",
+                "students": "41k học viên",
+                "price": "299.000₫",
+                "href": "ln-course",
+                "oldPrice": "590.000₫",
+                "image": "course-data/course-data-02.webp"
+              },
+              {
+                "title": "Xây dựng web với Flask",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "chart",
+                "level": "Trung cấp",
+                "duration": "14 giờ",
+                "lessons": "68 bài",
+                "rating": 4.7,
+                "reviews": "(3,1k)",
+                "students": "15k học viên",
+                "price": "329.000₫",
+                "href": "ln-course",
+                "image": "course-coding/course-coding-02.webp"
+              },
+              {
+                "title": "SQL cho người mới bắt đầu",
+                "instructor": "Phạm Thu Trang",
+                "tone": "accent",
+                "level": "Cơ bản",
+                "duration": "12 giờ",
+                "lessons": "58 bài",
+                "rating": 4.8,
+                "reviews": "(5,7k)",
+                "students": "26k học viên",
+                "price": "249.000₫",
+                "href": "ln-course",
+                "oldPrice": "490.000₫",
+                "image": "course-data/course-data-01.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln-lesson",
+      "label": "Học bài",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Học Hay",
+              "Lập trình Python từ con số 0",
+              "Chương 2",
+              "Vòng lặp for và range()"
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "3:1",
+            "children": [
+              {
+                "block": "ln-player",
+                "title": "Vòng lặp for và range()",
+                "section": "Chương 2 · Bài 14",
+                "tone": "success",
+                "time": "04:12",
+                "total": "11:36",
+                "progress": 36,
+                "captions": "CC",
+                "speed": "1.0x",
+                "quality": "720p",
+                "prev": "Bài trước",
+                "prevHref": "ln-lesson",
+                "next": "Bài tiếp theo",
+                "nextHref": "ln-lesson",
+                "image": "course-coding/course-coding-03.webp"
+              },
+              {
+                "block": "ln-outline",
+                "title": "Nội dung khóa học",
+                "display": "14/148 bài · 9%",
+                "progress": 9,
+                "href": "ln-lesson",
+                "sections": [
+                  {
+                    "title": "Chương 1: Làm quen với Python",
+                    "meta": "5/5 bài · 38 phút",
+                    "lessons": [
+                      {
+                        "title": "Giới thiệu khóa học",
+                        "duration": "04:20",
+                        "state": "done"
+                      },
+                      {
+                        "title": "Cài đặt Python và VS Code",
+                        "duration": "09:15",
+                        "state": "done"
+                      },
+                      {
+                        "title": "Biến và kiểu dữ liệu",
+                        "duration": "12:40",
+                        "state": "done"
+                      },
+                      {
+                        "title": "Bài kiểm tra: Kiểu dữ liệu",
+                        "duration": "10 câu",
+                        "state": "done"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Chương 2: Cấu trúc điều khiển",
+                    "meta": "2/8 bài · 1 giờ 12 phút",
+                    "lessons": [
+                      {
+                        "title": "Câu lệnh if và else",
+                        "duration": "10:05",
+                        "state": "done"
+                      },
+                      {
+                        "title": "Vòng lặp for và range()",
+                        "duration": "11:36",
+                        "state": "current"
+                      },
+                      {
+                        "title": "Vòng lặp while",
+                        "duration": "08:48",
+                        "state": "todo"
+                      },
+                      {
+                        "title": "Thực hành: Đoán số",
+                        "duration": "18:20",
+                        "state": "todo"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Chương 3: Hàm và mô-đun",
+                    "meta": "0/9 bài · 1 giờ 25 phút",
+                    "lessons": [
+                      {
+                        "title": "Định nghĩa hàm",
+                        "duration": "09:30",
+                        "state": "todo"
+                      },
+                      {
+                        "title": "Tham số và giá trị trả về",
+                        "duration": "12:10",
+                        "state": "todo"
+                      },
+                      {
+                        "title": "Chương nâng cao",
+                        "duration": "15:00",
+                        "state": "locked"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "3:1",
+            "children": [
+              {
+                "block": "ln-discuss",
+                "tabs": [
+                  "Hỏi đáp",
+                  "Ghi chú của tôi",
+                  "Tài liệu",
+                  "Thông báo"
+                ],
+                "active": 0,
+                "composer": "Đặt câu hỏi cho giảng viên và cộng đồng...",
+                "items": [
+                  {
+                    "author": "Thu Hà",
+                    "time": "2 giờ trước",
+                    "text": "Tại sao range(1, 5) lại không bao gồm số 5 ạ?",
+                    "meta": "Đã có câu trả lời · 3 phản hồi",
+                    "answered": true,
+                    "image": "portrait-woman/portrait-woman-01.webp"
+                  },
+                  {
+                    "author": "Nguyễn Thanh Hà",
+                    "time": "1 giờ trước",
+                    "text": "Vì range dừng trước giá trị cuối. Bạn hãy nhớ: range(a, b) cho a, a+1, ... b-1.",
+                    "badge": "Giảng viên",
+                    "image": "instructor/instructor-03.webp"
+                  },
+                  {
+                    "author": "Minh Khôi",
+                    "time": "Hôm qua",
+                    "text": "Có cách nào lặp ngược từ 10 về 1 không?",
+                    "meta": "Chưa có phản hồi",
+                    "image": "portrait-man/portrait-man-12.webp"
+                  }
+                ]
+              },
+              {
+                "block": "ln-learn",
+                "title": "Trong bài này",
+                "columns": 1,
+                "items": [
+                  "Cú pháp vòng lặp for",
+                  "Hàm range() với 1, 2 và 3 tham số",
+                  "Lặp qua chuỗi và danh sách",
+                  "Bài tập: in bảng cửu chương"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln-my",
+      "label": "Học tập của tôi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Chào Minh An, tiếp tục nào!",
+            "description": "Bạn còn 2 giờ 30 phút để đạt mục tiêu tuần này.",
+            "actions": [
+              {
+                "label": "Đặt mục tiêu",
+                "icon": "Target",
+                "variant": "outline"
+              },
+              {
+                "label": "Khám phá khóa mới",
+                "icon": "Search",
+                "variant": "primary"
+              }
+            ]
+          },
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Giờ học tuần này",
+                "value": "6,5 giờ",
+                "trend": "+1,2 giờ",
+                "icon": "Clock",
+                "hue": "blue"
+              },
+              {
+                "label": "Khóa đang học",
+                "value": "3",
+                "hint": "2 khóa sắp xong",
+                "icon": "BookOpen",
+                "hue": "violet"
+              },
+              {
+                "label": "Bài đã hoàn thành",
+                "value": "48",
+                "trend": "+9 tuần này",
+                "icon": "CircleCheck",
+                "hue": "green"
+              },
+              {
+                "label": "Chứng chỉ",
+                "value": "2",
+                "hint": "1 đang chờ cấp",
+                "icon": "Award",
+                "hue": "amber"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "ln-progress",
+                "title": "Đang học dở",
+                "link": "Tất cả khóa học",
+                "items": [
+                  {
+                    "title": "Lập trình Python từ con số 0",
+                    "instructor": "Nguyễn Thanh Hà",
+                    "tone": "success",
+                    "value": 9,
+                    "display": "9%",
+                    "lesson": "Bài 14/148",
+                    "next": "Tiếp theo: Vòng lặp for và range()",
+                    "cta": "Tiếp tục học",
+                    "href": "ln-lesson",
+                    "image": "course-coding/course-coding-01.webp"
+                  },
+                  {
+                    "title": "Thiết kế giao diện UI/UX với Figma",
+                    "instructor": "Lê Minh Quân",
+                    "tone": "chart",
+                    "value": 64,
+                    "display": "64%",
+                    "lesson": "Bài 61/96",
+                    "next": "Tiếp theo: Auto layout nâng cao",
+                    "cta": "Tiếp tục học",
+                    "href": "ln-lesson",
+                    "image": "course-design/course-design-02.webp"
+                  },
+                  {
+                    "title": "Tiếng Anh giao tiếp công sở",
+                    "instructor": "Trần Bảo Châu",
+                    "tone": "accent",
+                    "value": 91,
+                    "display": "91%",
+                    "lesson": "Bài 76/84",
+                    "next": "Tiếp theo: Thuyết trình ngắn",
+                    "cta": "Gần xong",
+                    "href": "ln-lesson",
+                    "image": "course-language/course-language-03.webp"
+                  }
+                ]
+              },
+              {
+                "block": "ln-streak",
+                "title": "Chuỗi ngày học",
+                "streak": "12",
+                "unit": "ngày liên tiếp",
+                "note": "Kỷ lục của bạn là 21 ngày. Học 15 phút hôm nay để giữ chuỗi.",
+                "days": [
+                  {
+                    "label": "T2",
+                    "state": "done"
+                  },
+                  {
+                    "label": "T3",
+                    "state": "done"
+                  },
+                  {
+                    "label": "T4",
+                    "state": "done"
+                  },
+                  {
+                    "label": "T5",
+                    "state": "done"
+                  },
+                  {
+                    "label": "T6",
+                    "state": "today"
+                  },
+                  {
+                    "label": "T7",
+                    "state": "todo"
+                  },
+                  {
+                    "label": "CN",
+                    "state": "todo"
+                  }
+                ],
+                "goal": {
+                  "label": "Mục tiêu tuần",
+                  "done": 6.5,
+                  "total": 9,
+                  "display": "6,5 / 9 giờ",
+                  "hint": "Còn 2 giờ 30 phút, bạn làm được!"
+                }
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "fx-panel",
+                "kind": "ui-bars",
+                "title": "Thời gian học trong tuần",
+                "description": "Phút học mỗi ngày",
+                "height": 280,
+                "config": {
+                  "values": [
+                    75,
+                    50,
+                    95,
+                    60,
+                    110,
+                    0,
+                    0
+                  ],
+                  "labels": [
+                    "T2",
+                    "T3",
+                    "T4",
+                    "T5",
+                    "T6",
+                    "T7",
+                    "CN"
+                  ],
+                  "unit": "p",
+                  "highlight": 4
+                },
+                "legend": [
+                  {
+                    "label": "Tổng tuần này",
+                    "value": "6,5 giờ"
+                  },
+                  {
+                    "label": "Mục tiêu",
+                    "value": "9 giờ"
+                  }
+                ]
+              },
+              {
+                "block": "ln-achievements",
+                "title": "Thành tích",
+                "link": "Xem tất cả",
+                "items": [
+                  {
+                    "title": "Chuỗi lửa 10 ngày",
+                    "description": "Học liên tiếp 10 ngày",
+                    "earned": true,
+                    "icon": "Flame"
+                  },
+                  {
+                    "title": "Người tiên phong",
+                    "description": "Hoàn thành khóa đầu tiên",
+                    "earned": true,
+                    "icon": "Flag"
+                  },
+                  {
+                    "title": "Cú đêm",
+                    "description": "Học sau 22:00 năm lần",
+                    "earned": true,
+                    "icon": "Moon"
+                  },
+                  {
+                    "title": "Chuỗi lửa 30 ngày",
+                    "description": "Học liên tiếp 30 ngày",
+                    "progress": "12/30",
+                    "icon": "Trophy"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "ln-courses",
+            "title": "Gợi ý tiếp theo cho bạn",
+            "link": "Xem thêm",
+            "columns": 4,
+            "items": [
+              {
+                "title": "Machine Learning cơ bản với Python",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "chart",
+                "level": "Nâng cao",
+                "duration": "40 giờ",
+                "lessons": "160 bài",
+                "rating": 4.8,
+                "reviews": "(4,6k)",
+                "students": "19k học viên",
+                "price": "699.000₫",
+                "href": "ln-course",
+                "oldPrice": "1.290.000₫",
+                "image": "course-data/course-data-03.webp"
+              },
+              {
+                "title": "Phân tích dữ liệu với Excel và Power BI",
+                "instructor": "Phạm Thu Trang",
+                "tone": "warning",
+                "level": "Cơ bản",
+                "duration": "24 giờ",
+                "lessons": "112 bài",
+                "rating": 4.8,
+                "reviews": "(9,1k)",
+                "students": "41k học viên",
+                "price": "299.000₫",
+                "href": "ln-course",
+                "oldPrice": "590.000₫",
+                "image": "course-data/course-data-02.webp"
+              },
+              {
+                "title": "Quản lý thời gian và làm việc hiệu quả",
+                "instructor": "Hoàng Ngọc Mai",
+                "tone": "warning",
+                "level": "Mọi trình độ",
+                "duration": "6 giờ",
+                "lessons": "30 bài",
+                "rating": 4.7,
+                "reviews": "(3,9k)",
+                "students": "21k học viên",
+                "price": "149.000₫",
+                "href": "ln-course",
+                "image": "course-business/course-business-01.webp"
+              },
+              {
+                "title": "Tài chính cá nhân cho người đi làm",
+                "instructor": "Lý Quốc Khánh",
+                "tone": "success",
+                "level": "Cơ bản",
+                "duration": "10 giờ",
+                "lessons": "46 bài",
+                "rating": 4.8,
+                "reviews": "(6,8k)",
+                "students": "30k học viên",
+                "price": "229.000₫",
+                "href": "ln-course",
+                "oldPrice": "399.000₫",
+                "image": "course-finance/course-finance-05.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln-checkout",
+      "label": "Thanh toán",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Giỏ hàng",
+              "Thanh toán",
+              "Hoàn tất"
+            ],
+            "current": 1
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "fields",
+                "title": "Thông tin thanh toán",
+                "description": "Hóa đơn sẽ được gửi tới email này.",
+                "columns": 2,
+                "fields": [
+                  {
+                    "label": "Họ và tên",
+                    "kind": "input",
+                    "value": "Nguyễn Minh An"
+                  },
+                  {
+                    "label": "Email",
+                    "kind": "input",
+                    "value": "minh.an@example.com"
+                  },
+                  {
+                    "label": "Số điện thoại",
+                    "kind": "input",
+                    "value": "0903 123 456"
+                  },
+                  {
+                    "label": "Quốc gia",
+                    "kind": "select",
+                    "value": "Việt Nam",
+                    "options": [
+                      "Việt Nam",
+                      "Singapore",
+                      "Hoa Kỳ"
+                    ]
+                  },
+                  {
+                    "label": "Mã giảm giá",
+                    "kind": "input",
+                    "value": "HOCHAY20",
+                    "hint": "Đã áp dụng giảm 20.000₫",
+                    "span": 2
+                  }
+                ]
+              },
+              {
+                "block": "summary",
+                "title": "Tóm tắt đơn hàng",
+                "rows": [
+                  {
+                    "label": "Python từ con số 0",
+                    "value": "399.000₫"
+                  },
+                  {
+                    "label": "Giảm giá HOCHAY20",
+                    "value": "-20.000₫",
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Thuế VAT (đã gồm)",
+                    "value": "0₫"
+                  },
+                  {
+                    "label": "Tổng cộng",
+                    "value": "379.000₫",
+                    "strong": true
+                  }
+                ],
+                "coupon": "HOCHAY20",
+                "note": "Hoàn tiền trong 14 ngày nếu chưa hài lòng.",
+                "cta": "Thanh toán 379.000₫"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "payment",
+                "title": "Phương thức thanh toán",
+                "items": [
+                  {
+                    "label": "Thẻ quốc tế",
+                    "hint": "Visa, Mastercard, JCB",
+                    "selected": true,
+                    "icon": "CreditCard"
+                  },
+                  {
+                    "label": "Ví điện tử",
+                    "hint": "MeoPay, ZaloPay",
+                    "icon": "Wallet"
+                  },
+                  {
+                    "label": "Chuyển khoản QR",
+                    "hint": "Xác nhận trong 2 phút",
+                    "icon": "QrCode"
+                  },
+                  {
+                    "label": "Mua trả góp 0%",
+                    "hint": "Thẻ tín dụng, từ 3 tháng",
+                    "icon": "CalendarClock"
+                  }
+                ]
+              },
+              {
+                "block": "banner",
+                "tone": "success",
+                "icon": "ShieldCheck",
+                "title": "Thanh toán an toàn",
+                "description": "Kiểm tra khóa học, mã giảm giá và tổng tiền trước khi thanh toán.",
+                "effect": {
+                  "kind": "ui-lock"
+                }
+              }
+            ]
+          },
+          {
+            "block": "ln-courses",
+            "title": "Khóa học trong đơn",
+            "columns": 2,
+            "layout": "list",
+            "items": [
+              {
+                "title": "Lập trình Python từ con số 0",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "success",
+                "level": "Cơ bản",
+                "duration": "32 giờ",
+                "lessons": "148 bài",
+                "rating": 4.8,
+                "reviews": "(12,4k)",
+                "students": "58k học viên",
+                "price": "399.000₫",
+                "href": "ln-course",
+                "oldPrice": "799.000₫",
+                "tag": "Bán chạy",
+                "image": "course-coding/course-coding-01.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln-certificate",
+      "label": "Chứng chỉ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "banner",
+            "tone": "success",
+            "icon": "Award",
+            "title": "Chúc mừng bạn đã hoàn thành khóa học!",
+            "description": "Chứng chỉ được cấp ngày 27/11/2026 và có thể xác minh công khai.",
+            "effect": {
+              "kind": "ui-success"
+            }
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "ln-certificate",
+                "org": "Học Hay Academy",
+                "title": "Chứng nhận hoàn thành",
+                "intro": "Học Hay xin trân trọng chứng nhận",
+                "name": "Nguyễn Minh An",
+                "detail": "đã hoàn thành xuất sắc khóa học",
+                "course": "Thiết kế giao diện UI/UX với Figma",
+                "date": "27/11/2026",
+                "code": "HH-2026-UX-084217",
+                "signatory": {
+                  "name": "Lê Minh Quân",
+                  "role": "Giảng viên phụ trách"
+                },
+                "verify": "hochay.example/xac-minh",
+                "image": "certificate-bg/certificate-bg-01.webp"
+              },
+              {
+                "block": "kv",
+                "title": "Chi tiết chứng chỉ",
+                "items": [
+                  {
+                    "label": "Khóa học",
+                    "value": "Thiết kế UI/UX với Figma"
+                  },
+                  {
+                    "label": "Thời lượng",
+                    "value": "18 giờ · 96 bài"
+                  },
+                  {
+                    "label": "Điểm bài kiểm tra",
+                    "value": "92 / 100"
+                  },
+                  {
+                    "label": "Ngày hoàn thành",
+                    "value": "27/11/2026"
+                  },
+                  {
+                    "label": "Mã xác minh",
+                    "value": "HH-2026-UX-084217"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "heading",
+            "title": "Chia sẻ thành tích",
+            "description": "Thêm vào hồ sơ nghề nghiệp hoặc tải bản PDF để in.",
+            "actions": [
+              {
+                "label": "Tải PDF",
+                "icon": "Download",
+                "variant": "primary"
+              },
+              {
+                "label": "In chứng chỉ",
+                "icon": "Printer",
+                "variant": "outline"
+              },
+              {
+                "label": "Chia sẻ",
+                "icon": "Share2",
+                "variant": "outline"
+              }
+            ]
+          },
+          {
+            "block": "ln-courses",
+            "title": "Học tiếp để nâng cấp kỹ năng",
+            "columns": 4,
+            "items": [
+              {
+                "title": "UX Research thực chiến",
+                "instructor": "Lê Minh Quân",
+                "tone": "chart",
+                "level": "Trung cấp",
+                "duration": "12 giờ",
+                "lessons": "60 bài",
+                "rating": 4.8,
+                "reviews": "(2,1k)",
+                "students": "8k học viên",
+                "price": "329.000₫",
+                "href": "ln-course",
+                "image": "course-design/course-design-01.webp"
+              },
+              {
+                "title": "Thiết kế giao diện UI/UX với Figma",
+                "instructor": "Lê Minh Quân",
+                "tone": "chart",
+                "level": "Trung cấp",
+                "duration": "18 giờ",
+                "lessons": "96 bài",
+                "rating": 4.7,
+                "reviews": "(6,2k)",
+                "students": "24k học viên",
+                "price": "349.000₫",
+                "href": "ln-course",
+                "oldPrice": "690.000₫",
+                "tag": "Mới",
+                "image": "course-design/course-design-02.webp"
+              },
+              {
+                "title": "Xây dựng Portfolio thiết kế",
+                "instructor": "Lê Minh Quân",
+                "tone": "warning",
+                "level": "Trung cấp",
+                "duration": "6 giờ",
+                "lessons": "28 bài",
+                "rating": 4.9,
+                "reviews": "(1,4k)",
+                "students": "5k học viên",
+                "price": "199.000₫",
+                "href": "ln-course",
+                "image": "course-design/course-design-03.webp"
+              },
+              {
+                "title": "Digital Marketing căn bản cho người mới",
+                "instructor": "Đỗ Hoàng Long",
+                "tone": "accent",
+                "level": "Cơ bản",
+                "duration": "16 giờ",
+                "lessons": "72 bài",
+                "rating": 4.5,
+                "reviews": "(5,3k)",
+                "students": "27k học viên",
+                "price": "279.000₫",
+                "href": "ln-course",
+                "oldPrice": "550.000₫",
+                "image": "course-marketing/course-marketing-01.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln-instructor",
+      "label": "Giảng viên",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "ln-instructor",
+            "name": "Nguyễn Thanh Hà",
+            "role": "Kỹ sư phần mềm · Giảng viên Python và Dữ liệu",
+            "tone": "accent",
+            "bio": [
+              "Chị Hà có 12 năm làm việc ở các công ty công nghệ và đã hướng dẫn hơn 110.000 học viên từ người mới đến lập trình viên chuyên nghiệp.",
+              "Khóa học của chị nổi tiếng với bài tập thực tế, dự án nhỏ sau mỗi chương và phản hồi nhanh trong phần hỏi đáp."
+            ],
+            "stats": [
+              {
+                "label": "Đánh giá",
+                "value": "4,8"
+              },
+              {
+                "label": "Học viên",
+                "value": "110.482"
+              },
+              {
+                "label": "Khóa học",
+                "value": "8"
+              },
+              {
+                "label": "Lượt đánh giá",
+                "value": "24.916"
+              }
+            ],
+            "links": [
+              "Python",
+              "Dữ liệu",
+              "Web",
+              "Tự động hóa"
+            ],
+            "action": "Theo dõi giảng viên",
+            "href": "ln-instructor",
+            "image": "instructor/instructor-03.webp"
+          },
+          {
+            "block": "ln-courses",
+            "title": "Khóa học của Nguyễn Thanh Hà",
+            "columns": 4,
+            "items": [
+              {
+                "title": "Lập trình Python từ con số 0",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "success",
+                "level": "Cơ bản",
+                "duration": "32 giờ",
+                "lessons": "148 bài",
+                "rating": 4.8,
+                "reviews": "(12,4k)",
+                "students": "58k học viên",
+                "price": "399.000₫",
+                "href": "ln-course",
+                "oldPrice": "799.000₫",
+                "tag": "Bán chạy",
+                "image": "course-coding/course-coding-01.webp"
+              },
+              {
+                "title": "Machine Learning cơ bản với Python",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "chart",
+                "level": "Nâng cao",
+                "duration": "40 giờ",
+                "lessons": "160 bài",
+                "rating": 4.8,
+                "reviews": "(4,6k)",
+                "students": "19k học viên",
+                "price": "699.000₫",
+                "href": "ln-course",
+                "oldPrice": "1.290.000₫",
+                "image": "course-data/course-data-03.webp"
+              },
+              {
+                "title": "Xây dựng web với Flask",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "chart",
+                "level": "Trung cấp",
+                "duration": "14 giờ",
+                "lessons": "68 bài",
+                "rating": 4.7,
+                "reviews": "(3,1k)",
+                "students": "15k học viên",
+                "price": "329.000₫",
+                "href": "ln-course",
+                "image": "course-coding/course-coding-02.webp"
+              },
+              {
+                "title": "Tự động hóa công việc văn phòng bằng Python",
+                "instructor": "Nguyễn Thanh Hà",
+                "tone": "warning",
+                "level": "Cơ bản",
+                "duration": "9 giờ",
+                "lessons": "44 bài",
+                "rating": 4.8,
+                "reviews": "(4,0k)",
+                "students": "22k học viên",
+                "price": "259.000₫",
+                "href": "ln-course",
+                "oldPrice": "450.000₫",
+                "image": "course-coding/course-coding-05.webp"
+              }
+            ]
+          },
+          {
+            "block": "reviews",
+            "title": "Học viên nói gì về giảng viên",
+            "rating": "4,8",
+            "stars": 4.8,
+            "filters": [
+              {
+                "label": "Tất cả",
+                "active": true
+              },
+              {
+                "label": "Python"
+              },
+              {
+                "label": "Dữ liệu"
+              },
+              {
+                "label": "Web"
+              }
+            ],
+            "items": [
+              {
+                "user": "Hoàng Anh",
+                "stars": 5,
+                "text": "Cô giảng rất có tâm, trả lời câu hỏi chỉ sau vài giờ. Bài tập sát thực tế công việc.",
+                "date": "2 tuần trước",
+                "likes": "128"
+              },
+              {
+                "user": "Ngọc Lan",
+                "stars": 5,
+                "text": "Từ người chưa biết gì về lập trình, mình đã tự làm được công cụ cho phòng kế toán.",
+                "date": "1 tháng trước",
+                "likes": "96"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln-empty",
+      "label": "Chưa có khóa học",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-09"
+      ],
+      "data": {
+        "app": "Học Hay",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Học tập của tôi",
+            "description": "Các khóa học bạn đã đăng ký sẽ xuất hiện ở đây."
+          },
+          {
+            "block": "tabs",
+            "items": [
+              "Đang học",
+              "Đã hoàn thành",
+              "Danh sách yêu thích",
+              "Lưu trữ"
+            ],
+            "active": 0
+          },
+          {
+            "block": "empty",
+            "icon": "GraduationCap",
+            "title": "Bạn chưa đăng ký khóa học nào",
+            "description": "Chọn một lộ trình phù hợp hoặc học thử miễn phí hai bài đầu của bất kỳ khóa nào.",
+            "action": "Khám phá khóa học",
+            "effect": {
+              "kind": "ui-empty-box"
+            }
+          },
+          {
+            "block": "ln-paths",
+            "title": "Bắt đầu từ một lộ trình",
+            "link": "Tất cả lộ trình",
+            "items": [
+              {
+                "title": "Lập trình viên Python",
+                "description": "Từ cú pháp đầu tiên đến dự án web và dữ liệu đầu tiên của bạn.",
+                "tone": "success",
+                "courses": "6 khóa",
+                "hours": "96 giờ",
+                "level": "Cơ bản đến Trung cấp",
+                "steps": [
+                  "Python căn bản",
+                  "Cấu trúc dữ liệu",
+                  "Web với Flask",
+                  "Dự án cuối khóa"
+                ],
+                "href": "ln-catalog",
+                "image": "course-coding/course-coding-02.webp"
+              },
+              {
+                "title": "Nhà thiết kế sản phẩm",
+                "description": "Học tư duy thiết kế, Figma và cách trình bày dự án với nhà tuyển dụng.",
+                "tone": "chart",
+                "courses": "5 khóa",
+                "hours": "64 giờ",
+                "level": "Cơ bản đến Trung cấp",
+                "steps": [
+                  "Nguyên lý thiết kế",
+                  "UI với Figma",
+                  "UX research",
+                  "Portfolio"
+                ],
+                "href": "ln-catalog",
+                "image": "course-design/course-design-03.webp"
+              },
+              {
+                "title": "Chuyên viên phân tích dữ liệu",
+                "description": "Làm sạch, trực quan hóa và kể chuyện bằng dữ liệu thật.",
+                "tone": "warning",
+                "courses": "7 khóa",
+                "hours": "110 giờ",
+                "level": "Cơ bản đến Nâng cao",
+                "steps": [
+                  "Excel nâng cao",
+                  "SQL căn bản",
+                  "Power BI",
+                  "Báo cáo kinh doanh"
+                ],
+                "href": "ln-catalog",
+                "image": "course-data/course-data-04.webp"
+              }
+            ]
+          },
+          {
+            "block": "ln-courses",
+            "title": "Khóa học miễn phí cho người mới",
+            "columns": 4,
+            "items": [
+              {
+                "title": "Làm quen với máy tính",
+                "instructor": "Hoàng Ngọc Mai",
+                "tone": "neutral",
+                "level": "Cơ bản",
+                "duration": "2 giờ",
+                "lessons": "12 bài",
+                "rating": 4.7,
+                "reviews": "(1,8k)",
+                "students": "40k học viên",
+                "price": "Miễn phí",
+                "href": "ln-course",
+                "tag": "Miễn phí",
+                "image": "course-coding/course-coding-04.webp"
+              },
+              {
+                "title": "Kỹ năng học tập hiệu quả",
+                "instructor": "Hoàng Ngọc Mai",
+                "tone": "warning",
+                "level": "Mọi trình độ",
+                "duration": "3 giờ",
+                "lessons": "16 bài",
+                "rating": 4.8,
+                "reviews": "(2,2k)",
+                "students": "31k học viên",
+                "price": "Miễn phí",
+                "href": "ln-course",
+                "tag": "Miễn phí",
+                "image": "course-language/course-language-05.webp"
+              },
+              {
+                "title": "Nhập môn Excel trong 2 giờ",
+                "instructor": "Phạm Thu Trang",
+                "tone": "success",
+                "level": "Cơ bản",
+                "duration": "2 giờ",
+                "lessons": "14 bài",
+                "rating": 4.7,
+                "reviews": "(3,0k)",
+                "students": "52k học viên",
+                "price": "Miễn phí",
+                "href": "ln-course",
+                "tag": "Miễn phí",
+                "image": "course-data/course-data-04.webp"
+              },
+              {
+                "title": "Giao tiếp tiếng Anh ngày đầu",
+                "instructor": "Trần Bảo Châu",
+                "tone": "accent",
+                "level": "Cơ bản",
+                "duration": "3 giờ",
+                "lessons": "18 bài",
+                "rating": 4.6,
+                "reviews": "(1,5k)",
+                "students": "28k học viên",
+                "price": "Miễn phí",
+                "href": "ln-course",
+                "tag": "Miễn phí",
+                "image": "course-language/course-language-04.webp"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

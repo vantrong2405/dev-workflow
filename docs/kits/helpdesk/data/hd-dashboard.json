@@ -1,0 +1,288 @@
+{
+  "app": "Hỗ Trợ Nhanh",
+  "blocks": [
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Ticket đang mở",
+          "value": "128",
+          "badge": "+9 so với hôm qua",
+          "icon": "Inbox",
+          "hue": "blue"
+        },
+        {
+          "label": "Đã giải quyết hôm nay",
+          "value": "86",
+          "badge": "+12% so với trung bình",
+          "icon": "CircleCheck",
+          "hue": "green"
+        },
+        {
+          "label": "Điểm hài lòng CSAT",
+          "value": "4,7 / 5",
+          "badge": "312 đánh giá tuần này",
+          "icon": "Star",
+          "hue": "amber"
+        },
+        {
+          "label": "Phản hồi đầu tiên",
+          "value": "12 phút",
+          "badge": "-3 phút so với tuần trước",
+          "icon": "Timer",
+          "hue": "violet"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "chart",
+          "title": "Lượng ticket 14 ngày qua",
+          "icon": "ChartColumn",
+          "hue": "blue",
+          "range": "14 ngày",
+          "legend": [
+            {
+              "label": "Mới",
+              "hue": "blue"
+            },
+            {
+              "label": "Đã giải quyết",
+              "hue": "green"
+            }
+          ],
+          "kind": "area",
+          "series": [
+            {
+              "key": "moi",
+              "label": "Mới",
+              "hue": "blue"
+            },
+            {
+              "key": "xong",
+              "label": "Đã giải quyết",
+              "hue": "green"
+            }
+          ],
+          "data": [
+            {
+              "ngay": "14/11",
+              "moi": 74,
+              "xong": 70
+            },
+            {
+              "ngay": "15/11",
+              "moi": 42,
+              "xong": 48
+            },
+            {
+              "ngay": "16/11",
+              "moi": 31,
+              "xong": 36
+            },
+            {
+              "ngay": "17/11",
+              "moi": 96,
+              "xong": 82
+            },
+            {
+              "ngay": "18/11",
+              "moi": 104,
+              "xong": 98
+            },
+            {
+              "ngay": "19/11",
+              "moi": 99,
+              "xong": 101
+            },
+            {
+              "ngay": "20/11",
+              "moi": 88,
+              "xong": 90
+            },
+            {
+              "ngay": "21/11",
+              "moi": 91,
+              "xong": 85
+            },
+            {
+              "ngay": "22/11",
+              "moi": 52,
+              "xong": 55
+            },
+            {
+              "ngay": "23/11",
+              "moi": 38,
+              "xong": 41
+            },
+            {
+              "ngay": "24/11",
+              "moi": 102,
+              "xong": 94
+            },
+            {
+              "ngay": "25/11",
+              "moi": 111,
+              "xong": 97
+            },
+            {
+              "ngay": "26/11",
+              "moi": 95,
+              "xong": 99
+            },
+            {
+              "ngay": "27/11",
+              "moi": 83,
+              "xong": 86
+            }
+          ]
+        },
+        {
+          "block": "hd-sla",
+          "title": "Tuân thủ SLA",
+          "icon": "ShieldCheck",
+          "hue": "green",
+          "range": "Tuần này",
+          "items": [
+            {
+              "label": "Phản hồi đầu tiên",
+              "value": 96,
+              "target": 95,
+              "display": "96%",
+              "hint": "Đạt mục tiêu 95%",
+              "icon": "Timer"
+            },
+            {
+              "label": "Giải quyết ticket Khẩn",
+              "value": 88,
+              "target": 90,
+              "display": "88%",
+              "hint": "Thiếu 2 điểm so với mục tiêu",
+              "icon": "Flame"
+            },
+            {
+              "label": "Giải quyết ticket thường",
+              "value": 93,
+              "target": 90,
+              "display": "93%",
+              "hint": "Đạt mục tiêu 90%",
+              "icon": "CircleCheck"
+            },
+            {
+              "label": "Phản hồi ngoài giờ",
+              "value": 71,
+              "target": 85,
+              "display": "71%",
+              "hint": "Cần thêm người trực tối",
+              "icon": "Moon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "hd-leaderboard",
+          "title": "Bảng xếp hạng nhân viên",
+          "icon": "Trophy",
+          "hue": "amber",
+          "range": "Tuần này",
+          "columns": [
+            "Đã giải quyết",
+            "CSAT",
+            "Phản hồi"
+          ],
+          "items": [
+            {
+              "name": "Lê Thu Trang",
+              "role": "Nhóm Thanh toán",
+              "solved": 142,
+              "csat": "4,9",
+              "frt": "8 phút",
+              "share": 100
+            },
+            {
+              "name": "Trần Gia Khánh",
+              "role": "Nhóm Tài khoản",
+              "solved": 131,
+              "csat": "4,8",
+              "frt": "9 phút",
+              "share": 92
+            },
+            {
+              "name": "Phạm Duy Tân",
+              "role": "Nhóm Kỹ thuật",
+              "solved": 118,
+              "csat": "4,6",
+              "frt": "14 phút",
+              "share": 83
+            },
+            {
+              "name": "Nguyễn An Bình",
+              "role": "Nhóm Triển khai",
+              "solved": 97,
+              "csat": "4,7",
+              "frt": "11 phút",
+              "share": 68
+            },
+            {
+              "name": "Vũ Hải Yến",
+              "role": "Trưởng nhóm",
+              "solved": 64,
+              "csat": "4,9",
+              "frt": "10 phút",
+              "share": 45
+            }
+          ]
+        },
+        {
+          "kind": "ui-donut",
+          "config": {
+            "values": [
+              38,
+              27,
+              17,
+              12,
+              6
+            ],
+            "center": "642",
+            "caption": "ticket"
+          },
+          "block": "fx-panel",
+          "title": "Ticket theo kênh",
+          "description": "Tuần này",
+          "height": 230,
+          "legend": [
+            {
+              "label": "Email",
+              "value": "38%"
+            },
+            {
+              "label": "Chat",
+              "value": "27%"
+            },
+            {
+              "label": "Điện thoại",
+              "value": "17%"
+            },
+            {
+              "label": "Zalo",
+              "value": "12%"
+            },
+            {
+              "label": "Biểu mẫu",
+              "value": "6%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

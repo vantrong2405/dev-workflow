@@ -1,0 +1,19 @@
+{
+  "app": "Mạch Phố",
+  "blocks": [
+    {
+      "block": "press-list",
+      "title": "Văn hóa",
+      "items": [
+        {
+          "title": "Một buổi sáng cùng những người giữ phố cũ",
+          "desk": "Văn hóa",
+          "summary": "Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.",
+          "time": "27/11/2026 · 4 phút đọc",
+          "image": "ha-noi/old-quarter-01.webp",
+          "href": "news-old-town"
+        }
+      ]
+    }
+  ]
+}

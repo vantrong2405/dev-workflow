@@ -1,0 +1,26 @@
+{
+  "app": "Hiên Nhà",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "1:2",
+      "children": [
+        {
+          "kind": "ui-success",
+          "block": "fx-panel",
+          "height": 486
+        },
+        {
+          "block": "lst-status",
+          "title": "Đã hoàn tất đặt lịch xem nhà",
+          "description": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
+          "icon": "CalendarCheck",
+          "action": {
+            "label": "Về trang chủ",
+            "href": "hien-home"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Nói Mỗi Ngày",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Gọi món ở quán cà phê",
+      "description": "A1 · Bài 1 · 8 phút. Đọc hội thoại rồi thử gọi một đồ uống theo cách của bạn."
+    },
+    {
+      "block": "li-dialogue",
+      "title": "Hội thoại tại quầy",
+      "context": "Bạn muốn một ly latte đá mang đi. Nghe trong đầu nhịp của câu rồi đọc to lời của khách.",
+      "image": "coffee/coffee-06.webp",
+      "turns": [
+        {
+          "speaker": "Nhân viên",
+          "phrase": "Hi! What can I get for you?",
+          "translation": "Chào bạn! Bạn muốn dùng gì?"
+        },
+        {
+          "speaker": "Khách",
+          "phrase": "Could I have an iced latte, please?",
+          "translation": "Cho mình một ly latte đá nhé?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "phrase": "Of course. For here or to go?",
+          "translation": "Được chứ. Bạn dùng ở đây hay mang đi?"
+        },
+        {
+          "speaker": "Khách",
+          "phrase": "To go, please. Thank you!",
+          "translation": "Cho mình mang đi nhé. Cảm ơn!"
+        }
+      ],
+      "action": {
+        "label": "Ôn từ trong bài",
+        "href": "en-cards"
+      }
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "Mic",
+      "title": "Đến lượt bạn nói",
+      "description": "Đọc to lời của khách hai lần, lần sau nhanh hơn lần đầu. Nhịp câu quan trọng hơn phát âm hoàn hảo.",
+      "effect": {
+        "kind": "ui-waves"
+      }
+    }
+  ]
+}

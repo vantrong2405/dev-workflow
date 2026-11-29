@@ -1,0 +1,1782 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-teal",
+  "font": "Nunito",
+  "workspace": {
+    "mark": "MS",
+    "shell": "top-nav",
+    "style": "market",
+    "user": {
+      "name": "Lan Anh"
+    },
+    "market": {
+      "menu": [
+        {
+          "label": "Lưu trú",
+          "href": "ho-home"
+        },
+        {
+          "label": "Điểm đến",
+          "href": "ho-results"
+        },
+        {
+          "label": "Ưu đãi",
+          "href": "ho-deals"
+        },
+        {
+          "label": "Đặt phòng của tôi",
+          "href": "ho-bookings"
+        },
+        {
+          "label": "Trợ giúp",
+          "href": "ho-empty"
+        }
+      ],
+      "menuHref": "ho-home",
+      "home": "ho-home",
+      "logoIcon": "Cloud",
+      "account": "ho-bookings",
+      "actions": [
+        {
+          "icon": "Heart",
+          "label": "Đã lưu",
+          "badge": "4"
+        },
+        {
+          "icon": "User",
+          "label": "Tài khoản",
+          "href": "ho-bookings"
+        }
+      ],
+      "blurb": "Nơi nghỉ ấm áp cho mọi chuyến đi, giá rõ ràng, hủy phòng linh hoạt.",
+      "footer": [
+        {
+          "title": "Khám phá",
+          "links": [
+            "Khách sạn",
+            "Homestay",
+            "Villa",
+            "Căn hộ"
+          ]
+        },
+        {
+          "title": "Hỗ trợ",
+          "links": [
+            "Trung tâm trợ giúp",
+            "Chính sách hủy phòng",
+            "Thanh toán",
+            "Liên hệ"
+          ]
+        },
+        {
+          "title": "Về Mây Stay",
+          "links": [
+            "Giới thiệu",
+            "Trở thành chủ nhà",
+            "Điều khoản",
+            "Bảo mật"
+          ]
+        }
+      ]
+    },
+    "navigation": [
+      {
+        "label": "Lưu trú",
+        "current": true
+      }
+    ],
+    "logo": {
+      "mark": "cloud"
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "ho-home",
+      "label": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "data": {
+        "app": "Mây Stay",
+        "blocks": [
+          {
+            "block": "ho-search",
+            "href": "ho-results",
+            "cta": "Tìm chỗ nghỉ",
+            "eyebrow": "Ưu đãi cuối năm · giảm đến 40%",
+            "title": "Chỗ nghỉ ấm áp cho mọi chuyến đi",
+            "description": "Từ homestay nhỏ trên đồi đến resort ven biển. Giá rõ ràng, hủy phòng linh hoạt.",
+            "tabs": {
+              "items": [
+                "Khách sạn",
+                "Homestay & Villa",
+                "Căn hộ"
+              ],
+              "active": 0
+            },
+            "fields": [
+              {
+                "label": "Điểm đến",
+                "value": "Đà Lạt",
+                "sub": "Lâm Đồng, Việt Nam",
+                "icon": "MapPin",
+                "span": 4
+              },
+              {
+                "label": "Nhận phòng",
+                "value": "05/12/2026",
+                "sub": "Thứ Bảy",
+                "icon": "CalendarDays",
+                "span": 3
+              },
+              {
+                "label": "Trả phòng",
+                "value": "07/12/2026",
+                "sub": "2 đêm",
+                "icon": "CalendarDays",
+                "span": 3
+              },
+              {
+                "label": "Khách & phòng",
+                "value": "2 khách",
+                "sub": "1 phòng",
+                "icon": "Users",
+                "span": 3
+              }
+            ],
+            "chips": [
+              "Miễn phí hủy phòng",
+              "Gồm bữa sáng",
+              "Thanh toán tại chỗ",
+              "Đã gồm thuế phí"
+            ],
+            "image": "resort/resort-02.webp",
+            "effect": {
+              "kind": "resort-miniature"
+            }
+          },
+          {
+            "block": "ho-places",
+            "title": "Điểm đến được yêu thích",
+            "link": "Xem tất cả",
+            "items": [
+              {
+                "name": "Đà Lạt",
+                "region": "Lâm Đồng",
+                "count": "1.240 chỗ nghỉ",
+                "price": "Từ 420.000₫",
+                "image": "da-lat/lake-01.webp",
+                "tone": "success",
+                "href": "ho-results"
+              },
+              {
+                "name": "Phú Quốc",
+                "region": "Kiên Giang",
+                "count": "860 chỗ nghỉ",
+                "price": "Từ 650.000₫",
+                "image": "phu-quoc/beach-03.webp",
+                "tone": "chart",
+                "href": "ho-results"
+              },
+              {
+                "name": "Hội An",
+                "region": "Quảng Nam",
+                "count": "640 chỗ nghỉ",
+                "price": "Từ 380.000₫",
+                "image": "hoi-an/lanterns-01.webp",
+                "tone": "warning",
+                "href": "ho-results"
+              },
+              {
+                "name": "Nha Trang",
+                "region": "Khánh Hòa",
+                "count": "1.020 chỗ nghỉ",
+                "price": "Từ 480.000₫",
+                "image": "nha-trang/city-01.webp",
+                "tone": "accent",
+                "href": "ho-results"
+              },
+              {
+                "name": "Sa Pa",
+                "region": "Lào Cai",
+                "count": "390 chỗ nghỉ",
+                "price": "Từ 350.000₫",
+                "image": "sapa/terraces-01.webp",
+                "tone": "neutral",
+                "href": "ho-results"
+              }
+            ]
+          },
+          {
+            "block": "category-grid",
+            "title": "Tìm theo loại chỗ nghỉ",
+            "items": [
+              {
+                "label": "Khách sạn",
+                "image": "boutique/boutique-01.webp",
+                "tone": "accent",
+                "href": "ho-results"
+              },
+              {
+                "label": "Resort",
+                "image": "resort/resort-01.webp",
+                "tone": "chart",
+                "href": "ho-results"
+              },
+              {
+                "label": "Homestay",
+                "image": "homestay/homestay-02.webp",
+                "tone": "warning",
+                "href": "ho-results"
+              },
+              {
+                "label": "Villa",
+                "image": "villa/villa-05.webp",
+                "tone": "success",
+                "href": "ho-results"
+              },
+              {
+                "label": "Căn hộ",
+                "image": "suite/suite-05.webp",
+                "tone": "neutral",
+                "href": "ho-results"
+              },
+              {
+                "label": "Glamping",
+                "image": "mountain-lodge/lodge-05.webp",
+                "tone": "success",
+                "href": "ho-results"
+              },
+              {
+                "label": "Bungalow",
+                "image": "resort/resort-05.webp",
+                "tone": "warning",
+                "href": "ho-results"
+              },
+              {
+                "label": "Nhà trên cây",
+                "image": "mountain-lodge/lodge-03.webp",
+                "tone": "accent",
+                "href": "ho-results"
+              }
+            ]
+          },
+          {
+            "block": "ho-stays",
+            "title": "Ưu đãi cuối tuần ở Đà Lạt",
+            "link": "Xem tất cả",
+            "layout": "grid",
+            "columns": 4,
+            "items": [
+              {
+                "name": "Đồi Thông Retreat & Spa",
+                "type": "Resort",
+                "stars": 4,
+                "rating": "9,2",
+                "ratingLabel": "Tuyệt vời",
+                "reviews": "1.284 đánh giá",
+                "location": "Phường 3, Đà Lạt",
+                "price": "1.680.000₫",
+                "unit": "/ đêm",
+                "image": "pool/pool-05.webp",
+                "tone": "success",
+                "href": "ho-property",
+                "oldPrice": "1.950.000₫",
+                "discount": "-14%",
+                "tag": "Ưu đãi cuối tuần",
+                "freeCancel": "Miễn phí hủy phòng",
+                "amenities": [
+                  "Hồ bơi nước nóng",
+                  "Bữa sáng",
+                  "Spa"
+                ],
+                "distance": "Cách chợ 1,8 km",
+                "note": "Đã gồm thuế và phí",
+                "left": "Còn 3 phòng"
+              },
+              {
+                "name": "Sương Mù Boutique Hotel",
+                "type": "Khách sạn",
+                "stars": 4,
+                "rating": "8,9",
+                "ratingLabel": "Rất tốt",
+                "reviews": "962 đánh giá",
+                "location": "Trung tâm Đà Lạt",
+                "price": "1.150.000₫",
+                "unit": "/ đêm",
+                "image": "boutique/boutique-03.webp",
+                "tone": "chart",
+                "href": "ho-property",
+                "amenities": [
+                  "Wifi",
+                  "Bữa sáng",
+                  "Lễ tân 24h"
+                ],
+                "freeCancel": "Miễn phí hủy phòng",
+                "distance": "Cách hồ Xuân Hương 600 m",
+                "note": "Đã gồm thuế và phí"
+              },
+              {
+                "name": "Nhà Gỗ Cà Phê Homestay",
+                "type": "Homestay",
+                "stars": 3,
+                "rating": "9,5",
+                "ratingLabel": "Xuất sắc",
+                "reviews": "418 đánh giá",
+                "location": "Phường 9, Đà Lạt",
+                "price": "720.000₫",
+                "unit": "/ đêm",
+                "image": "homestay/homestay-03.webp",
+                "tone": "warning",
+                "href": "ho-property",
+                "oldPrice": "850.000₫",
+                "discount": "-15%",
+                "amenities": [
+                  "Bếp chung",
+                  "Sân vườn",
+                  "Cà phê miễn phí"
+                ],
+                "freeCancel": "Miễn phí hủy phòng",
+                "distance": "Cách trung tâm 3,2 km",
+                "note": "Đã gồm thuế và phí",
+                "left": "Còn 2 phòng"
+              },
+              {
+                "name": "Thung Lũng Hoa Villa",
+                "type": "Villa",
+                "stars": 5,
+                "rating": "9,0",
+                "ratingLabel": "Tuyệt vời",
+                "reviews": "536 đánh giá",
+                "location": "Đường Hồ Tùng Mậu, Đà Lạt",
+                "price": "3.250.000₫",
+                "unit": "/ đêm",
+                "image": "mountain-lodge/lodge-01.webp",
+                "tone": "accent",
+                "href": "ho-property",
+                "amenities": [
+                  "Hồ bơi riêng",
+                  "Bếp BBQ",
+                  "View đồi"
+                ],
+                "freeCancel": "Miễn phí hủy phòng",
+                "distance": "Cách trung tâm 5 km",
+                "note": "Đã gồm thuế và phí"
+              }
+            ]
+          },
+          {
+            "block": "fl-perks",
+            "title": "Vì sao ở cùng Mây Stay",
+            "items": [
+              {
+                "icon": "BadgeCheck",
+                "title": "Ảnh và đánh giá thật",
+                "text": "Mọi đánh giá đến từ khách đã lưu trú. Ảnh được kiểm duyệt trước khi đăng."
+              },
+              {
+                "icon": "RotateCcw",
+                "title": "Hủy phòng linh hoạt",
+                "text": "Hàng nghìn chỗ nghỉ miễn phí hủy đến 48 giờ trước ngày nhận phòng."
+              },
+              {
+                "icon": "Tag",
+                "title": "Giá cuối cùng, rõ ràng",
+                "text": "Giá đã gồm thuế và phí dịch vụ. Không còn con số bất ngờ ở bước thanh toán."
+              },
+              {
+                "icon": "Headset",
+                "title": "Hỗ trợ tại chỗ",
+                "text": "Gặp sự cố khi nhận phòng? Chúng tôi làm việc trực tiếp với chủ nhà cho bạn."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho-results",
+      "label": "Kết quả tìm kiếm",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "data": {
+        "app": "Mây Stay",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Trang chủ",
+              "Việt Nam",
+              "Lâm Đồng",
+              "Đà Lạt"
+            ]
+          },
+          {
+            "block": "ho-search",
+            "compact": true,
+            "href": "ho-results",
+            "cta": "Tìm lại",
+            "fields": [
+              {
+                "label": "Điểm đến",
+                "value": "Đà Lạt",
+                "sub": "Lâm Đồng, Việt Nam",
+                "icon": "MapPin",
+                "span": 4
+              },
+              {
+                "label": "Nhận phòng",
+                "value": "05/12/2026",
+                "sub": "Thứ Bảy",
+                "icon": "CalendarDays",
+                "span": 3
+              },
+              {
+                "label": "Trả phòng",
+                "value": "07/12/2026",
+                "sub": "2 đêm",
+                "icon": "CalendarDays",
+                "span": 3
+              },
+              {
+                "label": "Khách & phòng",
+                "value": "2 khách",
+                "sub": "1 phòng",
+                "icon": "Users",
+                "span": 3
+              }
+            ],
+            "image": "resort/resort-02.webp"
+          },
+          {
+            "block": "heading",
+            "title": "Đà Lạt: 186 chỗ nghỉ phù hợp",
+            "description": "05/12 - 07/12/2026 · 2 đêm · 2 khách · Giá đã gồm thuế và phí"
+          },
+          {
+            "block": "sortbar",
+            "label": "Sắp xếp theo",
+            "items": [
+              "Phù hợp nhất",
+              "Giá thấp nhất",
+              "Đánh giá cao",
+              "Gần trung tâm"
+            ],
+            "active": 0,
+            "page": "1 / 16"
+          },
+          {
+            "block": "row",
+            "widths": "1:3",
+            "children": [
+              {
+                "block": "facets",
+                "groups": [
+                  {
+                    "title": "Loại chỗ nghỉ",
+                    "options": [
+                      {
+                        "label": "Khách sạn",
+                        "count": 64,
+                        "checked": true
+                      },
+                      {
+                        "label": "Resort",
+                        "count": 22
+                      },
+                      {
+                        "label": "Homestay",
+                        "count": 48
+                      },
+                      {
+                        "label": "Villa",
+                        "count": 31
+                      },
+                      {
+                        "label": "Căn hộ",
+                        "count": 21
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Hạng sao",
+                    "options": [
+                      {
+                        "label": "5 sao",
+                        "count": 18
+                      },
+                      {
+                        "label": "4 sao",
+                        "count": 57,
+                        "checked": true
+                      },
+                      {
+                        "label": "3 sao",
+                        "count": 74
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Tiện nghi",
+                    "options": [
+                      {
+                        "label": "Hồ bơi",
+                        "count": 41
+                      },
+                      {
+                        "label": "Gồm bữa sáng",
+                        "count": 96,
+                        "checked": true
+                      },
+                      {
+                        "label": "Bãi đỗ xe",
+                        "count": 120
+                      },
+                      {
+                        "label": "Đưa đón sân bay",
+                        "count": 17
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Chính sách",
+                    "options": [
+                      {
+                        "label": "Miễn phí hủy phòng",
+                        "count": 133,
+                        "checked": true
+                      },
+                      {
+                        "label": "Thanh toán tại chỗ",
+                        "count": 88
+                      }
+                    ]
+                  }
+                ],
+                "price": {
+                  "title": "Giá mỗi đêm",
+                  "min": "300.000₫",
+                  "max": "5.000.000₫",
+                  "from": 8,
+                  "to": 55
+                }
+              },
+              {
+                "block": "ho-stays",
+                "layout": "list",
+                "items": [
+                  {
+                    "name": "Đồi Thông Retreat & Spa",
+                    "type": "Resort",
+                    "stars": 4,
+                    "rating": "9,2",
+                    "ratingLabel": "Tuyệt vời",
+                    "reviews": "1.284 đánh giá",
+                    "location": "Phường 3, Đà Lạt",
+                    "price": "1.680.000₫",
+                    "unit": "/ đêm",
+                    "image": "pool/pool-05.webp",
+                    "tone": "success",
+                    "href": "ho-property",
+                    "oldPrice": "1.950.000₫",
+                    "discount": "-14%",
+                    "tag": "Được chọn nhiều",
+                    "freeCancel": "Miễn phí hủy phòng",
+                    "amenities": [
+                      "Hồ bơi nước nóng",
+                      "Bữa sáng",
+                      "Spa"
+                    ],
+                    "distance": "Cách chợ 1,8 km",
+                    "note": "Đã gồm thuế và phí",
+                    "left": "Còn 3 phòng"
+                  },
+                  {
+                    "name": "Sương Mù Boutique Hotel",
+                    "type": "Khách sạn",
+                    "stars": 4,
+                    "rating": "8,9",
+                    "ratingLabel": "Rất tốt",
+                    "reviews": "962 đánh giá",
+                    "location": "Trung tâm Đà Lạt",
+                    "price": "1.150.000₫",
+                    "unit": "/ đêm",
+                    "image": "boutique/boutique-03.webp",
+                    "tone": "chart",
+                    "href": "ho-property",
+                    "amenities": [
+                      "Wifi",
+                      "Bữa sáng",
+                      "Lễ tân 24h"
+                    ],
+                    "freeCancel": "Miễn phí hủy phòng",
+                    "distance": "Cách hồ Xuân Hương 600 m",
+                    "note": "Đã gồm thuế và phí"
+                  },
+                  {
+                    "name": "Ban Mai View Apartment",
+                    "type": "Căn hộ",
+                    "stars": 4,
+                    "rating": "8,7",
+                    "ratingLabel": "Rất tốt",
+                    "reviews": "301 đánh giá",
+                    "location": "Phường 1, Đà Lạt",
+                    "price": "980.000₫",
+                    "unit": "/ đêm",
+                    "image": "suite/suite-05.webp",
+                    "tone": "neutral",
+                    "href": "ho-property",
+                    "amenities": [
+                      "Bếp riêng",
+                      "Máy giặt",
+                      "Ban công"
+                    ],
+                    "distance": "Cách chợ 900 m",
+                    "note": "Đã gồm thuế và phí",
+                    "freeCancel": "Miễn phí hủy phòng"
+                  },
+                  {
+                    "name": "Nhà Gỗ Cà Phê Homestay",
+                    "type": "Homestay",
+                    "stars": 3,
+                    "rating": "9,5",
+                    "ratingLabel": "Xuất sắc",
+                    "reviews": "418 đánh giá",
+                    "location": "Phường 9, Đà Lạt",
+                    "price": "720.000₫",
+                    "unit": "/ đêm",
+                    "image": "homestay/homestay-03.webp",
+                    "tone": "warning",
+                    "href": "ho-property",
+                    "oldPrice": "850.000₫",
+                    "discount": "-15%",
+                    "amenities": [
+                      "Bếp chung",
+                      "Sân vườn",
+                      "Cà phê miễn phí"
+                    ],
+                    "freeCancel": "Miễn phí hủy phòng",
+                    "distance": "Cách trung tâm 3,2 km",
+                    "note": "Đã gồm thuế và phí",
+                    "left": "Còn 2 phòng"
+                  },
+                  {
+                    "name": "Mây Đồi Glamping",
+                    "type": "Glamping",
+                    "stars": 3,
+                    "rating": "9,1",
+                    "ratingLabel": "Tuyệt vời",
+                    "reviews": "205 đánh giá",
+                    "location": "Tà Nung, Đà Lạt",
+                    "price": "1.350.000₫",
+                    "unit": "/ đêm",
+                    "image": "mountain-lodge/lodge-05.webp",
+                    "tone": "success",
+                    "href": "ho-property",
+                    "amenities": [
+                      "Lửa trại",
+                      "Bữa sáng",
+                      "Ngắm sao"
+                    ],
+                    "distance": "Cách trung tâm 12 km",
+                    "note": "Đã gồm thuế và phí",
+                    "left": "Chỉ còn 1 lều"
+                  },
+                  {
+                    "name": "Thung Lũng Hoa Villa",
+                    "type": "Villa",
+                    "stars": 5,
+                    "rating": "9,0",
+                    "ratingLabel": "Tuyệt vời",
+                    "reviews": "536 đánh giá",
+                    "location": "Đường Hồ Tùng Mậu, Đà Lạt",
+                    "price": "3.250.000₫",
+                    "unit": "/ đêm",
+                    "image": "mountain-lodge/lodge-01.webp",
+                    "tone": "accent",
+                    "href": "ho-property",
+                    "amenities": [
+                      "Hồ bơi riêng",
+                      "Bếp BBQ",
+                      "View đồi"
+                    ],
+                    "freeCancel": "Miễn phí hủy phòng",
+                    "distance": "Cách trung tâm 5 km",
+                    "note": "Đã gồm thuế và phí"
+                  }
+                ],
+                "more": "Xem thêm 180 chỗ nghỉ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho-property",
+      "label": "Chi tiết chỗ nghỉ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "data": {
+        "app": "Mây Stay",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Trang chủ",
+              "Đà Lạt",
+              "Resort",
+              "Đồi Thông Retreat & Spa"
+            ]
+          },
+          {
+            "block": "ho-gallery",
+            "name": "Đồi Thông Retreat & Spa",
+            "type": "Resort",
+            "stars": 4,
+            "location": "18 Đường Hoàng Hoa Thám, Phường 3, Đà Lạt, Lâm Đồng",
+            "rating": "9,2",
+            "ratingLabel": "Tuyệt vời",
+            "reviews": "1.284 đánh giá",
+            "tags": [
+              "Ưu đãi cuối tuần"
+            ],
+            "from": {
+              "label": "Giá từ",
+              "price": "1.490.000₫",
+              "unit": "/ đêm · đã gồm thuế",
+              "cta": "Chọn phòng"
+            },
+            "tiles": [
+              {
+                "image": "pool/pool-05.webp",
+                "tone": "success",
+                "label": "Toàn cảnh đồi thông"
+              },
+              {
+                "image": "suite/suite-06.webp",
+                "tone": "accent",
+                "label": "Phòng Deluxe"
+              },
+              {
+                "image": "spa/spa-04.webp",
+                "tone": "chart",
+                "label": "Spa thư giãn"
+              },
+              {
+                "image": "breakfast-buffet/buffet-08.webp",
+                "tone": "warning",
+                "label": "Bữa sáng"
+              },
+              {
+                "image": "da-lat/highlands-01.webp",
+                "tone": "neutral"
+              }
+            ],
+            "more": "Xem thêm 48 ảnh",
+            "actions": [
+              {
+                "label": "Chia sẻ",
+                "icon": "Share2"
+              },
+              {
+                "label": "Lưu",
+                "icon": "Heart"
+              }
+            ]
+          },
+          {
+            "block": "tabs",
+            "items": [
+              "Tổng quan",
+              "Phòng",
+              "Tiện nghi",
+              "Vị trí",
+              "Đánh giá"
+            ],
+            "active": 0
+          },
+          {
+            "block": "ho-amenities",
+            "title": "Tiện nghi nổi bật",
+            "highlights": [
+              {
+                "icon": "Sunrise",
+                "title": "View đồi thông lúc bình minh",
+                "text": "Phòng hướng đông, có ban công"
+              },
+              {
+                "icon": "Coffee",
+                "title": "Bữa sáng được khen nhiều",
+                "text": "9,6 điểm từ khách đã ở"
+              },
+              {
+                "icon": "MapPin",
+                "title": "Gần trung tâm",
+                "text": "Cách chợ Đà Lạt 1,8 km"
+              }
+            ],
+            "items": [
+              {
+                "icon": "Wifi",
+                "label": "Wifi miễn phí"
+              },
+              {
+                "icon": "Droplets",
+                "label": "Hồ bơi nước nóng"
+              },
+              {
+                "icon": "Utensils",
+                "label": "Nhà hàng"
+              },
+              {
+                "icon": "Coffee",
+                "label": "Quán cà phê"
+              },
+              {
+                "icon": "Car",
+                "label": "Bãi đỗ xe miễn phí"
+              },
+              {
+                "icon": "Bus",
+                "label": "Xe đưa đón sân bay"
+              },
+              {
+                "icon": "Sparkles",
+                "label": "Spa và massage"
+              },
+              {
+                "icon": "Dumbbell",
+                "label": "Phòng gym"
+              },
+              {
+                "icon": "Baby",
+                "label": "Khu vui chơi trẻ em"
+              },
+              {
+                "icon": "Thermometer",
+                "label": "Sưởi ấm phòng"
+              },
+              {
+                "icon": "Clock",
+                "label": "Lễ tân 24 giờ"
+              },
+              {
+                "icon": "Dog",
+                "label": "Cho phép thú cưng"
+              }
+            ]
+          },
+          {
+            "block": "ho-rooms",
+            "title": "Chọn phòng",
+            "head": [
+              "Loại phòng",
+              "Ưu đãi gồm",
+              "Giá cho 2 đêm"
+            ],
+            "rooms": [
+              {
+                "name": "Phòng Deluxe Giường Đôi",
+                "tag": "Được chọn nhiều",
+                "image": "room/room-05.webp",
+                "tone": "accent",
+                "size": "28 m²",
+                "beds": "1 giường đôi lớn",
+                "view": "Hướng đồi thông, có ban công",
+                "perks": [
+                  "Bữa sáng cho 2 người",
+                  "Wifi miễn phí",
+                  "Sưởi ấm phòng"
+                ],
+                "policy": "Miễn phí hủy trước 03/12",
+                "policyOk": true,
+                "price": "1.680.000₫",
+                "oldPrice": "1.950.000₫",
+                "unit": "/ đêm",
+                "sub": "Tổng 2 đêm: 3.360.000₫",
+                "left": "Chỉ còn 3 phòng",
+                "cta": "Đặt ngay",
+                "href": "ho-checkout"
+              },
+              {
+                "name": "Phòng Premier Hướng Thung Lũng",
+                "image": "suite/suite-07.webp",
+                "tone": "success",
+                "size": "34 m²",
+                "beds": "2 giường đơn",
+                "view": "Hướng thung lũng, ban công rộng",
+                "perks": [
+                  "Bữa sáng cho 2 người",
+                  "Bồn tắm riêng",
+                  "Máy pha cà phê"
+                ],
+                "policy": "Không hoàn tiền khi hủy",
+                "policyOk": false,
+                "price": "1.490.000₫",
+                "unit": "/ đêm",
+                "sub": "Tổng 2 đêm: 2.980.000₫",
+                "cta": "Đặt ngay",
+                "href": "ho-checkout"
+              },
+              {
+                "name": "Suite Gia Đình",
+                "image": "suite/suite-04.webp",
+                "tone": "warning",
+                "size": "52 m²",
+                "beds": "1 giường đôi và 2 giường đơn",
+                "view": "Phòng khách riêng, hướng đồi",
+                "perks": [
+                  "Bữa sáng cho 4 người",
+                  "Bếp nhỏ",
+                  "Đưa đón sân bay"
+                ],
+                "policy": "Miễn phí hủy trước 03/12",
+                "policyOk": true,
+                "price": "2.890.000₫",
+                "unit": "/ đêm",
+                "sub": "Tổng 2 đêm: 5.780.000₫",
+                "left": "Chỉ còn 1 phòng",
+                "cta": "Đặt ngay",
+                "href": "ho-checkout"
+              }
+            ]
+          },
+          {
+            "block": "ho-location",
+            "title": "Vị trí và xung quanh",
+            "address": "18 Đường Hoàng Hoa Thám, Phường 3, Đà Lạt",
+            "pin": "Đồi Thông Retreat & Spa",
+            "note": "Nằm trên đồi yên tĩnh, đi bộ 5 phút ra khu cà phê và 10 phút xe tới trung tâm. Đường lên khá dốc, nên đi taxi hoặc xe đưa đón của resort.",
+            "nearby": [
+              {
+                "icon": "Coffee",
+                "label": "Quán cà phê Mây Đồi",
+                "distance": "300 m"
+              },
+              {
+                "icon": "Store",
+                "label": "Chợ Đà Lạt",
+                "distance": "1,8 km"
+              },
+              {
+                "icon": "Mountain",
+                "label": "Đồi Mộng Mơ",
+                "distance": "2,5 km"
+              },
+              {
+                "icon": "Utensils",
+                "label": "Phố ẩm thực đêm",
+                "distance": "2,0 km"
+              },
+              {
+                "icon": "Plane",
+                "label": "Sân bay Liên Khương",
+                "distance": "28 km"
+              }
+            ],
+            "image": "map/da-lat.webp"
+          },
+          {
+            "block": "reviews",
+            "title": "Khách nói gì về chỗ nghỉ này",
+            "rating": "9,2",
+            "stars": 4.6,
+            "filters": [
+              {
+                "label": "Tất cả (1.284)",
+                "active": true
+              },
+              {
+                "label": "Gia đình (412)"
+              },
+              {
+                "label": "Cặp đôi (506)"
+              },
+              {
+                "label": "Bữa sáng"
+              },
+              {
+                "label": "Phòng sạch"
+              }
+            ],
+            "items": [
+              {
+                "user": "Hạnh Nguyễn",
+                "stars": 5,
+                "variant": "Phòng Deluxe",
+                "text": "Sáng mở cửa ban công là thấy cả rừng thông trong sương. Bữa sáng nhiều món, nhân viên nhớ tên khách. Sẽ quay lại vào mùa hoa dã quỳ.",
+                "date": "12/11/2026",
+                "likes": "24"
+              },
+              {
+                "user": "Quốc Bảo",
+                "stars": 4,
+                "variant": "Suite Gia Đình",
+                "text": "Phòng rộng, hai bé rất thích khu vui chơi. Hồ bơi nước nóng dễ chịu buổi tối. Đường lên hơi dốc nhưng xe đưa đón đúng giờ.",
+                "date": "03/11/2026",
+                "likes": "11"
+              },
+              {
+                "user": "Thu Trang",
+                "stars": 5,
+                "variant": "Phòng Premier",
+                "text": "Giường êm, chăn ấm, spa thư giãn. Giá hợp lý cho vị trí đẹp thế này. Chỉ tiếc phòng không được đổi sang hướng đồi.",
+                "date": "27/10/2026",
+                "likes": "8"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho-checkout",
+      "label": "Đặt phòng",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "data": {
+        "app": "Mây Stay",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Chọn phòng",
+              "Thông tin khách",
+              "Hoàn tất"
+            ],
+            "current": 1
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "fields",
+                "icon": "User",
+                "title": "Thông tin khách chính",
+                "description": "Chúng tôi gửi xác nhận đặt phòng đến email này.",
+                "columns": 2,
+                "fields": [
+                  {
+                    "label": "Họ và tên",
+                    "kind": "input",
+                    "value": "Nguyễn Lan Anh"
+                  },
+                  {
+                    "label": "Quốc gia",
+                    "kind": "select",
+                    "options": [
+                      "Việt Nam"
+                    ],
+                    "value": "Việt Nam"
+                  },
+                  {
+                    "label": "Email",
+                    "kind": "input",
+                    "value": "lananh.nguyen@mail.vn"
+                  },
+                  {
+                    "label": "Số điện thoại",
+                    "kind": "input",
+                    "value": "0903 456 789"
+                  },
+                  {
+                    "label": "Giờ nhận phòng dự kiến",
+                    "kind": "select",
+                    "options": [
+                      "14:00 - 16:00",
+                      "16:00 - 18:00",
+                      "Sau 18:00"
+                    ],
+                    "value": "14:00 - 16:00"
+                  },
+                  {
+                    "label": "Thanh toán",
+                    "kind": "select",
+                    "options": [
+                      "Thẻ tín dụng / ghi nợ",
+                      "Thanh toán tại chỗ",
+                      "Ví Mây Pay"
+                    ],
+                    "value": "Thẻ tín dụng / ghi nợ"
+                  },
+                  {
+                    "label": "Yêu cầu đặc biệt",
+                    "kind": "textarea",
+                    "value": "Tầng cao, gần thang máy. Chuẩn bị thêm một chiếc chăn cho đêm lạnh.",
+                    "hint": "Yêu cầu tùy tình trạng phòng, chỗ nghỉ sẽ cố gắng đáp ứng.",
+                    "span": 2
+                  },
+                  {
+                    "label": "Tôi đặt phòng cho người khác",
+                    "kind": "check"
+                  },
+                  {
+                    "label": "Nhận ưu đãi qua email",
+                    "kind": "check"
+                  }
+                ]
+              },
+              {
+                "block": "ho-recap",
+                "image": "pool/pool-05.webp",
+                "tone": "success",
+                "name": "Đồi Thông Retreat & Spa",
+                "stars": 4,
+                "location": "Phường 3, Đà Lạt",
+                "rating": "9,2",
+                "ratingLabel": "Tuyệt vời",
+                "stay": [
+                  {
+                    "label": "Nhận phòng",
+                    "value": "T7, 05/12/2026 · từ 14:00"
+                  },
+                  {
+                    "label": "Trả phòng",
+                    "value": "T2, 07/12/2026 · trước 12:00"
+                  },
+                  {
+                    "label": "Phòng",
+                    "value": "Deluxe Giường Đôi x 1"
+                  },
+                  {
+                    "label": "Khách",
+                    "value": "2 người lớn · 2 đêm"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "Giá phòng (2 đêm)",
+                    "value": "3.360.000₫"
+                  },
+                  {
+                    "label": "Thuế và phí (10%)",
+                    "value": "336.000₫"
+                  },
+                  {
+                    "label": "Mã MAYSTAY10",
+                    "value": "-150.000₫",
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Tổng cộng",
+                    "value": "3.546.000₫",
+                    "strong": true
+                  }
+                ],
+                "policy": {
+                  "title": "Miễn phí hủy đến 23:59 ngày 03/12",
+                  "text": "Sau thời điểm này, bạn mất tiền phòng đêm đầu tiên."
+                },
+                "cta": "Hoàn tất đặt phòng",
+                "note": "Bạn chưa bị trừ tiền. Nhấn hoàn tất là đồng ý với điều khoản đặt phòng của Mây Stay."
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "ShieldCheck",
+            "title": "Thanh toán an toàn",
+            "description": "Kiểm tra ngày nhận phòng, trả phòng và chính sách hủy trước khi thanh toán.",
+            "effect": {
+              "kind": "ui-lock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho-confirmed",
+      "label": "Đặt phòng thành công",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "data": {
+        "app": "Mây Stay",
+        "blocks": [
+          {
+            "block": "ho-confirm",
+            "title": "Đặt phòng thành công!",
+            "description": "Xác nhận đã gửi đến lananh.nguyen@mail.vn. Hãy đưa mã đặt phòng dưới đây khi nhận phòng.",
+            "booking": "MS48K2",
+            "image": "pool/pool-05.webp",
+            "tone": "success",
+            "name": "Đồi Thông Retreat & Spa",
+            "location": "18 Hoàng Hoa Thám, Phường 3, Đà Lạt",
+            "checkIn": {
+              "label": "Nhận phòng",
+              "date": "T7, 05/12/2026",
+              "time": "Từ 14:00"
+            },
+            "checkOut": {
+              "label": "Trả phòng",
+              "date": "T2, 07/12/2026",
+              "time": "Trước 12:00"
+            },
+            "nights": "2 đêm",
+            "details": [
+              {
+                "label": "Phòng",
+                "value": "Deluxe Giường Đôi x 1"
+              },
+              {
+                "label": "Khách",
+                "value": "2 người lớn"
+              },
+              {
+                "label": "Bữa sáng",
+                "value": "Gồm cho 2 người"
+              },
+              {
+                "label": "Thanh toán",
+                "value": "Visa •••• 8841"
+              },
+              {
+                "label": "Tổng cộng",
+                "value": "3.546.000₫"
+              }
+            ],
+            "actions": [
+              {
+                "label": "Xem đặt phòng của tôi",
+                "primary": true,
+                "href": "ho-bookings",
+                "icon": "Ticket"
+              },
+              {
+                "label": "Chỉ đường",
+                "icon": "Navigation"
+              },
+              {
+                "label": "Tải xác nhận",
+                "icon": "Download"
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Info",
+            "title": "Cần đổi hoặc hủy?",
+            "description": "Bạn được hủy miễn phí đến 23:59 ngày 03/12/2026 trong mục Đặt phòng của tôi.",
+            "action": "Quản lý đặt phòng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho-bookings",
+      "label": "Đặt phòng của tôi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "data": {
+        "app": "Mây Stay",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Đặt phòng của tôi",
+            "description": "Xem xác nhận, đổi ngày, hủy phòng hoặc liên hệ chỗ nghỉ.",
+            "actions": [
+              {
+                "label": "Tìm chỗ nghỉ mới",
+                "icon": "Search",
+                "variant": "primary"
+              }
+            ],
+            "effect": {
+              "kind": "ui-orbit"
+            }
+          },
+          {
+            "block": "ho-bookings",
+            "tabs": {
+              "items": [
+                "Sắp tới (3)",
+                "Đã ở (6)",
+                "Đã hủy (1)"
+              ],
+              "active": 0
+            },
+            "items": [
+              {
+                "name": "Đồi Thông Retreat & Spa",
+                "image": "pool/pool-05.webp",
+                "tone": "success",
+                "location": "Phường 3, Đà Lạt",
+                "status": "Đã xác nhận",
+                "statusTone": "success",
+                "booking": "MS48K2",
+                "checkIn": "T7, 05/12/2026",
+                "checkOut": "T2, 07/12/2026",
+                "nights": "2 đêm",
+                "guests": "2 người lớn",
+                "room": "Deluxe Giường Đôi · Gồm bữa sáng",
+                "total": "3.546.000₫",
+                "href": "ho-property",
+                "actions": [
+                  {
+                    "label": "Xem xác nhận",
+                    "primary": true,
+                    "href": "ho-confirmed"
+                  },
+                  {
+                    "label": "Đổi ngày"
+                  }
+                ]
+              },
+              {
+                "name": "Thung Lũng Hoa Villa",
+                "image": "mountain-lodge/lodge-01.webp",
+                "tone": "accent",
+                "location": "Đường Hồ Tùng Mậu, Đà Lạt",
+                "status": "Chờ thanh toán",
+                "statusTone": "warning",
+                "booking": "MS71P9",
+                "checkIn": "T6, 25/12/2026",
+                "checkOut": "CN, 27/12/2026",
+                "nights": "2 đêm",
+                "guests": "4 người lớn",
+                "room": "Villa 2 phòng ngủ · Hồ bơi riêng",
+                "total": "6.500.000₫",
+                "note": "Giữ phòng đến 20:00 hôm nay. Thanh toán để xác nhận.",
+                "href": "ho-property",
+                "actions": [
+                  {
+                    "label": "Thanh toán ngay",
+                    "primary": true,
+                    "href": "ho-checkout"
+                  },
+                  {
+                    "label": "Hủy giữ phòng"
+                  }
+                ]
+              },
+              {
+                "name": "Phố Cổ Homestay",
+                "image": "homestay/homestay-04.webp",
+                "tone": "warning",
+                "location": "Cẩm Phô, Hội An",
+                "status": "Đã xác nhận",
+                "statusTone": "success",
+                "booking": "MS30D5",
+                "checkIn": "T2, 11/01/2027",
+                "checkOut": "T5, 14/01/2027",
+                "nights": "3 đêm",
+                "guests": "2 người lớn",
+                "room": "Phòng Gác Mái · Gồm bữa sáng",
+                "total": "2.340.000₫",
+                "href": "ho-property",
+                "actions": [
+                  {
+                    "label": "Xem xác nhận",
+                    "primary": true,
+                    "href": "ho-confirmed"
+                  },
+                  {
+                    "label": "Liên hệ chỗ nghỉ"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho-deals",
+      "label": "Ưu đãi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "data": {
+        "app": "Mây Stay",
+        "blocks": [
+          {
+            "block": "banner",
+            "tone": "success",
+            "icon": "Percent",
+            "title": "Tuần lễ ưu đãi cuối năm",
+            "description": "Giảm đến 40% tại hơn 2.000 chỗ nghỉ. Áp dụng đến hết 31/12/2026.",
+            "action": "Xem điều kiện",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          },
+          {
+            "block": "vouchers",
+            "title": "Mã giảm giá của bạn",
+            "items": [
+              {
+                "tag": "MAYSTAY10",
+                "value": "Giảm 150.000₫",
+                "condition": "Đơn từ 1.500.000₫, mọi chỗ nghỉ",
+                "expires": "HSD 31/12/2026",
+                "action": "Dùng ngay"
+              },
+              {
+                "tag": "DEMDAI",
+                "value": "Giảm 12%",
+                "condition": "Ở từ 3 đêm trở lên",
+                "expires": "HSD 15/01/2027",
+                "action": "Dùng ngay"
+              },
+              {
+                "tag": "CUOITUAN",
+                "value": "Giảm 200.000₫",
+                "condition": "Nhận phòng thứ Sáu hoặc thứ Bảy",
+                "expires": "HSD 28/02/2027",
+                "action": "Dùng ngay"
+              }
+            ]
+          },
+          {
+            "block": "ho-stays",
+            "title": "Giá tốt nhất tuần này",
+            "link": "Xem tất cả",
+            "layout": "grid",
+            "columns": 3,
+            "items": [
+              {
+                "name": "Nhà Gỗ Cà Phê Homestay",
+                "type": "Homestay",
+                "stars": 3,
+                "rating": "9,5",
+                "ratingLabel": "Xuất sắc",
+                "reviews": "418 đánh giá",
+                "location": "Phường 9, Đà Lạt",
+                "price": "720.000₫",
+                "unit": "/ đêm",
+                "image": "homestay/homestay-03.webp",
+                "tone": "warning",
+                "href": "ho-property",
+                "oldPrice": "850.000₫",
+                "discount": "-15%",
+                "amenities": [
+                  "Bếp chung",
+                  "Sân vườn",
+                  "Cà phê miễn phí"
+                ],
+                "freeCancel": "Miễn phí hủy phòng",
+                "distance": "Cách trung tâm 3,2 km",
+                "note": "Đã gồm thuế và phí",
+                "left": "Còn 2 phòng"
+              },
+              {
+                "name": "Đồi Thông Retreat & Spa",
+                "type": "Resort",
+                "stars": 4,
+                "rating": "9,2",
+                "ratingLabel": "Tuyệt vời",
+                "reviews": "1.284 đánh giá",
+                "location": "Phường 3, Đà Lạt",
+                "price": "1.680.000₫",
+                "unit": "/ đêm",
+                "image": "pool/pool-05.webp",
+                "tone": "success",
+                "href": "ho-property",
+                "oldPrice": "1.950.000₫",
+                "discount": "-14%",
+                "tag": "Ưu đãi cuối tuần",
+                "freeCancel": "Miễn phí hủy phòng",
+                "amenities": [
+                  "Hồ bơi nước nóng",
+                  "Bữa sáng",
+                  "Spa"
+                ],
+                "distance": "Cách chợ 1,8 km",
+                "note": "Đã gồm thuế và phí",
+                "left": "Còn 3 phòng"
+              },
+              {
+                "name": "Biển Xanh Beach Resort",
+                "type": "Resort",
+                "stars": 4,
+                "rating": "8,8",
+                "ratingLabel": "Rất tốt",
+                "reviews": "1.102 đánh giá",
+                "location": "Bãi Dài, Phú Quốc",
+                "price": "1.890.000₫",
+                "unit": "/ đêm",
+                "image": "resort/resort-02.webp",
+                "tone": "chart",
+                "href": "ho-property",
+                "oldPrice": "2.650.000₫",
+                "discount": "-29%",
+                "tag": "Giảm sâu",
+                "freeCancel": "Miễn phí hủy phòng",
+                "note": "Đã gồm thuế và phí",
+                "left": "Còn 4 phòng"
+              },
+              {
+                "name": "Phố Cổ Homestay",
+                "type": "Homestay",
+                "stars": 3,
+                "rating": "9,3",
+                "ratingLabel": "Xuất sắc",
+                "reviews": "287 đánh giá",
+                "location": "Cẩm Phô, Hội An",
+                "price": "780.000₫",
+                "unit": "/ đêm",
+                "image": "homestay/homestay-04.webp",
+                "tone": "warning",
+                "href": "ho-property",
+                "oldPrice": "980.000₫",
+                "discount": "-20%",
+                "freeCancel": "Miễn phí hủy phòng",
+                "note": "Đã gồm thuế và phí"
+              },
+              {
+                "name": "Núi Mây Lodge",
+                "type": "Lodge",
+                "stars": 3,
+                "rating": "9,0",
+                "ratingLabel": "Tuyệt vời",
+                "reviews": "176 đánh giá",
+                "location": "Sa Pa, Lào Cai",
+                "price": "650.000₫",
+                "unit": "/ đêm",
+                "image": "mountain-lodge/lodge-02.webp",
+                "tone": "neutral",
+                "href": "ho-property",
+                "oldPrice": "820.000₫",
+                "discount": "-21%",
+                "note": "Đã gồm thuế và phí",
+                "freeCancel": "Miễn phí hủy phòng"
+              },
+              {
+                "name": "Thung Lũng Hoa Villa",
+                "type": "Villa",
+                "stars": 5,
+                "rating": "9,0",
+                "ratingLabel": "Tuyệt vời",
+                "reviews": "536 đánh giá",
+                "location": "Đường Hồ Tùng Mậu, Đà Lạt",
+                "price": "3.250.000₫",
+                "unit": "/ đêm",
+                "image": "mountain-lodge/lodge-01.webp",
+                "tone": "accent",
+                "href": "ho-property",
+                "amenities": [
+                  "Hồ bơi riêng",
+                  "Bếp BBQ",
+                  "View đồi"
+                ],
+                "freeCancel": "Miễn phí hủy phòng",
+                "distance": "Cách trung tâm 5 km",
+                "note": "Đã gồm thuế và phí"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho-empty",
+      "label": "Không có chỗ nghỉ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "data": {
+        "app": "Mây Stay",
+        "blocks": [
+          {
+            "block": "ho-search",
+            "compact": true,
+            "href": "ho-results",
+            "cta": "Tìm lại",
+            "fields": [
+              {
+                "label": "Điểm đến",
+                "value": "Côn Đảo",
+                "sub": "Bà Rịa - Vũng Tàu",
+                "icon": "MapPin",
+                "span": 4
+              },
+              {
+                "label": "Nhận phòng",
+                "value": "05/12/2026",
+                "sub": "Thứ Bảy",
+                "icon": "CalendarDays",
+                "span": 3
+              },
+              {
+                "label": "Trả phòng",
+                "value": "07/12/2026",
+                "sub": "2 đêm",
+                "icon": "CalendarDays",
+                "span": 3
+              },
+              {
+                "label": "Khách & phòng",
+                "value": "2 khách",
+                "sub": "1 phòng",
+                "icon": "Users",
+                "span": 3
+              }
+            ],
+            "image": "resort/resort-02.webp"
+          },
+          {
+            "block": "empty",
+            "icon": "Hotel",
+            "title": "Không còn phòng trống ở Côn Đảo",
+            "description": "Ngày 31/12 - 02/01 là dịp cao điểm, các chỗ nghỉ đã kín. Hãy thử đổi ngày hoặc xem những nơi gần đó.",
+            "action": "Đổi ngày",
+            "effect": {
+              "kind": "resort-miniature"
+            }
+          },
+          {
+            "block": "chips",
+            "items": [
+              "Xóa bộ lọc",
+              "Dời 1 ngày",
+              "Giảm số khách",
+              "Cả villa và homestay",
+              "Vũng Tàu"
+            ],
+            "active": 1
+          },
+          {
+            "block": "ho-stays",
+            "title": "Còn phòng ở nơi khác",
+            "layout": "grid",
+            "columns": 4,
+            "items": [
+              {
+                "name": "Đồi Thông Retreat & Spa",
+                "type": "Resort",
+                "stars": 4,
+                "rating": "9,2",
+                "ratingLabel": "Tuyệt vời",
+                "reviews": "1.284 đánh giá",
+                "location": "Phường 3, Đà Lạt",
+                "price": "1.680.000₫",
+                "unit": "/ đêm",
+                "image": "pool/pool-05.webp",
+                "tone": "success",
+                "href": "ho-property",
+                "oldPrice": "1.950.000₫",
+                "discount": "-14%",
+                "tag": "Ưu đãi cuối tuần",
+                "freeCancel": "Miễn phí hủy phòng",
+                "amenities": [
+                  "Hồ bơi nước nóng",
+                  "Bữa sáng",
+                  "Spa"
+                ],
+                "distance": "Cách chợ 1,8 km",
+                "note": "Đã gồm thuế và phí",
+                "left": "Còn 3 phòng"
+              },
+              {
+                "name": "Nhà Gỗ Cà Phê Homestay",
+                "type": "Homestay",
+                "stars": 3,
+                "rating": "9,5",
+                "ratingLabel": "Xuất sắc",
+                "reviews": "418 đánh giá",
+                "location": "Phường 9, Đà Lạt",
+                "price": "720.000₫",
+                "unit": "/ đêm",
+                "image": "homestay/homestay-03.webp",
+                "tone": "warning",
+                "href": "ho-property",
+                "oldPrice": "850.000₫",
+                "discount": "-15%",
+                "amenities": [
+                  "Bếp chung",
+                  "Sân vườn",
+                  "Cà phê miễn phí"
+                ],
+                "freeCancel": "Miễn phí hủy phòng",
+                "distance": "Cách trung tâm 3,2 km",
+                "note": "Đã gồm thuế và phí",
+                "left": "Còn 2 phòng"
+              },
+              {
+                "name": "Thung Lũng Hoa Villa",
+                "type": "Villa",
+                "stars": 5,
+                "rating": "9,0",
+                "ratingLabel": "Tuyệt vời",
+                "reviews": "536 đánh giá",
+                "location": "Đường Hồ Tùng Mậu, Đà Lạt",
+                "price": "3.250.000₫",
+                "unit": "/ đêm",
+                "image": "mountain-lodge/lodge-01.webp",
+                "tone": "accent",
+                "href": "ho-property",
+                "amenities": [
+                  "Hồ bơi riêng",
+                  "Bếp BBQ",
+                  "View đồi"
+                ],
+                "freeCancel": "Miễn phí hủy phòng",
+                "distance": "Cách trung tâm 5 km",
+                "note": "Đã gồm thuế và phí"
+              },
+              {
+                "name": "Sương Mù Boutique Hotel",
+                "type": "Khách sạn",
+                "stars": 4,
+                "rating": "8,9",
+                "ratingLabel": "Rất tốt",
+                "reviews": "962 đánh giá",
+                "location": "Trung tâm Đà Lạt",
+                "price": "1.150.000₫",
+                "unit": "/ đêm",
+                "image": "boutique/boutique-03.webp",
+                "tone": "chart",
+                "href": "ho-property",
+                "amenities": [
+                  "Wifi",
+                  "Bữa sáng",
+                  "Lễ tân 24h"
+                ],
+                "freeCancel": "Miễn phí hủy phòng",
+                "distance": "Cách hồ Xuân Hương 600 m",
+                "note": "Đã gồm thuế và phí"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

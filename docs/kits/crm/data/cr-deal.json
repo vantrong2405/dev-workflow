@@ -1,0 +1,256 @@
+{
+  "app": "Khách Quý",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Gói Enterprise · 120 người dùng",
+      "description": "Bất động sản An Khang · mã deal D-0318 · tạo ngày 02/10/2026",
+      "actions": [
+        {
+          "label": "Gửi báo giá",
+          "icon": "Send",
+          "variant": "outline"
+        },
+        {
+          "label": "Đánh dấu thắng",
+          "icon": "Trophy",
+          "variant": "primary"
+        }
+      ],
+      "effect": {
+        "kind": "pipeline-flow"
+      }
+    },
+    {
+      "block": "cr-stage-bar",
+      "stages": [
+        {
+          "label": "Mới",
+          "days": "3 ngày"
+        },
+        {
+          "label": "Liên hệ",
+          "days": "9 ngày"
+        },
+        {
+          "label": "Báo giá",
+          "days": "14 ngày"
+        },
+        {
+          "label": "Đàm phán",
+          "days": "Ngày thứ 5"
+        },
+        {
+          "label": "Thắng"
+        }
+      ],
+      "current": 3,
+      "note": "Deal đã ở giai đoạn Đàm phán 5 ngày, nhanh hơn trung bình 2 ngày. Bước tiếp theo: chốt điều khoản thanh toán."
+    },
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Giá trị deal",
+          "value": "1.450.000.000₫",
+          "badge": "Đã chiết khấu 50 tr",
+          "icon": "Banknote",
+          "hue": "violet"
+        },
+        {
+          "label": "Xác suất thắng",
+          "value": "75%",
+          "badge": "Tăng 15% sau cuộc họp 25/11",
+          "icon": "Target",
+          "hue": "green"
+        },
+        {
+          "label": "Dự kiến chốt",
+          "value": "12/12/2026",
+          "badge": "Còn 15 ngày",
+          "icon": "CalendarCheck",
+          "hue": "amber"
+        },
+        {
+          "label": "Phụ trách",
+          "value": "Lê Hoàng Nam",
+          "badge": "Cùng Trần Minh Châu",
+          "icon": "UserCheck",
+          "hue": "blue"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "table",
+          "icon": "ReceiptText",
+          "hue": "violet",
+          "range": "Bản 3",
+          "title": "Báo giá QT-0418",
+          "columns": [
+            "Hạng mục",
+            "Số lượng",
+            "Đơn giá",
+            "Thành tiền"
+          ],
+          "rows": [
+            [
+              "Giấy phép Enterprise (người dùng, năm)",
+              "120",
+              "9.000.000₫",
+              "1.080.000.000₫"
+            ],
+            [
+              "Triển khai và đào tạo tại chỗ",
+              "1",
+              "180.000.000₫",
+              "180.000.000₫"
+            ],
+            [
+              "Tích hợp ERP và cổng thanh toán",
+              "1",
+              "120.000.000₫",
+              "120.000.000₫"
+            ],
+            [
+              "Hỗ trợ ưu tiên 24/7 (12 tháng)",
+              "1",
+              "120.000.000₫",
+              "120.000.000₫"
+            ],
+            [
+              "Chiết khấu đối tác",
+              "1",
+              "-50.000.000₫",
+              "-50.000.000₫"
+            ],
+            [
+              "Tổng cộng (đã gồm VAT 8%)",
+              "—",
+              "—",
+              "1.450.000.000₫"
+            ]
+          ],
+          "amountColumn": 3
+        },
+        {
+          "block": "cr-timeline",
+          "title": "Lịch sử deal",
+          "icon": "Clock",
+          "hue": "blue",
+          "items": [
+            {
+              "icon": "Handshake",
+              "tone": "success",
+              "type": "Giai đoạn",
+              "title": "Chuyển sang Đàm phán",
+              "who": "Lê Hoàng Nam",
+              "when": "22/11",
+              "day": "Tháng 11"
+            },
+            {
+              "icon": "FileText",
+              "tone": "accent",
+              "type": "Báo giá",
+              "title": "Gửi báo giá bản 3",
+              "body": "Chiết khấu thêm 50 tr theo đề nghị của khách.",
+              "who": "Lê Hoàng Nam",
+              "when": "20/11"
+            },
+            {
+              "icon": "Pencil",
+              "tone": "warning",
+              "type": "Giá trị",
+              "title": "Giá trị tăng từ 1,2 tỷ lên 1,45 tỷ",
+              "who": "Trần Minh Châu",
+              "when": "12/11"
+            },
+            {
+              "icon": "Plus",
+              "tone": "neutral",
+              "type": "Tạo deal",
+              "title": "Tạo từ giới thiệu của đối tác",
+              "who": "Lê Hoàng Nam",
+              "when": "02/10",
+              "day": "Tháng 10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "activity",
+          "icon": "Paperclip",
+          "hue": "amber",
+          "title": "Tệp đính kèm",
+          "items": [
+            {
+              "title": "BaoGia-QT-0418-v3.pdf",
+              "meta": "Lê Hoàng Nam · 20/11",
+              "amount": "412 KB",
+              "icon": "FileText",
+              "tone": "accent"
+            },
+            {
+              "title": "Phu-luc-bao-tri.docx",
+              "meta": "Trần Minh Châu · 24/11",
+              "amount": "96 KB",
+              "icon": "FileText",
+              "tone": "chart"
+            },
+            {
+              "title": "Kien-truc-tich-hop.pptx",
+              "meta": "Lê Hoàng Nam · 25/11",
+              "amount": "3,2 MB",
+              "icon": "Presentation",
+              "tone": "warning"
+            },
+            {
+              "title": "Bang-doi-chieu-ERP.xlsx",
+              "meta": "Vũ Anh Tuấn · 26/11",
+              "amount": "188 KB",
+              "icon": "FileSpreadsheet",
+              "tone": "success"
+            }
+          ]
+        },
+        {
+          "block": "kv",
+          "icon": "Users",
+          "hue": "violet",
+          "title": "Người liên quan",
+          "items": [
+            {
+              "label": "Người quyết định",
+              "value": "Phạm Quốc Bảo · Giám đốc vận hành"
+            },
+            {
+              "label": "Người đề xuất",
+              "value": "Vũ Anh Tuấn · Công nghệ Sao Mai"
+            },
+            {
+              "label": "Pháp chế",
+              "value": "Lê Thị Thu · An Khang"
+            },
+            {
+              "label": "Điều khoản",
+              "value": "3 đợt: 40% / 40% / 20%"
+            },
+            {
+              "label": "Hiệu lực báo giá",
+              "value": "Đến 05/12/2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

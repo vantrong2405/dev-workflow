@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi-VN" data-theme="market-indigo" data-style="market" data-look="classic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chợ Xinh · tất cả màn</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+body { margin: 0; padding: 2rem 1.25rem 5rem; color: var(--ink); font-family: var(--font-family), system-ui, sans-serif; }
+main { max-width: 84rem; margin: 0 auto; }
+h1 { margin: 0; font-size: 1.75rem; } main > p { max-width: 46rem; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.card { display: block; overflow: hidden; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--panel); color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+.card:hover, .card:focus-visible { border-color: var(--accent); box-shadow: 0 6px 24px color-mix(in oklab, var(--accent) 22%, transparent); outline: none; }
+.thumb { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--canvas); border-bottom: 1px solid var(--rule); }
+.thumb iframe { position: absolute; top: 0; left: 0; width: 1440px; height: 900px; border: 0; transform-origin: 0 0; transform: scale(var(--s, .25)); pointer-events: none; }
+.meta { display: grid; gap: .15rem; padding: .7rem .9rem; } .meta small { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Chợ Xinh</h1>
+<p>12 màn là trang HTML thật. Bấm một màn để mở; đổi theme, phong cách và chế độ sáng/tối ở thanh dưới, mọi màn đổi theo ngay. Màu nằm trong <code>assets/kit.css</code> (<code>--accent</code>, <code>--canvas</code>, ...).</p>
+<div class="grid">
+<a class="card" href="shop-home.html"><span class="thumb"><iframe src="shop-home.html" title="Trang chủ" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>1. Trang chủ</b><small>shop-home · AC-01</small></span></a>
+<a class="card" href="shop-flash.html"><span class="thumb"><iframe src="shop-flash.html" title="Giờ vàng giá sốc" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>2. Giờ vàng giá sốc</b><small>shop-flash · AC-02</small></span></a>
+<a class="card" href="shop-category.html"><span class="thumb"><iframe src="shop-category.html" title="Thời Trang Nam" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>3. Thời Trang Nam</b><small>shop-category · AC-03</small></span></a>
+<a class="card" href="shop-product.html"><span class="thumb"><iframe src="shop-product.html" title="Chi tiết sản phẩm" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>4. Chi tiết sản phẩm</b><small>shop-product · AC-04</small></span></a>
+<a class="card" href="shop-store.html"><span class="thumb"><iframe src="shop-store.html" title="Trang cửa hàng" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>5. Trang cửa hàng</b><small>shop-store · AC-05</small></span></a>
+<a class="card" href="shop-cart.html"><span class="thumb"><iframe src="shop-cart.html" title="Giỏ hàng" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>6. Giỏ hàng</b><small>shop-cart · AC-06</small></span></a>
+<a class="card" href="shop-cart-empty.html"><span class="thumb"><iframe src="shop-cart-empty.html" title="Giỏ hàng trống" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>7. Giỏ hàng trống</b><small>shop-cart-empty · AC-07</small></span></a>
+<a class="card" href="shop-checkout.html"><span class="thumb"><iframe src="shop-checkout.html" title="Thanh toán" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>8. Thanh toán</b><small>shop-checkout · AC-08</small></span></a>
+<a class="card" href="shop-orders.html"><span class="thumb"><iframe src="shop-orders.html" title="Đơn mua" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>9. Đơn mua</b><small>shop-orders · AC-09</small></span></a>
+<a class="card" href="shop-order-detail.html"><span class="thumb"><iframe src="shop-order-detail.html" title="Chi tiết đơn hàng" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>10. Chi tiết đơn hàng</b><small>shop-order-detail · AC-10</small></span></a>
+<a class="card" href="shop-account.html"><span class="thumb"><iframe src="shop-account.html" title="Hồ sơ của tôi" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>11. Hồ sơ của tôi</b><small>shop-account · AC-11</small></span></a>
+<a class="card" href="shop-vouchers.html"><span class="thumb"><iframe src="shop-vouchers.html" title="Kho voucher" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>12. Kho voucher</b><small>shop-vouchers · AC-12</small></span></a>
+</div>
+</main>
+<div class="kit-toolbar" data-kit="toolbar"><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo" selected>Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script src="assets/kit.js"></script>
+<script>
+const fit = () => document.querySelectorAll('.thumb').forEach(thumb => thumb.style.setProperty('--s', thumb.clientWidth / 1440));
+fit(); addEventListener('resize', fit);
+</script>
+</body>
+</html>

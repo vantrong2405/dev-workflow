@@ -1,0 +1,22 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "kind": "ui-success",
+      "block": "fx-panel",
+      "title": "Đã giữ chỗ",
+      "description": "Cardio theo nhịp · 07/12",
+      "height": 260
+    },
+    {
+      "block": "care-notice",
+      "title": "Xác nhận giữ chỗ",
+      "description": "Lịch mẫu: Cardio theo nhịp, 12:15 ngày 07/12 tại Studio 2 · Tầng 1. Đây là bản xem trước.",
+      "icon": "CircleCheck",
+      "action": {
+        "label": "Quay lại lịch lớp",
+        "href": "gym-schedule"
+      }
+    }
+  ]
+}

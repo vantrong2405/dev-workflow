@@ -1,0 +1,53 @@
+{
+  "app": "Sóng Âm",
+  "blocks": [
+    {
+      "block": "mu-player",
+      "title": "Qua ô cửa sổ",
+      "artist": "Lam Vũ · Chạm vào sương",
+      "description": "Bản nghe thử 8 giây với tiếng phím và giai điệu rải chậm.",
+      "image": "da-lat/mist-01.webp",
+      "back": {
+        "label": "Về EP Chạm vào sương",
+        "href": "mu-album"
+      }
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "mu-tracks",
+          "title": "Cùng tuyển tập Sài Gòn sau 10 giờ",
+          "items": [
+            {
+              "title": "Đèn vàng cuối phố",
+              "artist": "Mộc Linh",
+              "duration": "03:12",
+              "image": "ho-chi-minh/skyline-03.webp"
+            },
+            {
+              "title": "Tách trà thứ hai",
+              "artist": "Hạ Mộc",
+              "duration": "02:36",
+              "image": "hoi-an/lanterns-02.webp"
+            },
+            {
+              "title": "Khoảng lặng",
+              "artist": "Vũ An",
+              "duration": "04:05",
+              "image": "course-music/course-music-04.webp"
+            }
+          ]
+        },
+        {
+          "kind": "music-equalizer",
+          "block": "fx-panel",
+          "title": "Đang phát",
+          "description": "Qua ô cửa sổ · Lam Vũ",
+          "height": 260
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1104 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visualize — ak</title>
+  <link rel="icon" href="../assets/logo/favicon.svg?v=orange" type="image/svg+xml">
+  <link rel="stylesheet" href="catalog.css?v=visualize-1">
+  <style>
+    .vz-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; margin: 1.5rem 0 0; padding: 0; list-style: none; counter-reset: step; }
+    .vz-steps li { counter-increment: step; padding: .9rem 1rem; border: 1px solid #e7e5e4; border-radius: 10px; background: #fff; }
+    .vz-steps li::before { content: counter(step); display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; margin-right: .5rem; border-radius: 50%; background: #1c1917; color: #fff; font-weight: 700; font-size: .85rem; }
+    .vz-steps span { display: block; margin-top: .25rem; color: #78716c; font-size: .9rem; }
+    .vz-pick-title { margin: 2rem 0 .8rem; font-size: 1.3rem; } .vz-pick-title small { color: #78716c; font-weight: 500; }
+    .vz-picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .9rem; }
+    .vz-pick { display: block; overflow: hidden; border: 1px solid #e7e5e4; border-radius: 12px; background: #fff; color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
+    .vz-pick:hover, .vz-pick:focus-visible, .vz-pick[aria-current] { border-color: #1c1917; box-shadow: 0 6px 22px rgb(0 0 0 / .1); transform: translateY(-2px); outline: none; }
+    .vz-pick img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; background: #f5f5f4; border-bottom: 1px solid #e7e5e4; }
+    .vz-pick span { display: grid; gap: .1rem; padding: .6rem .8rem .75rem; } .vz-pick em { color: #78716c; font-size: .75rem; font-style: normal; text-transform: uppercase; letter-spacing: .06em; }
+    .vz-pick small { color: #78716c; }
+    .vz-cmd { margin-top: .5rem !important; font-size: .85rem; color: #78716c !important; }
+    .vz-kit-head h2 small { color: #78716c; font-size: .9rem; font-weight: 500; }
+    .vz-kit { margin-top: 2.5rem; scroll-margin-top: 1rem; }
+    .js .vz-kit { display: none; } .js .vz-kit:target, .js .vz-kit.on { display: block; }
+    .vz-kit-head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; }
+    .vz-kit-head h2 { margin: 0; font-size: 1.7rem; } .vz-kit-head p { max-width: 44rem; margin: .35rem 0 0; color: #57534e; }
+    .vz-button { padding: .65rem 1.1rem; border-radius: 999px; background: #1c1917; color: #fff; font-weight: 650; text-decoration: none; white-space: nowrap; }
+    .vz-button:hover { background: #44403c; }
+    .vz-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; margin-top: 1.1rem; }
+    .vz-card { display: block; overflow: hidden; border: 1px solid #e7e5e4; border-radius: 12px; background: #fff; color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
+    .vz-card:hover, .vz-card:focus-visible { border-color: #1c1917; box-shadow: 0 8px 28px rgb(0 0 0 / .12); transform: translateY(-2px); outline: none; }
+    .vz-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; background: #f5f5f4; border-bottom: 1px solid #e7e5e4; }
+    .vz-meta { display: grid; grid-template-columns: 1fr auto; gap: .1rem .75rem; padding: .75rem 1rem; }
+    .vz-meta small { grid-column: 1; color: #78716c; } .vz-meta b { grid-row: 1 / span 2; grid-column: 2; align-self: center; color: #1c1917; font-size: .85rem; opacity: 0; transition: opacity .15s; }
+    .vz-card:hover .vz-meta b, .vz-card:focus-visible .vz-meta b { opacity: 1; }
+    .vz-more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; margin-top: 3rem; }
+    .vz-more a { padding: 1.1rem 1.25rem; border: 1px solid #e7e5e4; border-radius: 12px; background: #fff; color: inherit; text-decoration: none; }
+    .vz-more a:hover { border-color: #1c1917; } .vz-more strong { display: block; font-size: 1.1rem; } .vz-more span { color: #57534e; }
+    @media (max-width: 52rem) { .vz-steps, .vz-grid, .vz-more { grid-template-columns: 1fr; } .vz-button { white-space: normal; } }
+  </style>
+</head>
+<body>
+  <div class="site-header">
+    <header class="shell header">
+      <a class="brand" href="catalog.html" aria-label="ak, về catalog"><img src="../assets/logo/favicon.svg?v=orange" width="34" height="34" alt=""><span>ak<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Điều hướng Vibe">
+        <a href="catalog.html">Catalog</a>
+        <a href="vibe.html">Luồng Vibe</a>
+        <a href="visualize.html" aria-current="page">Visualize</a>
+        <a href="palettes.html">Kho bộ màu</a>
+        <a href="styles.html">Phong cách</a>
+        <a href="vibe-specs.html">Kho spec</a>
+      </nav>
+      <a class="source-link" href="https://github.com/vantrong2405/dev-workflow">GitHub</a>
+    </header>
+  </div>
+  <main class="shell section vibe-page" id="main">
+    <header class="vibe-page-heading">
+      <p class="eyebrow">Xem trước giao diện</p>
+      <h1>Visualize</h1>
+      <p>Chọn lĩnh vực và mở bản HTML offline. Xem hiệu ứng trên trang chủ, đổi theme sáng hoặc tối và thử đi qua các màn của từng kit.</p>
+    </header>
+    <ol class="vz-steps">
+      <li><strong>Chọn mẫu</strong><span>Bấm một mẫu, xem từng màn, mở trang thật.</span></li>
+      <li><strong>Đổi giao diện</strong><span>Thanh dưới góc phải: theme, phong cách, sáng/tối.</span></li>
+      <li><strong>Dùng lại</strong><span><code>remix-kit.mjs</code> đổi tên, màu, phong cách, bố cục rồi xuất site. AI dựng lại bằng React, Vue hay Nuxt.</span></li>
+    </ol>
+    <h2 class="vz-pick-title">Chọn một mẫu <small>20 mẫu</small></h2>
+    <div class="vz-picker" role="list">
+        <a class="vz-pick" href="#english" data-kit="english">
+          <img src="vibe-previews/kits/english/en-home.webp" alt="" loading="lazy">
+          <span><em>Học tập</em><strong>Nói Mỗi Ngày</strong><small>Học tiếng Anh · 6 màn · <code>violet-bloom</code></small></span>
+        </a>
+        <a class="vz-pick" href="#learn" data-kit="learn">
+          <img src="vibe-previews/kits/learn/ln-home.webp" alt="" loading="lazy">
+          <span><em>Học tập</em><strong>Học Hay</strong><small>Khóa học online · 9 màn · <code>violet-bloom</code></small></span>
+        </a>
+        <a class="vz-pick" href="#cinema" data-kit="cinema">
+          <img src="vibe-previews/kits/cinema/rh-home.webp" alt="" loading="lazy">
+          <span><em>Giải trí</em><strong>Rạp Hừng</strong><small>Rạp chiếu phim · 6 màn · <code>fin-orange</code></small></span>
+        </a>
+        <a class="vz-pick" href="#music" data-kit="music">
+          <img src="vibe-previews/kits/music/mu-home.webp" alt="" loading="lazy">
+          <span><em>Giải trí</em><strong>Sóng Âm</strong><small>Nghe nhạc · 6 màn · <code>fin-teal</code></small></span>
+        </a>
+        <a class="vz-pick" href="#streaming" data-kit="streaming">
+          <img src="vibe-previews/kits/streaming/bc-home.webp" alt="" loading="lazy">
+          <span><em>Giải trí</em><strong>Bản Chiếu</strong><small>Xem phim · 8 màn · <code>fin-teal</code></small></span>
+        </a>
+        <a class="vz-pick" href="#real-estate" data-kit="real-estate">
+          <img src="vibe-previews/kits/real-estate/hien-home.webp" alt="" loading="lazy">
+          <span><em>Bất động sản</em><strong>Hiên Nhà</strong><small>Tìm nhà · 8 màn · <code>hh-kraft</code></small></span>
+        </a>
+        <a class="vz-pick" href="#cars" data-kit="cars">
+          <img src="vibe-previews/kits/cars/va-home.webp" alt="" loading="lazy">
+          <span><em>Ô tô</em><strong>Vạch Đỏ</strong><small>Chọn ô tô · 9 màn · <code>fin-rose</code></small></span>
+        </a>
+        <a class="vz-pick" href="#clinic" data-kit="clinic">
+          <img src="vibe-previews/kits/clinic/clinic-home.webp" alt="" loading="lazy">
+          <span><em>Sức khỏe</em><strong>An Mạch</strong><small>Phòng khám · 10 màn · <code>fin-teal</code></small></span>
+        </a>
+        <a class="vz-pick" href="#gym" data-kit="gym">
+          <img src="vibe-previews/kits/gym/gym-home.webp" alt="" loading="lazy">
+          <span><em>Sức khỏe</em><strong>Lực Studio</strong><small>Gym &amp; fitness · 13 màn · <code>fin-emerald</code></small></span>
+        </a>
+        <a class="vz-pick" href="#news" data-kit="news">
+          <img src="vibe-previews/kits/news/news-home.webp" alt="" loading="lazy">
+          <span><em>Tin tức</em><strong>Mạch Phố</strong><small>Báo &amp; tạp chí · 9 màn · <code>fin-rose</code></small></span>
+        </a>
+        <a class="vz-pick" href="#bank" data-kit="bank">
+          <img src="vibe-previews/kits/bank/bank-home.webp" alt="" loading="lazy">
+          <span><em>Tài chính</em><strong>Hải Đăng</strong><small>Ngân hàng số · 7 màn · <code>fin-blue</code></small></span>
+        </a>
+        <a class="vz-pick" href="#expense" data-kit="expense">
+          <img src="vibe-previews/kits/expense/fin-home.webp" alt="" loading="lazy">
+          <span><em>Tài chính</em><strong>Túi Tiền</strong><small>Quản lý chi tiêu · 9 màn · <code>fin-teal</code></small></span>
+        </a>
+        <a class="vz-pick" href="#shop" data-kit="shop">
+          <img src="vibe-previews/kits/shop/shop-home.webp" alt="" loading="lazy">
+          <span><em>Bán hàng</em><strong>Chợ Xinh</strong><small>Chợ trực tuyến · 12 màn · <code>market-indigo</code></small></span>
+        </a>
+        <a class="vz-pick" href="#flight" data-kit="flight">
+          <img src="vibe-previews/kits/flight/fl-home.webp" alt="" loading="lazy">
+          <span><em>Du lịch</em><strong>Cánh Én</strong><small>Vé máy bay · 9 màn · <code>fin-blue</code></small></span>
+        </a>
+        <a class="vz-pick" href="#hotel" data-kit="hotel">
+          <img src="vibe-previews/kits/hotel/ho-home.webp" alt="" loading="lazy">
+          <span><em>Du lịch</em><strong>Mây Stay</strong><small>Đặt phòng khách sạn · 8 màn · <code>fin-teal</code></small></span>
+        </a>
+        <a class="vz-pick" href="#food" data-kit="food">
+          <img src="vibe-previews/kits/food/fd-home.webp" alt="" loading="lazy">
+          <span><em>Ăn uống</em><strong>Ăn Là Mê</strong><small>Giao đồ ăn · 9 màn · <code>flexoki-orange</code></small></span>
+        </a>
+        <a class="vz-pick" href="#crm" data-kit="crm">
+          <img src="vibe-previews/kits/crm/cr-home.webp" alt="" loading="lazy">
+          <span><em>Quản trị</em><strong>Khách Quý</strong><small>CRM bán hàng · 9 màn · <code>fin-violet</code></small></span>
+        </a>
+        <a class="vz-pick" href="#helpdesk" data-kit="helpdesk">
+          <img src="vibe-previews/kits/helpdesk/hd-inbox.webp" alt="" loading="lazy">
+          <span><em>Quản trị</em><strong>Hỗ Trợ Nhanh</strong><small>Chăm sóc khách hàng · 8 màn · <code>fin-emerald</code></small></span>
+        </a>
+        <a class="vz-pick" href="#hr" data-kit="hr">
+          <img src="vibe-previews/kits/hr/hr-dashboard.webp" alt="" loading="lazy">
+          <span><em>Quản trị</em><strong>Nhân Hòa</strong><small>Nhân sự · 10 màn · <code>sage-garden</code></small></span>
+        </a>
+        <a class="vz-pick" href="#project" data-kit="project">
+          <img src="vibe-previews/kits/project/nh-overview.webp" alt="" loading="lazy">
+          <span><em>Quản trị</em><strong>Nhịp</strong><small>Quản lý dự án · 9 màn · <code>violet-bloom</code></small></span>
+        </a>
+    </div>
+    <section class="vz-kit" id="english" aria-labelledby="english-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="english-title">Nói Mỗi Ngày <small>Học tiếng Anh</small></h2>
+          <p>Luyện tiếng Anh qua hội thoại, mục tiêu học theo ngày và thẻ từ. Các cụm từ xoay quanh quả cầu 3D ở trang chủ.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs english ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/english/index.html" target="_blank" rel="noopener">Xem cả 6 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/english/en-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/english/en-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>en-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/english/en-path.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/english/en-path.webp" alt="Màn Lộ trình giao tiếp" loading="lazy">
+          <span class="vz-meta"><strong>2. Lộ trình giao tiếp</strong><small>en-path · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/english/en-lesson.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/english/en-lesson.webp" alt="Màn Gọi món ở quán cà phê" loading="lazy">
+          <span class="vz-meta"><strong>3. Gọi món ở quán cà phê</strong><small>en-lesson · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/english/en-cards.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/english/en-cards.webp" alt="Màn Thẻ từ vựng" loading="lazy">
+          <span class="vz-meta"><strong>4. Thẻ từ vựng</strong><small>en-cards · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/english/en-review.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/english/en-review.webp" alt="Màn Kiểm tra nhanh" loading="lazy">
+          <span class="vz-meta"><strong>5. Kiểm tra nhanh</strong><small>en-review · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/english/en-progress.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/english/en-progress.webp" alt="Màn Tiến độ học" loading="lazy">
+          <span class="vz-meta"><strong>6. Tiến độ học</strong><small>en-progress · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="learn" aria-labelledby="learn-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="learn-title">Học Hay <small>Khóa học online</small></h2>
+          <p>Nền tảng khóa học: danh mục, trang khóa học có giáo trình, trình phát bài giảng, học của tôi, thanh toán, chứng chỉ, giảng viên.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs learn ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/learn/index.html" target="_blank" rel="noopener">Xem cả 9 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/learn/ln-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>ln-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/learn/ln-catalog.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-catalog.webp" alt="Màn Danh sách khóa học" loading="lazy">
+          <span class="vz-meta"><strong>2. Danh sách khóa học</strong><small>ln-catalog · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/learn/ln-course.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-course.webp" alt="Màn Chi tiết khóa học" loading="lazy">
+          <span class="vz-meta"><strong>3. Chi tiết khóa học</strong><small>ln-course · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/learn/ln-lesson.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-lesson.webp" alt="Màn Học bài" loading="lazy">
+          <span class="vz-meta"><strong>4. Học bài</strong><small>ln-lesson · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/learn/ln-my.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-my.webp" alt="Màn Học tập của tôi" loading="lazy">
+          <span class="vz-meta"><strong>5. Học tập của tôi</strong><small>ln-my · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/learn/ln-checkout.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-checkout.webp" alt="Màn Thanh toán" loading="lazy">
+          <span class="vz-meta"><strong>6. Thanh toán</strong><small>ln-checkout · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/learn/ln-certificate.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-certificate.webp" alt="Màn Chứng chỉ" loading="lazy">
+          <span class="vz-meta"><strong>7. Chứng chỉ</strong><small>ln-certificate · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/learn/ln-instructor.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-instructor.webp" alt="Màn Giảng viên" loading="lazy">
+          <span class="vz-meta"><strong>8. Giảng viên</strong><small>ln-instructor · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/learn/ln-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/learn/ln-empty.webp" alt="Màn Chưa có khóa học" loading="lazy">
+          <span class="vz-meta"><strong>9. Chưa có khóa học</strong><small>ln-empty · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="cinema" aria-labelledby="cinema-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="cinema-title">Rạp Hừng <small>Rạp chiếu phim</small></h2>
+          <p>Chọn suất chiếu, ghế và xem vé mẫu. Trang chủ có vé rạp 3D trong khung đèn.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs cinema ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/cinema/index.html" target="_blank" rel="noopener">Xem cả 6 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/cinema/rh-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cinema/rh-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>rh-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cinema/rh-lich.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cinema/rh-lich.webp" alt="Màn Lịch chiếu" loading="lazy">
+          <span class="vz-meta"><strong>2. Lịch chiếu</strong><small>rh-lich · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cinema/rh-ghe.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cinema/rh-ghe.webp" alt="Màn Chọn ghế" loading="lazy">
+          <span class="vz-meta"><strong>3. Chọn ghế</strong><small>rh-ghe · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cinema/rh-ve.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cinema/rh-ve.webp" alt="Màn Xem vé mẫu" loading="lazy">
+          <span class="vz-meta"><strong>4. Xem vé mẫu</strong><small>rh-ve · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cinema/rh-rap.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cinema/rh-rap.webp" alt="Màn Về rạp" loading="lazy">
+          <span class="vz-meta"><strong>5. Về rạp</strong><small>rh-rap · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cinema/rh-het-ve.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cinema/rh-het-ve.webp" alt="Màn Suất đã hết vé" loading="lazy">
+          <span class="vz-meta"><strong>6. Suất đã hết vé</strong><small>rh-het-ve · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="music" aria-labelledby="music-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="music-title">Sóng Âm <small>Nghe nhạc</small></h2>
+          <p>Khám phá playlist, xem album và nghe bản demo. Đĩa vinyl quay trên mâm xoay 3D ở trang chủ.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs music ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/music/index.html" target="_blank" rel="noopener">Xem cả 6 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/music/mu-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/music/mu-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>mu-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/music/mu-discover.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/music/mu-discover.webp" alt="Màn Khám phá" loading="lazy">
+          <span class="vz-meta"><strong>2. Khám phá</strong><small>mu-discover · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/music/mu-playlist.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/music/mu-playlist.webp" alt="Màn Sài Gòn sau 10 giờ" loading="lazy">
+          <span class="vz-meta"><strong>3. Sài Gòn sau 10 giờ</strong><small>mu-playlist · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/music/mu-album.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/music/mu-album.webp" alt="Màn Chạm vào sương" loading="lazy">
+          <span class="vz-meta"><strong>4. Chạm vào sương</strong><small>mu-album · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/music/mu-player.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/music/mu-player.webp" alt="Màn Qua ô cửa sổ" loading="lazy">
+          <span class="vz-meta"><strong>5. Qua ô cửa sổ</strong><small>mu-player · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/music/mu-library.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/music/mu-library.webp" alt="Màn Thư viện trống" loading="lazy">
+          <span class="vz-meta"><strong>6. Thư viện trống</strong><small>mu-library · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="streaming" aria-labelledby="streaming-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="streaming-title">Bản Chiếu <small>Xem phim</small></h2>
+          <p>Duyệt phim, phát trailer mẫu và lưu phim để xem sau. Trang chủ mở đầu bằng khung ngắm điện ảnh 3D.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs streaming ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/streaming/index.html" target="_blank" rel="noopener">Xem cả 8 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/streaming/bc-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/streaming/bc-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>bc-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/streaming/bc-kham-pha.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/streaming/bc-kham-pha.webp" alt="Màn Khám phá phim" loading="lazy">
+          <span class="vz-meta"><strong>2. Khám phá phim</strong><small>bc-kham-pha · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/streaming/bc-tan-so.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/streaming/bc-tan-so.webp" alt="Màn Chi tiết phim nổi bật" loading="lazy">
+          <span class="vz-meta"><strong>3. Chi tiết phim nổi bật</strong><small>bc-tan-so · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/streaming/bc-trailer.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/streaming/bc-trailer.webp" alt="Màn Xem trailer mẫu" loading="lazy">
+          <span class="vz-meta"><strong>4. Xem trailer mẫu</strong><small>bc-trailer · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/streaming/bc-da-luu.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/streaming/bc-da-luu.webp" alt="Màn Danh sách đã lưu" loading="lazy">
+          <span class="vz-meta"><strong>5. Danh sách đã lưu</strong><small>bc-da-luu · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/streaming/bc-deo-suong.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/streaming/bc-deo-suong.webp" alt="Màn Sống dưới đèo sương" loading="lazy">
+          <span class="vz-meta"><strong>6. Sống dưới đèo sương</strong><small>bc-deo-suong · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/streaming/bc-bo-song.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/streaming/bc-bo-song.webp" alt="Màn Bờ sông tháng ba" loading="lazy">
+          <span class="vz-meta"><strong>7. Bờ sông tháng ba</strong><small>bc-bo-song · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/streaming/bc-binh-minh.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/streaming/bc-binh-minh.webp" alt="Màn Phía sau bình minh" loading="lazy">
+          <span class="vz-meta"><strong>8. Phía sau bình minh</strong><small>bc-binh-minh · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="real-estate" aria-labelledby="real-estate-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="real-estate-title">Hiên Nhà <small>Tìm nhà</small></h2>
+          <p>Duyệt bất động sản, xem thư viện ảnh và chọn lịch xem nhà. Mô hình kiến trúc 3D mở đầu trang.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs real-estate ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/real-estate/index.html" target="_blank" rel="noopener">Xem cả 8 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/real-estate/hien-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/real-estate/hien-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>hien-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/real-estate/hien-inventory.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/real-estate/hien-inventory.webp" alt="Màn Nhà đang mở bán" loading="lazy">
+          <span class="vz-meta"><strong>2. Nhà đang mở bán</strong><small>hien-inventory · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/real-estate/hien-an-vien.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/real-estate/hien-an-vien.webp" alt="Màn Biệt thự An Viên" loading="lazy">
+          <span class="vz-meta"><strong>3. Biệt thự An Viên</strong><small>hien-an-vien · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/real-estate/hien-song-han.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/real-estate/hien-song-han.webp" alt="Màn Căn hộ Sông Hàn" loading="lazy">
+          <span class="vz-meta"><strong>4. Căn hộ Sông Hàn</strong><small>hien-song-han · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/real-estate/hien-gach-nung.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/real-estate/hien-gach-nung.webp" alt="Màn Nhà phố Gạch Nung" loading="lazy">
+          <span class="vz-meta"><strong>5. Nhà phố Gạch Nung</strong><small>hien-gach-nung · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/real-estate/hien-visit.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/real-estate/hien-visit.webp" alt="Màn Đặt lịch xem nhà" loading="lazy">
+          <span class="vz-meta"><strong>6. Đặt lịch xem nhà</strong><small>hien-visit · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/real-estate/hien-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/real-estate/hien-confirmed.webp" alt="Màn Xác nhận" loading="lazy">
+          <span class="vz-meta"><strong>7. Xác nhận</strong><small>hien-confirmed · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/real-estate/hien-appointments.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/real-estate/hien-appointments.webp" alt="Màn Lịch hẹn của tôi" loading="lazy">
+          <span class="vz-meta"><strong>8. Lịch hẹn của tôi</strong><small>hien-appointments · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="cars" aria-labelledby="cars-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="cars-title">Vạch Đỏ <small>Chọn ô tô</small></h2>
+          <p>Khám phá xe, đọc thông số và đặt lịch lái thử mẫu. Trang chủ có mô hình xe trong showroom 3D.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs cars ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/cars/index.html" target="_blank" rel="noopener">Xem cả 9 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/cars/va-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>va-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cars/va-inventory.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-inventory.webp" alt="Màn Khám phá dòng xe" loading="lazy">
+          <span class="vz-meta"><strong>2. Khám phá dòng xe</strong><small>va-inventory · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cars/va-quartz.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-quartz.webp" alt="Màn Quartz GT" loading="lazy">
+          <span class="vz-meta"><strong>3. Quartz GT</strong><small>va-quartz · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cars/va-tidal.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-tidal.webp" alt="Màn Tidal X" loading="lazy">
+          <span class="vz-meta"><strong>4. Tidal X</strong><small>va-tidal · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cars/va-lumen.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-lumen.webp" alt="Màn Lumen S" loading="lazy">
+          <span class="vz-meta"><strong>5. Lumen S</strong><small>va-lumen · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cars/va-compare.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-compare.webp" alt="Màn So sánh dòng xe" loading="lazy">
+          <span class="vz-meta"><strong>6. So sánh dòng xe</strong><small>va-compare · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cars/va-visit.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-visit.webp" alt="Màn Đăng ký lái thử" loading="lazy">
+          <span class="vz-meta"><strong>7. Đăng ký lái thử</strong><small>va-visit · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cars/va-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-confirmed.webp" alt="Màn Xác nhận" loading="lazy">
+          <span class="vz-meta"><strong>8. Xác nhận</strong><small>va-confirmed · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/cars/va-appointments.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/cars/va-appointments.webp" alt="Màn Lịch hẹn của tôi" loading="lazy">
+          <span class="vz-meta"><strong>9. Lịch hẹn của tôi</strong><small>va-appointments · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="clinic" aria-labelledby="clinic-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="clinic-title">An Mạch <small>Phòng khám</small></h2>
+          <p>Xem chuyên khoa, đội ngũ và chọn giờ khám mẫu. Trái tim 3D hiển thị đường nhịp ngay khi mở trang.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs clinic ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/clinic/index.html" target="_blank" rel="noopener">Xem cả 10 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/clinic/clinic-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>clinic-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-specialties.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-specialties.webp" alt="Màn Chuyên khoa" loading="lazy">
+          <span class="vz-meta"><strong>2. Chuyên khoa</strong><small>clinic-specialties · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-team.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-team.webp" alt="Màn Đội ngũ" loading="lazy">
+          <span class="vz-meta"><strong>3. Đội ngũ</strong><small>clinic-team · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-general.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-general.webp" alt="Màn Nội tổng quát" loading="lazy">
+          <span class="vz-meta"><strong>4. Nội tổng quát</strong><small>clinic-general · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-confirmed.webp" alt="Màn Xác nhận lịch khám" loading="lazy">
+          <span class="vz-meta"><strong>5. Xác nhận lịch khám</strong><small>clinic-confirmed · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-cardiology.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-cardiology.webp" alt="Màn Tim mạch" loading="lazy">
+          <span class="vz-meta"><strong>6. Tim mạch</strong><small>clinic-cardiology · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-cardiology-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-cardiology-confirmed.webp" alt="Màn Xác nhận lịch khám" loading="lazy">
+          <span class="vz-meta"><strong>7. Xác nhận lịch khám</strong><small>clinic-cardiology-confirmed · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-pediatrics.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-pediatrics.webp" alt="Màn Nhi khoa" loading="lazy">
+          <span class="vz-meta"><strong>8. Nhi khoa</strong><small>clinic-pediatrics · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-pediatrics-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-pediatrics-confirmed.webp" alt="Màn Xác nhận lịch khám" loading="lazy">
+          <span class="vz-meta"><strong>9. Xác nhận lịch khám</strong><small>clinic-pediatrics-confirmed · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/clinic/clinic-appointments.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/clinic/clinic-appointments.webp" alt="Màn Lịch của tôi · trống" loading="lazy">
+          <span class="vz-meta"><strong>10. Lịch của tôi · trống</strong><small>clinic-appointments · AC-10</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="gym" aria-labelledby="gym-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="gym-title">Lực Studio <small>Gym &amp; fitness</small></h2>
+          <p>Xem lịch lớp tập, gói hội viên và luồng giữ chỗ. Đĩa tạ 3D mở đầu trang chủ.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs gym ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/gym/index.html" target="_blank" rel="noopener">Xem cả 13 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/gym/gym-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>gym-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-schedule.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-schedule.webp" alt="Màn Lịch lớp" loading="lazy">
+          <span class="vz-meta"><strong>2. Lịch lớp</strong><small>gym-schedule · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-strength.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-strength.webp" alt="Màn Sức mạnh nền tảng" loading="lazy">
+          <span class="vz-meta"><strong>3. Sức mạnh nền tảng</strong><small>gym-strength · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-strength-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-strength-confirmed.webp" alt="Màn Xác nhận · Sức mạnh nền tảng" loading="lazy">
+          <span class="vz-meta"><strong>4. Xác nhận · Sức mạnh nền tảng</strong><small>gym-strength-confirmed · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-cardio.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-cardio.webp" alt="Màn Cardio theo nhịp" loading="lazy">
+          <span class="vz-meta"><strong>5. Cardio theo nhịp</strong><small>gym-cardio · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-cardio-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-cardio-confirmed.webp" alt="Màn Xác nhận · Cardio theo nhịp" loading="lazy">
+          <span class="vz-meta"><strong>6. Xác nhận · Cardio theo nhịp</strong><small>gym-cardio-confirmed · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-mobility.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-mobility.webp" alt="Màn Giãn cơ và phục hồi" loading="lazy">
+          <span class="vz-meta"><strong>7. Giãn cơ và phục hồi</strong><small>gym-mobility · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-mobility-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-mobility-confirmed.webp" alt="Màn Xác nhận · Giãn cơ và phục hồi" loading="lazy">
+          <span class="vz-meta"><strong>8. Xác nhận · Giãn cơ và phục hồi</strong><small>gym-mobility-confirmed · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-passes.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-passes.webp" alt="Màn Hội viên" loading="lazy">
+          <span class="vz-meta"><strong>9. Hội viên</strong><small>gym-passes · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-pass-basic.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-pass-basic.webp" alt="Màn Tập tự do" loading="lazy">
+          <span class="vz-meta"><strong>10. Tập tự do</strong><small>gym-pass-basic · AC-10</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-pass-studio.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-pass-studio.webp" alt="Màn Studio" loading="lazy">
+          <span class="vz-meta"><strong>11. Studio</strong><small>gym-pass-studio · AC-11</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-pass-plus.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-pass-plus.webp" alt="Màn Studio Plus" loading="lazy">
+          <span class="vz-meta"><strong>12. Studio Plus</strong><small>gym-pass-plus · AC-12</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/gym/gym-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/gym/gym-empty.webp" alt="Màn Lịch của tôi · trống" loading="lazy">
+          <span class="vz-meta"><strong>13. Lịch của tôi · trống</strong><small>gym-empty · AC-13</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="news" aria-labelledby="news-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="news-title">Mạch Phố <small>Báo &amp; tạp chí</small></h2>
+          <p>Bố cục báo điện tử với ấn bản, chuyên mục và bài dài. Tờ báo 3D chuyển động trên trang chủ.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs news ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/news/index.html" target="_blank" rel="noopener">Xem cả 9 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/news/news-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>news-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/news/news-urban.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-urban.webp" alt="Màn Đô thị" loading="lazy">
+          <span class="vz-meta"><strong>2. Đô thị</strong><small>news-urban · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/news/news-culture.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-culture.webp" alt="Màn Văn hóa" loading="lazy">
+          <span class="vz-meta"><strong>3. Văn hóa</strong><small>news-culture · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/news/news-life.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-life.webp" alt="Màn Đời sống" loading="lazy">
+          <span class="vz-meta"><strong>4. Đời sống</strong><small>news-life · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/news/news-river.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-river.webp" alt="Màn Thành phố gần hơn từ lối đi ven sông" loading="lazy">
+          <span class="vz-meta"><strong>5. Thành phố gần hơn từ lối đi ven sông</strong><small>news-river · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/news/news-old-town.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-old-town.webp" alt="Màn Một buổi sáng cùng những người giữ phố cũ" loading="lazy">
+          <span class="vz-meta"><strong>6. Một buổi sáng cùng những người giữ phố cũ</strong><small>news-old-town · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/news/news-coffee.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-coffee.webp" alt="Màn Từ hạt đến ly ở một xưởng rang nhỏ" loading="lazy">
+          <span class="vz-meta"><strong>7. Từ hạt đến ly ở một xưởng rang nhỏ</strong><small>news-coffee · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/news/news-bridges.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-bridges.webp" alt="Màn Đà Nẵng qua những nhịp cầu" loading="lazy">
+          <span class="vz-meta"><strong>8. Đà Nẵng qua những nhịp cầu</strong><small>news-bridges · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/news/news-saved.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/news/news-saved.webp" alt="Màn Bài đã lưu · trống" loading="lazy">
+          <span class="vz-meta"><strong>9. Bài đã lưu · trống</strong><small>news-saved · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="bank" aria-labelledby="bank-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="bank-title">Hải Đăng <small>Ngân hàng số</small></h2>
+          <p>Xem tài khoản, thẻ và luồng chuyển tiền mẫu đến biên nhận. Thẻ ngân hàng 3D xuất hiện trên trang tổng quan.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs bank ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/bank/index.html" target="_blank" rel="noopener">Xem cả 7 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/bank/bank-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/bank/bank-home.webp" alt="Màn Tổng quan" loading="lazy">
+          <span class="vz-meta"><strong>1. Tổng quan</strong><small>bank-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/bank/bank-accounts.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/bank/bank-accounts.webp" alt="Màn Tài khoản" loading="lazy">
+          <span class="vz-meta"><strong>2. Tài khoản</strong><small>bank-accounts · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/bank/bank-transfer.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/bank/bank-transfer.webp" alt="Màn Thông tin chuyển tiền" loading="lazy">
+          <span class="vz-meta"><strong>3. Thông tin chuyển tiền</strong><small>bank-transfer · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/bank/bank-review.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/bank/bank-review.webp" alt="Màn Kiểm tra giao dịch" loading="lazy">
+          <span class="vz-meta"><strong>4. Kiểm tra giao dịch</strong><small>bank-review · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/bank/bank-receipt.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/bank/bank-receipt.webp" alt="Màn Biên nhận mẫu" loading="lazy">
+          <span class="vz-meta"><strong>5. Biên nhận mẫu</strong><small>bank-receipt · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/bank/bank-activity.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/bank/bank-activity.webp" alt="Màn Lịch sử giao dịch" loading="lazy">
+          <span class="vz-meta"><strong>6. Lịch sử giao dịch</strong><small>bank-activity · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/bank/bank-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/bank/bank-empty.webp" alt="Màn Giao dịch · trống" loading="lazy">
+          <span class="vz-meta"><strong>7. Giao dịch · trống</strong><small>bank-empty · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="expense" aria-labelledby="expense-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="expense-title">Túi Tiền <small>Quản lý chi tiêu</small></h2>
+          <p>App quản lý chi tiêu: số dư, hũ ngân sách, mục tiêu tiết kiệm, nợ và vay, ví và thẻ, báo cáo. Menu icon mở khi rê chuột.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs expense ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/expense/index.html" target="_blank" rel="noopener">Xem cả 9 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/expense/fin-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-home.webp" alt="Màn Hôm nay" loading="lazy">
+          <span class="vz-meta"><strong>1. Hôm nay</strong><small>fin-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/expense/fin-flow.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-flow.webp" alt="Màn Dòng tiền" loading="lazy">
+          <span class="vz-meta"><strong>2. Dòng tiền</strong><small>fin-flow · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/expense/fin-jars.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-jars.webp" alt="Màn Hũ ngân sách" loading="lazy">
+          <span class="vz-meta"><strong>3. Hũ ngân sách</strong><small>fin-jars · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/expense/fin-goals.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-goals.webp" alt="Màn Mục tiêu" loading="lazy">
+          <span class="vz-meta"><strong>4. Mục tiêu</strong><small>fin-goals · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/expense/fin-debts.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-debts.webp" alt="Màn Nợ và vay" loading="lazy">
+          <span class="vz-meta"><strong>5. Nợ và vay</strong><small>fin-debts · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/expense/fin-wallets.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-wallets.webp" alt="Màn Ví và thẻ" loading="lazy">
+          <span class="vz-meta"><strong>6. Ví và thẻ</strong><small>fin-wallets · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/expense/fin-report.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-report.webp" alt="Màn Báo cáo" loading="lazy">
+          <span class="vz-meta"><strong>7. Báo cáo</strong><small>fin-report · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/expense/fin-quick.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-quick.webp" alt="Màn Ghi nhanh" loading="lazy">
+          <span class="vz-meta"><strong>8. Ghi nhanh</strong><small>fin-quick · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/expense/fin-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/expense/fin-empty.webp" alt="Màn Mục tiêu / Chưa có" loading="lazy">
+          <span class="vz-meta"><strong>9. Mục tiêu / Chưa có</strong><small>fin-empty · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="shop" aria-labelledby="shop-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="shop-title">Chợ Xinh <small>Chợ trực tuyến</small></h2>
+          <p>Sàn thương mại điện tử: trang chủ, giờ vàng giá sốc, danh mục, chi tiết sản phẩm, giỏ hàng, thanh toán, đơn mua, voucher.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs shop ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/shop/index.html" target="_blank" rel="noopener">Xem cả 12 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/shop/shop-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>shop-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-flash.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-flash.webp" alt="Màn Giờ vàng giá sốc" loading="lazy">
+          <span class="vz-meta"><strong>2. Giờ vàng giá sốc</strong><small>shop-flash · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-category.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-category.webp" alt="Màn Thời Trang Nam" loading="lazy">
+          <span class="vz-meta"><strong>3. Thời Trang Nam</strong><small>shop-category · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-product.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-product.webp" alt="Màn Chi tiết sản phẩm" loading="lazy">
+          <span class="vz-meta"><strong>4. Chi tiết sản phẩm</strong><small>shop-product · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-store.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-store.webp" alt="Màn Trang cửa hàng" loading="lazy">
+          <span class="vz-meta"><strong>5. Trang cửa hàng</strong><small>shop-store · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-cart.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-cart.webp" alt="Màn Giỏ hàng" loading="lazy">
+          <span class="vz-meta"><strong>6. Giỏ hàng</strong><small>shop-cart · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-cart-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-cart-empty.webp" alt="Màn Giỏ hàng trống" loading="lazy">
+          <span class="vz-meta"><strong>7. Giỏ hàng trống</strong><small>shop-cart-empty · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-checkout.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-checkout.webp" alt="Màn Thanh toán" loading="lazy">
+          <span class="vz-meta"><strong>8. Thanh toán</strong><small>shop-checkout · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-orders.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-orders.webp" alt="Màn Đơn mua" loading="lazy">
+          <span class="vz-meta"><strong>9. Đơn mua</strong><small>shop-orders · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-order-detail.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-order-detail.webp" alt="Màn Chi tiết đơn hàng" loading="lazy">
+          <span class="vz-meta"><strong>10. Chi tiết đơn hàng</strong><small>shop-order-detail · AC-10</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-account.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-account.webp" alt="Màn Hồ sơ của tôi" loading="lazy">
+          <span class="vz-meta"><strong>11. Hồ sơ của tôi</strong><small>shop-account · AC-11</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/shop/shop-vouchers.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/shop/shop-vouchers.webp" alt="Màn Kho voucher" loading="lazy">
+          <span class="vz-meta"><strong>12. Kho voucher</strong><small>shop-vouchers · AC-12</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="flight" aria-labelledby="flight-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="flight-title">Cánh Én <small>Vé máy bay</small></h2>
+          <p>Đặt vé máy bay trọn luồng: tìm chuyến, lịch giá rẻ, chọn hạng vé, hành khách, sơ đồ ghế, thanh toán, vé điện tử và quản lý chuyến đi.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs flight ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/flight/index.html" target="_blank" rel="noopener">Xem cả 9 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/flight/fl-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>fl-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/flight/fl-results.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-results.webp" alt="Màn Kết quả tìm kiếm" loading="lazy">
+          <span class="vz-meta"><strong>2. Kết quả tìm kiếm</strong><small>fl-results · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/flight/fl-fares.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-fares.webp" alt="Màn Chọn hạng vé" loading="lazy">
+          <span class="vz-meta"><strong>3. Chọn hạng vé</strong><small>fl-fares · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/flight/fl-passengers.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-passengers.webp" alt="Màn Thông tin hành khách" loading="lazy">
+          <span class="vz-meta"><strong>4. Thông tin hành khách</strong><small>fl-passengers · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/flight/fl-seats.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-seats.webp" alt="Màn Chọn ghế" loading="lazy">
+          <span class="vz-meta"><strong>5. Chọn ghế</strong><small>fl-seats · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/flight/fl-payment.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-payment.webp" alt="Màn Thanh toán" loading="lazy">
+          <span class="vz-meta"><strong>6. Thanh toán</strong><small>fl-payment · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/flight/fl-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-confirmed.webp" alt="Màn Đặt vé thành công" loading="lazy">
+          <span class="vz-meta"><strong>7. Đặt vé thành công</strong><small>fl-confirmed · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/flight/fl-trips.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-trips.webp" alt="Màn Chuyến của tôi" loading="lazy">
+          <span class="vz-meta"><strong>8. Chuyến của tôi</strong><small>fl-trips · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/flight/fl-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/flight/fl-empty.webp" alt="Màn Không có chuyến bay" loading="lazy">
+          <span class="vz-meta"><strong>9. Không có chuyến bay</strong><small>fl-empty · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="hotel" aria-labelledby="hotel-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="hotel-title">Mây Stay <small>Đặt phòng khách sạn</small></h2>
+          <p>Tìm chỗ nghỉ: kết quả có bộ lọc, trang chỗ ở với thư viện ảnh, hạng phòng, đánh giá, thanh toán, xác nhận và đặt phòng của tôi.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs hotel ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/hotel/index.html" target="_blank" rel="noopener">Xem cả 8 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/hotel/ho-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hotel/ho-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>ho-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hotel/ho-results.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hotel/ho-results.webp" alt="Màn Kết quả tìm kiếm" loading="lazy">
+          <span class="vz-meta"><strong>2. Kết quả tìm kiếm</strong><small>ho-results · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hotel/ho-property.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hotel/ho-property.webp" alt="Màn Chi tiết chỗ nghỉ" loading="lazy">
+          <span class="vz-meta"><strong>3. Chi tiết chỗ nghỉ</strong><small>ho-property · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hotel/ho-checkout.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hotel/ho-checkout.webp" alt="Màn Đặt phòng" loading="lazy">
+          <span class="vz-meta"><strong>4. Đặt phòng</strong><small>ho-checkout · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hotel/ho-confirmed.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hotel/ho-confirmed.webp" alt="Màn Đặt phòng thành công" loading="lazy">
+          <span class="vz-meta"><strong>5. Đặt phòng thành công</strong><small>ho-confirmed · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hotel/ho-bookings.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hotel/ho-bookings.webp" alt="Màn Đặt phòng của tôi" loading="lazy">
+          <span class="vz-meta"><strong>6. Đặt phòng của tôi</strong><small>ho-bookings · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hotel/ho-deals.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hotel/ho-deals.webp" alt="Màn Ưu đãi" loading="lazy">
+          <span class="vz-meta"><strong>7. Ưu đãi</strong><small>ho-deals · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hotel/ho-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hotel/ho-empty.webp" alt="Màn Không có chỗ nghỉ" loading="lazy">
+          <span class="vz-meta"><strong>8. Không có chỗ nghỉ</strong><small>ho-empty · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="food" aria-labelledby="food-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="food-title">Ăn Là Mê <small>Giao đồ ăn</small></h2>
+          <p>Giao đồ ăn: quán gần bạn, thực đơn có nút thêm, tùy chọn món, thanh toán, theo dõi shipper trên bản đồ, đơn đã đặt, khuyến mãi.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs food ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/food/index.html" target="_blank" rel="noopener">Xem cả 9 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/food/fd-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-home.webp" alt="Màn Trang chủ" loading="lazy">
+          <span class="vz-meta"><strong>1. Trang chủ</strong><small>fd-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/food/fd-restaurant.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-restaurant.webp" alt="Màn Trang quán" loading="lazy">
+          <span class="vz-meta"><strong>2. Trang quán</strong><small>fd-restaurant · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/food/fd-dish.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-dish.webp" alt="Màn Tùy chọn món" loading="lazy">
+          <span class="vz-meta"><strong>3. Tùy chọn món</strong><small>fd-dish · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/food/fd-checkout.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-checkout.webp" alt="Màn Giỏ hàng &amp; thanh toán" loading="lazy">
+          <span class="vz-meta"><strong>4. Giỏ hàng &amp; thanh toán</strong><small>fd-checkout · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/food/fd-tracking.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-tracking.webp" alt="Màn Theo dõi đơn" loading="lazy">
+          <span class="vz-meta"><strong>5. Theo dõi đơn</strong><small>fd-tracking · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/food/fd-orders.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-orders.webp" alt="Màn Lịch sử đơn" loading="lazy">
+          <span class="vz-meta"><strong>6. Lịch sử đơn</strong><small>fd-orders · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/food/fd-promos.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-promos.webp" alt="Màn Ưu đãi" loading="lazy">
+          <span class="vz-meta"><strong>7. Ưu đãi</strong><small>fd-promos · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/food/fd-search.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-search.webp" alt="Màn Kết quả tìm kiếm" loading="lazy">
+          <span class="vz-meta"><strong>8. Kết quả tìm kiếm</strong><small>fd-search · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/food/fd-cart-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/food/fd-cart-empty.webp" alt="Màn Giỏ hàng trống" loading="lazy">
+          <span class="vz-meta"><strong>9. Giỏ hàng trống</strong><small>fd-cart-empty · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="crm" aria-labelledby="crm-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="crm-title">Khách Quý <small>CRM bán hàng</small></h2>
+          <p>CRM: bảng kanban các giao dịch, danh bạ, hồ sơ khách hàng có dòng thời gian, khách tiềm năng, lịch việc, báo cáo.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs crm ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/crm/index.html" target="_blank" rel="noopener">Xem cả 9 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/crm/cr-home.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-home.webp" alt="Màn Tổng quan" loading="lazy">
+          <span class="vz-meta"><strong>1. Tổng quan</strong><small>cr-home · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/crm/cr-pipeline.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-pipeline.webp" alt="Màn Pipeline" loading="lazy">
+          <span class="vz-meta"><strong>2. Pipeline</strong><small>cr-pipeline · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/crm/cr-contacts.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-contacts.webp" alt="Màn Liên hệ" loading="lazy">
+          <span class="vz-meta"><strong>3. Liên hệ</strong><small>cr-contacts · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/crm/cr-contact.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-contact.webp" alt="Màn Liên hệ / Phạm Quốc Bảo" loading="lazy">
+          <span class="vz-meta"><strong>4. Liên hệ / Phạm Quốc Bảo</strong><small>cr-contact · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/crm/cr-deal.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-deal.webp" alt="Màn Pipeline / Bất động sản An Khang" loading="lazy">
+          <span class="vz-meta"><strong>5. Pipeline / Bất động sản An Khang</strong><small>cr-deal · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/crm/cr-leads.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-leads.webp" alt="Màn Leads" loading="lazy">
+          <span class="vz-meta"><strong>6. Leads</strong><small>cr-leads · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/crm/cr-calendar.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-calendar.webp" alt="Màn Lịch &amp; việc" loading="lazy">
+          <span class="vz-meta"><strong>7. Lịch &amp; việc</strong><small>cr-calendar · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/crm/cr-reports.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-reports.webp" alt="Màn Báo cáo" loading="lazy">
+          <span class="vz-meta"><strong>8. Báo cáo</strong><small>cr-reports · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/crm/cr-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/crm/cr-empty.webp" alt="Màn Pipeline mới" loading="lazy">
+          <span class="vz-meta"><strong>9. Pipeline mới</strong><small>cr-empty · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="helpdesk" aria-labelledby="helpdesk-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="helpdesk-title">Hỗ Trợ Nhanh <small>Chăm sóc khách hàng</small></h2>
+          <p>Bàn hỗ trợ: hộp thư ticket có SLA, cuộc hội thoại kèm ghi chú nội bộ, báo cáo, kho kiến thức, quy tắc tự động.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs helpdesk ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/helpdesk/index.html" target="_blank" rel="noopener">Xem cả 8 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/helpdesk/hd-inbox.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/helpdesk/hd-inbox.webp" alt="Màn Hộp thư" loading="lazy">
+          <span class="vz-meta"><strong>1. Hộp thư</strong><small>hd-inbox · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/helpdesk/hd-ticket.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/helpdesk/hd-ticket.webp" alt="Màn Hộp thư / #HT-2041" loading="lazy">
+          <span class="vz-meta"><strong>2. Hộp thư / #HT-2041</strong><small>hd-ticket · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/helpdesk/hd-dashboard.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/helpdesk/hd-dashboard.webp" alt="Màn Tổng quan" loading="lazy">
+          <span class="vz-meta"><strong>3. Tổng quan</strong><small>hd-dashboard · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/helpdesk/hd-kb.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/helpdesk/hd-kb.webp" alt="Màn Trung tâm trợ giúp" loading="lazy">
+          <span class="vz-meta"><strong>4. Trung tâm trợ giúp</strong><small>hd-kb · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/helpdesk/hd-article.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/helpdesk/hd-article.webp" alt="Màn Trung tâm trợ giúp / Đổi số điện thoại" loading="lazy">
+          <span class="vz-meta"><strong>5. Trung tâm trợ giúp / Đổi số điện thoại</strong><small>hd-article · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/helpdesk/hd-customers.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/helpdesk/hd-customers.webp" alt="Màn Khách hàng" loading="lazy">
+          <span class="vz-meta"><strong>6. Khách hàng</strong><small>hd-customers · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/helpdesk/hd-rules.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/helpdesk/hd-rules.webp" alt="Màn Quy tắc và macro" loading="lazy">
+          <span class="vz-meta"><strong>7. Quy tắc và macro</strong><small>hd-rules · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/helpdesk/hd-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/helpdesk/hd-empty.webp" alt="Màn Hộp thư / Hết ticket" loading="lazy">
+          <span class="vz-meta"><strong>8. Hộp thư / Hết ticket</strong><small>hd-empty · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="hr" aria-labelledby="hr-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="hr-title">Nhân Hòa <small>Nhân sự</small></h2>
+          <p>Cổng nhân sự: danh bạ nhân viên, hồ sơ, đơn nghỉ phép, chấm công, bảng lương, tuyển dụng, sơ đồ tổ chức.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs hr ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/hr/index.html" target="_blank" rel="noopener">Xem cả 10 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/hr/hr-dashboard.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-dashboard.webp" alt="Màn Tổng quan" loading="lazy">
+          <span class="vz-meta"><strong>1. Tổng quan</strong><small>hr-dashboard · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-directory.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-directory.webp" alt="Màn Danh bạ nhân sự" loading="lazy">
+          <span class="vz-meta"><strong>2. Danh bạ nhân sự</strong><small>hr-directory · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-grid.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-grid.webp" alt="Màn Danh bạ dạng lưới" loading="lazy">
+          <span class="vz-meta"><strong>3. Danh bạ dạng lưới</strong><small>hr-grid · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-profile.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-profile.webp" alt="Màn Hồ sơ nhân viên" loading="lazy">
+          <span class="vz-meta"><strong>4. Hồ sơ nhân viên</strong><small>hr-profile · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-leave.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-leave.webp" alt="Màn Nghỉ phép" loading="lazy">
+          <span class="vz-meta"><strong>5. Nghỉ phép</strong><small>hr-leave · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-attendance.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-attendance.webp" alt="Màn Chấm công" loading="lazy">
+          <span class="vz-meta"><strong>6. Chấm công</strong><small>hr-attendance · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-payroll.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-payroll.webp" alt="Màn Kỳ lương" loading="lazy">
+          <span class="vz-meta"><strong>7. Kỳ lương</strong><small>hr-payroll · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-recruiting.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-recruiting.webp" alt="Màn Tuyển dụng" loading="lazy">
+          <span class="vz-meta"><strong>8. Tuyển dụng</strong><small>hr-recruiting · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-org.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-org.webp" alt="Màn Sơ đồ tổ chức" loading="lazy">
+          <span class="vz-meta"><strong>9. Sơ đồ tổ chức</strong><small>hr-org · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/hr/hr-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/hr/hr-empty.webp" alt="Màn Hộp duyệt trống" loading="lazy">
+          <span class="vz-meta"><strong>10. Hộp duyệt trống</strong><small>hr-empty · AC-10</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="vz-kit" id="project" aria-labelledby="project-title">
+      <div class="vz-kit-head">
+        <div>
+          <h2 id="project-title">Nhịp <small>Quản lý dự án</small></h2>
+          <p>Quản lý dự án: tổng quan, bảng kanban, backlog và sprint, chi tiết công việc, lộ trình dạng gantt, báo cáo sprint, tải công việc.</p>
+          <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs project ./site --theme fin-violet --look soft</code></p>
+        </div>
+        <a class="vz-button" href="kits/project/index.html" target="_blank" rel="noopener">Xem cả 9 màn, đổi màu live ↗</a>
+      </div>
+      <div class="vz-grid">
+        <a class="vz-card" href="kits/project/nh-overview.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-overview.webp" alt="Màn Tổng quan dự án" loading="lazy">
+          <span class="vz-meta"><strong>1. Tổng quan dự án</strong><small>nh-overview · AC-01</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/project/nh-board.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-board.webp" alt="Màn Bảng công việc" loading="lazy">
+          <span class="vz-meta"><strong>2. Bảng công việc</strong><small>nh-board · AC-02</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/project/nh-backlog.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-backlog.webp" alt="Màn Backlog và sprint" loading="lazy">
+          <span class="vz-meta"><strong>3. Backlog và sprint</strong><small>nh-backlog · AC-03</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/project/nh-task.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-task.webp" alt="Màn Chi tiết công việc" loading="lazy">
+          <span class="vz-meta"><strong>4. Chi tiết công việc</strong><small>nh-task · AC-04</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/project/nh-roadmap.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-roadmap.webp" alt="Màn Lộ trình" loading="lazy">
+          <span class="vz-meta"><strong>5. Lộ trình</strong><small>nh-roadmap · AC-05</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/project/nh-report.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-report.webp" alt="Màn Báo cáo sprint" loading="lazy">
+          <span class="vz-meta"><strong>6. Báo cáo sprint</strong><small>nh-report · AC-06</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/project/nh-team.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-team.webp" alt="Màn Nhóm và khối lượng" loading="lazy">
+          <span class="vz-meta"><strong>7. Nhóm và khối lượng</strong><small>nh-team · AC-07</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/project/nh-projects.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-projects.webp" alt="Màn Danh sách dự án" loading="lazy">
+          <span class="vz-meta"><strong>8. Danh sách dự án</strong><small>nh-projects · AC-08</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="vz-card" href="kits/project/nh-empty.html" target="_blank" rel="noopener">
+          <img src="vibe-previews/kits/project/nh-empty.webp" alt="Màn Dự án trống" loading="lazy">
+          <span class="vz-meta"><strong>9. Dự án trống</strong><small>nh-empty · AC-09</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <div class="vz-more">
+      <a href="palettes.html"><strong>Kho bộ màu →</strong><span>Chọn bộ màu của designer, xem trên một màn mẫu.</span></a>
+      <a href="styles.html"><strong>Phong cách →</strong><span>6 cách vẽ và 11 theme màu, mở live trên màn thật.</span></a>
+    </div>
+  </main>
+  <script>
+    // Show the chosen kit only; with no choice, the first one. Without JS every kit stays visible.
+    document.documentElement.classList.add('js');
+    const picks = [...document.querySelectorAll('.vz-pick')], kits = [...document.querySelectorAll('.vz-kit')];
+    const show = () => {
+      const id = location.hash.slice(1) || kits[0]?.id;
+      kits.forEach(kit => kit.classList.toggle('on', kit.id === id));
+      picks.forEach(pick => pick.toggleAttribute('aria-current', pick.dataset.kit === id));
+    };
+    addEventListener('hashchange', show); show();
+  </script>
+</body>
+</html>

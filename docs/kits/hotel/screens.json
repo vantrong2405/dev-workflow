@@ -1,0 +1,73 @@
+{
+  "theme": "fin-teal",
+  "mode": "light",
+  "font": "Nunito",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "ho-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "file": "ho-home.html"
+    },
+    {
+      "id": "ho-results",
+      "label": "Kết quả tìm kiếm",
+      "acceptance": [
+        "AC-02"
+      ],
+      "file": "ho-results.html"
+    },
+    {
+      "id": "ho-property",
+      "label": "Chi tiết chỗ nghỉ",
+      "acceptance": [
+        "AC-03"
+      ],
+      "file": "ho-property.html"
+    },
+    {
+      "id": "ho-checkout",
+      "label": "Đặt phòng",
+      "acceptance": [
+        "AC-04"
+      ],
+      "file": "ho-checkout.html"
+    },
+    {
+      "id": "ho-confirmed",
+      "label": "Đặt phòng thành công",
+      "acceptance": [
+        "AC-05"
+      ],
+      "file": "ho-confirmed.html"
+    },
+    {
+      "id": "ho-bookings",
+      "label": "Đặt phòng của tôi",
+      "acceptance": [
+        "AC-06"
+      ],
+      "file": "ho-bookings.html"
+    },
+    {
+      "id": "ho-deals",
+      "label": "Ưu đãi",
+      "acceptance": [
+        "AC-07"
+      ],
+      "file": "ho-deals.html"
+    },
+    {
+      "id": "ho-empty",
+      "label": "Không có chỗ nghỉ",
+      "acceptance": [
+        "AC-08"
+      ],
+      "file": "ho-empty.html"
+    }
+  ]
+}

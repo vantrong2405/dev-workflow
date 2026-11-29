@@ -1,0 +1,145 @@
+{
+  "app": "Nói Mỗi Ngày",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Tiến độ của Minh An",
+      "description": "Theo dõi thói quen học và xem kỹ năng nào cần luyện thêm."
+    },
+    {
+      "block": "stats",
+      "items": [
+        {
+          "label": "Bài đã hoàn thành",
+          "value": "2",
+          "hint": "Trong lộ trình A1",
+          "icon": "BookOpen"
+        },
+        {
+          "label": "Ngày luyện tập",
+          "value": "3",
+          "hint": "Trong tuần này",
+          "icon": "Flame"
+        },
+        {
+          "label": "Từ đang ôn",
+          "value": "6",
+          "hint": "Chủ đề quán cà phê",
+          "icon": "Languages"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "li-week",
+          "title": "Nhịp học tuần này",
+          "description": "Bạn đã luyện tập 3 ngày. Dành 8 phút hôm nay để nối lại chuỗi.",
+          "days": [
+            {
+              "label": "T2",
+              "completed": true
+            },
+            {
+              "label": "T3",
+              "completed": true
+            },
+            {
+              "label": "T4",
+              "completed": false
+            },
+            {
+              "label": "T5",
+              "completed": true
+            },
+            {
+              "label": "T6",
+              "completed": false
+            },
+            {
+              "label": "T7",
+              "completed": false,
+              "today": true
+            },
+            {
+              "label": "CN",
+              "completed": false
+            }
+          ],
+          "action": {
+            "label": "Luyện tập hôm nay",
+            "href": "en-lesson"
+          }
+        },
+        {
+          "block": "progress-list",
+          "title": "Kỹ năng giao tiếp",
+          "description": "Mục tiêu theo lộ trình A1.",
+          "items": [
+            {
+              "label": "Đọc hiểu",
+              "value": 2,
+              "max": 6,
+              "display": "2 / 6 bài",
+              "icon": "BookOpen"
+            },
+            {
+              "label": "Từ vựng",
+              "value": 6,
+              "max": 24,
+              "display": "6 / 24 từ",
+              "icon": "Languages"
+            },
+            {
+              "label": "Nói thành câu",
+              "value": 1,
+              "max": 5,
+              "display": "1 / 5 bài",
+              "icon": "Mic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "li-flashcards",
+          "title": "Từ đã thành thạo",
+          "description": "Từ sẽ xuất hiện tại đây sau ba lần ôn đúng.",
+          "items": [],
+          "empty": "Chưa có từ nào đến mốc thành thạo.",
+          "action": {
+            "label": "Ôn thẻ từ",
+            "href": "en-cards"
+          }
+        },
+        {
+          "kind": "ui-bars",
+          "config": {
+            "values": [
+              33,
+              25,
+              20
+            ],
+            "labels": [
+              "Đọc hiểu",
+              "Từ vựng",
+              "Nói"
+            ],
+            "unit": "%",
+            "highlight": 0
+          },
+          "block": "fx-panel",
+          "title": "Mức hoàn thành kỹ năng",
+          "description": "Phần trăm mục tiêu A1 đã đạt.",
+          "height": 240
+        }
+      ]
+    }
+  ]
+}

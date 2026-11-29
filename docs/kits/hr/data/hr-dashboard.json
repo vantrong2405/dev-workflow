@@ -1,0 +1,248 @@
+{
+  "app": "Nhân Hòa",
+  "blocks": [
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Tổng nhân sự",
+          "value": "248",
+          "badge": "+12 so với quý trước",
+          "icon": "Users",
+          "hue": "green",
+          "effect": {
+            "kind": "team-network"
+          }
+        },
+        {
+          "label": "Nhân viên mới",
+          "value": "12",
+          "badge": "Tháng 11 · 5 thử việc",
+          "icon": "UserPlus",
+          "hue": "blue"
+        },
+        {
+          "label": "Tỷ lệ nghỉ việc",
+          "value": "1,8%",
+          "badge": "-0,4 điểm",
+          "icon": "TrendingDown",
+          "hue": "amber"
+        },
+        {
+          "label": "Vị trí đang tuyển",
+          "value": "9",
+          "badge": "23 hồ sơ mới",
+          "icon": "Briefcase",
+          "hue": "violet"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "chart",
+          "title": "Nhân sự theo phòng ban",
+          "description": "Tổng 248 người tại 3 văn phòng",
+          "icon": "Building",
+          "hue": "green",
+          "range": "Tháng 11",
+          "kind": "bar",
+          "series": [
+            {
+              "key": "nhansu",
+              "label": "Nhân sự",
+              "hue": "green"
+            }
+          ],
+          "data": [
+            {
+              "phong": "Kỹ thuật",
+              "nhansu": 86
+            },
+            {
+              "phong": "Kinh doanh",
+              "nhansu": 58
+            },
+            {
+              "phong": "Vận hành",
+              "nhansu": 42
+            },
+            {
+              "phong": "Marketing",
+              "nhansu": 24
+            },
+            {
+              "phong": "Tài chính",
+              "nhansu": 18
+            },
+            {
+              "phong": "Nhân sự",
+              "nhansu": 12
+            },
+            {
+              "phong": "Sản phẩm",
+              "nhansu": 8
+            }
+          ]
+        },
+        {
+          "block": "hr-people",
+          "variant": "list",
+          "title": "Sinh nhật và kỷ niệm",
+          "link": "Xem lịch",
+          "icon": "Cake",
+          "items": [
+            {
+              "name": "Đặng Gia Hân",
+              "initials": "GH",
+              "hue": "violet",
+              "role": "Chuyên viên Nhân sự",
+              "dept": "Nhân sự",
+              "statusTone": "accent",
+              "note": "Sinh nhật · 28/11",
+              "noteIcon": "Cake",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Lê Thu Trang",
+              "initials": "TT",
+              "hue": "green",
+              "role": "Trưởng nhóm Kinh doanh",
+              "dept": "Kinh doanh",
+              "statusTone": "success",
+              "note": "7 năm · 02/12",
+              "noteIcon": "Award",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Hoàng Mai Phương",
+              "initials": "MP",
+              "hue": "violet",
+              "role": "Thiết kế sản phẩm",
+              "dept": "Sản phẩm",
+              "statusTone": "accent",
+              "note": "Sinh nhật · 30/11",
+              "noteIcon": "Cake",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Võ Ngọc Anh",
+              "initials": "NA",
+              "hue": "red",
+              "role": "Kế toán tổng hợp",
+              "dept": "Tài chính",
+              "statusTone": "success",
+              "note": "8 năm · 11/12",
+              "noteIcon": "Award",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Ngô Đức Long",
+              "initials": "ĐL",
+              "hue": "green",
+              "role": "Nhân viên Kinh doanh",
+              "dept": "Kinh doanh",
+              "statusTone": "accent",
+              "note": "Sinh nhật · 05/12",
+              "noteIcon": "Cake",
+              "href": "hr-profile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "hr-approvals",
+          "title": "Chờ bạn phê duyệt",
+          "description": "3 yêu cầu · cũ nhất 2 ngày",
+          "icon": "ClipboardCheck",
+          "range": "Hôm nay",
+          "approve": "Duyệt",
+          "reject": "Từ chối",
+          "items": [
+            {
+              "name": "Trần Minh Khoa",
+              "initials": "MK",
+              "hue": "blue",
+              "type": "Nghỉ phép năm",
+              "typeHue": "blue",
+              "range": "01/12 – 03/12",
+              "days": "3 ngày",
+              "reason": "Về quê dự đám cưới em gái.",
+              "sent": "Gửi 2 ngày trước",
+              "state": "pending",
+              "href": "hr-leave"
+            },
+            {
+              "name": "Lê Thu Trang",
+              "initials": "TT",
+              "hue": "green",
+              "type": "Làm thêm giờ",
+              "typeHue": "amber",
+              "range": "28/11",
+              "days": "4 giờ",
+              "reason": "Chốt báo giá cho khách hàng lớn.",
+              "sent": "Gửi hôm qua",
+              "state": "pending",
+              "href": "hr-leave"
+            },
+            {
+              "name": "Phạm Quốc Bảo",
+              "initials": "QB",
+              "hue": "amber",
+              "type": "Xin đi muộn",
+              "typeHue": "violet",
+              "range": "30/11",
+              "days": "1 giờ",
+              "sent": "Gửi 2 giờ trước",
+              "state": "pending",
+              "href": "hr-leave"
+            }
+          ]
+        },
+        {
+          "kind": "ui-donut",
+          "config": {
+            "values": [
+              62,
+              28,
+              7,
+              3
+            ],
+            "center": "248",
+            "caption": "nhân sự"
+          },
+          "block": "fx-panel",
+          "title": "Loại hợp đồng",
+          "description": "Tháng 11",
+          "height": 230,
+          "legend": [
+            {
+              "label": "Không thời hạn",
+              "value": "62%"
+            },
+            {
+              "label": "Có thời hạn",
+              "value": "28%"
+            },
+            {
+              "label": "Thử việc",
+              "value": "7%"
+            },
+            {
+              "label": "Cộng tác viên",
+              "value": "3%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

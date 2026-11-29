@@ -1,0 +1,586 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "violet-bloom",
+  "mode": "light",
+  "font": "Plus Jakarta Sans",
+  "workspace": {
+    "logo": {
+      "mark": "speech"
+    },
+    "shell": "top-nav",
+    "style": "market",
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "href": "en-home"
+      },
+      {
+        "label": "Lộ trình",
+        "href": "en-path"
+      },
+      {
+        "label": "Thẻ từ",
+        "href": "en-cards"
+      },
+      {
+        "label": "Tiến độ",
+        "href": "en-progress"
+      }
+    ],
+    "market": {
+      "home": "en-home",
+      "menu": [
+        {
+          "label": "Trang chủ",
+          "href": "en-home"
+        },
+        {
+          "label": "Lộ trình",
+          "href": "en-path"
+        },
+        {
+          "label": "Thẻ từ",
+          "href": "en-cards"
+        },
+        {
+          "label": "Tiến độ",
+          "href": "en-progress"
+        }
+      ],
+      "actions": [
+        {
+          "icon": "Flame",
+          "label": "Chuỗi học của bạn",
+          "href": "en-progress"
+        }
+      ]
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "en-home",
+      "label": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Trang chủ",
+      "data": {
+        "app": "Nói Mỗi Ngày",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "word-sphere",
+            "tone": "light",
+            "height": 480,
+            "eyebrow": "Lộ trình giao tiếp A1–B1",
+            "title": "Tiếng Anh cho chuyện mỗi ngày.",
+            "description": "Tập nói bằng tình huống thật, ghi nhớ từ vựng theo ngữ cảnh và thấy mình tiến bộ sau mỗi bài ngắn.",
+            "actions": [
+              {
+                "label": "Học bài hôm nay",
+                "href": "en-lesson",
+                "primary": true
+              },
+              {
+                "label": "Xem lộ trình",
+                "href": "en-path"
+              }
+            ],
+            "image": "course-language/course-language-01.webp"
+          },
+          {
+            "block": "li-path",
+            "title": "Tiếng Anh trong đời sống",
+            "description": "Mỗi bài đặt bạn vào một tình huống quen thuộc.",
+            "items": [
+              {
+                "title": "Gọi món ở quán cà phê",
+                "description": "Gọi đồ uống, chọn kích cỡ và hỏi giá bằng tiếng Anh.",
+                "level": "A1 · Tình huống 01",
+                "duration": "8 phút",
+                "status": "Đang học",
+                "image": "coffee/coffee-06.webp",
+                "href": "en-lesson"
+              },
+              {
+                "title": "Hỏi đường trong thành phố",
+                "description": "Tìm ga tàu và xác nhận xem bạn cần rẽ ở đâu.",
+                "level": "A1 · Tình huống 02",
+                "duration": "10 phút",
+                "status": "Sắp mở",
+                "image": "london/tower-bridge-02.webp"
+              },
+              {
+                "title": "Chào đồng nghiệp mới",
+                "description": "Giới thiệu bản thân và bắt đầu cuộc trò chuyện.",
+                "level": "A2 · Tình huống 03",
+                "duration": "12 phút",
+                "status": "Sắp mở",
+                "image": "office/office-02.webp"
+              }
+            ],
+            "action": {
+              "label": "Tất cả bài học",
+              "href": "en-path"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-path",
+      "label": "Lộ trình giao tiếp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Lộ trình",
+      "data": {
+        "app": "Nói Mỗi Ngày",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Lộ trình giao tiếp",
+            "description": "Bắt đầu với một cuộc trò chuyện ngắn. Mỗi tình huống gồm hội thoại, thẻ từ và câu hỏi ôn tập."
+          },
+          {
+            "block": "li-path",
+            "title": "Tiếng Anh trong đời sống",
+            "description": "Mỗi bài đặt bạn vào một tình huống quen thuộc.",
+            "items": [
+              {
+                "title": "Gọi món ở quán cà phê",
+                "description": "Gọi đồ uống, chọn kích cỡ và hỏi giá bằng tiếng Anh.",
+                "level": "A1 · Tình huống 01",
+                "duration": "8 phút",
+                "status": "Đang học",
+                "image": "coffee/coffee-06.webp",
+                "href": "en-lesson"
+              },
+              {
+                "title": "Hỏi đường trong thành phố",
+                "description": "Tìm ga tàu và xác nhận xem bạn cần rẽ ở đâu.",
+                "level": "A1 · Tình huống 02",
+                "duration": "10 phút",
+                "status": "Sắp mở",
+                "image": "london/tower-bridge-02.webp"
+              },
+              {
+                "title": "Chào đồng nghiệp mới",
+                "description": "Giới thiệu bản thân và bắt đầu cuộc trò chuyện.",
+                "level": "A2 · Tình huống 03",
+                "duration": "12 phút",
+                "status": "Sắp mở",
+                "image": "office/office-02.webp"
+              }
+            ]
+          },
+          {
+            "block": "li-week",
+            "title": "Nhịp học tuần này",
+            "description": "Bạn đã luyện tập 3 ngày. Dành 8 phút hôm nay để nối lại chuỗi.",
+            "days": [
+              {
+                "label": "T2",
+                "completed": true
+              },
+              {
+                "label": "T3",
+                "completed": true
+              },
+              {
+                "label": "T4",
+                "completed": false
+              },
+              {
+                "label": "T5",
+                "completed": true
+              },
+              {
+                "label": "T6",
+                "completed": false
+              },
+              {
+                "label": "T7",
+                "completed": false,
+                "today": true
+              },
+              {
+                "label": "CN",
+                "completed": false
+              }
+            ],
+            "action": {
+              "label": "Luyện tập hôm nay",
+              "href": "en-lesson"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-lesson",
+      "label": "Gọi món ở quán cà phê",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Lộ trình",
+      "data": {
+        "app": "Nói Mỗi Ngày",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Gọi món ở quán cà phê",
+            "description": "A1 · Bài 1 · 8 phút. Đọc hội thoại rồi thử gọi một đồ uống theo cách của bạn."
+          },
+          {
+            "block": "li-dialogue",
+            "title": "Hội thoại tại quầy",
+            "image": "coffee/coffee-06.webp",
+            "context": "Bạn muốn một ly latte đá mang đi. Nghe trong đầu nhịp của câu rồi đọc to lời của khách.",
+            "turns": [
+              {
+                "speaker": "Nhân viên",
+                "phrase": "Hi! What can I get for you?",
+                "translation": "Chào bạn! Bạn muốn dùng gì?"
+              },
+              {
+                "speaker": "Khách",
+                "phrase": "Could I have an iced latte, please?",
+                "translation": "Cho mình một ly latte đá nhé?"
+              },
+              {
+                "speaker": "Nhân viên",
+                "phrase": "Of course. For here or to go?",
+                "translation": "Được chứ. Bạn dùng ở đây hay mang đi?"
+              },
+              {
+                "speaker": "Khách",
+                "phrase": "To go, please. Thank you!",
+                "translation": "Cho mình mang đi nhé. Cảm ơn!"
+              }
+            ],
+            "action": {
+              "label": "Ôn từ trong bài",
+              "href": "en-cards"
+            }
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Mic",
+            "title": "Đến lượt bạn nói",
+            "description": "Đọc to lời của khách hai lần, lần sau nhanh hơn lần đầu. Nhịp câu quan trọng hơn phát âm hoàn hảo.",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-cards",
+      "label": "Thẻ từ vựng",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Thẻ từ",
+      "data": {
+        "app": "Nói Mỗi Ngày",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Thẻ từ vựng",
+            "description": "Bài 1 · Gọi món ở quán cà phê"
+          },
+          {
+            "block": "li-flashcards",
+            "title": "Từ và cụm từ trong bài",
+            "description": "Thử nhớ nghĩa trước khi mở từng thẻ.",
+            "action": {
+              "label": "Kiểm tra nhanh",
+              "href": "en-review"
+            },
+            "items": [
+              {
+                "word": "iced latte",
+                "sound": "/aɪst ˈlɑːteɪ/",
+                "type": "Cụm danh từ",
+                "meaning": "Latte đá",
+                "example": "Could I have an iced latte, please?"
+              },
+              {
+                "word": "to go",
+                "sound": "/tə ɡoʊ/",
+                "type": "Cụm từ",
+                "meaning": "Mang đi",
+                "example": "Two coffees to go, please."
+              },
+              {
+                "word": "for here",
+                "sound": "/fər hɪr/",
+                "type": "Cụm từ",
+                "meaning": "Dùng tại chỗ",
+                "example": "A small tea for here, please."
+              },
+              {
+                "word": "please",
+                "sound": "/pliːz/",
+                "type": "Trạng từ",
+                "meaning": "Làm ơn, nhé",
+                "example": "A glass of water, please."
+              },
+              {
+                "word": "of course",
+                "sound": "/əv kɔːrs/",
+                "type": "Cụm từ",
+                "meaning": "Tất nhiên",
+                "example": "Of course. Anything else?"
+              },
+              {
+                "word": "thank you",
+                "sound": "/ˈθæŋk juː/",
+                "type": "Cụm từ",
+                "meaning": "Cảm ơn",
+                "example": "Thank you for your help."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-review",
+      "label": "Kiểm tra nhanh",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Thẻ từ",
+      "data": {
+        "app": "Nói Mỗi Ngày",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Kiểm tra nhanh",
+            "description": "Bài 1 · Gọi món ở quán cà phê"
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "li-quiz",
+                "title": "Gọi đồ uống mang đi",
+                "prompt": "Chọn cụm từ để hoàn tất câu gọi món.",
+                "sentence": "Could I have a coffee ___, please?",
+                "options": [
+                  {
+                    "choice": "for here",
+                    "correct": false,
+                    "feedback": "“For here” nghĩa là dùng tại quán. Hãy thử cụm chỉ mang đi."
+                  },
+                  {
+                    "choice": "to go",
+                    "correct": true,
+                    "feedback": "Đúng rồi. “To go” cho nhân viên biết bạn muốn mang đồ uống đi."
+                  },
+                  {
+                    "choice": "of course",
+                    "correct": false,
+                    "feedback": "“Of course” là cách đồng ý. Trong câu này bạn cần nói cách nhận đồ uống."
+                  }
+                ],
+                "action": {
+                  "label": "Xem tiến độ",
+                  "href": "en-progress"
+                }
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-success",
+                "title": "Sắp xong bài 1",
+                "description": "Chọn đúng câu này là bạn hoàn thành tình huống gọi món đầu tiên.",
+                "height": 240
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-progress",
+      "label": "Tiến độ học",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Tiến độ",
+      "data": {
+        "app": "Nói Mỗi Ngày",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Tiến độ của Minh An",
+            "description": "Theo dõi thói quen học và xem kỹ năng nào cần luyện thêm."
+          },
+          {
+            "block": "stats",
+            "items": [
+              {
+                "label": "Bài đã hoàn thành",
+                "value": "2",
+                "icon": "BookOpen",
+                "hint": "Trong lộ trình A1"
+              },
+              {
+                "label": "Ngày luyện tập",
+                "value": "3",
+                "icon": "Flame",
+                "hint": "Trong tuần này"
+              },
+              {
+                "label": "Từ đang ôn",
+                "value": "6",
+                "icon": "Languages",
+                "hint": "Chủ đề quán cà phê"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1",
+            "children": [
+              {
+                "block": "li-week",
+                "title": "Nhịp học tuần này",
+                "description": "Bạn đã luyện tập 3 ngày. Dành 8 phút hôm nay để nối lại chuỗi.",
+                "days": [
+                  {
+                    "label": "T2",
+                    "completed": true
+                  },
+                  {
+                    "label": "T3",
+                    "completed": true
+                  },
+                  {
+                    "label": "T4",
+                    "completed": false
+                  },
+                  {
+                    "label": "T5",
+                    "completed": true
+                  },
+                  {
+                    "label": "T6",
+                    "completed": false
+                  },
+                  {
+                    "label": "T7",
+                    "completed": false,
+                    "today": true
+                  },
+                  {
+                    "label": "CN",
+                    "completed": false
+                  }
+                ],
+                "action": {
+                  "label": "Luyện tập hôm nay",
+                  "href": "en-lesson"
+                }
+              },
+              {
+                "block": "progress-list",
+                "title": "Kỹ năng giao tiếp",
+                "description": "Mục tiêu theo lộ trình A1.",
+                "items": [
+                  {
+                    "label": "Đọc hiểu",
+                    "value": 2,
+                    "max": 6,
+                    "display": "2 / 6 bài",
+                    "icon": "BookOpen"
+                  },
+                  {
+                    "label": "Từ vựng",
+                    "value": 6,
+                    "max": 24,
+                    "display": "6 / 24 từ",
+                    "icon": "Languages"
+                  },
+                  {
+                    "label": "Nói thành câu",
+                    "value": 1,
+                    "max": 5,
+                    "display": "1 / 5 bài",
+                    "icon": "Mic"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "li-flashcards",
+                "title": "Từ đã thành thạo",
+                "description": "Từ sẽ xuất hiện tại đây sau ba lần ôn đúng.",
+                "items": [],
+                "empty": "Chưa có từ nào đến mốc thành thạo.",
+                "action": {
+                  "label": "Ôn thẻ từ",
+                  "href": "en-cards"
+                }
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-bars",
+                "title": "Mức hoàn thành kỹ năng",
+                "description": "Phần trăm mục tiêu A1 đã đạt.",
+                "height": 240,
+                "config": {
+                  "values": [
+                    33,
+                    25,
+                    20
+                  ],
+                  "labels": [
+                    "Đọc hiểu",
+                    "Từ vựng",
+                    "Nói"
+                  ],
+                  "unit": "%",
+                  "highlight": 0
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

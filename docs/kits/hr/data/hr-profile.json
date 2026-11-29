@@ -1,0 +1,229 @@
+{
+  "app": "Nhân Hòa",
+  "blocks": [
+    {
+      "block": "hr-profile",
+      "name": "Trần Minh Khoa",
+      "initials": "MK",
+      "hue": "blue",
+      "role": "Kỹ sư phần mềm cấp cao",
+      "dept": "Phòng Kỹ thuật",
+      "status": "Đang làm",
+      "statusTone": "success",
+      "chips": [
+        "Cấp L5",
+        "Trưởng nhóm Backend"
+      ],
+      "contacts": [
+        {
+          "icon": "Mail",
+          "value": "khoa.tm@nhanhoa.vn"
+        },
+        {
+          "icon": "Phone",
+          "value": "0903 456 789"
+        },
+        {
+          "icon": "MapPin",
+          "value": "Hà Nội · Tầng 7"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Mã nhân viên",
+          "value": "NV-0142"
+        },
+        {
+          "label": "Ngày vào làm",
+          "value": "15/03/2021"
+        },
+        {
+          "label": "Thâm niên",
+          "value": "5 năm 8 tháng"
+        },
+        {
+          "label": "Quản lý trực tiếp",
+          "value": "Lê Thanh Sơn"
+        },
+        {
+          "label": "Loại hợp đồng",
+          "value": "Không thời hạn"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Chỉnh sửa hồ sơ",
+          "icon": "Pencil"
+        },
+        {
+          "label": "Gửi tin nhắn",
+          "icon": "MessageSquare"
+        }
+      ]
+    },
+    {
+      "block": "tabs",
+      "items": [
+        "Tổng quan",
+        "Công việc",
+        "Tài liệu",
+        "Nghỉ phép"
+      ],
+      "active": 0
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "kv",
+          "icon": "User",
+          "hue": "blue",
+          "title": "Thông tin cá nhân",
+          "items": [
+            {
+              "label": "Ngày sinh",
+              "value": "14/09/1993"
+            },
+            {
+              "label": "Giới tính",
+              "value": "Nam"
+            },
+            {
+              "label": "Tình trạng hôn nhân",
+              "value": "Đã kết hôn"
+            },
+            {
+              "label": "Địa chỉ",
+              "value": "25 Trần Đại Nghĩa, Hai Bà Trưng, Hà Nội"
+            },
+            {
+              "label": "Liên hệ khẩn cấp",
+              "value": "Nguyễn Thị Lan (vợ) · 0912 888 321"
+            }
+          ]
+        },
+        {
+          "block": "kv",
+          "icon": "Briefcase",
+          "hue": "green",
+          "title": "Thông tin công việc",
+          "items": [
+            {
+              "label": "Chức danh",
+              "value": "Kỹ sư phần mềm cấp cao"
+            },
+            {
+              "label": "Phòng ban",
+              "value": "Kỹ thuật · Nhóm Backend"
+            },
+            {
+              "label": "Cấp bậc",
+              "value": "L5 (bậc lương B4)"
+            },
+            {
+              "label": "Hình thức làm việc",
+              "value": "Toàn thời gian · Hybrid"
+            },
+            {
+              "label": "Ngày xét tăng lương",
+              "value": "01/01/2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "table",
+          "icon": "Files",
+          "hue": "violet",
+          "title": "Tài liệu hồ sơ",
+          "primary": {
+            "label": "Tải lên",
+            "icon": "Plus"
+          },
+          "columns": [
+            "Tài liệu",
+            "Cập nhật",
+            "Hạn",
+            "Trạng thái"
+          ],
+          "rows": [
+            [
+              "Hợp đồng lao động không thời hạn",
+              "15/03/2021",
+              "Không",
+              "Hợp lệ"
+            ],
+            [
+              "Bằng đại học (bản sao công chứng)",
+              "15/03/2021",
+              "Không",
+              "Hợp lệ"
+            ],
+            [
+              "Chứng chỉ AWS Solutions Architect",
+              "20/06/2024",
+              "20/06/2027",
+              "Hợp lệ"
+            ],
+            [
+              "Giấy khám sức khỏe định kỳ",
+              "05/12/2025",
+              "05/12/2026",
+              "Sắp hết hạn"
+            ],
+            [
+              "Cam kết bảo mật thông tin",
+              "15/03/2021",
+              "Không",
+              "Hợp lệ"
+            ]
+          ],
+          "statusColumn": 3,
+          "statusTones": {
+            "Hợp lệ": "success",
+            "Sắp hết hạn": "warning",
+            "Thiếu": "error"
+          }
+        },
+        {
+          "block": "activity",
+          "icon": "Activity",
+          "hue": "amber",
+          "title": "Lịch sử công tác",
+          "items": [
+            {
+              "title": "Thăng cấp lên L5",
+              "meta": "01/01/2025 · Phòng Kỹ thuật",
+              "icon": "TrendingUp",
+              "tone": "success"
+            },
+            {
+              "title": "Chuyển sang nhóm Backend",
+              "meta": "01/07/2023 · Điều chuyển nội bộ",
+              "icon": "ArrowLeftRight",
+              "tone": "accent"
+            },
+            {
+              "title": "Ký hợp đồng không thời hạn",
+              "meta": "15/03/2023",
+              "icon": "FileCheck",
+              "tone": "chart"
+            },
+            {
+              "title": "Vào làm kỹ sư phần mềm",
+              "meta": "15/03/2021 · Thử việc 2 tháng",
+              "icon": "UserPlus",
+              "tone": "neutral"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

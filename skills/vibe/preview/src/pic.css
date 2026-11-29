@@ -1,0 +1,18 @@
+/* Pictures: a photo fills its box (object-fit: cover, centered), softly rounded by the parent. */
+.pic { position: relative; overflow: hidden; background: color-mix(in oklab, var(--rule) 70%, var(--panel)); }
+.pic-img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.pic > .pic-img { position: absolute; inset: 0; }
+.pic-fallback { display: grid; place-items: center; }
+/* Any wrapper that already is a sized box can hold a photo directly. */
+.has-photo { position: relative; overflow: hidden; }
+.has-photo > .pic-img { position: absolute; inset: 0; }
+
+/* Brand logo */
+.logo { display: inline-flex; align-items: center; gap: .5rem; color: var(--accent); line-height: 1; }
+.logo-mark { flex: none; width: 1.9rem; height: 1.9rem; fill: currentColor; }
+.logo-lg .logo-mark { width: 2.4rem; height: 2.4rem; }
+.logo-sm .logo-mark { width: 1.5rem; height: 1.5rem; }
+.logo-mark .l2 { opacity: .42; }
+.logo-mark .knock { fill: var(--panel); }
+.logo-word { color: var(--ink); font-weight: 800; letter-spacing: -.035em; font-size: 1.2rem; }
+.logo-lg .logo-word { font-size: 1.45rem; }

@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-teal",
+  "mode": "dark",
+  "font": "Inter",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "workspace": {
+    "logo": {
+      "mark": "play"
+    },
+    "shell": "top-nav",
+    "style": "market",
+    "market": {
+      "menu": [
+        {
+          "label": "Trang chủ",
+          "href": "bc-home"
+        },
+        {
+          "label": "Khám phá",
+          "href": "bc-kham-pha"
+        },
+        {
+          "label": "Phim đã lưu",
+          "href": "bc-da-luu"
+        }
+      ],
+      "home": "bc-home",
+      "actions": [
+        {
+          "icon": "Search",
+          "label": "Tìm phim",
+          "href": "bc-kham-pha"
+        }
+      ]
+    },
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "href": "bc-home"
+      }
+    ]
+  },
+  "screens": [
+    {
+      "id": "bc-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Bản Chiếu",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "film-prism",
+            "eyebrow": "Phim tuyển chọn",
+            "title": "Tần số cuối cùng",
+            "description": "Kỹ thuật viên trực ca đêm bắt được một tín hiệu lạ. Người ở đầu dây bên kia có giọng giống hệt cô.",
+            "height": 515,
+            "image": "film-stills/tan-so-cuoi-cung.webp",
+            "actions": [
+              {
+                "label": "Xem trailer mẫu",
+                "href": "bc-trailer",
+                "primary": true
+              },
+              {
+                "label": "Chi tiết phim",
+                "href": "bc-tan-so"
+              }
+            ]
+          },
+          {
+            "block": "me-shelf",
+            "title": "Tuyển tập phim Việt",
+            "items": [
+              {
+                "id": "tan-so-cuoi-cung",
+                "title": "Tần số cuối cùng",
+                "image": "film-stills/tan-so-cuoi-cung.webp",
+                "category": "Khoa học viễn tưởng",
+                "meta": "Khoa học viễn tưởng · 96 phút · 2026",
+                "rating": "T13",
+                "href": "bc-tan-so"
+              },
+              {
+                "id": "song-duoi-deo-suong",
+                "title": "Sống dưới đèo sương",
+                "image": "da-lat/mist-01.webp",
+                "category": "Tài liệu",
+                "meta": "Tài liệu · 64 phút · 2025",
+                "rating": "P",
+                "href": "bc-deo-suong",
+                "saved": true
+              },
+              {
+                "id": "be-song-thang-ba",
+                "title": "Bờ sông tháng ba",
+                "image": "hoi-an/river-01.webp",
+                "category": "Tâm lý",
+                "meta": "Tâm lý · 88 phút · 2026",
+                "rating": "T13",
+                "href": "bc-bo-song"
+              },
+              {
+                "id": "phia-sau-binh-minh",
+                "title": "Phía sau bình minh",
+                "image": "ha-long/bay-04.webp",
+                "category": "Tài liệu",
+                "meta": "Tài liệu · 54 phút · 2025",
+                "rating": "P",
+                "href": "bc-binh-minh"
+              }
+            ],
+            "description": "Phim truyện và tài liệu độc lập chọn lọc.",
+            "action": {
+              "label": "Khám phá phim",
+              "href": "bc-kham-pha"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc-kham-pha",
+      "label": "Khám phá phim",
+      "acceptance": [
+        "AC-02"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Bản Chiếu",
+        "blocks": [
+          {
+            "block": "me-shelf",
+            "title": "Khám phá phim",
+            "items": [
+              {
+                "id": "tan-so-cuoi-cung",
+                "title": "Tần số cuối cùng",
+                "image": "film-stills/tan-so-cuoi-cung.webp",
+                "category": "Khoa học viễn tưởng",
+                "meta": "Khoa học viễn tưởng · 96 phút · 2026",
+                "rating": "T13",
+                "href": "bc-tan-so"
+              },
+              {
+                "id": "song-duoi-deo-suong",
+                "title": "Sống dưới đèo sương",
+                "image": "da-lat/mist-01.webp",
+                "category": "Tài liệu",
+                "meta": "Tài liệu · 64 phút · 2025",
+                "rating": "P",
+                "href": "bc-deo-suong",
+                "saved": true
+              },
+              {
+                "id": "be-song-thang-ba",
+                "title": "Bờ sông tháng ba",
+                "image": "hoi-an/river-01.webp",
+                "category": "Tâm lý",
+                "meta": "Tâm lý · 88 phút · 2026",
+                "rating": "T13",
+                "href": "bc-bo-song"
+              },
+              {
+                "id": "phia-sau-binh-minh",
+                "title": "Phía sau bình minh",
+                "image": "ha-long/bay-04.webp",
+                "category": "Tài liệu",
+                "meta": "Tài liệu · 54 phút · 2025",
+                "rating": "P",
+                "href": "bc-binh-minh"
+              }
+            ],
+            "layout": "poster",
+            "filters": [
+              "Khoa học viễn tưởng",
+              "Tâm lý",
+              "Tài liệu"
+            ],
+            "description": "Phim độc lập và tài liệu từ những góc nhìn Việt Nam.",
+            "pageTitle": true
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Film",
+            "title": "Tuyển tập mới mỗi tháng",
+            "description": "Mỗi tháng, ban biên tập chọn vài phim truyện và tài liệu độc lập theo một chủ đề.",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc-tan-so",
+      "label": "Chi tiết phim nổi bật",
+      "acceptance": [
+        "AC-03"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Bản Chiếu",
+        "blocks": [
+          {
+            "block": "me-detail",
+            "id": "tan-so-cuoi-cung",
+            "title": "Tần số cuối cùng",
+            "image": "film-stills/tan-so-cuoi-cung.webp",
+            "synopsis": "Trong đêm cuối trước khi đài phát thanh ven biển đóng cửa, một kỹ thuật viên bắt được tín hiệu có giọng của chính mình.",
+            "meta": "Khoa học viễn tưởng · 96 phút · 2026",
+            "category": "Khoa học viễn tưởng",
+            "facts": [
+              {
+                "label": "Đạo diễn",
+                "value": "Lâm Diệp"
+              },
+              {
+                "label": "Ngôn ngữ",
+                "value": "Tiếng Việt"
+              },
+              {
+                "label": "Phân loại",
+                "value": "T13"
+              }
+            ],
+            "save": true,
+            "primary": {
+              "label": "Phát trailer mẫu",
+              "href": "bc-trailer"
+            },
+            "secondary": {
+              "label": "Danh sách đã lưu",
+              "href": "bc-da-luu"
+            },
+            "playable": true
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "me-shelf",
+                "title": "Xem thêm",
+                "items": [
+                  {
+                    "id": "song-duoi-deo-suong",
+                    "title": "Sống dưới đèo sương",
+                    "image": "da-lat/mist-01.webp",
+                    "category": "Tài liệu",
+                    "meta": "Tài liệu · 64 phút · 2025",
+                    "rating": "P",
+                    "href": "bc-deo-suong",
+                    "saved": true
+                  },
+                  {
+                    "id": "be-song-thang-ba",
+                    "title": "Bờ sông tháng ba",
+                    "image": "hoi-an/river-01.webp",
+                    "category": "Tâm lý",
+                    "meta": "Tâm lý · 88 phút · 2026",
+                    "rating": "T13",
+                    "href": "bc-bo-song"
+                  },
+                  {
+                    "id": "phia-sau-binh-minh",
+                    "title": "Phía sau bình minh",
+                    "image": "ha-long/bay-04.webp",
+                    "category": "Tài liệu",
+                    "meta": "Tài liệu · 54 phút · 2025",
+                    "rating": "P",
+                    "href": "bc-binh-minh"
+                  }
+                ]
+              },
+              {
+                "block": "fx-panel",
+                "kind": "streaming-reel",
+                "title": "Trailer mẫu · 12 giây",
+                "description": "Một đêm ở đài phát thanh ven biển, trước khi tín hiệu lạ xuất hiện.",
+                "height": 280,
+                "action": {
+                  "label": "Phát trailer mẫu",
+                  "href": "bc-trailer"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc-trailer",
+      "label": "Xem trailer mẫu",
+      "acceptance": [
+        "AC-04"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Bản Chiếu",
+        "blocks": [
+          {
+            "block": "me-player",
+            "title": "Tần số cuối cùng",
+            "description": "Trailer mẫu · 12 giây",
+            "image": "film-stills/tan-so-cuoi-cung.webp",
+            "clip": "film-stills/tan-so-cuoi-cung.webm",
+            "transcript": "Một người đứng trên mái hiên nhìn về thành phố ven biển. Máy quay chậm rãi tiến về phía đèn đỏ chớp trên tháp phát thanh. Âm trầm liên tục nổi lên rồi chìm dần trong khoảng lặng.",
+            "back": {
+              "label": "Chi tiết phim",
+              "href": "bc-tan-so"
+            },
+            "captions": [
+              {
+                "start": "00:00:01.000",
+                "end": "00:00:06.000",
+                "line": "[Âm trầm nổi lên]"
+              },
+              {
+                "start": "00:00:08.000",
+                "end": "00:00:11.800",
+                "line": "[Âm trầm chìm vào khoảng lặng]"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc-da-luu",
+      "label": "Danh sách đã lưu",
+      "acceptance": [
+        "AC-05"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Bản Chiếu",
+        "blocks": [
+          {
+            "block": "me-shelf",
+            "title": "Phim đã lưu",
+            "items": [
+              {
+                "id": "tan-so-cuoi-cung",
+                "title": "Tần số cuối cùng",
+                "image": "film-stills/tan-so-cuoi-cung.webp",
+                "category": "Khoa học viễn tưởng",
+                "meta": "Khoa học viễn tưởng · 96 phút · 2026",
+                "rating": "T13",
+                "href": "bc-tan-so"
+              },
+              {
+                "id": "song-duoi-deo-suong",
+                "title": "Sống dưới đèo sương",
+                "image": "da-lat/mist-01.webp",
+                "category": "Tài liệu",
+                "meta": "Tài liệu · 64 phút · 2025",
+                "rating": "P",
+                "href": "bc-deo-suong",
+                "saved": true
+              },
+              {
+                "id": "be-song-thang-ba",
+                "title": "Bờ sông tháng ba",
+                "image": "hoi-an/river-01.webp",
+                "category": "Tâm lý",
+                "meta": "Tâm lý · 88 phút · 2026",
+                "rating": "T13",
+                "href": "bc-bo-song"
+              },
+              {
+                "id": "phia-sau-binh-minh",
+                "title": "Phía sau bình minh",
+                "image": "ha-long/bay-04.webp",
+                "category": "Tài liệu",
+                "meta": "Tài liệu · 54 phút · 2025",
+                "rating": "P",
+                "href": "bc-binh-minh"
+              }
+            ],
+            "watchlist": true,
+            "layout": "poster",
+            "action": {
+              "label": "Khám phá phim",
+              "href": "bc-kham-pha"
+            },
+            "description": "Lưu phim từ trang chi tiết để trở lại khi có thời gian.",
+            "pageTitle": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc-deo-suong",
+      "label": "Sống dưới đèo sương",
+      "acceptance": [
+        "AC-06"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Bản Chiếu",
+        "blocks": [
+          {
+            "block": "me-detail",
+            "id": "song-duoi-deo-suong",
+            "title": "Sống dưới đèo sương",
+            "image": "da-lat/mist-01.webp",
+            "synopsis": "Ở một xóm nhỏ cạnh đèo, ba thế hệ thay nhau giữ một trạm đo mưa. Chiếc sổ đo dần trở thành nhật ký chung của cả làng.",
+            "meta": "Tài liệu · 64 phút · 2025",
+            "category": "Tài liệu",
+            "facts": [
+              {
+                "label": "Đạo diễn",
+                "value": "Vũ Trinh"
+              },
+              {
+                "label": "Ngôn ngữ",
+                "value": "Tiếng Việt"
+              },
+              {
+                "label": "Phân loại",
+                "value": "P"
+              }
+            ],
+            "save": true,
+            "primary": {
+              "label": "Xem bộ sưu tập",
+              "href": "bc-kham-pha"
+            },
+            "saved": true
+          },
+          {
+            "block": "banner",
+            "tone": "success",
+            "icon": "Bookmark",
+            "title": "Đã lưu vào danh sách của bạn",
+            "description": "Sống dưới đèo sương nằm trong Phim đã lưu. Quay lại xem bất cứ khi nào bạn có thời gian.",
+            "effect": {
+              "kind": "ui-success"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc-bo-song",
+      "label": "Bờ sông tháng ba",
+      "acceptance": [
+        "AC-07"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Bản Chiếu",
+        "blocks": [
+          {
+            "block": "me-detail",
+            "id": "be-song-thang-ba",
+            "title": "Bờ sông tháng ba",
+            "image": "hoi-an/river-01.webp",
+            "synopsis": "Sau nhiều năm xa nhà, An trở về mở lại tiệm ảnh ven sông và tìm thấy một cuộn phim chưa tráng mang tên mẹ.",
+            "meta": "Tâm lý · 88 phút · 2026",
+            "category": "Tâm lý",
+            "facts": [
+              {
+                "label": "Đạo diễn",
+                "value": "Đỗ Cẩm Tú"
+              },
+              {
+                "label": "Ngôn ngữ",
+                "value": "Tiếng Việt"
+              },
+              {
+                "label": "Phân loại",
+                "value": "T13"
+              }
+            ],
+            "save": true,
+            "primary": {
+              "label": "Xem bộ sưu tập",
+              "href": "bc-kham-pha"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc-binh-minh",
+      "label": "Phía sau bình minh",
+      "acceptance": [
+        "AC-08"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Bản Chiếu",
+        "blocks": [
+          {
+            "block": "me-detail",
+            "id": "phia-sau-binh-minh",
+            "title": "Phía sau bình minh",
+            "image": "ha-long/bay-04.webp",
+            "synopsis": "Một nhóm quay nhỏ đi theo những người chèo thuyền đầu tiên rời bến mỗi sáng, từ buổi Chạp đến con nước đầu mùa.",
+            "meta": "Tài liệu · 54 phút · 2025",
+            "category": "Tài liệu",
+            "facts": [
+              {
+                "label": "Đạo diễn",
+                "value": "Mai Nguyên"
+              },
+              {
+                "label": "Ngôn ngữ",
+                "value": "Tiếng Việt"
+              },
+              {
+                "label": "Phân loại",
+                "value": "P"
+              }
+            ],
+            "save": true,
+            "primary": {
+              "label": "Xem bộ sưu tập",
+              "href": "bc-kham-pha"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

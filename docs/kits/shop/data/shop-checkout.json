@@ -1,0 +1,132 @@
+{
+  "app": "Chợ Xinh",
+  "blocks": [
+    {
+      "block": "address",
+      "title": "Địa chỉ nhận hàng",
+      "name": "Nguyễn Minh An",
+      "phone": "(+84) 901 234 567",
+      "address": "25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+      "tag": "Mặc định",
+      "change": "Thay đổi"
+    },
+    {
+      "block": "order-cards",
+      "orders": [
+        {
+          "shop": "Áo Thun Store Official",
+          "favorite": true,
+          "status": "Vận chuyển Nhanh",
+          "statusTone": "accent",
+          "lines": [
+            {
+              "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+              "variant": "Trắng, M",
+              "price": "189.000",
+              "oldPrice": "249.000",
+              "qty": 2,
+              "image": "tshirt/tshirt-01.webp",
+              "tone": "accent",
+              "href": "shop-product"
+            },
+            {
+              "name": "Nón lưỡi trai thêu chữ unisex phong cách",
+              "variant": "Đen",
+              "price": "59.000",
+              "oldPrice": "99.000",
+              "qty": 1,
+              "image": "cap/cap-04.webp",
+              "tone": "neutral",
+              "href": "shop-product"
+            }
+          ],
+          "total": "₫437.000",
+          "caption": "Nhận hàng vào 28 Th11 - 30 Th11",
+          "actions": []
+        },
+        {
+          "shop": "Sneaker Việt",
+          "status": "Vận chuyển Nhanh",
+          "statusTone": "accent",
+          "lines": [
+            {
+              "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+              "variant": "Trắng, 42",
+              "price": "359.000",
+              "oldPrice": "520.000",
+              "qty": 1,
+              "image": "sneakers/sneakers-02.webp",
+              "tone": "chart"
+            }
+          ],
+          "total": "₫359.000",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "payment",
+          "title": "Phương thức thanh toán",
+          "items": [
+            {
+              "label": "Thanh toán khi nhận hàng",
+              "hint": "Phí thu hộ ₫0",
+              "icon": "Banknote",
+              "selected": true
+            },
+            {
+              "label": "Ví Chợ Pay",
+              "hint": "Số dư ₫1.250.000",
+              "icon": "Wallet"
+            },
+            {
+              "label": "Thẻ tín dụng/ghi nợ",
+              "hint": "Visa, Mastercard, JCB",
+              "icon": "CreditCard"
+            },
+            {
+              "label": "Chuyển khoản ngân hàng",
+              "hint": "Quét mã QR VietQR",
+              "icon": "Landmark"
+            }
+          ]
+        },
+        {
+          "block": "summary",
+          "title": "Tổng thanh toán",
+          "rows": [
+            {
+              "label": "Tổng tiền hàng",
+              "value": "₫796.000"
+            },
+            {
+              "label": "Phí vận chuyển",
+              "value": "₫30.000"
+            },
+            {
+              "label": "Giảm giá phí vận chuyển",
+              "value": "-₫30.000",
+              "tone": "success"
+            },
+            {
+              "label": "Voucher của Shop",
+              "value": "-₫20.000",
+              "tone": "success"
+            },
+            {
+              "label": "Tổng thanh toán",
+              "value": "₫776.000",
+              "strong": true
+            }
+          ],
+          "note": "Nhấn \"Xác nhận\" đồng nghĩa với việc bạn đồng ý tuân theo Điều khoản Chợ Xinh",
+          "cta": "Xác nhận đặt hàng"
+        }
+      ]
+    }
+  ]
+}

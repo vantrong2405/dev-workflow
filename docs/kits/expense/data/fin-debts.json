@@ -1,0 +1,118 @@
+{
+  "app": "Túi Tiền",
+  "blocks": [
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Tổng dư nợ",
+          "value": "186.000.000₫",
+          "badge": "3 khoản vay",
+          "icon": "HandCoins",
+          "hue": "red"
+        },
+        {
+          "label": "Phải trả tháng này",
+          "value": "9.450.000₫",
+          "badge": "2 khoản đến hạn",
+          "icon": "CalendarDays",
+          "hue": "amber"
+        },
+        {
+          "label": "Lãi đã trả năm nay",
+          "value": "11.320.000₫",
+          "badge": "-8% so với năm trước",
+          "icon": "Percent",
+          "hue": "blue"
+        },
+        {
+          "label": "Dự kiến tất toán",
+          "value": "08/2029",
+          "badge": "Còn 33 tháng",
+          "icon": "Hourglass",
+          "hue": "green"
+        }
+      ]
+    },
+    {
+      "block": "table",
+      "icon": "HandCoins",
+      "hue": "red",
+      "title": "Danh sách khoản vay",
+      "primary": {
+        "label": "Thêm khoản vay",
+        "icon": "Plus"
+      },
+      "columns": [
+        "Khoản vay",
+        "Dư nợ",
+        "Trả hàng tháng",
+        "Lãi suất",
+        "Kỳ tiếp theo",
+        "Trạng thái"
+      ],
+      "rows": [
+        [
+          "Vay mua xe",
+          "92.000.000₫",
+          "5.200.000₫",
+          "8,9%/năm",
+          "05/12/2026",
+          "Sắp đến hạn"
+        ],
+        [
+          "Vay mua nhà (VPBank)",
+          "84.000.000₫",
+          "4.250.000₫",
+          "9,5%/năm",
+          "15/12/2026",
+          "Đúng hạn"
+        ],
+        [
+          "Vay tiêu dùng bạn bè",
+          "10.000.000₫",
+          "0₫",
+          "0%",
+          "Linh hoạt",
+          "Đúng hạn"
+        ]
+      ],
+      "statusColumn": 5,
+      "statusTones": {
+        "Đúng hạn": "success",
+        "Sắp đến hạn": "warning"
+      },
+      "amountColumn": 1
+    },
+    {
+      "block": "progress-list",
+      "icon": "Scale",
+      "hue": "green",
+      "title": "Tiến độ trả nợ",
+      "items": [
+        {
+          "label": "Vay mua xe",
+          "value": 58000000,
+          "max": 150000000,
+          "display": "39% đã trả",
+          "icon": "Car"
+        },
+        {
+          "label": "Vay mua nhà",
+          "value": 66000000,
+          "max": 150000000,
+          "display": "44% đã trả",
+          "icon": "House"
+        },
+        {
+          "label": "Vay bạn bè",
+          "value": 5000000,
+          "max": 15000000,
+          "display": "33% đã trả",
+          "icon": "Users"
+        }
+      ]
+    }
+  ]
+}

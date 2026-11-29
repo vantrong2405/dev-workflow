@@ -1,0 +1,263 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "pj-toolbar",
+      "title": "Mây v2.0",
+      "code": "NH",
+      "sprint": "Sprint 14",
+      "views": [
+        {
+          "label": "Tổng quan",
+          "icon": "LayoutDashboard",
+          "href": "nh-overview"
+        },
+        {
+          "label": "Bảng",
+          "icon": "SquareKanban",
+          "href": "nh-board"
+        },
+        {
+          "label": "Backlog",
+          "icon": "ListTodo",
+          "href": "nh-backlog"
+        },
+        {
+          "label": "Lộ trình",
+          "icon": "Route",
+          "href": "nh-roadmap",
+          "current": true
+        },
+        {
+          "label": "Báo cáo",
+          "icon": "ChartColumn",
+          "href": "nh-report"
+        }
+      ],
+      "people": [
+        {
+          "initials": "LA",
+          "hue": "violet"
+        },
+        {
+          "initials": "MQ",
+          "hue": "blue"
+        },
+        {
+          "initials": "TH",
+          "hue": "green"
+        },
+        {
+          "initials": "ĐA",
+          "hue": "amber"
+        },
+        {
+          "initials": "BC",
+          "hue": "red"
+        }
+      ],
+      "more": "+2",
+      "filters": [
+        "Quý 4 / 2026"
+      ],
+      "action": {
+        "label": "Tạo công việc",
+        "icon": "Plus"
+      }
+    },
+    {
+      "block": "pj-gantt",
+      "title": "Lộ trình theo epic",
+      "description": "Mỗi cột là một tuần · đường nét đứt thể hiện phụ thuộc",
+      "months": [
+        {
+          "label": "Tháng 10",
+          "weeks": 4
+        },
+        {
+          "label": "Tháng 11",
+          "weeks": 4
+        },
+        {
+          "label": "Tháng 12",
+          "weeks": 4
+        },
+        {
+          "label": "Tháng 1",
+          "weeks": 4
+        },
+        {
+          "label": "Tháng 2",
+          "weeks": 4
+        }
+      ],
+      "today": 7.6,
+      "todayLabel": "Hôm nay 27/11",
+      "rows": [
+        {
+          "label": "Design system & UI kit",
+          "sub": "Bảo Châu · 6 tuần",
+          "initials": "BC",
+          "hue": "red",
+          "start": 0,
+          "span": 5,
+          "progress": 100,
+          "bar": "Hoàn thành",
+          "state": "done",
+          "href": "nh-board"
+        },
+        {
+          "label": "Đăng nhập & hồ sơ",
+          "sub": "Thu Hà · 5 tuần",
+          "initials": "TH",
+          "hue": "green",
+          "start": 1,
+          "span": 4,
+          "progress": 100,
+          "bar": "Hoàn thành",
+          "state": "done",
+          "href": "nh-board"
+        },
+        {
+          "label": "Giỏ hàng & thanh toán",
+          "sub": "Minh Quân · 14 việc",
+          "initials": "MQ",
+          "hue": "blue",
+          "start": 6,
+          "span": 4,
+          "progress": 45,
+          "bar": "45%",
+          "state": "active",
+          "href": "nh-board"
+        },
+        {
+          "label": "Thông báo đẩy",
+          "sub": "Tuấn Kiệt · chậm 1 tuần",
+          "initials": "TK",
+          "hue": "amber",
+          "start": 5,
+          "span": 5,
+          "progress": 30,
+          "bar": "30%",
+          "state": "risk",
+          "href": "nh-board"
+        },
+        {
+          "label": "Tích hợp cổng thanh toán",
+          "sub": "Thu Hà · 9 việc",
+          "initials": "TH",
+          "hue": "green",
+          "start": 11,
+          "span": 2,
+          "progress": 0,
+          "bar": "Kế hoạch",
+          "state": "planned",
+          "href": "nh-backlog"
+        },
+        {
+          "label": "Kiểm thử hiệu năng & bảo mật",
+          "sub": "Đức Anh · 6 việc",
+          "initials": "ĐA",
+          "hue": "amber",
+          "start": 14,
+          "span": 2,
+          "progress": 0,
+          "bar": "Kế hoạch",
+          "state": "planned",
+          "href": "nh-backlog"
+        },
+        {
+          "label": "Phát hành beta kín",
+          "sub": "Lan Anh",
+          "initials": "LA",
+          "hue": "violet",
+          "start": 17,
+          "span": 3,
+          "progress": 0,
+          "bar": "Beta kín & phát hành",
+          "state": "planned",
+          "href": "nh-backlog"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Demo nội bộ",
+          "at": 5,
+          "row": 0
+        },
+        {
+          "label": "Alpha 18/12",
+          "at": 10,
+          "row": 2
+        }
+      ],
+      "deps": [
+        {
+          "from": 1,
+          "to": 2
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 4,
+          "to": 5
+        },
+        {
+          "from": 5,
+          "to": 6
+        }
+      ],
+      "legend": [
+        {
+          "label": "Hoàn thành",
+          "state": "done"
+        },
+        {
+          "label": "Đang làm",
+          "state": "active"
+        },
+        {
+          "label": "Kế hoạch",
+          "state": "planned"
+        },
+        {
+          "label": "Rủi ro",
+          "state": "risk"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1:1",
+      "children": [
+        {
+          "block": "banner",
+          "tone": "warning",
+          "icon": "Flag",
+          "title": "Thông báo đẩy chậm 1 tuần",
+          "description": "Tuấn Kiệt đang hỗ trợ NH-158, cần dời 2 việc sang Sprint 15.",
+          "action": "Xem"
+        },
+        {
+          "block": "banner",
+          "tone": "accent",
+          "icon": "GitBranch",
+          "title": "Phụ thuộc: Giỏ hàng → Cổng thanh toán",
+          "description": "Cổng thanh toán chỉ bắt đầu sau khi giỏ hàng gộp đơn xong (22/12)."
+        },
+        {
+          "block": "banner",
+          "tone": "success",
+          "icon": "CircleCheck",
+          "title": "Đăng nhập & hồ sơ đã hoàn thành",
+          "description": "Hoàn thành sớm 3 ngày so với kế hoạch.",
+          "effect": {
+            "kind": "ui-success"
+          }
+        }
+      ]
+    }
+  ]
+}

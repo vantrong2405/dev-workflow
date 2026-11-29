@@ -8,8 +8,55 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Real pictures instead of emoji: a stock photo library (`public/photos`, about 600 Pexels photos with source ids), real OpenStreetMap maps, 32 face crops, and an `image` field on every block that showed an emoji; kits use photos, monogram tiles and icons, never emoji. Pages bind `<img>` to the data, so refilling swaps the photo. Tools: `tools/photo.py`, `tools/map.py`.
+- Original brand logos: `workspace.logo` with geometric marks (`logo-marks.mjs`) and a wordmark, replacing icon-in-a-square placeholders in every shell.
+- Eight new mockup kits as real HTML (10 in total): `flight` (Cánh Én: search, fare calendar, fares, passengers, seat map, payment, e-ticket with QR and barcode, my trips), `hotel` (Mây Stay), `food` (Ăn Là Mê: menu, dish options, tracking with map), `learn` (Học Hay: syllabus, lesson player, certificate), `crm` (Khách Quý: kanban pipeline, timeline), `helpdesk` (Hỗ Trợ Nhanh: SLA inbox, ticket thread), `project` (Nhịp: board, gantt roadmap, burndown) and `hr` (Nhân Hòa: directory, leave, timesheet, payroll, org chart). New block packs `travel`, `consumer`, `work`, `project`.
+- `remix-kit.mjs`: list the kits, pick one and export it with a new `--app` name, `--theme`, `--look`, `--mode`, `--font`, `--shell`, `--sidebar`, or write only the changed JSON (`--json`).
+- Every theme now has a dark mode: themes without a designed night set get one derived from the accent hue, contrast fitted to 4.5:1.
+- Market shell is configurable (logo icon, optional promo, search and cart, inline menu, custom header actions, footer blurb), so non-shop sites (travel, learning) reuse it. Sidebar items with `href` are real links in exported kits.
+- **Visualize** page (`docs/visualize.html`, replaces Kho Mockup): one large card per screen that opens the live HTML page; each kit's `index.html` is now a grid of live screens with a theme/look/dark toolbar that updates every screen; `?theme=&look=&mode=dark` URL parameters; Phong cách cards open live. `build-docs.mjs` (preview folder): one command rebuilds `docs/kits/`, every preview image and the Visualize, Kho bộ màu and Phong cách pages from the current kits, so the site never mixes old and new UI. Removed the old single-screen Kho Mộc samples and `gallery-config.mjs`.
+- Mockup kits (`skills/vibe/preview/kits/`): detailed screens by domain as **real HTML** (`export-kit.mjs`:
+  one page per screen, themes with dark mode, offline, no build step) built from a block library, with `shop` and
+  `expense` so far. Rebuilt in the product's own framework; never written into its `src`. The `expense` kit is an original
+  personal-finance app (icon rail, balance hero, budget jars, goals, spending heatmap, day-grouped transactions) that only borrows the
+  spirit of a compact finance dashboard; themes `fin-*` (11, each with a dark mode) and `workspace.style: dense`.
+- `shop` kit rebuilt as a 12-screen online marketplace with its own identity (`workspace.style: market`): 16 marketplace blocks,
+  emoji product pictures, indigo `market-indigo` theme, and `href` links between pages so the exported HTML is a clickable prototype.
+- Exported kit pages are data templates: `data-bind`, `data-each`/`data-item`, `data-progress`, `data-tone-from` mark every
+  text, row and bar that comes from the data; `data/<screen>.json` holds the sample data and `Kit.render(data)` refills
+  a page from any JSON of that shape.
+- Looks (`workspace.look`: classic, soft, glass, flat, neon, editorial) and seven more `fin-*` themes generated from one
+  main color in the reference app's token structure, each with a dark mode. Exported HTML kits switch theme, look and
+  dark mode live. Gallery: `docs/styles.html`.
+- `/ak:vibe` fullstack flow: `vibe-db` (database design), `vibe-core` (`frontend/` Next.js + Tailwind and
+  `backend/` NestJS + Prisma + PostgreSQL starters organized by layer, tests in a separate `test/` tree),
+  `vibe-poc` (real API and database with fixed data, user approval before logic) and `vibe-live`
+  (OpenSpec scenarios, test first, API contract unchanged). Conventions: `references/vibe-fullstack.md`,
+  `vibe-backend.md`, `vibe-frontend.md`.
+- `vibe-render`: contact sheets (several screens of one design direction in one image, plus a comparison
+  of 3-5 directions) and an image-model prompt format.
+- `workspace.shell` option for the menu layout (sidebar, icon rail, top nav). A setting only; no gallery.
+- Kho bộ màu (`docs/palettes.html`): 24 calm palettes, 9 curated from Happy Hues, Flexoki, Catppuccin,
+  Nord and Rosé Pine with designer-style notes, 12 from tweakcn, 3 from Radix. Contrast fixes change
+  lightness only and are logged.
+
 ### Changed
 
+- Docs catalog refactor: the workflow section is now a static diagram with seven stages (no autoplay, no sliding text). Skills open in place instead of stacked popups on `catalog.html`, `vibe.html` and `vibe-specs.html`; links to `#skill-…` open the skill where it is. G0–G9 and the UI-bug example are two tabs. Nav order matches page order and links Visualize/Phong cách.
+- UI bug intake prepares test data and a Unicode click-by-click reproduction for the user before G5.
+- Routine delivery verifies cited JUnit results, every declared UI case, and current Redteam inputs.
+- Added `:redteam` before build. G4 blocks on open findings or review evidence for a different plan revision.
+
+- `/ak` now carries a task from first-use setup through verified handoff. `--ship` continues
+  into release preparation and applicable audit in the same conversation.
+- The reusable project form records sourced setup facts and working rules the user confirmed.
+  Later tasks load the relevant entries and refresh selectively.
+- Build, review, and test share one execution ledger. The checker can verify recorded source
+  identity and catches stale results or open P0/P1 review findings.
+- UI bugs require browser reproduction at G5. UI tickets require current browser results at
+  G8, with an approved golden comparison for visual changes.
 - Renamed `:conflict` stage to `:clarify` (same G2/G5 role — surface spec-vs-code
   questions and record decisions). Worklog artifact filenames also renamed
   (`03-conflict-*.md` → `03-clarify-*.md`).
@@ -18,15 +65,12 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   marking the result `Source: self-analyzed (no upstream artifact)`, so any stage
   can be run standalone. `:confirm` and `:audit` still require real human sign-off;
   `:review`/`:test`/`:fix` still require an actual diff to act on.
-- `:learning` no longer asks unclear business-purpose questions inline — it opens a
+- Deeper `:learning` research opens a
   coaching ticket (`domain-knowledge/coaching-tickets/<NNN>-*.md`, new template
   `templates/domain-knowledge/coaching-ticket.md`) and keeps exploring. `:coaching`
   gained a ticket-answer path: append the answer, re-investigate using it as a lead,
   follow up or self-close (only when the answer doesn't conflict with recorded
   knowledge — contradictions still require explicit user confirm, same as before).
-- `:start` no longer dispatches `:learning`/`:coaching` itself — a G0 failure now
-  stops `:start` and tells the user to run them directly, then call `:start` again.
-  `:learning`/`:coaching` are independent of the delivery pipeline, not steps in it.
 - `:clarify` and `:confirm` UX simplified: `:clarify` now asks all open questions as
   one short numbered list (after a multi-angle BA pass — user-facing/data-state/
   consumer angles — documented in `references/ba-integrity.md`) and accepts one
@@ -60,7 +104,8 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - Added `--claude`, `--cursor`, `--codex`, `--agy`, and `--all` shorthand flags; long-form
   `--host`/`--agent` remains supported and the default is Claude only.
-- Cursor and Codex now install all 16 stage skills as live links instead of stale copies/thin pointers.
+- Cursor and Codex install all stage skills as live links by default. Selecting only `start`
+  includes its delivery dependencies.
 - Antigravity install now rebuilds, validates, and registers the complete bundle through `agy`.
 - Added isolated installer acceptance tests for every host selection and invalid input.
 - Enabled model invocation for all 16 Codex-visible skills and completed the validated Codex interface manifest.
@@ -155,8 +200,8 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **Neutral language:** no project-specific names or hardcoded paths in plugin source.
 - **Token-optimised docs:** all references and skill files written for minimal AI context load.
 
-[Unreleased]: https://github.com/trongdn2405/ak/compare/v0.4.0...HEAD
-[0.4.0]: https://github.com/trongdn2405/ak/releases/tag/v0.4.0
-[0.3.0]: https://github.com/trongdn2405/ak/releases/tag/v0.3.0
-[0.2.0]: https://github.com/trongdn2405/ak/releases/tag/v0.2.0
-[0.1.0]: https://github.com/trongdn2405/ak/releases/tag/v0.1.0
+[Unreleased]: https://github.com/vantrong2405/dev-workflow/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/vantrong2405/dev-workflow/releases/tag/v0.4.0
+[0.3.0]: https://github.com/vantrong2405/dev-workflow/releases/tag/v0.3.0
+[0.2.0]: https://github.com/vantrong2405/dev-workflow/releases/tag/v0.2.0
+[0.1.0]: https://github.com/vantrong2405/dev-workflow/releases/tag/v0.1.0

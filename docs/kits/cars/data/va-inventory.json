@@ -1,0 +1,104 @@
+{
+  "app": "Vạch Đỏ",
+  "blocks": [
+    {
+      "block": "lst-inventory",
+      "style": "vehicle",
+      "title": "Khám phá dòng xe",
+      "description": "Từ fastback bốn chỗ đến SUV gia đình. Chọn mẫu xe để xem cấu hình, khả năng sạc và lịch lái thử.",
+      "lead": true,
+      "action": {
+        "label": "So sánh dòng xe",
+        "href": "va-compare"
+      },
+      "items": [
+        {
+          "title": "Quartz GT",
+          "subtitle": "Fastback điện · Đỏ núi lửa",
+          "tag": "Fastback",
+          "image": "va-cars/coupe.webp",
+          "price": "1,49 tỷ ₫",
+          "facts": [
+            {
+              "label": "Tầm hoạt động",
+              "value": "520 km",
+              "icon": "Route"
+            },
+            {
+              "label": "0–100 km/h",
+              "value": "4,2 giây",
+              "icon": "Gauge"
+            },
+            {
+              "label": "Công suất",
+              "value": "340 kW",
+              "icon": "Zap"
+            }
+          ],
+          "href": "va-quartz"
+        },
+        {
+          "title": "Tidal X",
+          "subtitle": "SUV điện · Xanh băng",
+          "tag": "SUV",
+          "image": "va-cars/suv.webp",
+          "price": "1,28 tỷ ₫",
+          "facts": [
+            {
+              "label": "Tầm hoạt động",
+              "value": "480 km",
+              "icon": "Route"
+            },
+            {
+              "label": "0–100 km/h",
+              "value": "6,8 giây",
+              "icon": "Gauge"
+            },
+            {
+              "label": "Công suất",
+              "value": "210 kW",
+              "icon": "Zap"
+            }
+          ],
+          "href": "va-tidal"
+        },
+        {
+          "title": "Lumen S",
+          "subtitle": "Sedan điện · Bạc champagne",
+          "tag": "Sedan",
+          "image": "va-cars/sedan.webp",
+          "price": "1,19 tỷ ₫",
+          "facts": [
+            {
+              "label": "Tầm hoạt động",
+              "value": "560 km",
+              "icon": "Route"
+            },
+            {
+              "label": "0–100 km/h",
+              "value": "6,2 giây",
+              "icon": "Gauge"
+            },
+            {
+              "label": "Công suất",
+              "value": "235 kW",
+              "icon": "Zap"
+            }
+          ],
+          "href": "va-lumen"
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "Gauge",
+      "title": "Chưa chắc chọn dòng nào?",
+      "description": "Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.",
+      "action": "So sánh dòng xe",
+      "effect": {
+        "kind": "ui-waves"
+      }
+    }
+  ]
+}

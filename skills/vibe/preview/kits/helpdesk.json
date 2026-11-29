@@ -1,0 +1,1574 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-emerald",
+  "font": "Nunito",
+  "workspace": {
+    "mark": "H",
+    "shell": "collapsible",
+    "style": "dense",
+    "look": "glass",
+    "sidebar": "expanded",
+    "user": {
+      "name": "Vũ Hải Yến",
+      "email": "yen@hotronhanh.vn"
+    },
+    "header": {
+      "search": "Tìm ticket, khách hàng, bài viết",
+      "quick": {
+        "label": "Tạo ticket",
+        "icon": "Plus"
+      },
+      "period": "Hôm nay · 27/11",
+      "bell": "6"
+    },
+    "navigation": [
+      {
+        "label": "Hộp thư",
+        "icon": "Inbox",
+        "group": "Làm việc",
+        "badge": "24",
+        "current": true,
+        "href": "hd-inbox"
+      },
+      {
+        "label": "Tổng quan",
+        "icon": "LayoutDashboard",
+        "group": "Làm việc",
+        "href": "hd-dashboard"
+      },
+      {
+        "label": "Khách hàng",
+        "icon": "Users",
+        "group": "Khách hàng",
+        "href": "hd-customers"
+      },
+      {
+        "label": "Trung tâm trợ giúp",
+        "icon": "LifeBuoy",
+        "group": "Khách hàng",
+        "href": "hd-kb"
+      },
+      {
+        "label": "Quy tắc và macro",
+        "icon": "Zap",
+        "group": "Tự động hóa",
+        "href": "hd-rules"
+      }
+    ],
+    "logo": {
+      "mark": "chat"
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "hd-inbox",
+      "label": "Hộp thư",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Hộp thư",
+      "data": {
+        "app": "Hỗ Trợ Nhanh",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:2",
+            "children": [
+              {
+                "block": "hd-tickets",
+                "compact": true,
+                "search": "Tìm trong hộp thư",
+                "tabs": [
+                  {
+                    "label": "Tất cả",
+                    "count": 128
+                  },
+                  {
+                    "label": "Của tôi",
+                    "count": 14
+                  },
+                  {
+                    "label": "Chưa gán",
+                    "count": 9
+                  },
+                  {
+                    "label": "Quá hạn",
+                    "count": 6
+                  }
+                ],
+                "active": 0,
+                "rows": [
+                  {
+                    "id": "#HT-2041",
+                    "subject": "Không đăng nhập được sau khi đổi số điện thoại",
+                    "who": "Đỗ Mai Anh · Thiên Long Phát",
+                    "channel": "Mail",
+                    "priority": "Khẩn",
+                    "level": "urgent",
+                    "sla": {
+                      "label": "còn 12 phút",
+                      "pct": 88,
+                      "state": "warn"
+                    },
+                    "assignee": "Trần Gia Khánh",
+                    "status": "Đang xử lý",
+                    "statusTone": "warning",
+                    "time": "09:14",
+                    "unread": true,
+                    "selected": true,
+                    "href": "hd-ticket"
+                  },
+                  {
+                    "id": "#HT-2040",
+                    "subject": "Hóa đơn tháng 11 bị tính hai lần",
+                    "who": "Vũ Hoài Nam · Gốm Việt",
+                    "channel": "Phone",
+                    "priority": "Cao",
+                    "level": "high",
+                    "sla": {
+                      "label": "quá hạn 25 phút",
+                      "pct": 100,
+                      "state": "late"
+                    },
+                    "assignee": "Lê Thu Trang",
+                    "status": "Mới",
+                    "statusTone": "accent",
+                    "time": "08:52",
+                    "unread": true
+                  },
+                  {
+                    "id": "#HT-2039",
+                    "subject": "Xuất báo cáo Excel bị lỗi font tiếng Việt",
+                    "who": "Ngô Bảo Châu · Nội thất An Cư",
+                    "channel": "MessageCircle",
+                    "priority": "Trung bình",
+                    "level": "normal",
+                    "sla": {
+                      "label": "còn 3 giờ 20 phút",
+                      "pct": 35,
+                      "state": "ok"
+                    },
+                    "assignee": "Vũ Hải Yến",
+                    "status": "Đang xử lý",
+                    "statusTone": "warning",
+                    "time": "08:30"
+                  },
+                  {
+                    "id": "#HT-2038",
+                    "subject": "Xin tăng giới hạn người dùng lên 50",
+                    "who": "Hoàng Gia Huy · Công nghệ Rồng Việt",
+                    "channel": "Globe",
+                    "priority": "Thấp",
+                    "level": "low",
+                    "sla": {
+                      "label": "còn 1 ngày",
+                      "pct": 12,
+                      "state": "ok"
+                    },
+                    "status": "Mới",
+                    "statusTone": "accent",
+                    "time": "08:05",
+                    "unread": true
+                  },
+                  {
+                    "id": "#HT-2037",
+                    "subject": "Ứng dụng di động tự thoát khi quét mã vạch",
+                    "who": "Trịnh Phương Linh · Nhà thuốc Phương Linh",
+                    "channel": "MessageSquare",
+                    "priority": "Cao",
+                    "level": "high",
+                    "sla": {
+                      "label": "còn 48 phút",
+                      "pct": 74,
+                      "state": "warn"
+                    },
+                    "assignee": "Trần Gia Khánh",
+                    "status": "Đang xử lý",
+                    "statusTone": "warning",
+                    "time": "07:48"
+                  },
+                  {
+                    "id": "#HT-2036",
+                    "subject": "Cần hướng dẫn kết nối máy in hóa đơn nhiệt",
+                    "who": "Lâm Quốc Việt · Cà phê Gác Nhỏ",
+                    "channel": "Phone",
+                    "priority": "Trung bình",
+                    "level": "normal",
+                    "sla": {
+                      "label": "còn 5 giờ",
+                      "pct": 20,
+                      "state": "ok"
+                    },
+                    "assignee": "Nguyễn An Bình",
+                    "status": "Chờ khách",
+                    "statusTone": "neutral",
+                    "time": "Hôm qua"
+                  },
+                  {
+                    "id": "#HT-2035",
+                    "subject": "Yêu cầu xuất dữ liệu theo chuẩn hóa đơn mới",
+                    "who": "Mai Thanh Tùng · Vận tải Tân Phát",
+                    "channel": "Mail",
+                    "priority": "Cao",
+                    "level": "high",
+                    "sla": {
+                      "label": "quá hạn 2 giờ",
+                      "pct": 100,
+                      "state": "late"
+                    },
+                    "status": "Mới",
+                    "statusTone": "accent",
+                    "time": "Hôm qua",
+                    "unread": true
+                  },
+                  {
+                    "id": "#HT-2034",
+                    "subject": "Đổi email chủ tài khoản",
+                    "who": "Phan Ngọc Hân · Studio Mộc",
+                    "channel": "Globe",
+                    "priority": "Thấp",
+                    "level": "low",
+                    "sla": {
+                      "label": "còn 2 ngày",
+                      "pct": 8,
+                      "state": "ok"
+                    },
+                    "assignee": "Lê Thu Trang",
+                    "status": "Chờ khách",
+                    "statusTone": "neutral",
+                    "time": "Hôm qua"
+                  }
+                ]
+              },
+              {
+                "block": "hd-thread",
+                "id": "#HT-2041",
+                "subject": "Không đăng nhập được sau khi đổi số điện thoại",
+                "status": "Đang xử lý",
+                "statusTone": "warning",
+                "meta": [
+                  "Email",
+                  "Tạo lúc 09:02 hôm nay",
+                  "Nhóm: Tài khoản và bảo mật"
+                ],
+                "actions": [
+                  {
+                    "label": "Gán",
+                    "icon": "UserPlus"
+                  },
+                  {
+                    "label": "Hợp nhất",
+                    "icon": "Copy"
+                  },
+                  {
+                    "label": "Đóng ticket",
+                    "icon": "Check"
+                  }
+                ],
+                "messages": [
+                  {
+                    "kind": "customer",
+                    "who": "Đỗ Mai Anh",
+                    "role": "Khách hàng",
+                    "time": "09:02",
+                    "channel": "Email",
+                    "paragraphs": [
+                      "Chào anh chị, tôi vừa đổi số điện thoại sang số mới nhưng khi đăng nhập hệ thống vẫn gửi mã OTP về số cũ. Tôi cần vào gấp để chốt đơn hàng cuối ngày.",
+                      "Nhờ bên mình hỗ trợ giúp tôi sớm nhất có thể. Cảm ơn nhiều."
+                    ],
+                    "attachments": [
+                      {
+                        "name": "man-hinh-dang-nhap.png",
+                        "size": "218 KB"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "event",
+                    "who": "Hệ thống gán ticket cho Trần Gia Khánh và nâng ưu tiên lên Khẩn",
+                    "time": "09:04"
+                  },
+                  {
+                    "kind": "agent",
+                    "who": "Trần Gia Khánh",
+                    "role": "Nhân viên hỗ trợ",
+                    "time": "09:11",
+                    "paragraphs": [
+                      "Chào chị Mai Anh, em đã nhận được yêu cầu. Em đang xác minh tài khoản và sẽ cập nhật số điện thoại ngay khi xác minh xong ạ.",
+                      "Chị cho em xin email đăng ký và 4 số cuối CCCD của chủ tài khoản nhé."
+                    ]
+                  },
+                  {
+                    "kind": "customer",
+                    "who": "Đỗ Mai Anh",
+                    "role": "Khách hàng",
+                    "time": "09:14",
+                    "paragraphs": [
+                      "Email đăng ký là maianh.do@thienlongphat.vn, CCCD đuôi 4821. Chị cần xong trước 10 giờ được không em?"
+                    ]
+                  },
+                  {
+                    "kind": "note",
+                    "who": "Trần Gia Khánh",
+                    "role": "Nhân viên hỗ trợ",
+                    "time": "09:16",
+                    "paragraphs": [
+                      "Đã đối chiếu hồ sơ, thông tin khớp. Tài khoản gói Business nên cần trưởng nhóm duyệt đổi số. Yến xác nhận giúp mình nhé."
+                    ]
+                  }
+                ],
+                "reply": {
+                  "tabs": [
+                    "Trả lời khách",
+                    "Ghi chú nội bộ"
+                  ],
+                  "to": "Gửi tới Đỗ Mai Anh · maianh.do@thienlongphat.vn",
+                  "draft": "Chào chị Mai Anh, em là Hải Yến, trưởng nhóm hỗ trợ. Em đã duyệt yêu cầu đổi số điện thoại, chị vui lòng đăng nhập lại và nhận mã OTP về số mới trong 2 phút tới. Nếu cần gì thêm, chị cứ trả lời email này ạ.",
+                  "canned": [
+                    "Xác minh danh tính",
+                    "Đã cập nhật thông tin",
+                    "Chờ phản hồi 24 giờ",
+                    "Cảm ơn và đóng ticket"
+                  ],
+                  "then": "Sau khi gửi: Chờ khách",
+                  "send": "Gửi trả lời"
+                },
+                "effect": {
+                  "kind": "ticket-envelope"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-ticket",
+      "label": "Hộp thư / #HT-2041",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Hộp thư",
+      "data": {
+        "app": "Hỗ Trợ Nhanh",
+        "blocks": [
+          {
+            "block": "banner",
+            "tone": "warning",
+            "icon": "Timer",
+            "title": "SLA phản hồi sắp hết hạn: còn 12 phút",
+            "description": "Ticket Khẩn của khách gói Business. Gửi phản hồi trước 09:30 để giữ đúng cam kết.",
+            "action": "Trả lời ngay",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "hd-thread",
+                "id": "#HT-2041",
+                "subject": "Không đăng nhập được sau khi đổi số điện thoại",
+                "status": "Đang xử lý",
+                "statusTone": "warning",
+                "meta": [
+                  "Email",
+                  "Tạo lúc 09:02 hôm nay",
+                  "Nhóm: Tài khoản và bảo mật"
+                ],
+                "actions": [
+                  {
+                    "label": "Gán",
+                    "icon": "UserPlus"
+                  },
+                  {
+                    "label": "Hợp nhất",
+                    "icon": "Copy"
+                  },
+                  {
+                    "label": "Đóng ticket",
+                    "icon": "Check"
+                  }
+                ],
+                "messages": [
+                  {
+                    "kind": "customer",
+                    "who": "Đỗ Mai Anh",
+                    "role": "Khách hàng",
+                    "time": "09:02",
+                    "channel": "Email",
+                    "paragraphs": [
+                      "Chào anh chị, tôi vừa đổi số điện thoại sang số mới nhưng khi đăng nhập hệ thống vẫn gửi mã OTP về số cũ. Tôi cần vào gấp để chốt đơn hàng cuối ngày.",
+                      "Nhờ bên mình hỗ trợ giúp tôi sớm nhất có thể. Cảm ơn nhiều."
+                    ],
+                    "attachments": [
+                      {
+                        "name": "man-hinh-dang-nhap.png",
+                        "size": "218 KB"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "event",
+                    "who": "Hệ thống gán ticket cho Trần Gia Khánh và nâng ưu tiên lên Khẩn",
+                    "time": "09:04"
+                  },
+                  {
+                    "kind": "agent",
+                    "who": "Trần Gia Khánh",
+                    "role": "Nhân viên hỗ trợ",
+                    "time": "09:11",
+                    "paragraphs": [
+                      "Chào chị Mai Anh, em đã nhận được yêu cầu. Em đang xác minh tài khoản và sẽ cập nhật số điện thoại ngay khi xác minh xong ạ.",
+                      "Chị cho em xin email đăng ký và 4 số cuối CCCD của chủ tài khoản nhé."
+                    ]
+                  },
+                  {
+                    "kind": "customer",
+                    "who": "Đỗ Mai Anh",
+                    "role": "Khách hàng",
+                    "time": "09:14",
+                    "paragraphs": [
+                      "Email đăng ký là maianh.do@thienlongphat.vn, CCCD đuôi 4821. Chị cần xong trước 10 giờ được không em?"
+                    ]
+                  },
+                  {
+                    "kind": "note",
+                    "who": "Trần Gia Khánh",
+                    "role": "Nhân viên hỗ trợ",
+                    "time": "09:16",
+                    "paragraphs": [
+                      "Đã đối chiếu hồ sơ, thông tin khớp. Tài khoản gói Business nên cần trưởng nhóm duyệt đổi số. Yến xác nhận giúp mình nhé."
+                    ]
+                  }
+                ],
+                "reply": {
+                  "tabs": [
+                    "Trả lời khách",
+                    "Ghi chú nội bộ"
+                  ],
+                  "to": "Gửi tới Đỗ Mai Anh · maianh.do@thienlongphat.vn",
+                  "draft": "Chào chị Mai Anh, em là Hải Yến, trưởng nhóm hỗ trợ. Em đã duyệt yêu cầu đổi số điện thoại, chị vui lòng đăng nhập lại và nhận mã OTP về số mới trong 2 phút tới. Nếu cần gì thêm, chị cứ trả lời email này ạ.",
+                  "canned": [
+                    "Xác minh danh tính",
+                    "Đã cập nhật thông tin",
+                    "Chờ phản hồi 24 giờ",
+                    "Cảm ơn và đóng ticket"
+                  ],
+                  "then": "Sau khi gửi: Chờ khách",
+                  "send": "Gửi trả lời"
+                }
+              },
+              {
+                "block": "hd-side",
+                "requester": {
+                  "name": "Đỗ Mai Anh",
+                  "email": "maianh.do@thienlongphat.vn",
+                  "org": "Thiên Long Phát · gói Business",
+                  "stats": [
+                    {
+                      "label": "Ticket",
+                      "value": "14"
+                    },
+                    {
+                      "label": "CSAT",
+                      "value": "4,6"
+                    },
+                    {
+                      "label": "Khách từ",
+                      "value": "2023"
+                    }
+                  ]
+                },
+                "propsTitle": "Thuộc tính",
+                "props": [
+                  {
+                    "label": "Trạng thái",
+                    "value": "Đang xử lý",
+                    "tone": "warning"
+                  },
+                  {
+                    "label": "Ưu tiên",
+                    "value": "Khẩn",
+                    "tone": "error"
+                  },
+                  {
+                    "label": "Phụ trách",
+                    "value": "Trần Gia Khánh"
+                  },
+                  {
+                    "label": "Nhóm",
+                    "value": "Tài khoản và bảo mật"
+                  },
+                  {
+                    "label": "Kênh",
+                    "value": "Email"
+                  },
+                  {
+                    "label": "Loại",
+                    "value": "Sự cố đăng nhập"
+                  }
+                ],
+                "tagsTitle": "Nhãn",
+                "tags": [
+                  "đăng nhập",
+                  "OTP",
+                  "gói business",
+                  "VIP"
+                ],
+                "sla": {
+                  "title": "SLA phản hồi đầu tiên",
+                  "remaining": "12 phút",
+                  "pct": 88,
+                  "state": "warn",
+                  "rows": [
+                    {
+                      "label": "Hạn phản hồi",
+                      "value": "09:30 hôm nay"
+                    },
+                    {
+                      "label": "Hạn giải quyết",
+                      "value": "13:00 hôm nay"
+                    },
+                    {
+                      "label": "Chính sách",
+                      "value": "Business · Khẩn"
+                    }
+                  ]
+                },
+                "relatedTitle": "Ticket liên quan",
+                "related": [
+                  {
+                    "id": "#HT-1987",
+                    "title": "OTP không về khi đổi SIM",
+                    "status": "Đã giải quyết",
+                    "tone": "success"
+                  },
+                  {
+                    "id": "#HT-2012",
+                    "title": "Hỏi về quyền quản trị viên",
+                    "status": "Đã đóng"
+                  },
+                  {
+                    "id": "#HT-2040",
+                    "title": "Hóa đơn tháng 11 tính hai lần",
+                    "status": "Mới",
+                    "tone": "accent",
+                    "href": "hd-inbox"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-dashboard",
+      "label": "Tổng quan",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Tổng quan",
+      "data": {
+        "app": "Hỗ Trợ Nhanh",
+        "blocks": [
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Ticket đang mở",
+                "value": "128",
+                "badge": "+9 so với hôm qua",
+                "icon": "Inbox",
+                "hue": "blue"
+              },
+              {
+                "label": "Đã giải quyết hôm nay",
+                "value": "86",
+                "badge": "+12% so với trung bình",
+                "icon": "CircleCheck",
+                "hue": "green"
+              },
+              {
+                "label": "Điểm hài lòng CSAT",
+                "value": "4,7 / 5",
+                "badge": "312 đánh giá tuần này",
+                "icon": "Star",
+                "hue": "amber"
+              },
+              {
+                "label": "Phản hồi đầu tiên",
+                "value": "12 phút",
+                "badge": "-3 phút so với tuần trước",
+                "icon": "Timer",
+                "hue": "violet"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "chart",
+                "title": "Lượng ticket 14 ngày qua",
+                "icon": "ChartColumn",
+                "hue": "blue",
+                "range": "14 ngày",
+                "legend": [
+                  {
+                    "label": "Mới",
+                    "hue": "blue"
+                  },
+                  {
+                    "label": "Đã giải quyết",
+                    "hue": "green"
+                  }
+                ],
+                "kind": "area",
+                "series": [
+                  {
+                    "key": "moi",
+                    "label": "Mới",
+                    "hue": "blue"
+                  },
+                  {
+                    "key": "xong",
+                    "label": "Đã giải quyết",
+                    "hue": "green"
+                  }
+                ],
+                "data": [
+                  {
+                    "ngay": "14/11",
+                    "moi": 74,
+                    "xong": 70
+                  },
+                  {
+                    "ngay": "15/11",
+                    "moi": 42,
+                    "xong": 48
+                  },
+                  {
+                    "ngay": "16/11",
+                    "moi": 31,
+                    "xong": 36
+                  },
+                  {
+                    "ngay": "17/11",
+                    "moi": 96,
+                    "xong": 82
+                  },
+                  {
+                    "ngay": "18/11",
+                    "moi": 104,
+                    "xong": 98
+                  },
+                  {
+                    "ngay": "19/11",
+                    "moi": 99,
+                    "xong": 101
+                  },
+                  {
+                    "ngay": "20/11",
+                    "moi": 88,
+                    "xong": 90
+                  },
+                  {
+                    "ngay": "21/11",
+                    "moi": 91,
+                    "xong": 85
+                  },
+                  {
+                    "ngay": "22/11",
+                    "moi": 52,
+                    "xong": 55
+                  },
+                  {
+                    "ngay": "23/11",
+                    "moi": 38,
+                    "xong": 41
+                  },
+                  {
+                    "ngay": "24/11",
+                    "moi": 102,
+                    "xong": 94
+                  },
+                  {
+                    "ngay": "25/11",
+                    "moi": 111,
+                    "xong": 97
+                  },
+                  {
+                    "ngay": "26/11",
+                    "moi": 95,
+                    "xong": 99
+                  },
+                  {
+                    "ngay": "27/11",
+                    "moi": 83,
+                    "xong": 86
+                  }
+                ]
+              },
+              {
+                "block": "hd-sla",
+                "title": "Tuân thủ SLA",
+                "icon": "ShieldCheck",
+                "hue": "green",
+                "range": "Tuần này",
+                "items": [
+                  {
+                    "label": "Phản hồi đầu tiên",
+                    "value": 96,
+                    "target": 95,
+                    "display": "96%",
+                    "hint": "Đạt mục tiêu 95%",
+                    "icon": "Timer"
+                  },
+                  {
+                    "label": "Giải quyết ticket Khẩn",
+                    "value": 88,
+                    "target": 90,
+                    "display": "88%",
+                    "hint": "Thiếu 2 điểm so với mục tiêu",
+                    "icon": "Flame"
+                  },
+                  {
+                    "label": "Giải quyết ticket thường",
+                    "value": 93,
+                    "target": 90,
+                    "display": "93%",
+                    "hint": "Đạt mục tiêu 90%",
+                    "icon": "CircleCheck"
+                  },
+                  {
+                    "label": "Phản hồi ngoài giờ",
+                    "value": 71,
+                    "target": 85,
+                    "display": "71%",
+                    "hint": "Cần thêm người trực tối",
+                    "icon": "Moon"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "hd-leaderboard",
+                "title": "Bảng xếp hạng nhân viên",
+                "icon": "Trophy",
+                "hue": "amber",
+                "range": "Tuần này",
+                "columns": [
+                  "Đã giải quyết",
+                  "CSAT",
+                  "Phản hồi"
+                ],
+                "items": [
+                  {
+                    "name": "Lê Thu Trang",
+                    "role": "Nhóm Thanh toán",
+                    "solved": 142,
+                    "csat": "4,9",
+                    "frt": "8 phút",
+                    "share": 100
+                  },
+                  {
+                    "name": "Trần Gia Khánh",
+                    "role": "Nhóm Tài khoản",
+                    "solved": 131,
+                    "csat": "4,8",
+                    "frt": "9 phút",
+                    "share": 92
+                  },
+                  {
+                    "name": "Phạm Duy Tân",
+                    "role": "Nhóm Kỹ thuật",
+                    "solved": 118,
+                    "csat": "4,6",
+                    "frt": "14 phút",
+                    "share": 83
+                  },
+                  {
+                    "name": "Nguyễn An Bình",
+                    "role": "Nhóm Triển khai",
+                    "solved": 97,
+                    "csat": "4,7",
+                    "frt": "11 phút",
+                    "share": 68
+                  },
+                  {
+                    "name": "Vũ Hải Yến",
+                    "role": "Trưởng nhóm",
+                    "solved": 64,
+                    "csat": "4,9",
+                    "frt": "10 phút",
+                    "share": 45
+                  }
+                ]
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-donut",
+                "title": "Ticket theo kênh",
+                "description": "Tuần này",
+                "height": 230,
+                "config": {
+                  "values": [
+                    38,
+                    27,
+                    17,
+                    12,
+                    6
+                  ],
+                  "center": "642",
+                  "caption": "ticket"
+                },
+                "legend": [
+                  {
+                    "label": "Email",
+                    "value": "38%"
+                  },
+                  {
+                    "label": "Chat",
+                    "value": "27%"
+                  },
+                  {
+                    "label": "Điện thoại",
+                    "value": "17%"
+                  },
+                  {
+                    "label": "Zalo",
+                    "value": "12%"
+                  },
+                  {
+                    "label": "Biểu mẫu",
+                    "value": "6%"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-kb",
+      "label": "Trung tâm trợ giúp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Trung tâm trợ giúp",
+      "data": {
+        "app": "Hỗ Trợ Nhanh",
+        "blocks": [
+          {
+            "block": "hd-kb-search",
+            "eyebrow": "Trung tâm trợ giúp",
+            "title": "Chúng tôi có thể giúp gì cho bạn?",
+            "description": "Tìm câu trả lời trong hơn 240 bài hướng dẫn, hoặc gửi yêu cầu để đội hỗ trợ phản hồi trong vài phút.",
+            "placeholder": "Nhập câu hỏi, ví dụ: đổi số điện thoại đăng nhập",
+            "button": "Tìm kiếm",
+            "popularLabel": "Tìm nhiều:",
+            "popular": [
+              "Đổi số điện thoại",
+              "Xuất hóa đơn",
+              "Quên mật khẩu",
+              "Kết nối máy in"
+            ],
+            "image": "team/team-01.webp"
+          },
+          {
+            "block": "hd-categories",
+            "columns": 4,
+            "items": [
+              {
+                "label": "Bắt đầu nhanh",
+                "description": "Tạo tài khoản, mời nhân viên, thiết lập cửa hàng đầu tiên.",
+                "count": "24 bài",
+                "tone": "accent",
+                "href": "hd-article",
+                "icon": "Rocket"
+              },
+              {
+                "label": "Tài khoản và bảo mật",
+                "description": "Đăng nhập, mã OTP, phân quyền và xác thực hai bước.",
+                "count": "31 bài",
+                "tone": "chart",
+                "href": "hd-article",
+                "icon": "ShieldCheck"
+              },
+              {
+                "label": "Hóa đơn và thanh toán",
+                "description": "Gói dịch vụ, xuất hóa đơn điện tử, hoàn tiền.",
+                "count": "38 bài",
+                "tone": "warning",
+                "href": "hd-article",
+                "icon": "Receipt"
+              },
+              {
+                "label": "Kho và đơn hàng",
+                "description": "Nhập xuất kho, kiểm kê, đồng bộ đơn từ sàn.",
+                "count": "46 bài",
+                "tone": "success",
+                "href": "hd-article",
+                "icon": "Package"
+              },
+              {
+                "label": "Thiết bị và máy in",
+                "description": "Máy in nhiệt, máy quét mã vạch, ngăn kéo tiền.",
+                "count": "19 bài",
+                "tone": "neutral",
+                "href": "hd-article",
+                "icon": "Printer"
+              },
+              {
+                "label": "Báo cáo",
+                "description": "Xuất Excel, lịch gửi báo cáo, biểu đồ doanh thu.",
+                "count": "27 bài",
+                "tone": "accent",
+                "href": "hd-article",
+                "icon": "ChartColumn"
+              },
+              {
+                "label": "Tích hợp",
+                "description": "Kết nối sàn thương mại điện tử, kế toán, vận chuyển.",
+                "count": "33 bài",
+                "tone": "chart",
+                "href": "hd-article",
+                "icon": "Link"
+              },
+              {
+                "label": "Ứng dụng di động",
+                "description": "Cài đặt, thông báo, lỗi thường gặp trên iOS và Android.",
+                "count": "22 bài",
+                "tone": "warning",
+                "href": "hd-article",
+                "icon": "Smartphone"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "hd-articles",
+                "title": "Bài viết được xem nhiều",
+                "link": "Xem tất cả",
+                "layout": "list",
+                "items": [
+                  {
+                    "title": "Đổi số điện thoại đăng nhập khi mất SIM cũ",
+                    "excerpt": "Các bước xác minh và cập nhật số điện thoại mới cho tài khoản.",
+                    "category": "Tài khoản",
+                    "views": "12,4 nghìn",
+                    "helpful": "94%",
+                    "updated": "Cập nhật 20/11",
+                    "tone": "chart",
+                    "href": "hd-article",
+                    "icon": "Lock"
+                  },
+                  {
+                    "title": "Xuất hóa đơn điện tử theo chuẩn mới",
+                    "excerpt": "Cấu hình mẫu số, ký hiệu và gửi hóa đơn tự động cho khách.",
+                    "category": "Hóa đơn",
+                    "views": "9,8 nghìn",
+                    "helpful": "91%",
+                    "updated": "Cập nhật 12/11",
+                    "tone": "warning",
+                    "icon": "Receipt"
+                  },
+                  {
+                    "title": "Kết nối máy in nhiệt qua Bluetooth",
+                    "excerpt": "Ghép đôi, chọn khổ giấy 58mm hoặc 80mm và in thử.",
+                    "category": "Thiết bị",
+                    "views": "7,1 nghìn",
+                    "helpful": "89%",
+                    "updated": "Cập nhật 03/11",
+                    "tone": "neutral",
+                    "icon": "Printer"
+                  },
+                  {
+                    "title": "Xuất báo cáo doanh thu ra Excel",
+                    "excerpt": "Chọn kỳ báo cáo, lọc theo chi nhánh và tải tệp .xlsx.",
+                    "category": "Báo cáo",
+                    "views": "5,6 nghìn",
+                    "helpful": "87%",
+                    "updated": "Cập nhật 29/10",
+                    "tone": "accent",
+                    "icon": "ChartColumn"
+                  }
+                ]
+              },
+              {
+                "block": "hd-articles",
+                "title": "Mới cập nhật",
+                "layout": "list",
+                "items": [
+                  {
+                    "title": "Phân quyền nhân viên theo chi nhánh",
+                    "category": "Tài khoản",
+                    "views": "1,2 nghìn",
+                    "helpful": "96%",
+                    "updated": "Hôm qua",
+                    "tone": "success",
+                    "icon": "Users"
+                  },
+                  {
+                    "title": "Quét mã vạch trên điện thoại",
+                    "category": "Ứng dụng",
+                    "views": "860",
+                    "helpful": "90%",
+                    "updated": "25/11",
+                    "tone": "warning",
+                    "icon": "Barcode"
+                  },
+                  {
+                    "title": "Đồng bộ đơn từ sàn thương mại điện tử",
+                    "category": "Tích hợp",
+                    "views": "2,3 nghìn",
+                    "helpful": "92%",
+                    "updated": "24/11",
+                    "tone": "chart",
+                    "icon": "Repeat"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-article",
+      "label": "Trung tâm trợ giúp / Đổi số điện thoại",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Trung tâm trợ giúp",
+      "data": {
+        "app": "Hỗ Trợ Nhanh",
+        "blocks": [
+          {
+            "block": "hd-article",
+            "crumbs": [
+              "Trung tâm trợ giúp",
+              "Tài khoản và bảo mật",
+              "Đổi số điện thoại"
+            ],
+            "title": "Đổi số điện thoại đăng nhập khi mất SIM cũ",
+            "intro": "Nếu bạn không còn nhận được mã OTP ở số điện thoại cũ, hãy làm theo hướng dẫn dưới đây để cập nhật số mới mà không mất dữ liệu cửa hàng.",
+            "author": {
+              "name": "Vũ Hải Yến",
+              "role": "Trưởng nhóm hỗ trợ"
+            },
+            "updated": "Cập nhật 20/11/2026",
+            "readTime": "Đọc 3 phút",
+            "tocTitle": "Trong bài này",
+            "sections": [
+              {
+                "heading": "Trước khi bắt đầu",
+                "paragraphs": [
+                  "Chỉ chủ tài khoản hoặc người được ủy quyền mới có thể đổi số điện thoại. Hãy chuẩn bị giấy tờ để chúng tôi xác minh."
+                ],
+                "steps": [
+                  "Email đã đăng ký tài khoản",
+                  "Mã số thuế hoặc số điện thoại cũ của cửa hàng",
+                  "4 số cuối CCCD của chủ tài khoản"
+                ]
+              },
+              {
+                "heading": "Gửi yêu cầu đổi số",
+                "steps": [
+                  "Mở trang Đăng nhập và chọn \"Không nhận được mã OTP\".",
+                  "Chọn \"Đổi số điện thoại\" rồi nhập email đăng ký.",
+                  "Điền số điện thoại mới và tải ảnh giấy tờ xác minh.",
+                  "Bấm \"Gửi yêu cầu\", hệ thống tạo ticket và gửi mã theo dõi qua email."
+                ],
+                "tip": "Mẹo: yêu cầu gửi trước 17:00 sẽ được xử lý trong ngày làm việc. Khách gói Business được ưu tiên phản hồi trong 30 phút."
+              },
+              {
+                "heading": "Sau khi được duyệt",
+                "paragraphs": [
+                  "Bạn sẽ nhận email xác nhận. Đăng nhập lại, mã OTP lúc này gửi về số mới. Các thiết bị đang đăng nhập bằng số cũ sẽ tự đăng xuất để đảm bảo an toàn."
+                ],
+                "tip": "Lưu ý: không chia sẻ mã OTP cho bất kỳ ai, kể cả nhân viên hỗ trợ.",
+                "tipTone": "warning"
+              }
+            ],
+            "helpful": {
+              "question": "Bài viết này có hữu ích không?",
+              "yes": "Có, đã giải quyết",
+              "no": "Chưa, cần hỗ trợ thêm",
+              "note": "94% trong 1.236 lượt đánh giá thấy bài này hữu ích."
+            }
+          },
+          {
+            "block": "hd-articles",
+            "title": "Bài viết liên quan",
+            "layout": "grid",
+            "items": [
+              {
+                "title": "Bật xác thực hai bước cho tài khoản",
+                "excerpt": "Thêm một lớp bảo vệ bằng ứng dụng xác thực.",
+                "category": "Tài khoản",
+                "views": "4,2 nghìn",
+                "helpful": "95%",
+                "updated": "15/11",
+                "tone": "success",
+                "icon": "ShieldCheck"
+              },
+              {
+                "title": "Phân quyền nhân viên theo chi nhánh",
+                "excerpt": "Giới hạn dữ liệu mỗi nhân viên được xem.",
+                "category": "Tài khoản",
+                "views": "1,2 nghìn",
+                "helpful": "96%",
+                "updated": "Hôm qua",
+                "tone": "accent",
+                "icon": "Users"
+              },
+              {
+                "title": "Khôi phục tài khoản khi quên mật khẩu",
+                "excerpt": "Đặt lại mật khẩu qua email hoặc số điện thoại.",
+                "category": "Tài khoản",
+                "views": "8,9 nghìn",
+                "helpful": "92%",
+                "updated": "02/11",
+                "tone": "warning",
+                "href": "hd-article",
+                "icon": "Key"
+              },
+              {
+                "title": "Liên hệ đội hỗ trợ khi cần gấp",
+                "excerpt": "Hotline, chat và giờ làm việc của các nhóm.",
+                "category": "Bắt đầu",
+                "views": "3,1 nghìn",
+                "helpful": "88%",
+                "updated": "10/11",
+                "tone": "chart",
+                "icon": "Phone"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-customers",
+      "label": "Khách hàng",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Khách hàng",
+      "data": {
+        "app": "Hỗ Trợ Nhanh",
+        "blocks": [
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Tổng khách hàng",
+                "value": "2.418",
+                "badge": "+64 trong tháng",
+                "icon": "Users",
+                "hue": "blue"
+              },
+              {
+                "label": "Khách gói Business",
+                "value": "186",
+                "badge": "Chiếm 41% doanh thu",
+                "icon": "Crown",
+                "hue": "violet"
+              },
+              {
+                "label": "Đang có ticket mở",
+                "value": "97",
+                "badge": "12 khách có từ 2 ticket",
+                "icon": "Inbox",
+                "hue": "amber"
+              },
+              {
+                "label": "Nguy cơ rời bỏ",
+                "value": "14",
+                "badge": "CSAT dưới 3 trong 30 ngày",
+                "icon": "TrendingDown",
+                "hue": "red"
+              }
+            ]
+          },
+          {
+            "block": "hd-customers",
+            "search": "Tìm tên, email, tổ chức",
+            "filters": [
+              "Gói dịch vụ",
+              "CSAT",
+              "Có ticket mở"
+            ],
+            "primary": "Thêm khách hàng",
+            "columns": [
+              "Khách hàng",
+              "Tổ chức",
+              "Gói",
+              "Ticket mở",
+              "CSAT",
+              "Liên hệ gần nhất"
+            ],
+            "rows": [
+              {
+                "name": "Đỗ Mai Anh",
+                "email": "maianh.do@thienlongphat.vn",
+                "org": "Thiên Long Phát",
+                "plan": "Business",
+                "planTone": "accent",
+                "open": "1 / 14",
+                "csat": "4,6",
+                "last": "Hôm nay · email",
+                "href": "hd-ticket"
+              },
+              {
+                "name": "Vũ Hoài Nam",
+                "email": "nam.vu@gomviet.vn",
+                "org": "Gốm Việt",
+                "plan": "Business",
+                "planTone": "accent",
+                "open": "1 / 9",
+                "csat": "3,8",
+                "last": "Hôm nay · điện thoại"
+              },
+              {
+                "name": "Ngô Bảo Châu",
+                "email": "chau.ngo@noithatancu.vn",
+                "org": "Nội thất An Cư",
+                "plan": "Chuẩn",
+                "planTone": "neutral",
+                "open": "1 / 6",
+                "csat": "4,8",
+                "last": "Hôm nay · chat"
+              },
+              {
+                "name": "Hoàng Gia Huy",
+                "email": "huy.hoang@rongviet.tech",
+                "org": "Công nghệ Rồng Việt",
+                "plan": "Dùng thử",
+                "planTone": "warning",
+                "open": "1 / 2",
+                "csat": "—",
+                "last": "Hôm nay · biểu mẫu"
+              },
+              {
+                "name": "Trịnh Phương Linh",
+                "email": "linh.trinh@phuonglinh.vn",
+                "org": "Nhà thuốc Phương Linh",
+                "plan": "Chuẩn",
+                "planTone": "neutral",
+                "open": "1 / 11",
+                "csat": "4,4",
+                "last": "Hôm nay · Zalo"
+              },
+              {
+                "name": "Lâm Quốc Việt",
+                "email": "viet.lam@gacnho.cafe",
+                "org": "Cà phê Gác Nhỏ",
+                "plan": "Chuẩn",
+                "planTone": "neutral",
+                "open": "1 / 5",
+                "csat": "4,9",
+                "last": "Hôm qua · điện thoại"
+              },
+              {
+                "name": "Mai Thanh Tùng",
+                "email": "tung.mai@tanphat.vn",
+                "org": "Vận tải Tân Phát",
+                "plan": "Business",
+                "planTone": "accent",
+                "open": "2 / 21",
+                "csat": "4,1",
+                "last": "Hôm qua · email"
+              },
+              {
+                "name": "Phan Ngọc Hân",
+                "email": "han.phan@studiomoc.vn",
+                "org": "Studio Mộc",
+                "plan": "Dùng thử",
+                "planTone": "warning",
+                "open": "0 / 1",
+                "csat": "5,0",
+                "last": "24/11 · chat"
+              },
+              {
+                "name": "Đinh Thế Anh",
+                "email": "anh.dinh@bachhoaxanh24.vn",
+                "org": "Bách hóa Xanh 24",
+                "plan": "Business",
+                "planTone": "accent",
+                "open": "0 / 17",
+                "csat": "2,6",
+                "last": "19/11 · email"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-rules",
+      "label": "Quy tắc và macro",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Quy tắc và macro",
+      "data": {
+        "app": "Hỗ Trợ Nhanh",
+        "blocks": [
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Quy tắc đang bật",
+                "value": "18 / 23",
+                "badge": "5 đang tắt",
+                "icon": "Zap",
+                "hue": "violet",
+                "effect": {
+                  "kind": "ui-orbit"
+                }
+              },
+              {
+                "label": "Ticket tự xử lý tuần này",
+                "value": "412",
+                "badge": "64% tổng số ticket",
+                "icon": "Sparkles",
+                "hue": "green"
+              },
+              {
+                "label": "Giờ làm tiết kiệm",
+                "value": "36 giờ",
+                "badge": "+8 giờ so với tuần trước",
+                "icon": "Hourglass",
+                "hue": "blue"
+              },
+              {
+                "label": "Macro dùng nhiều nhất",
+                "value": "Xác minh danh tính",
+                "badge": "186 lượt trong tuần",
+                "icon": "Reply",
+                "hue": "amber"
+              }
+            ]
+          },
+          {
+            "block": "chips",
+            "items": [
+              "Tất cả 23",
+              "Tự động 12",
+              "Macro 7",
+              "SLA 4"
+            ],
+            "active": 0
+          },
+          {
+            "block": "hd-rules",
+            "search": "Tìm quy tắc hoặc macro",
+            "filters": [
+              "Loại",
+              "Trạng thái"
+            ],
+            "primary": "Tạo quy tắc",
+            "columns": [
+              "Tên",
+              "Loại",
+              "Điều kiện và hành động",
+              "Lượt chạy tuần này",
+              "Trạng thái"
+            ],
+            "rows": [
+              {
+                "name": "Gán ticket Thanh toán cho Lê Thu Trang",
+                "description": "Tự động theo nhóm khi tiêu đề chứa \"hóa đơn\" hoặc \"thanh toán\".",
+                "type": "Tự động",
+                "typeTone": "accent",
+                "trigger": "Tiêu đề chứa \"hóa đơn\"",
+                "action": "Gán cho nhóm Thanh toán",
+                "runs": "138",
+                "on": true,
+                "status": "Đang bật"
+              },
+              {
+                "name": "Nâng ưu tiên khách gói Business",
+                "description": "Ticket từ khách Business tự lên mức Cao.",
+                "type": "Tự động",
+                "typeTone": "accent",
+                "trigger": "Khách thuộc gói Business",
+                "action": "Đặt ưu tiên Cao",
+                "runs": "97",
+                "on": true,
+                "status": "Đang bật"
+              },
+              {
+                "name": "Nhắc khi SLA còn 15 phút",
+                "description": "Gửi thông báo cho người phụ trách và trưởng nhóm.",
+                "type": "SLA",
+                "typeTone": "warning",
+                "trigger": "SLA phản hồi còn dưới 15 phút",
+                "action": "Thông báo Slack và email",
+                "runs": "64",
+                "on": true,
+                "status": "Đang bật"
+              },
+              {
+                "name": "Xác minh danh tính",
+                "description": "Mẫu trả lời xin thông tin xác minh tài khoản.",
+                "type": "Macro",
+                "typeTone": "success",
+                "trigger": "Nhân viên chọn thủ công",
+                "action": "Chèn mẫu, đặt trạng thái Chờ khách",
+                "runs": "186",
+                "on": true,
+                "status": "Đang bật"
+              },
+              {
+                "name": "Tự đóng ticket chờ khách 7 ngày",
+                "description": "Đóng ticket nếu khách không trả lời.",
+                "type": "Tự động",
+                "typeTone": "accent",
+                "trigger": "Chờ khách quá 7 ngày",
+                "action": "Gửi lời cảm ơn rồi đóng",
+                "runs": "41",
+                "on": true,
+                "status": "Đang bật"
+              },
+              {
+                "name": "Khảo sát CSAT sau khi đóng",
+                "description": "Gửi 1 câu hỏi hài lòng qua email.",
+                "type": "Tự động",
+                "typeTone": "accent",
+                "trigger": "Ticket chuyển sang Đã đóng",
+                "action": "Gửi khảo sát sau 2 giờ",
+                "runs": "312",
+                "on": true,
+                "status": "Đang bật"
+              },
+              {
+                "name": "Chuyển ticket ngoài giờ cho ca tối",
+                "description": "Tạm tắt cho đến khi tuyển đủ nhân sự.",
+                "type": "Tự động",
+                "typeTone": "accent",
+                "trigger": "Tạo ngoài 08:00 - 21:00",
+                "action": "Gán nhóm ca tối",
+                "runs": "0",
+                "on": false,
+                "status": "Đang tắt"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-empty",
+      "label": "Hộp thư / Hết ticket",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Hộp thư",
+      "data": {
+        "app": "Hỗ Trợ Nhanh",
+        "blocks": [
+          {
+            "block": "tabs",
+            "items": [
+              "Tất cả 0",
+              "Của tôi 0",
+              "Chưa gán 0",
+              "Quá hạn 0"
+            ],
+            "active": 0
+          },
+          {
+            "block": "empty",
+            "icon": "CircleCheck",
+            "title": "Hộp thư trống, hết ticket rồi!",
+            "description": "Bạn đã xử lý hết yêu cầu. Thời gian phản hồi trung bình hôm nay là 9 phút, nhanh nhất tuần này.",
+            "action": "Xem ticket đã đóng",
+            "effect": {
+              "kind": "ui-success"
+            }
+          },
+          {
+            "block": "hd-articles",
+            "title": "Lúc rảnh, bạn có thể",
+            "layout": "list",
+            "items": [
+              {
+                "title": "3 bài hướng dẫn đang chờ duyệt",
+                "excerpt": "Đọc lại và xuất bản các bài do đồng nghiệp soạn.",
+                "category": "Trung tâm trợ giúp",
+                "updated": "Hôm nay",
+                "tone": "accent",
+                "icon": "NotebookPen"
+              },
+              {
+                "title": "Ticket đã giải quyết có CSAT dưới 3",
+                "excerpt": "Xem lại cách xử lý để rút kinh nghiệm cho cả nhóm.",
+                "category": "Chất lượng",
+                "updated": "Tuần này",
+                "tone": "warning",
+                "icon": "Search"
+              },
+              {
+                "title": "Câu hỏi lặp lại nhiều lần chưa có bài viết",
+                "excerpt": "Biến câu trả lời hay thành macro hoặc bài hướng dẫn.",
+                "category": "Tự động hóa",
+                "updated": "Tuần này",
+                "tone": "success",
+                "icon": "Lightbulb"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "app": "Nói Mỗi Ngày",
+  "blocks": [
+    {
+      "kind": "word-sphere",
+      "block": "fx-stage",
+      "eyebrow": "Lộ trình giao tiếp A1–B1",
+      "title": "Tiếng Anh cho chuyện mỗi ngày.",
+      "description": "Tập nói bằng tình huống thật, ghi nhớ từ vựng theo ngữ cảnh và thấy mình tiến bộ sau mỗi bài ngắn.",
+      "actions": [
+        {
+          "label": "Học bài hôm nay",
+          "href": "en-lesson",
+          "primary": true
+        },
+        {
+          "label": "Xem lộ trình",
+          "href": "en-path"
+        }
+      ],
+      "height": 480,
+      "tone": "light",
+      "image": "course-language/course-language-01.webp"
+    },
+    {
+      "block": "li-path",
+      "title": "Tiếng Anh trong đời sống",
+      "description": "Mỗi bài đặt bạn vào một tình huống quen thuộc.",
+      "action": {
+        "label": "Tất cả bài học",
+        "href": "en-path"
+      },
+      "items": [
+        {
+          "title": "Gọi món ở quán cà phê",
+          "description": "Gọi đồ uống, chọn kích cỡ và hỏi giá bằng tiếng Anh.",
+          "level": "A1 · Tình huống 01",
+          "duration": "8 phút",
+          "image": "coffee/coffee-06.webp",
+          "status": "Đang học",
+          "href": "en-lesson"
+        },
+        {
+          "title": "Hỏi đường trong thành phố",
+          "description": "Tìm ga tàu và xác nhận xem bạn cần rẽ ở đâu.",
+          "level": "A1 · Tình huống 02",
+          "duration": "10 phút",
+          "image": "london/tower-bridge-02.webp",
+          "status": "Sắp mở"
+        },
+        {
+          "title": "Chào đồng nghiệp mới",
+          "description": "Giới thiệu bản thân và bắt đầu cuộc trò chuyện.",
+          "level": "A2 · Tình huống 03",
+          "duration": "12 phút",
+          "image": "office/office-02.webp",
+          "status": "Sắp mở"
+        }
+      ]
+    }
+  ]
+}

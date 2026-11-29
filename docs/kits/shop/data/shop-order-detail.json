@@ -1,0 +1,140 @@
+{
+  "app": "Chợ Xinh",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "1:5",
+      "children": [
+        {
+          "block": "account-menu",
+          "user": {
+            "name": "minh.an",
+            "sub": "Sửa hồ sơ",
+            "image": "portrait-man/portrait-man-04.webp"
+          },
+          "items": [
+            {
+              "label": "Tài khoản của tôi",
+              "icon": "User",
+              "active": false,
+              "href": "shop-account"
+            },
+            {
+              "label": "Đơn mua",
+              "icon": "Receipt",
+              "active": true,
+              "href": "shop-orders"
+            },
+            {
+              "label": "Thông báo",
+              "icon": "Bell",
+              "badge": "5"
+            },
+            {
+              "label": "Kho voucher",
+              "icon": "Ticket",
+              "active": false,
+              "href": "shop-vouchers"
+            },
+            {
+              "label": "Điểm thưởng",
+              "icon": "Banknote"
+            }
+          ]
+        },
+        {
+          "block": "tracking",
+          "title": "Đơn 2611A8F3K9 · Đã hoàn thành",
+          "steps": [
+            {
+              "title": "Giao hàng thành công",
+              "time": "28/11/2026 09:12",
+              "note": "Đơn hàng đã được giao đến Nguyễn Minh An.",
+              "done": true,
+              "current": true
+            },
+            {
+              "title": "Đang giao hàng",
+              "time": "28/11/2026 07:40",
+              "note": "Shipper Trần Văn B đang giao: 0912 345 678",
+              "done": true
+            },
+            {
+              "title": "Đã đến bưu cục Quận 1",
+              "time": "27/11/2026 21:05",
+              "done": true
+            },
+            {
+              "title": "Đã rời kho phân loại TP. Hồ Chí Minh",
+              "time": "27/11/2026 14:30",
+              "done": true
+            },
+            {
+              "title": "Người bán đã gửi hàng",
+              "time": "26/11/2026 16:20",
+              "done": true
+            },
+            {
+              "title": "Đã đặt hàng",
+              "time": "26/11/2026 10:02",
+              "done": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "address",
+      "title": "Địa chỉ nhận hàng",
+      "name": "Nguyễn Minh An",
+      "phone": "(+84) 901 234 567",
+      "address": "25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh"
+    },
+    {
+      "block": "order-cards",
+      "orders": [
+        {
+          "shop": "Áo Thun Store Official",
+          "favorite": true,
+          "status": "Hoàn thành",
+          "statusTone": "success",
+          "lines": [
+            {
+              "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+              "variant": "Trắng, M",
+              "price": "189.000",
+              "oldPrice": "249.000",
+              "qty": 2,
+              "image": "tshirt/tshirt-01.webp",
+              "tone": "accent",
+              "href": "shop-product"
+            },
+            {
+              "name": "Nón lưỡi trai thêu chữ unisex phong cách",
+              "variant": "Đen",
+              "price": "59.000",
+              "oldPrice": "99.000",
+              "qty": 1,
+              "image": "cap/cap-04.webp",
+              "tone": "neutral",
+              "href": "shop-product"
+            }
+          ],
+          "total": "₫437.000",
+          "caption": "Đánh giá sản phẩm trước 05/12/2026 để nhận 200 điểm",
+          "actions": [
+            {
+              "label": "Đánh giá",
+              "primary": true,
+              "href": "shop-order-detail"
+            },
+            {
+              "label": "Mua lại",
+              "href": "shop-product"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

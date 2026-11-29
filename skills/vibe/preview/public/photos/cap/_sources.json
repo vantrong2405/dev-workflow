@@ -1,0 +1,50 @@
+[
+ {
+  "file": "cap/cap-01.webp",
+  "set": "cap",
+  "pexels": 26956136,
+  "url": "https://www.pexels.com/photo/26956136/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "cap/cap-03.webp",
+  "set": "cap",
+  "pexels": 26956139,
+  "url": "https://www.pexels.com/photo/26956139/",
+  "w": 640,
+  "h": 380
+ },
+ {
+  "file": "cap/cap-06.webp",
+  "set": "cap",
+  "pexels": 16063768,
+  "url": "https://www.pexels.com/photo/16063768/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "cap/cap-05.webp",
+  "set": "cap",
+  "pexels": 14868398,
+  "url": "https://www.pexels.com/photo/14868398/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "cap/cap-04.webp",
+  "set": "cap",
+  "pexels": 9558763,
+  "url": "https://www.pexels.com/photo/9558763/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "cap/cap-02.webp",
+  "set": "cap",
+  "pexels": 9558689,
+  "url": "https://www.pexels.com/photo/9558689/",
+  "w": 640,
+  "h": 960
+ }
+]

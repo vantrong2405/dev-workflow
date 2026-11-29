@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-teal",
+  "mode": "dark",
+  "font": "Inter",
+  "workspace": {
+    "logo": {
+      "mark": "wave"
+    },
+    "shell": "top-nav",
+    "style": "market",
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "href": "mu-home"
+      },
+      {
+        "label": "Khám phá",
+        "href": "mu-discover"
+      },
+      {
+        "label": "Danh sách phát",
+        "href": "mu-playlist"
+      },
+      {
+        "label": "Thư viện",
+        "href": "mu-library"
+      }
+    ],
+    "market": {
+      "home": "mu-home",
+      "menu": [
+        {
+          "label": "Trang chủ",
+          "href": "mu-home"
+        },
+        {
+          "label": "Khám phá",
+          "href": "mu-discover"
+        },
+        {
+          "label": "Danh sách phát",
+          "href": "mu-playlist"
+        },
+        {
+          "label": "Thư viện",
+          "href": "mu-library"
+        }
+      ],
+      "actions": [
+        {
+          "icon": "Headphones",
+          "label": "Đang nghe thử",
+          "href": "mu-player"
+        },
+        {
+          "icon": "Bookmark",
+          "label": "Thư viện",
+          "href": "mu-library"
+        }
+      ]
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "mu-home",
+      "label": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Trang chủ",
+      "data": {
+        "app": "Sóng Âm",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "vinyl-deck",
+            "tone": "dark",
+            "height": 480,
+            "eyebrow": "Tuyển tập tháng 11",
+            "title": "Thành phố chậm lại.",
+            "description": "Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ.",
+            "actions": [
+              {
+                "label": "Mở tuyển tập",
+                "href": "mu-playlist",
+                "primary": true
+              },
+              {
+                "label": "Khám phá",
+                "href": "mu-discover"
+              }
+            ],
+            "image": "ho-chi-minh/skyline-03.webp",
+            "config": {
+              "label": "SÓNG ÂM"
+            }
+          },
+          {
+            "block": "mu-collection",
+            "title": "Chọn một nhịp để nghe",
+            "items": [
+              {
+                "title": "Sài Gòn sau 10 giờ",
+                "detail": "4 bài · Nhạc cho đường về muộn",
+                "image": "ho-chi-minh/skyline-03.webp",
+                "genre": "Lo-fi",
+                "href": "mu-playlist"
+              },
+              {
+                "title": "Chạm vào sương",
+                "detail": "Lam Vũ · EP",
+                "image": "da-lat/mist-01.webp",
+                "genre": "Ambient",
+                "href": "mu-album"
+              },
+              {
+                "title": "Đèn qua hiên",
+                "detail": "Guitar và tiếng phố nhỏ",
+                "image": "hoi-an/lanterns-02.webp",
+                "genre": "Acoustic"
+              },
+              {
+                "title": "Gió đổi chiều",
+                "detail": "Không lời cho giờ tập trung",
+                "image": "ha-long/bay-04.webp",
+                "genre": "Chillhop"
+              }
+            ],
+            "action": {
+              "label": "Xem bộ sưu tập",
+              "href": "mu-discover"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "mu-discover",
+      "label": "Khám phá",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Khám phá",
+      "data": {
+        "app": "Sóng Âm",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Khám phá âm nhạc",
+            "description": "Tuyển tập theo tâm trạng và những bản thu mới từ nghệ sĩ độc lập."
+          },
+          {
+            "block": "mu-collection",
+            "title": "Tuyển tập và phát hành mới",
+            "items": [
+              {
+                "title": "Sài Gòn sau 10 giờ",
+                "detail": "4 bài · Nhạc cho đường về muộn",
+                "image": "ho-chi-minh/skyline-03.webp",
+                "genre": "Lo-fi",
+                "href": "mu-playlist"
+              },
+              {
+                "title": "Chạm vào sương",
+                "detail": "Lam Vũ · EP",
+                "image": "da-lat/mist-01.webp",
+                "genre": "Ambient",
+                "href": "mu-album"
+              },
+              {
+                "title": "Đèn qua hiên",
+                "detail": "Guitar và tiếng phố nhỏ",
+                "image": "hoi-an/lanterns-02.webp",
+                "genre": "Acoustic"
+              },
+              {
+                "title": "Gió đổi chiều",
+                "detail": "Không lời cho giờ tập trung",
+                "image": "ha-long/bay-04.webp",
+                "genre": "Chillhop"
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Headphones",
+            "title": "Phát hành mới mỗi thứ Sáu",
+            "description": "Nghệ sĩ độc lập gửi bản thu mới vào cuối tuần. Lưu tuyển tập để nghe lại khi bạn cần chậm lại.",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          },
+          {
+            "block": "mu-tracks",
+            "title": "Bản thu có thể nghe thử",
+            "items": [
+              {
+                "title": "Qua ô cửa sổ",
+                "artist": "Lam Vũ",
+                "duration": "02:48",
+                "image": "da-lat/mist-01.webp",
+                "href": "mu-player"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mu-playlist",
+      "label": "Sài Gòn sau 10 giờ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Danh sách phát",
+      "data": {
+        "app": "Sóng Âm",
+        "blocks": [
+          {
+            "block": "mu-record",
+            "title": "Sài Gòn sau 10 giờ",
+            "eyebrow": "Danh sách phát",
+            "artist": "Sóng Âm tuyển chọn",
+            "description": "Một chuyến về nhà qua những con đường còn sáng đèn. Piano, tiếng mưa và nhịp trống thưa.",
+            "image": "ho-chi-minh/skyline-03.webp",
+            "meta": "Lo-fi · 4 bài · 12 phút 41 giây",
+            "action": {
+              "label": "Nghe thử bài mở đầu",
+              "href": "mu-player"
+            }
+          },
+          {
+            "block": "mu-tracks",
+            "title": "Trong danh sách phát",
+            "items": [
+              {
+                "title": "Qua ô cửa sổ",
+                "artist": "Lam Vũ",
+                "duration": "02:48",
+                "image": "da-lat/mist-01.webp",
+                "href": "mu-player"
+              },
+              {
+                "title": "Đèn vàng cuối phố",
+                "artist": "Mộc Linh",
+                "duration": "03:12",
+                "image": "ho-chi-minh/skyline-03.webp"
+              },
+              {
+                "title": "Tách trà thứ hai",
+                "artist": "Hạ Mộc",
+                "duration": "02:36",
+                "image": "hoi-an/lanterns-02.webp"
+              },
+              {
+                "title": "Khoảng lặng",
+                "artist": "Vũ An",
+                "duration": "04:05",
+                "image": "course-music/course-music-04.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mu-album",
+      "label": "Chạm vào sương",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Khám phá",
+      "data": {
+        "app": "Sóng Âm",
+        "blocks": [
+          {
+            "block": "mu-record",
+            "title": "Chạm vào sương",
+            "eyebrow": "EP · Ambient",
+            "artist": "Lam Vũ",
+            "description": "Ba bản thu nhỏ được viết vào những buổi sáng mờ sương, với piano và tiếng dây ngân nhẹ.",
+            "image": "da-lat/mist-01.webp",
+            "meta": "2026 · 3 bài · 10 phút 02 giây",
+            "action": {
+              "label": "Nghe thử EP",
+              "href": "mu-player"
+            }
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "mu-tracks",
+                "title": "Danh sách bài hát",
+                "items": [
+                  {
+                    "title": "Qua ô cửa sổ",
+                    "artist": "Lam Vũ",
+                    "duration": "02:48",
+                    "image": "da-lat/mist-01.webp",
+                    "href": "mu-player"
+                  },
+                  {
+                    "title": "Bên sườn đồi",
+                    "artist": "Lam Vũ",
+                    "duration": "03:28",
+                    "image": "da-lat/mist-01.webp"
+                  },
+                  {
+                    "title": "Nắng tới muộn",
+                    "artist": "Lam Vũ",
+                    "duration": "03:46",
+                    "image": "da-lat/mist-01.webp"
+                  }
+                ]
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-donut",
+                "title": "Thời lượng EP",
+                "description": "Mỗi bài chiếm bao nhiêu trong 10 phút 02 giây.",
+                "height": 240,
+                "config": {
+                  "values": [
+                    168,
+                    208,
+                    226
+                  ],
+                  "center": "10:02",
+                  "caption": "3 bài"
+                },
+                "legend": [
+                  {
+                    "label": "Qua ô cửa sổ",
+                    "value": "02:48"
+                  },
+                  {
+                    "label": "Bên sườn đồi",
+                    "value": "03:28"
+                  },
+                  {
+                    "label": "Nắng tới muộn",
+                    "value": "03:46"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mu-player",
+      "label": "Qua ô cửa sổ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Khám phá",
+      "data": {
+        "app": "Sóng Âm",
+        "blocks": [
+          {
+            "block": "mu-player",
+            "title": "Qua ô cửa sổ",
+            "artist": "Lam Vũ · Chạm vào sương",
+            "image": "da-lat/mist-01.webp",
+            "description": "Bản nghe thử 8 giây với tiếng phím và giai điệu rải chậm.",
+            "back": {
+              "label": "Về EP Chạm vào sương",
+              "href": "mu-album"
+            }
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "mu-tracks",
+                "title": "Cùng tuyển tập Sài Gòn sau 10 giờ",
+                "items": [
+                  {
+                    "title": "Đèn vàng cuối phố",
+                    "artist": "Mộc Linh",
+                    "duration": "03:12",
+                    "image": "ho-chi-minh/skyline-03.webp"
+                  },
+                  {
+                    "title": "Tách trà thứ hai",
+                    "artist": "Hạ Mộc",
+                    "duration": "02:36",
+                    "image": "hoi-an/lanterns-02.webp"
+                  },
+                  {
+                    "title": "Khoảng lặng",
+                    "artist": "Vũ An",
+                    "duration": "04:05",
+                    "image": "course-music/course-music-04.webp"
+                  }
+                ]
+              },
+              {
+                "block": "fx-panel",
+                "kind": "music-equalizer",
+                "title": "Đang phát",
+                "description": "Qua ô cửa sổ · Lam Vũ",
+                "height": 260
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mu-library",
+      "label": "Thư viện trống",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Thư viện",
+      "data": {
+        "app": "Sóng Âm",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Thư viện",
+            "description": "Nơi bạn có thể quay lại các album và tuyển tập đã lưu."
+          },
+          {
+            "block": "mu-empty",
+            "title": "Chưa có nội dung đã lưu",
+            "description": "Khám phá những tuyển tập theo tâm trạng và các EP mới của nghệ sĩ độc lập.",
+            "action": {
+              "label": "Khám phá âm nhạc",
+              "href": "mu-discover"
+            }
+          },
+          {
+            "block": "mu-collection",
+            "title": "Gợi ý để bắt đầu",
+            "items": [
+              {
+                "title": "Sài Gòn sau 10 giờ",
+                "detail": "4 bài · Nhạc cho đường về muộn",
+                "image": "ho-chi-minh/skyline-03.webp",
+                "genre": "Lo-fi",
+                "href": "mu-playlist"
+              },
+              {
+                "title": "Chạm vào sương",
+                "detail": "Lam Vũ · EP",
+                "image": "da-lat/mist-01.webp",
+                "genre": "Ambient",
+                "href": "mu-album"
+              },
+              {
+                "title": "Đèn qua hiên",
+                "detail": "Guitar và tiếng phố nhỏ",
+                "image": "hoi-an/lanterns-02.webp",
+                "genre": "Acoustic"
+              },
+              {
+                "title": "Gió đổi chiều",
+                "detail": "Không lời cho giờ tập trung",
+                "image": "ha-long/bay-04.webp",
+                "genre": "Chillhop"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

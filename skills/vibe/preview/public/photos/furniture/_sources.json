@@ -1,0 +1,50 @@
+[
+ {
+  "file": "furniture/furniture-01.webp",
+  "set": "furniture",
+  "pexels": 7018400,
+  "url": "https://www.pexels.com/photo/7018400/",
+  "w": 640,
+  "h": 490
+ },
+ {
+  "file": "furniture/furniture-02.webp",
+  "set": "furniture",
+  "pexels": 4846097,
+  "url": "https://www.pexels.com/photo/4846097/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "furniture/furniture-03.webp",
+  "set": "furniture",
+  "pexels": 6480707,
+  "url": "https://www.pexels.com/photo/6480707/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "furniture/furniture-04.webp",
+  "set": "furniture",
+  "pexels": 12269764,
+  "url": "https://www.pexels.com/photo/12269764/",
+  "w": 640,
+  "h": 640
+ },
+ {
+  "file": "furniture/furniture-05.webp",
+  "set": "furniture",
+  "pexels": 8066334,
+  "url": "https://www.pexels.com/photo/8066334/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "furniture/furniture-06.webp",
+  "set": "furniture",
+  "pexels": 4278985,
+  "url": "https://www.pexels.com/photo/4278985/",
+  "w": 640,
+  "h": 960
+ }
+]

@@ -1,0 +1,2127 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-violet",
+  "font": "Be Vietnam Pro",
+  "workspace": {
+    "mark": "K",
+    "shell": "grouped",
+    "style": "dense",
+    "look": "flat",
+    "sidebar": "expanded",
+    "user": {
+      "name": "Lê Hoàng Nam",
+      "email": "nam@khachquy.vn"
+    },
+    "header": {
+      "search": "Tìm khách hàng, deal, công ty",
+      "quick": {
+        "label": "Thêm deal",
+        "icon": "Plus"
+      },
+      "period": "Tháng 11 · 2026",
+      "bell": "4"
+    },
+    "navigation": [
+      {
+        "label": "Tổng quan",
+        "icon": "LayoutDashboard",
+        "group": "Bán hàng",
+        "current": true,
+        "href": "cr-home"
+      },
+      {
+        "label": "Pipeline",
+        "icon": "SquareKanban",
+        "group": "Bán hàng",
+        "href": "cr-pipeline"
+      },
+      {
+        "label": "Leads",
+        "icon": "Inbox",
+        "group": "Bán hàng",
+        "badge": "12",
+        "href": "cr-leads"
+      },
+      {
+        "label": "Liên hệ",
+        "icon": "Contact",
+        "group": "Khách hàng",
+        "href": "cr-contacts"
+      },
+      {
+        "label": "Lịch & việc",
+        "icon": "CalendarDays",
+        "group": "Công việc",
+        "badge": "5",
+        "href": "cr-calendar"
+      },
+      {
+        "label": "Báo cáo",
+        "icon": "ChartPie",
+        "group": "Phân tích",
+        "href": "cr-reports"
+      }
+    ],
+    "logo": {
+      "mark": "gem"
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "cr-home",
+      "label": "Tổng quan",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Tổng quan",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Giá trị pipeline",
+                "value": "6.129.000.000₫",
+                "badge": "13 deal đang mở",
+                "icon": "Briefcase",
+                "hue": "violet",
+                "effect": {
+                  "kind": "pipeline-flow"
+                }
+              },
+              {
+                "label": "Thắng tháng này",
+                "value": "720.000.000₫",
+                "badge": "+18% so với tháng 10",
+                "icon": "Trophy",
+                "hue": "green"
+              },
+              {
+                "label": "Tỷ lệ chuyển đổi",
+                "value": "27,4%",
+                "badge": "+2,1 điểm so với quý trước",
+                "icon": "Target",
+                "hue": "blue"
+              },
+              {
+                "label": "Giá trị TB mỗi deal",
+                "value": "471.460.000₫",
+                "badge": "-3% so với tháng 10",
+                "icon": "Coins",
+                "hue": "amber"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:2",
+            "children": [
+              {
+                "block": "cr-funnel",
+                "title": "Phễu bán hàng",
+                "icon": "Layers",
+                "hue": "violet",
+                "range": "Quý 4",
+                "stages": [
+                  {
+                    "label": "Leads",
+                    "count": 412,
+                    "value": "8,2 tỷ ₫",
+                    "rate": "41%"
+                  },
+                  {
+                    "label": "Liên hệ",
+                    "count": 168,
+                    "value": "5,6 tỷ ₫",
+                    "rate": "44%"
+                  },
+                  {
+                    "label": "Báo giá",
+                    "count": 74,
+                    "value": "3,9 tỷ ₫",
+                    "rate": "51%"
+                  },
+                  {
+                    "label": "Đàm phán",
+                    "count": 38,
+                    "value": "2,4 tỷ ₫",
+                    "rate": "55%"
+                  },
+                  {
+                    "label": "Thắng",
+                    "count": 21,
+                    "value": "1,6 tỷ ₫"
+                  }
+                ]
+              },
+              {
+                "block": "chart",
+                "title": "Doanh thu so với mục tiêu",
+                "icon": "TrendingUp",
+                "hue": "green",
+                "range": "7 tháng",
+                "legend": [
+                  {
+                    "label": "Doanh thu",
+                    "hue": "violet"
+                  },
+                  {
+                    "label": "Mục tiêu",
+                    "hue": "amber"
+                  }
+                ],
+                "kind": "area",
+                "series": [
+                  {
+                    "key": "doanhthu",
+                    "label": "Doanh thu (triệu ₫)",
+                    "hue": "violet"
+                  },
+                  {
+                    "key": "muctieu",
+                    "label": "Mục tiêu (triệu ₫)",
+                    "hue": "amber"
+                  }
+                ],
+                "data": [
+                  {
+                    "thang": "Th.5",
+                    "doanhthu": 480,
+                    "muctieu": 600
+                  },
+                  {
+                    "thang": "Th.6",
+                    "doanhthu": 560,
+                    "muctieu": 600
+                  },
+                  {
+                    "thang": "Th.7",
+                    "doanhthu": 610,
+                    "muctieu": 650
+                  },
+                  {
+                    "thang": "Th.8",
+                    "doanhthu": 540,
+                    "muctieu": 650
+                  },
+                  {
+                    "thang": "Th.9",
+                    "doanhthu": 720,
+                    "muctieu": 700
+                  },
+                  {
+                    "thang": "Th.10",
+                    "doanhthu": 610,
+                    "muctieu": 700
+                  },
+                  {
+                    "thang": "Th.11",
+                    "doanhthu": 720,
+                    "muctieu": 750
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1:1",
+            "children": [
+              {
+                "block": "cr-deal-list",
+                "title": "Deal giá trị cao",
+                "icon": "Flame",
+                "hue": "red",
+                "link": "Xem pipeline",
+                "items": [
+                  {
+                    "company": "Bất động sản An Khang",
+                    "deal": "Gói Enterprise · 120 người dùng",
+                    "value": "1.450.000.000₫",
+                    "stage": "Đàm phán",
+                    "stageTone": "error",
+                    "owner": "Lê Hoàng Nam",
+                    "prob": 75,
+                    "href": "cr-deal"
+                  },
+                  {
+                    "company": "Xây dựng Thành Đạt",
+                    "deal": "Gói Enterprise · 60 người dùng",
+                    "value": "920.000.000₫",
+                    "stage": "Báo giá",
+                    "stageTone": "warning",
+                    "owner": "Lê Hoàng Nam",
+                    "prob": 45
+                  },
+                  {
+                    "company": "Trường Quốc tế Lạc Hồng",
+                    "deal": "Quản lý học phí",
+                    "value": "780.000.000₫",
+                    "stage": "Báo giá",
+                    "stageTone": "warning",
+                    "owner": "Trần Minh Châu",
+                    "prob": 50
+                  },
+                  {
+                    "company": "Công nghệ Sao Mai",
+                    "deal": "Tích hợp ERP",
+                    "value": "640.000.000₫",
+                    "stage": "Đàm phán",
+                    "stageTone": "error",
+                    "owner": "Trần Minh Châu",
+                    "prob": 70
+                  },
+                  {
+                    "company": "Logistics Gia Hưng",
+                    "deal": "Kết nối API vận đơn",
+                    "value": "560.000.000₫",
+                    "stage": "Liên hệ",
+                    "stageTone": "accent",
+                    "owner": "Lê Hoàng Nam",
+                    "prob": 25
+                  }
+                ]
+              },
+              {
+                "block": "activity",
+                "title": "Hoạt động mới",
+                "icon": "Activity",
+                "hue": "blue",
+                "items": [
+                  {
+                    "title": "Trần Minh Châu thắng deal Vận tải Bắc Việt",
+                    "meta": "410.000.000₫ · 25 phút trước",
+                    "icon": "Trophy",
+                    "tone": "success"
+                  },
+                  {
+                    "title": "Phạm Quốc Bảo mở email báo giá 3 lần",
+                    "meta": "Bất động sản An Khang · 1 giờ trước",
+                    "icon": "Mail",
+                    "tone": "accent"
+                  },
+                  {
+                    "title": "Lead mới từ biểu mẫu webinar",
+                    "meta": "Du lịch Sao Biển · 2 giờ trước",
+                    "icon": "UserPlus",
+                    "tone": "chart"
+                  },
+                  {
+                    "title": "Võ Đức Anh ghi chú cuộc gọi 18 phút",
+                    "meta": "Phòng khám Tâm Đức · 3 giờ trước",
+                    "icon": "Phone",
+                    "tone": "warning"
+                  },
+                  {
+                    "title": "Báo giá QT-0412 được duyệt",
+                    "meta": "Xây dựng Thành Đạt · hôm qua",
+                    "icon": "FileCheck",
+                    "tone": "success"
+                  }
+                ]
+              },
+              {
+                "block": "cr-tasks",
+                "title": "Việc cần làm hôm nay",
+                "icon": "ListTodo",
+                "hue": "amber",
+                "link": "Tất cả",
+                "items": [
+                  {
+                    "title": "Gọi chốt điều khoản thanh toán",
+                    "meta": "Bất động sản An Khang",
+                    "who": "Lê Hoàng Nam",
+                    "due": "10:00",
+                    "dueTone": "warning",
+                    "tag": "Gọi"
+                  },
+                  {
+                    "title": "Gửi lại báo giá bản điều chỉnh",
+                    "meta": "Trường Lạc Hồng",
+                    "who": "Trần Minh Châu",
+                    "due": "11:30",
+                    "dueTone": "warning",
+                    "tag": "Email"
+                  },
+                  {
+                    "title": "Demo phân hệ kho cho Nam Việt",
+                    "meta": "Dược phẩm Nam Việt",
+                    "who": "Võ Đức Anh",
+                    "due": "14:00",
+                    "tag": "Demo"
+                  },
+                  {
+                    "title": "Cập nhật hợp đồng Vận tải Bắc Việt",
+                    "meta": "Đã chốt hôm qua",
+                    "who": "Nguyễn Bảo Ngọc",
+                    "due": "Xong",
+                    "dueTone": "success",
+                    "done": true
+                  },
+                  {
+                    "title": "Nhắc khách trả lời đề xuất",
+                    "meta": "Logistics Gia Hưng",
+                    "who": "Lê Hoàng Nam",
+                    "due": "Quá hạn",
+                    "dueTone": "error",
+                    "tag": "Email"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-pipeline",
+      "label": "Pipeline",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Pipeline",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "banner",
+            "tone": "warning",
+            "icon": "Clock",
+            "title": "2 deal quá hạn chăm sóc hơn 48 giờ",
+            "description": "Logistics Gia Hưng và Phòng khám Tâm Đức chưa có hoạt động mới. Hãy gọi hoặc gửi email trong hôm nay.",
+            "action": "Xem deal"
+          },
+          {
+            "block": "cr-kanban",
+            "title": "Pipeline Quý 4",
+            "summary": "13 deal đang mở · 6.129.000.000₫ · dự báo có trọng số 3.120.000.000₫",
+            "filters": [
+              "Tất cả",
+              "Của tôi",
+              "Sắp đến hạn"
+            ],
+            "primary": "Thêm deal",
+            "columns": [
+              {
+                "label": "Mới",
+                "hue": "blue",
+                "total": "Tổng 749.000.000₫",
+                "cards": [
+                  {
+                    "company": "Nội thất Mộc An",
+                    "deal": "Gói Business · 30 người dùng",
+                    "value": "185.000.000₫",
+                    "owner": "Trần Minh Châu",
+                    "due": "Hôm nay",
+                    "dueTone": "warning",
+                    "prob": 10,
+                    "tag": "Inbound"
+                  },
+                  {
+                    "company": "Thủy sản Hải Phú",
+                    "deal": "Quản lý kho lạnh",
+                    "value": "420.000.000₫",
+                    "owner": "Lê Hoàng Nam",
+                    "due": "02/12",
+                    "dueTone": "neutral",
+                    "prob": 15,
+                    "tag": "Giới thiệu"
+                  },
+                  {
+                    "company": "Chuỗi Bánh Mì Bà Tư",
+                    "deal": "POS + CRM cho 12 cửa hàng",
+                    "value": "96.000.000₫",
+                    "owner": "Phạm Thu Hà",
+                    "due": "05/12",
+                    "dueTone": "neutral",
+                    "prob": 10,
+                    "tag": "Facebook"
+                  },
+                  {
+                    "company": "Du lịch Sao Biển",
+                    "deal": "Gói Starter · 8 người dùng",
+                    "value": "48.000.000₫",
+                    "owner": "Nguyễn Bảo Ngọc",
+                    "due": "07/12",
+                    "dueTone": "neutral",
+                    "prob": 10,
+                    "tag": "Webinar"
+                  }
+                ]
+              },
+              {
+                "label": "Liên hệ",
+                "hue": "violet",
+                "total": "Tổng 930.000.000₫",
+                "cards": [
+                  {
+                    "company": "Logistics Gia Hưng",
+                    "deal": "Kết nối API vận đơn",
+                    "value": "560.000.000₫",
+                    "owner": "Lê Hoàng Nam",
+                    "due": "Trễ 2 ngày",
+                    "dueTone": "error",
+                    "prob": 25,
+                    "tag": "Hội thảo"
+                  },
+                  {
+                    "company": "Phòng khám Tâm Đức",
+                    "deal": "Hồ sơ bệnh nhân + lịch hẹn",
+                    "value": "240.000.000₫",
+                    "owner": "Võ Đức Anh",
+                    "due": "Ngày mai",
+                    "dueTone": "warning",
+                    "prob": 30,
+                    "tag": "Inbound"
+                  },
+                  {
+                    "company": "Thời trang Linh Lan",
+                    "deal": "Đồng bộ kho 5 chi nhánh",
+                    "value": "130.000.000₫",
+                    "owner": "Phạm Thu Hà",
+                    "due": "04/12",
+                    "dueTone": "neutral",
+                    "prob": 25,
+                    "tag": "Zalo"
+                  }
+                ]
+              },
+              {
+                "label": "Báo giá",
+                "hue": "amber",
+                "total": "Tổng 2.050.000.000₫",
+                "cards": [
+                  {
+                    "company": "Trường Quốc tế Lạc Hồng",
+                    "deal": "Quản lý học phí 1.200 học sinh",
+                    "value": "780.000.000₫",
+                    "owner": "Trần Minh Châu",
+                    "due": "30/11",
+                    "dueTone": "warning",
+                    "prob": 50,
+                    "tag": "Giới thiệu"
+                  },
+                  {
+                    "company": "Xây dựng Thành Đạt",
+                    "deal": "Gói Enterprise · 60 người dùng",
+                    "value": "920.000.000₫",
+                    "owner": "Lê Hoàng Nam",
+                    "due": "03/12",
+                    "dueTone": "neutral",
+                    "prob": 45,
+                    "tag": "Đối tác",
+                    "lifted": true
+                  },
+                  {
+                    "company": "Dược phẩm Nam Việt",
+                    "deal": "Quản lý lô và hạn dùng",
+                    "value": "350.000.000₫",
+                    "owner": "Võ Đức Anh",
+                    "due": "06/12",
+                    "dueTone": "neutral",
+                    "prob": 55,
+                    "tag": "Hội thảo"
+                  }
+                ]
+              },
+              {
+                "label": "Đàm phán",
+                "hue": "red",
+                "total": "Tổng 2.400.000.000₫",
+                "drop": "Thả deal vào đây",
+                "cards": [
+                  {
+                    "company": "Bất động sản An Khang",
+                    "deal": "Gói Enterprise · 120 người dùng",
+                    "value": "1.450.000.000₫",
+                    "owner": "Lê Hoàng Nam",
+                    "due": "29/11",
+                    "dueTone": "warning",
+                    "prob": 75,
+                    "tag": "Đối tác",
+                    "href": "cr-deal"
+                  },
+                  {
+                    "company": "Công nghệ Sao Mai",
+                    "deal": "Tích hợp ERP",
+                    "value": "640.000.000₫",
+                    "owner": "Trần Minh Châu",
+                    "due": "01/12",
+                    "dueTone": "neutral",
+                    "prob": 70,
+                    "tag": "Inbound"
+                  },
+                  {
+                    "company": "Cà phê Rang Xay Sơn Ca",
+                    "deal": "Chuỗi 24 quán",
+                    "value": "310.000.000₫",
+                    "owner": "Nguyễn Bảo Ngọc",
+                    "due": "02/12",
+                    "dueTone": "neutral",
+                    "prob": 80,
+                    "tag": "Giới thiệu"
+                  }
+                ]
+              },
+              {
+                "label": "Thắng",
+                "hue": "green",
+                "total": "Tổng 720.000.000₫",
+                "cards": [
+                  {
+                    "company": "Vận tải Bắc Việt",
+                    "deal": "Hệ thống điều phối TMS",
+                    "value": "410.000.000₫",
+                    "owner": "Trần Minh Châu",
+                    "due": "25/11",
+                    "dueTone": "success",
+                    "prob": 100,
+                    "tag": "Đối tác"
+                  },
+                  {
+                    "company": "Nhà sách Phương Nam",
+                    "deal": "Gói Business · 20 người dùng",
+                    "value": "150.000.000₫",
+                    "owner": "Phạm Thu Hà",
+                    "due": "12/11",
+                    "dueTone": "success",
+                    "prob": 100,
+                    "tag": "Inbound"
+                  },
+                  {
+                    "company": "Gốm Bát Tràng Hưng Thịnh",
+                    "deal": "POS + kho",
+                    "value": "88.000.000₫",
+                    "owner": "Lê Hoàng Nam",
+                    "due": "18/11",
+                    "dueTone": "success",
+                    "prob": 100,
+                    "tag": "Zalo"
+                  },
+                  {
+                    "company": "Spa Lá Sen",
+                    "deal": "Lịch hẹn + hội viên",
+                    "value": "72.000.000₫",
+                    "owner": "Nguyễn Bảo Ngọc",
+                    "due": "21/11",
+                    "dueTone": "success",
+                    "prob": 100,
+                    "tag": "Facebook"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-contacts",
+      "label": "Liên hệ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Liên hệ",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Tổng liên hệ",
+                "value": "1.284",
+                "badge": "+36 tuần này",
+                "icon": "Contact",
+                "hue": "blue"
+              },
+              {
+                "label": "Đang theo dõi",
+                "value": "214",
+                "badge": "48 có deal đang mở",
+                "icon": "Eye",
+                "hue": "violet"
+              },
+              {
+                "label": "Khách hàng",
+                "value": "392",
+                "badge": "Giá trị 14,6 tỷ ₫",
+                "icon": "BadgeCheck",
+                "hue": "green"
+              },
+              {
+                "label": "Nguy cơ rời bỏ",
+                "value": "9",
+                "badge": "Không tương tác 60 ngày",
+                "icon": "TrendingDown",
+                "hue": "red"
+              }
+            ]
+          },
+          {
+            "block": "chips",
+            "items": [
+              "Tất cả 1.284",
+              "Khách hàng 392",
+              "Tiềm năng 612",
+              "Đối tác 74",
+              "VIP 31"
+            ],
+            "active": 0
+          },
+          {
+            "block": "cr-contacts",
+            "search": "Tìm tên, email, công ty",
+            "filters": [
+              "Phụ trách",
+              "Nhãn",
+              "Trạng thái"
+            ],
+            "primary": "Thêm liên hệ",
+            "columns": [
+              "Liên hệ",
+              "Công ty",
+              "Phụ trách",
+              "Nhãn",
+              "Liên hệ gần nhất",
+              "Trạng thái"
+            ],
+            "rows": [
+              {
+                "name": "Phạm Quốc Bảo",
+                "email": "bao.pham@ankhang.vn",
+                "company": "Bất động sản An Khang",
+                "owner": "Lê Hoàng Nam",
+                "tags": [
+                  "Quyết định",
+                  "VIP"
+                ],
+                "last": "Hôm nay · gọi 18 phút",
+                "status": "Đang đàm phán",
+                "statusTone": "error",
+                "href": "cr-contact"
+              },
+              {
+                "name": "Đinh Thị Lan Hương",
+                "email": "huong.dinh@laclhong.edu.vn",
+                "company": "Trường Quốc tế Lạc Hồng",
+                "owner": "Trần Minh Châu",
+                "tags": [
+                  "Giáo dục"
+                ],
+                "last": "Hôm qua · email",
+                "status": "Đang báo giá",
+                "statusTone": "warning"
+              },
+              {
+                "name": "Vũ Anh Tuấn",
+                "email": "tuan.vu@saomai.tech",
+                "company": "Công nghệ Sao Mai",
+                "owner": "Trần Minh Châu",
+                "tags": [
+                  "Kỹ thuật",
+                  "Đối tác"
+                ],
+                "last": "25/11 · họp video",
+                "status": "Đang đàm phán",
+                "statusTone": "error"
+              },
+              {
+                "name": "Nguyễn Hải Yến",
+                "email": "yen.nguyen@giahung.vn",
+                "company": "Logistics Gia Hưng",
+                "owner": "Lê Hoàng Nam",
+                "tags": [
+                  "Vận tải"
+                ],
+                "last": "19/11 · email",
+                "status": "Cần chăm sóc",
+                "statusTone": "warning"
+              },
+              {
+                "name": "Lý Quang Minh",
+                "email": "minh.ly@thanhdat.com.vn",
+                "company": "Xây dựng Thành Đạt",
+                "owner": "Lê Hoàng Nam",
+                "tags": [
+                  "Quyết định"
+                ],
+                "last": "26/11 · Zalo",
+                "status": "Đang báo giá",
+                "statusTone": "warning"
+              },
+              {
+                "name": "Bùi Thanh Thảo",
+                "email": "thao.bui@namviet.vn",
+                "company": "Dược phẩm Nam Việt",
+                "owner": "Võ Đức Anh",
+                "tags": [
+                  "Dược",
+                  "Demo"
+                ],
+                "last": "24/11 · demo",
+                "status": "Tiềm năng",
+                "statusTone": "accent"
+              },
+              {
+                "name": "Hồ Ngọc Diệp",
+                "email": "diep.ho@vantaibacviet.vn",
+                "company": "Vận tải Bắc Việt",
+                "owner": "Trần Minh Châu",
+                "tags": [
+                  "Khách hàng",
+                  "VIP"
+                ],
+                "last": "25/11 · ký hợp đồng",
+                "status": "Khách hàng",
+                "statusTone": "success"
+              },
+              {
+                "name": "Trương Văn Khoa",
+                "email": "khoa.truong@tamduc.vn",
+                "company": "Phòng khám Tâm Đức",
+                "owner": "Võ Đức Anh",
+                "tags": [
+                  "Y tế"
+                ],
+                "last": "08/11 · gọi",
+                "status": "Nguy cơ rời bỏ",
+                "statusTone": "error"
+              },
+              {
+                "name": "Cao Mỹ Dung",
+                "email": "dung.cao@linhlan.vn",
+                "company": "Thời trang Linh Lan",
+                "owner": "Phạm Thu Hà",
+                "tags": [
+                  "Bán lẻ"
+                ],
+                "last": "22/11 · email",
+                "status": "Tiềm năng",
+                "statusTone": "accent"
+              }
+            ],
+            "footer": "Hiển thị 9 trên 1.284 liên hệ · sắp xếp theo hoạt động gần nhất"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-contact",
+      "label": "Liên hệ / Phạm Quốc Bảo",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Liên hệ",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "cr-profile",
+            "name": "Phạm Quốc Bảo",
+            "role": "Giám đốc vận hành",
+            "company": "Bất động sản An Khang",
+            "status": "Đang đàm phán",
+            "statusTone": "error",
+            "tags": [
+              "Quyết định",
+              "VIP",
+              "Đối tác"
+            ],
+            "actions": [
+              {
+                "label": "Gọi",
+                "icon": "Phone"
+              },
+              {
+                "label": "Gửi email",
+                "icon": "Mail"
+              },
+              {
+                "label": "Ghi chú",
+                "icon": "Pencil"
+              },
+              {
+                "label": "Tạo deal",
+                "icon": "Plus"
+              }
+            ],
+            "facts": [
+              {
+                "label": "Email",
+                "value": "bao.pham@ankhang.vn",
+                "icon": "Mail"
+              },
+              {
+                "label": "Điện thoại",
+                "value": "0903 482 117",
+                "icon": "Phone"
+              },
+              {
+                "label": "Địa chỉ",
+                "value": "Quận 7, TP. Hồ Chí Minh",
+                "icon": "MapPin"
+              },
+              {
+                "label": "Phụ trách",
+                "value": "Lê Hoàng Nam",
+                "icon": "UserCheck"
+              },
+              {
+                "label": "Nguồn",
+                "value": "Đối tác giới thiệu",
+                "icon": "Handshake"
+              },
+              {
+                "label": "Liên hệ gần nhất",
+                "value": "Hôm nay, 09:40",
+                "icon": "Clock"
+              }
+            ],
+            "stats": [
+              {
+                "label": "Deal",
+                "value": "3"
+              },
+              {
+                "label": "Giá trị",
+                "value": "2,1 tỷ ₫"
+              },
+              {
+                "label": "Tương tác",
+                "value": "48"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "cr-timeline",
+                "title": "Lịch sử tương tác",
+                "icon": "MessageSquare",
+                "hue": "blue",
+                "range": "30 ngày",
+                "filters": [
+                  "Tất cả",
+                  "Cuộc gọi",
+                  "Email",
+                  "Họp",
+                  "Ghi chú"
+                ],
+                "composer": "Ghi nhanh một cuộc trao đổi hoặc việc cần nhớ...",
+                "items": [
+                  {
+                    "icon": "Phone",
+                    "tone": "success",
+                    "type": "Cuộc gọi",
+                    "title": "Gọi chốt điều khoản thanh toán · 18 phút",
+                    "body": "Anh Bảo đồng ý thanh toán 3 đợt (40/40/20). Cần cập nhật phụ lục bảo trì trước thứ Hai.",
+                    "who": "Lê Hoàng Nam",
+                    "when": "09:40",
+                    "day": "Hôm nay · 27/11"
+                  },
+                  {
+                    "icon": "Mail",
+                    "tone": "accent",
+                    "type": "Email",
+                    "title": "Gửi báo giá QT-0418 bản điều chỉnh",
+                    "body": "Đã mở 3 lần, xem trang \"Triển khai\" 4 phút.",
+                    "who": "Lê Hoàng Nam",
+                    "when": "08:15",
+                    "tag": "Đã mở"
+                  },
+                  {
+                    "icon": "Video",
+                    "tone": "accent",
+                    "type": "Họp",
+                    "title": "Họp video: trình bày kiến trúc tích hợp",
+                    "who": "Lê Hoàng Nam",
+                    "when": "25/11 · 15:00",
+                    "day": "Hôm kia · 25/11"
+                  },
+                  {
+                    "icon": "Pencil",
+                    "tone": "warning",
+                    "type": "Ghi chú",
+                    "title": "Khách lo ngại thời gian đào tạo",
+                    "body": "Yêu cầu đào tạo ngoài giờ cho ca đêm. Đề xuất gói 6 buổi tại chỗ.",
+                    "who": "Trần Minh Châu",
+                    "when": "24/11 · 17:20"
+                  },
+                  {
+                    "icon": "FileCheck",
+                    "tone": "success",
+                    "type": "Deal",
+                    "title": "Deal chuyển sang giai đoạn Đàm phán",
+                    "who": "Lê Hoàng Nam",
+                    "when": "22/11 · 10:05",
+                    "day": "Tuần trước"
+                  },
+                  {
+                    "icon": "Phone",
+                    "tone": "neutral",
+                    "type": "Cuộc gọi",
+                    "title": "Gọi không nghe máy",
+                    "who": "Lê Hoàng Nam",
+                    "when": "20/11 · 14:30"
+                  }
+                ]
+              },
+              {
+                "block": "cr-deal-list",
+                "title": "Deal liên quan",
+                "icon": "Briefcase",
+                "hue": "violet",
+                "items": [
+                  {
+                    "company": "Gói Enterprise · 120 người dùng",
+                    "deal": "Đàm phán · dự kiến 12/12",
+                    "value": "1.450.000.000₫",
+                    "stage": "Đàm phán",
+                    "stageTone": "error",
+                    "owner": "Lê Hoàng Nam",
+                    "prob": 75,
+                    "href": "cr-deal",
+                    "icon": "Package"
+                  },
+                  {
+                    "company": "Mô-đun quản lý hợp đồng",
+                    "deal": "Báo giá · dự kiến 20/12",
+                    "value": "480.000.000₫",
+                    "stage": "Báo giá",
+                    "stageTone": "warning",
+                    "owner": "Lê Hoàng Nam",
+                    "prob": 40,
+                    "icon": "FileText"
+                  },
+                  {
+                    "company": "Gói Starter · chi nhánh Đà Nẵng",
+                    "deal": "Thắng · 08/2026",
+                    "value": "170.000.000₫",
+                    "stage": "Thắng",
+                    "stageTone": "success",
+                    "owner": "Lê Hoàng Nam",
+                    "prob": 100,
+                    "icon": "Store"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1",
+            "children": [
+              {
+                "block": "cr-tasks",
+                "title": "Việc liên quan",
+                "icon": "ListTodo",
+                "hue": "amber",
+                "items": [
+                  {
+                    "title": "Cập nhật phụ lục bảo trì vào hợp đồng",
+                    "who": "Lê Hoàng Nam",
+                    "due": "Thứ Hai",
+                    "dueTone": "warning",
+                    "tag": "Hợp đồng"
+                  },
+                  {
+                    "title": "Gửi lịch đào tạo 6 buổi",
+                    "who": "Trần Minh Châu",
+                    "due": "01/12",
+                    "tag": "Email"
+                  },
+                  {
+                    "title": "Chuẩn bị bản demo cho ban giám đốc",
+                    "who": "Lê Hoàng Nam",
+                    "due": "03/12",
+                    "tag": "Demo"
+                  }
+                ]
+              },
+              {
+                "block": "kv",
+                "title": "Thông tin công ty",
+                "icon": "Building",
+                "hue": "blue",
+                "items": [
+                  {
+                    "label": "Công ty",
+                    "value": "Bất động sản An Khang"
+                  },
+                  {
+                    "label": "Lĩnh vực",
+                    "value": "Bất động sản, môi giới"
+                  },
+                  {
+                    "label": "Quy mô",
+                    "value": "120 nhân sự, 6 chi nhánh"
+                  },
+                  {
+                    "label": "Mã số thuế",
+                    "value": "0316 482 905"
+                  },
+                  {
+                    "label": "Doanh thu năm",
+                    "value": "≈ 320 tỷ ₫"
+                  },
+                  {
+                    "label": "Khách hàng từ",
+                    "value": "08/2026"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-deal",
+      "label": "Pipeline / Bất động sản An Khang",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Pipeline",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Gói Enterprise · 120 người dùng",
+            "description": "Bất động sản An Khang · mã deal D-0318 · tạo ngày 02/10/2026",
+            "actions": [
+              {
+                "label": "Gửi báo giá",
+                "icon": "Send",
+                "variant": "outline"
+              },
+              {
+                "label": "Đánh dấu thắng",
+                "icon": "Trophy",
+                "variant": "primary"
+              }
+            ],
+            "effect": {
+              "kind": "pipeline-flow"
+            }
+          },
+          {
+            "block": "cr-stage-bar",
+            "stages": [
+              {
+                "label": "Mới",
+                "days": "3 ngày"
+              },
+              {
+                "label": "Liên hệ",
+                "days": "9 ngày"
+              },
+              {
+                "label": "Báo giá",
+                "days": "14 ngày"
+              },
+              {
+                "label": "Đàm phán",
+                "days": "Ngày thứ 5"
+              },
+              {
+                "label": "Thắng"
+              }
+            ],
+            "current": 3,
+            "note": "Deal đã ở giai đoạn Đàm phán 5 ngày, nhanh hơn trung bình 2 ngày. Bước tiếp theo: chốt điều khoản thanh toán."
+          },
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Giá trị deal",
+                "value": "1.450.000.000₫",
+                "badge": "Đã chiết khấu 50 tr",
+                "icon": "Banknote",
+                "hue": "violet"
+              },
+              {
+                "label": "Xác suất thắng",
+                "value": "75%",
+                "badge": "Tăng 15% sau cuộc họp 25/11",
+                "icon": "Target",
+                "hue": "green"
+              },
+              {
+                "label": "Dự kiến chốt",
+                "value": "12/12/2026",
+                "badge": "Còn 15 ngày",
+                "icon": "CalendarCheck",
+                "hue": "amber"
+              },
+              {
+                "label": "Phụ trách",
+                "value": "Lê Hoàng Nam",
+                "badge": "Cùng Trần Minh Châu",
+                "icon": "UserCheck",
+                "hue": "blue"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "table",
+                "title": "Báo giá QT-0418",
+                "icon": "ReceiptText",
+                "hue": "violet",
+                "range": "Bản 3",
+                "columns": [
+                  "Hạng mục",
+                  "Số lượng",
+                  "Đơn giá",
+                  "Thành tiền"
+                ],
+                "amountColumn": 3,
+                "rows": [
+                  [
+                    "Giấy phép Enterprise (người dùng, năm)",
+                    "120",
+                    "9.000.000₫",
+                    "1.080.000.000₫"
+                  ],
+                  [
+                    "Triển khai và đào tạo tại chỗ",
+                    "1",
+                    "180.000.000₫",
+                    "180.000.000₫"
+                  ],
+                  [
+                    "Tích hợp ERP và cổng thanh toán",
+                    "1",
+                    "120.000.000₫",
+                    "120.000.000₫"
+                  ],
+                  [
+                    "Hỗ trợ ưu tiên 24/7 (12 tháng)",
+                    "1",
+                    "120.000.000₫",
+                    "120.000.000₫"
+                  ],
+                  [
+                    "Chiết khấu đối tác",
+                    "1",
+                    "-50.000.000₫",
+                    "-50.000.000₫"
+                  ],
+                  [
+                    "Tổng cộng (đã gồm VAT 8%)",
+                    "—",
+                    "—",
+                    "1.450.000.000₫"
+                  ]
+                ]
+              },
+              {
+                "block": "cr-timeline",
+                "title": "Lịch sử deal",
+                "icon": "Clock",
+                "hue": "blue",
+                "items": [
+                  {
+                    "icon": "Handshake",
+                    "tone": "success",
+                    "type": "Giai đoạn",
+                    "title": "Chuyển sang Đàm phán",
+                    "who": "Lê Hoàng Nam",
+                    "when": "22/11",
+                    "day": "Tháng 11"
+                  },
+                  {
+                    "icon": "FileText",
+                    "tone": "accent",
+                    "type": "Báo giá",
+                    "title": "Gửi báo giá bản 3",
+                    "body": "Chiết khấu thêm 50 tr theo đề nghị của khách.",
+                    "who": "Lê Hoàng Nam",
+                    "when": "20/11"
+                  },
+                  {
+                    "icon": "Pencil",
+                    "tone": "warning",
+                    "type": "Giá trị",
+                    "title": "Giá trị tăng từ 1,2 tỷ lên 1,45 tỷ",
+                    "who": "Trần Minh Châu",
+                    "when": "12/11"
+                  },
+                  {
+                    "icon": "Plus",
+                    "tone": "neutral",
+                    "type": "Tạo deal",
+                    "title": "Tạo từ giới thiệu của đối tác",
+                    "who": "Lê Hoàng Nam",
+                    "when": "02/10",
+                    "day": "Tháng 10"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1",
+            "children": [
+              {
+                "block": "activity",
+                "title": "Tệp đính kèm",
+                "icon": "Paperclip",
+                "hue": "amber",
+                "items": [
+                  {
+                    "title": "BaoGia-QT-0418-v3.pdf",
+                    "meta": "Lê Hoàng Nam · 20/11",
+                    "amount": "412 KB",
+                    "icon": "FileText",
+                    "tone": "accent"
+                  },
+                  {
+                    "title": "Phu-luc-bao-tri.docx",
+                    "meta": "Trần Minh Châu · 24/11",
+                    "amount": "96 KB",
+                    "icon": "FileText",
+                    "tone": "chart"
+                  },
+                  {
+                    "title": "Kien-truc-tich-hop.pptx",
+                    "meta": "Lê Hoàng Nam · 25/11",
+                    "amount": "3,2 MB",
+                    "icon": "Presentation",
+                    "tone": "warning"
+                  },
+                  {
+                    "title": "Bang-doi-chieu-ERP.xlsx",
+                    "meta": "Vũ Anh Tuấn · 26/11",
+                    "amount": "188 KB",
+                    "icon": "FileSpreadsheet",
+                    "tone": "success"
+                  }
+                ]
+              },
+              {
+                "block": "kv",
+                "title": "Người liên quan",
+                "icon": "Users",
+                "hue": "violet",
+                "items": [
+                  {
+                    "label": "Người quyết định",
+                    "value": "Phạm Quốc Bảo · Giám đốc vận hành"
+                  },
+                  {
+                    "label": "Người đề xuất",
+                    "value": "Vũ Anh Tuấn · Công nghệ Sao Mai"
+                  },
+                  {
+                    "label": "Pháp chế",
+                    "value": "Lê Thị Thu · An Khang"
+                  },
+                  {
+                    "label": "Điều khoản",
+                    "value": "3 đợt: 40% / 40% / 20%"
+                  },
+                  {
+                    "label": "Hiệu lực báo giá",
+                    "value": "Đến 05/12/2026"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-leads",
+      "label": "Leads",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Leads",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Lead mới tuần này",
+                "value": "58",
+                "badge": "+12 so với tuần trước",
+                "icon": "UserPlus",
+                "hue": "blue"
+              },
+              {
+                "label": "Điểm trung bình",
+                "value": "61/100",
+                "badge": "7 lead nóng",
+                "icon": "Flame",
+                "hue": "red"
+              },
+              {
+                "label": "Thời gian phản hồi",
+                "value": "38 phút",
+                "badge": "-9 phút",
+                "icon": "Timer",
+                "hue": "green"
+              },
+              {
+                "label": "Lead sang deal",
+                "value": "19%",
+                "badge": "Mục tiêu 22%",
+                "icon": "Target",
+                "hue": "violet"
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "success",
+            "icon": "Sparkles",
+            "title": "5 lead nóng chưa được liên hệ",
+            "description": "Điểm từ 75 trở lên và đã xem bảng giá. Liên hệ sớm trong hôm nay.",
+            "action": "Phân công",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          },
+          {
+            "block": "cr-leads",
+            "tabs": [
+              {
+                "label": "Tất cả",
+                "count": 24
+              },
+              {
+                "label": "Nóng",
+                "count": 7
+              },
+              {
+                "label": "Mới hôm nay",
+                "count": 5
+              },
+              {
+                "label": "Chưa phân công",
+                "count": 12
+              }
+            ],
+            "active": 0,
+            "search": "Tìm lead, công ty, nguồn",
+            "primary": "Thêm lead",
+            "convert": "Tạo deal",
+            "dismiss": "Bỏ qua",
+            "rows": [
+              {
+                "name": "Đặng Thùy Dương",
+                "company": "Chuỗi Nhà hàng Hoa Sen",
+                "source": "Biểu mẫu website",
+                "sourceIcon": "Globe",
+                "signal": "Xem bảng giá 3 lần · tải tài liệu Enterprise",
+                "score": 92,
+                "band": "Nóng",
+                "time": "10 phút",
+                "href": "cr-contact"
+              },
+              {
+                "name": "Mai Quốc Hùng",
+                "company": "Cơ khí Hùng Phát",
+                "source": "Giới thiệu",
+                "sourceIcon": "Handshake",
+                "signal": "Được Thành Đạt giới thiệu · hỏi tích hợp kế toán",
+                "score": 84,
+                "band": "Nóng",
+                "time": "1 giờ"
+              },
+              {
+                "name": "Phan Khánh Vy",
+                "company": "Du lịch Sao Biển",
+                "source": "Webinar",
+                "sourceIcon": "Video",
+                "signal": "Tham dự 52 phút · đặt câu hỏi về giá",
+                "score": 71,
+                "band": "Ấm",
+                "time": "2 giờ"
+              },
+              {
+                "name": "Tạ Minh Triết",
+                "company": "Nhà thuốc An Tâm",
+                "source": "Facebook",
+                "sourceIcon": "MessageCircle",
+                "signal": "Nhắn tin hỏi gói cho 6 chi nhánh",
+                "score": 66,
+                "band": "Ấm",
+                "time": "3 giờ"
+              },
+              {
+                "name": "Ngô Lan Anh",
+                "company": "Studio Ảnh Hoa Mai",
+                "source": "Zalo OA",
+                "sourceIcon": "MessageSquare",
+                "signal": "Mở 2 email giới thiệu",
+                "score": 48,
+                "band": "Lạnh",
+                "time": "Hôm qua"
+              },
+              {
+                "name": "Lương Văn Sơn",
+                "company": "Vật liệu Xanh Việt",
+                "source": "Hội thảo",
+                "sourceIcon": "Presentation",
+                "signal": "Để lại danh thiếp tại gian hàng",
+                "score": 42,
+                "band": "Lạnh",
+                "time": "Hôm qua"
+              },
+              {
+                "name": "Chu Bảo Trâm",
+                "company": "Mầm Non Hoa Hướng Dương",
+                "source": "Quảng cáo Google",
+                "sourceIcon": "Search",
+                "signal": "Nhấp quảng cáo · chưa để lại số điện thoại",
+                "score": 28,
+                "band": "Lạnh",
+                "time": "2 ngày"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-calendar",
+      "label": "Lịch & việc",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Lịch & việc",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "cr-week",
+            "title": "Tuần 48 · 23 - 29/11/2026",
+            "icon": "CalendarDays",
+            "hue": "blue",
+            "range": "Tuần này",
+            "legend": [
+              {
+                "label": "Cuộc gọi",
+                "tone": "accent"
+              },
+              {
+                "label": "Họp, demo",
+                "tone": "success"
+              },
+              {
+                "label": "Hạn chót",
+                "tone": "error"
+              },
+              {
+                "label": "Nhắc việc",
+                "tone": "warning"
+              }
+            ],
+            "days": [
+              {
+                "label": "T2",
+                "date": "23",
+                "events": [
+                  {
+                    "time": "09:00",
+                    "title": "Họp pipeline đầu tuần",
+                    "who": "Cả nhóm",
+                    "icon": "Users",
+                    "tone": "success"
+                  },
+                  {
+                    "time": "15:30",
+                    "title": "Gọi Hồ Ngọc Diệp",
+                    "who": "Lê Hoàng Nam",
+                    "icon": "Phone"
+                  }
+                ]
+              },
+              {
+                "label": "T3",
+                "date": "24",
+                "events": [
+                  {
+                    "time": "10:00",
+                    "title": "Demo phân hệ kho",
+                    "who": "Võ Đức Anh",
+                    "icon": "Presentation",
+                    "tone": "success"
+                  },
+                  {
+                    "time": "17:00",
+                    "title": "Gửi báo giá Lạc Hồng",
+                    "who": "Trần Minh Châu",
+                    "icon": "FileText",
+                    "tone": "warning"
+                  }
+                ]
+              },
+              {
+                "label": "T4",
+                "date": "25",
+                "events": [
+                  {
+                    "time": "09:30",
+                    "title": "Ký hợp đồng Bắc Việt",
+                    "who": "Trần Minh Châu",
+                    "icon": "FileCheck",
+                    "tone": "success"
+                  },
+                  {
+                    "time": "15:00",
+                    "title": "Họp kiến trúc tích hợp",
+                    "who": "Lê Hoàng Nam",
+                    "icon": "Video",
+                    "tone": "success"
+                  }
+                ]
+              },
+              {
+                "label": "T5",
+                "date": "26",
+                "events": [
+                  {
+                    "time": "11:00",
+                    "title": "Gọi Lý Quang Minh",
+                    "who": "Lê Hoàng Nam",
+                    "icon": "Phone"
+                  }
+                ]
+              },
+              {
+                "label": "T6",
+                "date": "27",
+                "today": true,
+                "events": [
+                  {
+                    "time": "09:40",
+                    "title": "Gọi chốt điều khoản An Khang",
+                    "who": "Lê Hoàng Nam",
+                    "icon": "Phone"
+                  },
+                  {
+                    "time": "11:30",
+                    "title": "Gửi lại báo giá Lạc Hồng",
+                    "who": "Trần Minh Châu",
+                    "icon": "Mail",
+                    "tone": "warning"
+                  },
+                  {
+                    "time": "14:00",
+                    "title": "Demo cho Nam Việt",
+                    "who": "Võ Đức Anh",
+                    "icon": "Presentation",
+                    "tone": "success"
+                  },
+                  {
+                    "time": "17:30",
+                    "title": "Hạn nộp báo cáo tuần",
+                    "who": "Cả nhóm",
+                    "icon": "Flag",
+                    "tone": "error"
+                  }
+                ]
+              },
+              {
+                "label": "T7",
+                "date": "28",
+                "events": []
+              },
+              {
+                "label": "CN",
+                "date": "29",
+                "events": [
+                  {
+                    "time": "20:00",
+                    "title": "Rà soát dự báo tuần mới",
+                    "who": "Lê Hoàng Nam",
+                    "icon": "ChartPie",
+                    "tone": "warning"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1",
+            "children": [
+              {
+                "block": "cr-tasks",
+                "title": "Việc hôm nay",
+                "icon": "ListTodo",
+                "hue": "amber",
+                "items": [
+                  {
+                    "title": "Gọi chốt điều khoản thanh toán",
+                    "meta": "Bất động sản An Khang",
+                    "who": "Lê Hoàng Nam",
+                    "due": "09:40",
+                    "dueTone": "warning",
+                    "tag": "Gọi"
+                  },
+                  {
+                    "title": "Gửi lại báo giá bản điều chỉnh",
+                    "meta": "Trường Lạc Hồng",
+                    "who": "Trần Minh Châu",
+                    "due": "11:30",
+                    "dueTone": "warning",
+                    "tag": "Email"
+                  },
+                  {
+                    "title": "Demo phân hệ kho",
+                    "meta": "Dược phẩm Nam Việt",
+                    "who": "Võ Đức Anh",
+                    "due": "14:00",
+                    "tag": "Demo"
+                  },
+                  {
+                    "title": "Cập nhật hợp đồng Bắc Việt",
+                    "meta": "Đã chốt hôm qua",
+                    "who": "Nguyễn Bảo Ngọc",
+                    "due": "Xong",
+                    "dueTone": "success",
+                    "done": true
+                  }
+                ]
+              },
+              {
+                "block": "cr-tasks",
+                "title": "Quá hạn và sắp tới",
+                "icon": "Flag",
+                "hue": "red",
+                "items": [
+                  {
+                    "title": "Nhắc khách trả lời đề xuất",
+                    "meta": "Logistics Gia Hưng",
+                    "who": "Lê Hoàng Nam",
+                    "due": "Quá hạn 2 ngày",
+                    "dueTone": "error",
+                    "tag": "Email"
+                  },
+                  {
+                    "title": "Gọi lại Phòng khám Tâm Đức",
+                    "meta": "Chưa có hoạt động 19 ngày",
+                    "who": "Võ Đức Anh",
+                    "due": "Ngày mai",
+                    "dueTone": "warning",
+                    "tag": "Gọi"
+                  },
+                  {
+                    "title": "Chuẩn bị demo cho ban giám đốc",
+                    "meta": "Bất động sản An Khang",
+                    "who": "Lê Hoàng Nam",
+                    "due": "03/12",
+                    "tag": "Demo"
+                  },
+                  {
+                    "title": "Gửi hợp đồng dự thảo",
+                    "meta": "Công nghệ Sao Mai",
+                    "who": "Trần Minh Châu",
+                    "due": "04/12",
+                    "tag": "Hợp đồng"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-reports",
+      "label": "Báo cáo",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Báo cáo",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "chips",
+            "items": [
+              "Quý 4 / 2026",
+              "Tháng 11",
+              "Quý 3 / 2026",
+              "Năm 2026"
+            ],
+            "active": 0
+          },
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Doanh thu quý",
+                "value": "1,6 tỷ ₫",
+                "badge": "64% chỉ tiêu 2,5 tỷ",
+                "icon": "Banknote",
+                "hue": "green"
+              },
+              {
+                "label": "Deal đã thắng",
+                "value": "21",
+                "badge": "+4 so với quý 3",
+                "icon": "Trophy",
+                "hue": "violet"
+              },
+              {
+                "label": "Tỷ lệ thắng",
+                "value": "34%",
+                "badge": "+2 điểm",
+                "icon": "Percent",
+                "hue": "blue"
+              },
+              {
+                "label": "Chu kỳ chốt TB",
+                "value": "31 ngày",
+                "badge": "-4 ngày",
+                "icon": "Timer",
+                "hue": "amber"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1",
+            "children": [
+              {
+                "block": "fx-panel",
+                "kind": "ui-donut",
+                "title": "Nguồn lead hiệu quả",
+                "description": "Quý 4 · tỷ lệ theo nguồn",
+                "height": 200,
+                "config": {
+                  "values": [
+                    31,
+                    24,
+                    17,
+                    14,
+                    9,
+                    5
+                  ],
+                  "center": "412",
+                  "caption": "lead"
+                },
+                "legend": [
+                  {
+                    "label": "Giới thiệu",
+                    "value": "31%"
+                  },
+                  {
+                    "label": "Website",
+                    "value": "24%"
+                  },
+                  {
+                    "label": "Hội thảo",
+                    "value": "17%"
+                  },
+                  {
+                    "label": "Facebook",
+                    "value": "14%"
+                  },
+                  {
+                    "label": "Zalo",
+                    "value": "9%"
+                  },
+                  {
+                    "label": "Khác",
+                    "value": "5%"
+                  }
+                ]
+              },
+              {
+                "block": "chart",
+                "title": "Tỷ lệ thắng theo nhân viên",
+                "icon": "Trophy",
+                "hue": "green",
+                "range": "Quý 4",
+                "kind": "bar",
+                "series": [
+                  {
+                    "key": "tyle",
+                    "label": "Tỷ lệ thắng (%)",
+                    "hue": "violet"
+                  }
+                ],
+                "data": [
+                  {
+                    "nhanvien": "Hoàng Nam",
+                    "tyle": 38
+                  },
+                  {
+                    "nhanvien": "Minh Châu",
+                    "tyle": 41
+                  },
+                  {
+                    "nhanvien": "Thu Hà",
+                    "tyle": 29
+                  },
+                  {
+                    "nhanvien": "Đức Anh",
+                    "tyle": 33
+                  },
+                  {
+                    "nhanvien": "Bảo Ngọc",
+                    "tyle": 27
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "chart",
+                "title": "Dự báo doanh thu 6 tháng",
+                "icon": "TrendingUp",
+                "hue": "blue",
+                "range": "Có trọng số",
+                "legend": [
+                  {
+                    "label": "Thực tế",
+                    "hue": "violet"
+                  },
+                  {
+                    "label": "Dự báo",
+                    "hue": "amber"
+                  }
+                ],
+                "kind": "bar",
+                "stacked": true,
+                "series": [
+                  {
+                    "key": "thucte",
+                    "label": "Thực tế (triệu ₫)",
+                    "hue": "violet"
+                  },
+                  {
+                    "key": "dubao",
+                    "label": "Dự báo (triệu ₫)",
+                    "hue": "amber"
+                  }
+                ],
+                "data": [
+                  {
+                    "thang": "Th.9",
+                    "thucte": 720,
+                    "dubao": 0
+                  },
+                  {
+                    "thang": "Th.10",
+                    "thucte": 610,
+                    "dubao": 0
+                  },
+                  {
+                    "thang": "Th.11",
+                    "thucte": 720,
+                    "dubao": 720
+                  },
+                  {
+                    "thang": "Th.12",
+                    "thucte": 0,
+                    "dubao": 1380
+                  },
+                  {
+                    "thang": "Th.1",
+                    "thucte": 0,
+                    "dubao": 1120
+                  },
+                  {
+                    "thang": "Th.2",
+                    "thucte": 0,
+                    "dubao": 870
+                  }
+                ]
+              },
+              {
+                "block": "progress-list",
+                "title": "Chỉ tiêu quý theo nhân viên",
+                "icon": "Target",
+                "hue": "violet",
+                "items": [
+                  {
+                    "label": "Lê Hoàng Nam",
+                    "value": 420,
+                    "max": 600,
+                    "display": "420 / 600 tr",
+                    "hint": "Còn 180 tr · deal 1,45 tỷ đang đàm phán"
+                  },
+                  {
+                    "label": "Trần Minh Châu",
+                    "value": 480,
+                    "max": 600,
+                    "display": "480 / 600 tr",
+                    "hint": "Dẫn đầu quý"
+                  },
+                  {
+                    "label": "Phạm Thu Hà",
+                    "value": 230,
+                    "max": 450,
+                    "display": "230 / 450 tr"
+                  },
+                  {
+                    "label": "Võ Đức Anh",
+                    "value": 270,
+                    "max": 450,
+                    "display": "270 / 450 tr"
+                  },
+                  {
+                    "label": "Nguyễn Bảo Ngọc",
+                    "value": 200,
+                    "max": 400,
+                    "display": "200 / 400 tr",
+                    "hint": "Cần thêm 2 deal"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-empty",
+      "label": "Pipeline mới",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Pipeline",
+      "data": {
+        "app": "Khách Quý",
+        "blocks": [
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Info",
+            "title": "Đây là pipeline \"Chiến dịch Tết 2027\" vừa tạo",
+            "description": "Kéo deal giữa các cột để cập nhật giai đoạn. Cột trống sẽ hiện chỗ thả khi bạn đang kéo."
+          },
+          {
+            "block": "cr-kanban",
+            "title": "Chiến dịch Tết 2027",
+            "summary": "1 deal đang mở · 48.000.000₫",
+            "filters": [
+              "Tất cả",
+              "Của tôi"
+            ],
+            "primary": "Thêm deal",
+            "columns": [
+              {
+                "label": "Mới",
+                "hue": "blue",
+                "total": "Tổng 48.000.000₫",
+                "cards": [
+                  {
+                    "company": "Du lịch Sao Biển",
+                    "deal": "Gói Starter · 8 người dùng",
+                    "value": "48.000.000₫",
+                    "owner": "Nguyễn Bảo Ngọc",
+                    "due": "07/12",
+                    "dueTone": "neutral",
+                    "prob": 10,
+                    "tag": "Webinar"
+                  }
+                ]
+              },
+              {
+                "label": "Liên hệ",
+                "hue": "violet",
+                "total": "Tổng 0₫",
+                "drop": "Thả deal vào đây",
+                "empty": "Chưa có deal",
+                "cards": []
+              },
+              {
+                "label": "Báo giá",
+                "hue": "amber",
+                "total": "Tổng 0₫",
+                "empty": "Chưa có deal nào cần báo giá",
+                "cards": []
+              },
+              {
+                "label": "Đàm phán",
+                "hue": "red",
+                "total": "Tổng 0₫",
+                "empty": "Chưa có deal đàm phán",
+                "cards": []
+              },
+              {
+                "label": "Thắng",
+                "hue": "green",
+                "total": "Tổng 0₫",
+                "empty": "Deal thắng sẽ hiện ở đây",
+                "cards": []
+              }
+            ]
+          },
+          {
+            "block": "empty",
+            "icon": "Contact",
+            "title": "Chưa có liên hệ nào trong chiến dịch",
+            "description": "Nhập danh sách từ Excel hoặc chọn từ 1.284 liên hệ hiện có để bắt đầu chăm sóc.",
+            "action": "Nhập liên hệ từ Excel",
+            "effect": {
+              "kind": "ui-empty-box"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

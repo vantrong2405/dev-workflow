@@ -1,0 +1,684 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "hh-kraft",
+  "font": "Merriweather",
+  "workspace": {
+    "shell": "top-nav",
+    "style": "market",
+    "logo": {
+      "mark": "house"
+    },
+    "navigation": [
+      {
+        "label": "Khám phá",
+        "href": "hien-home",
+        "icon": "House"
+      },
+      {
+        "label": "Nhà đang mở bán",
+        "href": "hien-inventory",
+        "icon": "LayoutGrid"
+      },
+      {
+        "label": "Đặt lịch xem",
+        "href": "hien-visit",
+        "icon": "CalendarDays"
+      }
+    ],
+    "market": {
+      "home": "hien-home",
+      "menu": [
+        {
+          "label": "Khám phá",
+          "href": "hien-home"
+        },
+        {
+          "label": "Nhà đang mở bán",
+          "href": "hien-inventory"
+        },
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit"
+        }
+      ],
+      "actions": [
+        {
+          "icon": "CalendarClock",
+          "label": "Lịch hẹn của tôi",
+          "href": "hien-appointments"
+        }
+      ],
+      "blurb": "Căn hộ, nhà phố và biệt thự tại Đà Nẵng.",
+      "footer": [
+        {
+          "title": "Địa điểm",
+          "links": [
+            "Ngũ Hành Sơn, Đà Nẵng"
+          ]
+        },
+        {
+          "title": "Giờ tiếp khách",
+          "links": [
+            "Thứ Hai – Chủ Nhật",
+            "09:00 – 18:00"
+          ]
+        }
+      ]
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "hien-home",
+      "label": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Khám phá",
+      "data": {
+        "app": "Hiên Nhà",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "architecture",
+            "tone": "light",
+            "height": 530,
+            "image": "hien-homes/villa.webp",
+            "eyebrow": "Bất động sản Đà Nẵng",
+            "title": "Một nơi để gọi là nhà.",
+            "description": "Tìm nhà theo cách bạn muốn sống. Từ căn hộ nhìn ra sông đến nếp nhà có sân vườn.",
+            "actions": [
+              {
+                "label": "Khám phá nhà",
+                "href": "hien-inventory",
+                "primary": true
+              },
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit"
+              }
+            ]
+          },
+          {
+            "block": "lst-inventory",
+            "title": "Những căn nhà đang mở bán",
+            "style": "property",
+            "items": [
+              {
+                "href": "hien-an-vien",
+                "title": "Biệt thự An Viên",
+                "subtitle": "Hòa Hải, Ngũ Hành Sơn",
+                "tag": "Biệt thự",
+                "image": "hien-homes/villa.webp",
+                "price": "12,8 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Diện tích",
+                    "value": "240 m²",
+                    "icon": "Layers"
+                  },
+                  {
+                    "label": "Phòng ngủ",
+                    "value": "4",
+                    "icon": "BedDouble"
+                  },
+                  {
+                    "label": "Hướng",
+                    "value": "Đông Nam",
+                    "icon": "Compass"
+                  }
+                ]
+              },
+              {
+                "href": "hien-song-han",
+                "title": "Căn hộ Sông Hàn",
+                "subtitle": "An Hải, Sơn Trà",
+                "tag": "Căn hộ",
+                "image": "hien-homes/apartment.webp",
+                "price": "4,65 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Diện tích",
+                    "value": "86 m²",
+                    "icon": "Layers"
+                  },
+                  {
+                    "label": "Phòng ngủ",
+                    "value": "2",
+                    "icon": "BedDouble"
+                  },
+                  {
+                    "label": "Hướng",
+                    "value": "Đông",
+                    "icon": "Compass"
+                  }
+                ]
+              },
+              {
+                "href": "hien-gach-nung",
+                "title": "Nhà phố Gạch Nung",
+                "subtitle": "Hòa Cường, Hải Châu",
+                "tag": "Nhà phố",
+                "image": "hien-homes/townhouse.webp",
+                "price": "6,9 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Diện tích",
+                    "value": "105 m²",
+                    "icon": "Layers"
+                  },
+                  {
+                    "label": "Phòng ngủ",
+                    "value": "3",
+                    "icon": "BedDouble"
+                  },
+                  {
+                    "label": "Hướng",
+                    "value": "Nam",
+                    "icon": "Compass"
+                  }
+                ]
+              }
+            ],
+            "action": {
+              "label": "Xem danh mục",
+              "href": "hien-inventory"
+            }
+          },
+          {
+            "block": "lst-collections",
+            "title": "Chọn loại nhà",
+            "style": "property",
+            "items": [
+              {
+                "label": "Biệt thự có vườn",
+                "href": "hien-an-vien",
+                "icon": "Sprout",
+                "description": "Hòa Hải · 240 m²"
+              },
+              {
+                "label": "Căn hộ ven sông",
+                "href": "hien-song-han",
+                "icon": "Building",
+                "description": "An Hải · 86 m²"
+              },
+              {
+                "label": "Nhà phố",
+                "href": "hien-gach-nung",
+                "icon": "House",
+                "description": "Hòa Cường · 105 m²"
+              }
+            ]
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-01"
+      ]
+    },
+    {
+      "id": "hien-inventory",
+      "label": "Nhà đang mở bán",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Nhà đang mở bán",
+      "data": {
+        "app": "Hiên Nhà",
+        "blocks": [
+          {
+            "block": "lst-inventory",
+            "title": "Nhà đang mở bán",
+            "style": "property",
+            "items": [
+              {
+                "href": "hien-an-vien",
+                "title": "Biệt thự An Viên",
+                "subtitle": "Hòa Hải, Ngũ Hành Sơn",
+                "tag": "Biệt thự",
+                "image": "hien-homes/villa.webp",
+                "price": "12,8 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Diện tích",
+                    "value": "240 m²",
+                    "icon": "Layers"
+                  },
+                  {
+                    "label": "Phòng ngủ",
+                    "value": "4",
+                    "icon": "BedDouble"
+                  },
+                  {
+                    "label": "Hướng",
+                    "value": "Đông Nam",
+                    "icon": "Compass"
+                  }
+                ]
+              },
+              {
+                "href": "hien-song-han",
+                "title": "Căn hộ Sông Hàn",
+                "subtitle": "An Hải, Sơn Trà",
+                "tag": "Căn hộ",
+                "image": "hien-homes/apartment.webp",
+                "price": "4,65 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Diện tích",
+                    "value": "86 m²",
+                    "icon": "Layers"
+                  },
+                  {
+                    "label": "Phòng ngủ",
+                    "value": "2",
+                    "icon": "BedDouble"
+                  },
+                  {
+                    "label": "Hướng",
+                    "value": "Đông",
+                    "icon": "Compass"
+                  }
+                ]
+              },
+              {
+                "href": "hien-gach-nung",
+                "title": "Nhà phố Gạch Nung",
+                "subtitle": "Hòa Cường, Hải Châu",
+                "tag": "Nhà phố",
+                "image": "hien-homes/townhouse.webp",
+                "price": "6,9 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Diện tích",
+                    "value": "105 m²",
+                    "icon": "Layers"
+                  },
+                  {
+                    "label": "Phòng ngủ",
+                    "value": "3",
+                    "icon": "BedDouble"
+                  },
+                  {
+                    "label": "Hướng",
+                    "value": "Nam",
+                    "icon": "Compass"
+                  }
+                ]
+              }
+            ],
+            "lead": true,
+            "description": "Xem hình ảnh, diện tích và mức giá của từng căn trước khi hẹn tham quan."
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "CalendarDays",
+            "title": "Muốn xem tận nơi?",
+            "description": "Chọn căn nhà và khung giờ, chúng tôi đưa bạn đi xem không gian và khu vực xung quanh.",
+            "action": "Đặt lịch xem",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-02"
+      ]
+    },
+    {
+      "id": "hien-an-vien",
+      "label": "Biệt thự An Viên",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Nhà đang mở bán",
+      "data": {
+        "app": "Hiên Nhà",
+        "blocks": [
+          {
+            "block": "lst-detail",
+            "style": "property",
+            "title": "Biệt thự An Viên",
+            "subtitle": "Hòa Hải, Ngũ Hành Sơn",
+            "tag": "Biệt thự",
+            "image": "hien-homes/villa.webp",
+            "price": "12,8 tỷ ₫",
+            "description": "Nếp nhà hai tầng ôm lấy khoảng sân trong. Mái hiên sâu che nắng buổi trưa, cửa kính lớn đón gió từ khu vườn, phòng khách nối liền bếp và bàn ăn.",
+            "gallery": [
+              {
+                "image": "hien-homes/villa-living.webp",
+                "caption": "Phòng khách nhìn ra sân trong"
+              },
+              {
+                "image": "hien-homes/villa-bedroom.webp",
+                "caption": "Phòng ngủ tầng hai"
+              }
+            ],
+            "facts": [
+              {
+                "label": "Diện tích",
+                "value": "240 m²",
+                "icon": "Layers"
+              },
+              {
+                "label": "Phòng ngủ",
+                "value": "4",
+                "icon": "BedDouble"
+              },
+              {
+                "label": "Hướng",
+                "value": "Đông Nam",
+                "icon": "Compass"
+              },
+              {
+                "label": "Sân vườn",
+                "value": "68 m²",
+                "icon": "Sprout"
+              },
+              {
+                "label": "Chỗ đỗ xe",
+                "value": "2 ô tô",
+                "icon": "Car"
+              },
+              {
+                "label": "Bàn giao",
+                "value": "Hoàn thiện nội thất",
+                "icon": "Key"
+              }
+            ],
+            "primary": {
+              "label": "Đặt lịch xem",
+              "href": "hien-visit"
+            },
+            "back": {
+              "label": "Nhà đang mở bán",
+              "href": "hien-inventory"
+            }
+          },
+          {
+            "block": "fx-panel",
+            "kind": "real-estate-model",
+            "title": "Mô hình Biệt thự An Viên",
+            "description": "Nếp nhà hai tầng ôm lấy sân trong. Kéo để xoay và nhìn mái hiên từ mọi phía.",
+            "height": 360,
+            "legend": [
+              {
+                "label": "Diện tích",
+                "value": "240 m²"
+              },
+              {
+                "label": "Sân vườn",
+                "value": "68 m²"
+              },
+              {
+                "label": "Phòng ngủ",
+                "value": "4"
+              }
+            ],
+            "action": {
+              "label": "Đặt lịch xem",
+              "href": "hien-visit"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-03"
+      ]
+    },
+    {
+      "id": "hien-song-han",
+      "label": "Căn hộ Sông Hàn",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Nhà đang mở bán",
+      "data": {
+        "app": "Hiên Nhà",
+        "blocks": [
+          {
+            "block": "lst-detail",
+            "style": "property",
+            "title": "Căn hộ Sông Hàn",
+            "subtitle": "An Hải, Sơn Trà",
+            "tag": "Căn hộ",
+            "image": "hien-homes/apartment.webp",
+            "price": "4,65 tỷ ₫",
+            "description": "Căn góc với hai mặt thoáng. Phòng khách nhìn về sông Hàn và bếp mở nối với loggia có chỗ cho máy giặt.",
+            "facts": [
+              {
+                "label": "Diện tích",
+                "value": "86 m²",
+                "icon": "Layers"
+              },
+              {
+                "label": "Phòng ngủ",
+                "value": "2",
+                "icon": "BedDouble"
+              },
+              {
+                "label": "Hướng",
+                "value": "Đông",
+                "icon": "Compass"
+              },
+              {
+                "label": "Tầng",
+                "value": "12 / 18",
+                "icon": "Building"
+              },
+              {
+                "label": "Phòng tắm",
+                "value": "2",
+                "icon": "Droplets"
+              },
+              {
+                "label": "Bàn giao",
+                "value": "Nội thất cơ bản",
+                "icon": "Key"
+              }
+            ],
+            "primary": {
+              "label": "Đặt lịch xem",
+              "href": "hien-visit"
+            },
+            "back": {
+              "label": "Nhà đang mở bán",
+              "href": "hien-inventory"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-04"
+      ]
+    },
+    {
+      "id": "hien-gach-nung",
+      "label": "Nhà phố Gạch Nung",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Nhà đang mở bán",
+      "data": {
+        "app": "Hiên Nhà",
+        "blocks": [
+          {
+            "block": "lst-detail",
+            "style": "property",
+            "title": "Nhà phố Gạch Nung",
+            "subtitle": "Hòa Cường, Hải Châu",
+            "tag": "Nhà phố",
+            "image": "hien-homes/townhouse.webp",
+            "price": "6,9 tỷ ₫",
+            "description": "Mặt tiền gạch thông gió lấy sáng cho cầu thang. Tầng trệt dành cho sinh hoạt chung, các phòng ngủ tách khỏi phố bằng những khoảng ban công trồng cây.",
+            "facts": [
+              {
+                "label": "Diện tích",
+                "value": "105 m²",
+                "icon": "Layers"
+              },
+              {
+                "label": "Phòng ngủ",
+                "value": "3",
+                "icon": "BedDouble"
+              },
+              {
+                "label": "Hướng",
+                "value": "Nam",
+                "icon": "Compass"
+              },
+              {
+                "label": "Số tầng",
+                "value": "3",
+                "icon": "Building"
+              },
+              {
+                "label": "Mặt tiền",
+                "value": "5 m",
+                "icon": "Layers"
+              },
+              {
+                "label": "Bàn giao",
+                "value": "Hoàn thiện",
+                "icon": "Key"
+              }
+            ],
+            "primary": {
+              "label": "Đặt lịch xem",
+              "href": "hien-visit"
+            },
+            "back": {
+              "label": "Nhà đang mở bán",
+              "href": "hien-inventory"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-05"
+      ]
+    },
+    {
+      "id": "hien-visit",
+      "label": "Đặt lịch xem nhà",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Đặt lịch xem",
+      "data": {
+        "app": "Hiên Nhà",
+        "blocks": [
+          {
+            "block": "lst-visit",
+            "style": "property",
+            "title": "Đặt lịch xem nhà",
+            "description": "Chọn căn nhà và khung giờ bạn muốn ghé xem. Bạn có thể dùng dữ liệu mẫu để thử luồng đặt lịch.",
+            "contextTitle": "Căn nhà",
+            "image": "hien-homes/villa.webp",
+            "locations": [
+              "Biệt thự An Viên",
+              "Căn hộ Sông Hàn",
+              "Nhà phố Gạch Nung"
+            ],
+            "slots": [
+              "Thứ Sáu · 04/12 · 09:30",
+              "Thứ Bảy · 05/12 · 10:00",
+              "Chủ Nhật · 06/12 · 15:30"
+            ],
+            "submit": {
+              "label": "Xác nhận lịch",
+              "href": "hien-confirmed"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-06"
+      ]
+    },
+    {
+      "id": "hien-confirmed",
+      "label": "Xác nhận",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Đặt lịch xem",
+      "data": {
+        "app": "Hiên Nhà",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:2",
+            "children": [
+              {
+                "block": "fx-panel",
+                "kind": "ui-success",
+                "height": 486
+              },
+              {
+                "block": "lst-status",
+                "title": "Đã hoàn tất đặt lịch xem nhà",
+                "icon": "CalendarCheck",
+                "description": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
+                "action": {
+                  "label": "Về trang chủ",
+                  "href": "hien-home"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-07"
+      ]
+    },
+    {
+      "id": "hien-appointments",
+      "label": "Lịch hẹn của tôi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Đặt lịch xem",
+      "data": {
+        "app": "Hiên Nhà",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:2",
+            "children": [
+              {
+                "block": "fx-panel",
+                "kind": "real-estate-model",
+                "height": 418,
+                "config": {
+                  "scale": 1.25,
+                  "y": -0.4
+                }
+              },
+              {
+                "block": "lst-status",
+                "title": "Bạn chưa có lịch xem nhà",
+                "description": "Khi chọn được một căn ưng ý, hãy đặt lịch để xem không gian và khu vực xung quanh.",
+                "icon": "CalendarDays",
+                "action": {
+                  "label": "Đặt lịch xem",
+                  "href": "hien-visit"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-08"
+      ]
+    }
+  ]
+}

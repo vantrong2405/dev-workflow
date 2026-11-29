@@ -1,0 +1,147 @@
+{
+  "app": "Cánh Én",
+  "blocks": [
+    {
+      "block": "fl-search",
+      "compact": true,
+      "fields": [
+        {
+          "label": "Từ",
+          "value": "Phú Quốc",
+          "sub": "PQC · Sân bay Phú Quốc",
+          "icon": "PlaneTakeoff",
+          "span": 3
+        },
+        {
+          "label": "Đến",
+          "value": "Côn Đảo",
+          "sub": "VCS · Sân bay Cỏ Ống",
+          "icon": "PlaneLanding",
+          "span": 3
+        },
+        {
+          "label": "Ngày đi",
+          "value": "24/12/2026",
+          "sub": "Thứ Năm",
+          "icon": "CalendarDays",
+          "span": 3
+        },
+        {
+          "label": "Hành khách",
+          "value": "1 người lớn",
+          "sub": "Phổ thông",
+          "icon": "Users",
+          "span": 2
+        }
+      ],
+      "swap": true,
+      "cta": "Tìm lại",
+      "href": "fl-results"
+    },
+    {
+      "block": "empty",
+      "icon": "PlaneTakeoff",
+      "title": "Không có chuyến bay nào ngày 24/12",
+      "description": "Đường bay PQC - VCS không khai thác vào ngày này. Hãy thử ngày lân cận hoặc bay qua TP. Hồ Chí Minh (SGN).",
+      "action": "Xem chuyến qua SGN",
+      "effect": {
+        "kind": "ui-empty-box"
+      }
+    },
+    {
+      "block": "fl-calendar",
+      "title": "Thử ngày khác",
+      "description": "Các ngày gần nhất có chuyến PQC - VCS",
+      "items": [
+        {
+          "label": "T2",
+          "date": "21/12",
+          "price": "Hết vé"
+        },
+        {
+          "label": "T3",
+          "date": "22/12",
+          "price": "1.490.000₫",
+          "cheapest": true
+        },
+        {
+          "label": "T4",
+          "date": "23/12",
+          "price": "1.690.000₫"
+        },
+        {
+          "label": "T5",
+          "date": "24/12",
+          "price": "Không bay",
+          "active": true
+        },
+        {
+          "label": "T6",
+          "date": "25/12",
+          "price": "1.890.000₫"
+        },
+        {
+          "label": "T7",
+          "date": "26/12",
+          "price": "1.590.000₫"
+        },
+        {
+          "label": "CN",
+          "date": "27/12",
+          "price": "Hết vé"
+        }
+      ]
+    },
+    {
+      "block": "fl-routes",
+      "title": "Gợi ý đường bay khác",
+      "items": [
+        {
+          "from": "Hà Nội",
+          "fromCode": "HAN",
+          "to": "Phú Quốc",
+          "toCode": "PQC",
+          "price": "1.590.000₫",
+          "dates": "T2, 14/12",
+          "tag": "Giảm 20%",
+          "image": "phu-quoc/beach-03.webp",
+          "tone": "success",
+          "href": "fl-results"
+        },
+        {
+          "from": "TP. Hồ Chí Minh",
+          "fromCode": "SGN",
+          "to": "Phú Quốc",
+          "toCode": "PQC",
+          "price": "890.000₫",
+          "dates": "T6, 18/12",
+          "image": "phu-quoc/sunset-01.webp",
+          "tone": "chart",
+          "href": "fl-results"
+        },
+        {
+          "from": "TP. Hồ Chí Minh",
+          "fromCode": "SGN",
+          "to": "Đà Lạt",
+          "toCode": "DLI",
+          "price": "590.000₫",
+          "dates": "T5, 17/12",
+          "image": "da-lat/mist-01.webp",
+          "tone": "success",
+          "href": "fl-results"
+        },
+        {
+          "from": "TP. Hồ Chí Minh",
+          "fromCode": "SGN",
+          "to": "Đà Nẵng",
+          "toCode": "DAD",
+          "price": "790.000₫",
+          "dates": "T6, 11/12",
+          "image": "da-nang/golden-bridge-02.webp",
+          "tone": "chart",
+          "href": "fl-results"
+        }
+      ]
+    }
+  ]
+}

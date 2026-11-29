@@ -1,0 +1,27 @@
+{
+  "app": "Hiên Nhà",
+  "blocks": [
+    {
+      "block": "lst-visit",
+      "style": "property",
+      "title": "Đặt lịch xem nhà",
+      "description": "Chọn căn nhà và khung giờ bạn muốn ghé xem. Bạn có thể dùng dữ liệu mẫu để thử luồng đặt lịch.",
+      "contextTitle": "Căn nhà",
+      "image": "hien-homes/villa.webp",
+      "locations": [
+        "Biệt thự An Viên",
+        "Căn hộ Sông Hàn",
+        "Nhà phố Gạch Nung"
+      ],
+      "slots": [
+        "Thứ Sáu · 04/12 · 09:30",
+        "Thứ Bảy · 05/12 · 10:00",
+        "Chủ Nhật · 06/12 · 15:30"
+      ],
+      "submit": {
+        "label": "Xác nhận lịch",
+        "href": "hien-confirmed"
+      }
+    }
+  ]
+}

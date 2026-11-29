@@ -1,0 +1,22 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "kind": "ui-success",
+      "block": "fx-panel",
+      "title": "Đã giữ chỗ",
+      "description": "Sức mạnh nền tảng · 07/12",
+      "height": 260
+    },
+    {
+      "block": "care-notice",
+      "title": "Xác nhận giữ chỗ",
+      "description": "Lịch mẫu: Sức mạnh nền tảng, 06:30 ngày 07/12 tại Studio chính · Khu tạ. Đây là bản xem trước.",
+      "icon": "CircleCheck",
+      "action": {
+        "label": "Quay lại lịch lớp",
+        "href": "gym-schedule"
+      }
+    }
+  ]
+}

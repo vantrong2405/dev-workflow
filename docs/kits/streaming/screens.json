@@ -1,0 +1,73 @@
+{
+  "theme": "fin-teal",
+  "mode": "dark",
+  "font": "Inter",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "bc-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "file": "bc-home.html"
+    },
+    {
+      "id": "bc-kham-pha",
+      "label": "Khám phá phim",
+      "acceptance": [
+        "AC-02"
+      ],
+      "file": "bc-kham-pha.html"
+    },
+    {
+      "id": "bc-tan-so",
+      "label": "Chi tiết phim nổi bật",
+      "acceptance": [
+        "AC-03"
+      ],
+      "file": "bc-tan-so.html"
+    },
+    {
+      "id": "bc-trailer",
+      "label": "Xem trailer mẫu",
+      "acceptance": [
+        "AC-04"
+      ],
+      "file": "bc-trailer.html"
+    },
+    {
+      "id": "bc-da-luu",
+      "label": "Danh sách đã lưu",
+      "acceptance": [
+        "AC-05"
+      ],
+      "file": "bc-da-luu.html"
+    },
+    {
+      "id": "bc-deo-suong",
+      "label": "Sống dưới đèo sương",
+      "acceptance": [
+        "AC-06"
+      ],
+      "file": "bc-deo-suong.html"
+    },
+    {
+      "id": "bc-bo-song",
+      "label": "Bờ sông tháng ba",
+      "acceptance": [
+        "AC-07"
+      ],
+      "file": "bc-bo-song.html"
+    },
+    {
+      "id": "bc-binh-minh",
+      "label": "Phía sau bình minh",
+      "acceptance": [
+        "AC-08"
+      ],
+      "file": "bc-binh-minh.html"
+    }
+  ]
+}

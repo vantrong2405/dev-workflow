@@ -1,0 +1,158 @@
+{
+  "app": "Cánh Én",
+  "blocks": [
+    {
+      "block": "steps",
+      "items": [
+        "Chọn chuyến",
+        "Chọn hạng vé",
+        "Thông tin",
+        "Chọn ghế",
+        "Thanh toán"
+      ],
+      "current": 4
+    },
+    {
+      "block": "banner",
+      "tone": "warning",
+      "icon": "Timer",
+      "title": "Giữ chỗ còn 14:32",
+      "description": "Vui lòng hoàn tất thanh toán trước 09:45 để không mất giá vé."
+    },
+    {
+      "block": "fl-itinerary",
+      "compact": true,
+      "price": "4.610.000₫",
+      "priceLabel": "Tổng thanh toán",
+      "legs": [
+        {
+          "airline": "Sao Việt Air",
+          "flight": "SV 215",
+          "date": "T7, 05/12/2026",
+          "depart": {
+            "code": "SGN",
+            "city": "Hồ Chí Minh",
+            "time": "06:00"
+          },
+          "arrive": {
+            "code": "HAN",
+            "city": "Hà Nội",
+            "time": "08:10"
+          },
+          "duration": "2g 10p"
+        }
+      ]
+    },
+    {
+      "block": "payment",
+      "title": "Chọn phương thức thanh toán",
+      "items": [
+        {
+          "label": "Thẻ tín dụng / ghi nợ",
+          "hint": "Visa, Mastercard, JCB · Miễn phí",
+          "icon": "CreditCard",
+          "selected": true
+        },
+        {
+          "label": "Ví Cánh Én Pay",
+          "hint": "Số dư 1.250.000₫ · Hoàn 2% xu",
+          "icon": "Wallet"
+        },
+        {
+          "label": "Chuyển khoản QR",
+          "hint": "Quét mã bằng ứng dụng ngân hàng",
+          "icon": "QrCode"
+        },
+        {
+          "label": "Thanh toán tại cửa hàng tiện lợi",
+          "hint": "Giữ chỗ 2 giờ · Phí 15.000₫",
+          "icon": "Store"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "fields",
+          "icon": "CreditCard",
+          "title": "Thông tin thẻ",
+          "columns": 2,
+          "fields": [
+            {
+              "label": "Số thẻ",
+              "kind": "input",
+              "value": "4532 •••• •••• 8841",
+              "span": 2
+            },
+            {
+              "label": "Tên in trên thẻ",
+              "kind": "input",
+              "value": "NGUYEN LAN ANH",
+              "span": 2
+            },
+            {
+              "label": "Ngày hết hạn",
+              "kind": "input",
+              "value": "09/29"
+            },
+            {
+              "label": "CVV",
+              "kind": "input",
+              "value": "•••"
+            },
+            {
+              "label": "Lưu thẻ cho lần sau",
+              "kind": "check"
+            }
+          ]
+        },
+        {
+          "block": "summary",
+          "title": "Tổng thanh toán",
+          "rows": [
+            {
+              "label": "Vé Linh hoạt x 2",
+              "value": "3.380.000₫"
+            },
+            {
+              "label": "Thuế và phí x 2",
+              "value": "790.000₫"
+            },
+            {
+              "label": "Dịch vụ thêm",
+              "value": "300.000₫"
+            },
+            {
+              "label": "Chọn ghế (12A, 12B)",
+              "value": "240.000₫"
+            },
+            {
+              "label": "Mã CANHEN100",
+              "value": "-100.000₫",
+              "tone": "success"
+            },
+            {
+              "label": "Cần thanh toán",
+              "value": "4.610.000₫",
+              "strong": true
+            }
+          ],
+          "note": "Bằng việc thanh toán, bạn đồng ý với điều kiện vé và chính sách hoàn đổi của Cánh Én.",
+          "cta": "Thanh toán 4.610.000₫"
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "ShieldCheck",
+      "title": "Thông tin thẻ được mã hóa",
+      "description": "Giao dịch được xác thực 3-D Secure với ngân hàng phát hành. Cánh Én không lưu số thẻ của bạn.",
+      "effect": {
+        "kind": "ui-lock"
+      }
+    }
+  ]
+}

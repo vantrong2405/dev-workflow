@@ -1,0 +1,100 @@
+{
+  "app": "Ăn Là Mê",
+  "blocks": [
+    {
+      "block": "crumbs",
+      "items": [
+        "Ăn Là Mê",
+        "Phở Gánh Bà Tư",
+        "Phở bò đặc biệt"
+      ]
+    },
+    {
+      "block": "fd-dish",
+      "name": "Phở bò đặc biệt",
+      "description": "Tái, nạm, gầu, gân và bò viên trên nền nước dùng hầm xương 12 tiếng, ăn kèm hành lá, rau thơm và chanh ớt.",
+      "price": "79.000₫",
+      "image": "pho/pho-01.webp",
+      "tone": "warning",
+      "rating": 4.9,
+      "sold": "Đã bán 1,2k",
+      "tags": [
+        "Bán chạy",
+        "Không bột ngọt"
+      ],
+      "groups": [
+        {
+          "title": "Chọn kích cỡ",
+          "hint": "Chọn 1 loại",
+          "kind": "radio",
+          "required": true,
+          "options": [
+            {
+              "label": "Tô nhỏ (350g)"
+            },
+            {
+              "label": "Tô vừa (450g)",
+              "price": "+10.000₫",
+              "selected": true
+            },
+            {
+              "label": "Tô lớn (600g)",
+              "price": "+20.000₫"
+            }
+          ]
+        },
+        {
+          "title": "Thêm topping",
+          "hint": "Chọn tối đa 3 món",
+          "kind": "check",
+          "options": [
+            {
+              "label": "Thêm thịt tái",
+              "price": "+20.000₫"
+            },
+            {
+              "label": "Trứng chần lòng đào",
+              "price": "+7.000₫",
+              "selected": true
+            },
+            {
+              "label": "Quẩy giòn",
+              "price": "+8.000₫",
+              "selected": true
+            },
+            {
+              "label": "Hành tây ngâm giấm",
+              "price": "Miễn phí"
+            }
+          ]
+        },
+        {
+          "title": "Độ cay",
+          "hint": "Chọn 1 mức",
+          "kind": "radio",
+          "options": [
+            {
+              "label": "Không cay"
+            },
+            {
+              "label": "Ít cay",
+              "selected": true
+            },
+            {
+              "label": "Cay vừa"
+            },
+            {
+              "label": "Cay nhiều"
+            }
+          ]
+        }
+      ],
+      "notes": "Ví dụ: không hành, nước dùng riêng...",
+      "qty": 2,
+      "cta": "Thêm vào giỏ · 188.000₫",
+      "ctaHref": "fd-restaurant",
+      "close": "Quay lại quán",
+      "closeHref": "fd-restaurant"
+    }
+  ]
+}

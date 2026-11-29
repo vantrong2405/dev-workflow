@@ -1,0 +1,30 @@
+{
+  "app": "An Mạch",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "1:2",
+      "children": [
+        {
+          "kind": "clinic-calendar",
+          "config": {
+            "year": 2026,
+            "month": 12
+          },
+          "block": "fx-panel",
+          "height": 290
+        },
+        {
+          "block": "care-notice",
+          "title": "Bạn chưa có lịch khám",
+          "description": "Lịch khám đã đặt sẽ xuất hiện ở đây.",
+          "icon": "CalendarDays",
+          "action": {
+            "label": "Tìm lịch khám",
+            "href": "clinic-specialties"
+          }
+        }
+      ]
+    }
+  ]
+}

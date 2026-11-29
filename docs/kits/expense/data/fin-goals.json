@@ -1,0 +1,111 @@
+{
+  "app": "Túi Tiền",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "goals",
+          "title": "Mục tiêu tiết kiệm",
+          "icon": "Target",
+          "hue": "green",
+          "range": "Năm 2026",
+          "items": [
+            {
+              "label": "Quỹ khẩn cấp",
+              "icon": "LifeBuoy",
+              "saved": 42000000,
+              "target": 60000000,
+              "display": "42 / 60 tr",
+              "due": "Dự kiến hoàn thành 03/2027",
+              "note": "Cần gửi thêm 3 tr mỗi tháng",
+              "hue": "green"
+            },
+            {
+              "label": "Du lịch Đà Lạt",
+              "image": "da-lat/highlands-01.webp",
+              "saved": 7500000,
+              "target": 15000000,
+              "display": "7,5 / 15 tr",
+              "due": "Khởi hành 04/2027",
+              "note": "Đang đúng tiến độ",
+              "hue": "blue"
+            },
+            {
+              "label": "Mua laptop",
+              "image": "laptop/laptop-04.webp",
+              "saved": 18000000,
+              "target": 20000000,
+              "display": "18 / 20 tr",
+              "due": "Sắp đạt, còn 2 tr",
+              "hue": "violet"
+            },
+            {
+              "label": "Học IELTS",
+              "image": "course-language/course-language-03.webp",
+              "saved": 3000000,
+              "target": 12000000,
+              "display": "3 / 12 tr",
+              "due": "Bắt đầu 01/2027",
+              "note": "Chưa gửi tháng này",
+              "hue": "amber"
+            }
+          ]
+        },
+        {
+          "block": "chart",
+          "title": "Dự báo quỹ khẩn cấp",
+          "icon": "TrendingUp",
+          "hue": "green",
+          "range": "6 tháng",
+          "kind": "area",
+          "series": [
+            {
+              "key": "da",
+              "label": "Đã gửi",
+              "hue": "green"
+            }
+          ],
+          "data": [
+            {
+              "thang": "T11",
+              "da": 42
+            },
+            {
+              "thang": "T12",
+              "da": 45
+            },
+            {
+              "thang": "T1",
+              "da": 48
+            },
+            {
+              "thang": "T2",
+              "da": 51
+            },
+            {
+              "thang": "T3",
+              "da": 54
+            },
+            {
+              "thang": "T4",
+              "da": 57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "success",
+      "icon": "Sparkles",
+      "title": "Bạn đang đi đúng hướng",
+      "description": "Giữ mức gửi 3 triệu mỗi tháng, quỹ khẩn cấp đạt 60 triệu vào tháng 3/2027.",
+      "action": "Đặt nhắc gửi tiền",
+      "effect": {
+        "kind": "savings-coins"
+      }
+    }
+  ]
+}

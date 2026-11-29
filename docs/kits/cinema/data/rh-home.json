@@ -1,0 +1,89 @@
+{
+  "app": "Rạp Hừng",
+  "blocks": [
+    {
+      "kind": "cinema-marquee",
+      "config": {
+        "brand": "Rạp Hừng"
+      },
+      "block": "fx-stage",
+      "title": "Một tối ở Rạp Hừng",
+      "description": "Ghé rạp nhỏ, chọn một bộ phim Việt và dành trọn buổi tối cho màn ảnh rộng.",
+      "actions": [
+        {
+          "label": "Xem lịch chiếu",
+          "href": "rh-lich",
+          "primary": true
+        },
+        {
+          "label": "Về rạp",
+          "href": "rh-rap"
+        }
+      ],
+      "height": 485,
+      "image": "film-stills/rap-hung.webp"
+    },
+    {
+      "block": "me-showtimes",
+      "title": "Lịch chiếu cuối tuần",
+      "description": "Chọn suất để xem vị trí ghế còn trống.",
+      "checkout": "rh-ghe",
+      "soldOut": "rh-het-ve",
+      "days": [
+        {
+          "label": "Thứ bảy",
+          "date": "28/11/2026",
+          "shows": [
+            {
+              "id": "sb-1700",
+              "title": "Bờ sông tháng ba",
+              "date": "28/11/2026",
+              "time": "17:00",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            },
+            {
+              "id": "sb-1930",
+              "title": "Tần số cuối cùng",
+              "date": "28/11/2026",
+              "time": "19:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            },
+            {
+              "id": "sb-2130",
+              "title": "Tần số cuối cùng",
+              "date": "28/11/2026",
+              "time": "21:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt",
+              "soldOut": true
+            }
+          ]
+        },
+        {
+          "label": "Chủ nhật",
+          "date": "29/11/2026",
+          "shows": [
+            {
+              "id": "cn-1530",
+              "title": "Sống dưới đèo sương",
+              "date": "29/11/2026",
+              "time": "15:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            },
+            {
+              "id": "cn-1830",
+              "title": "Tần số cuối cùng",
+              "date": "29/11/2026",
+              "time": "18:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

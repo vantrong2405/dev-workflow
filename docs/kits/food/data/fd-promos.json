@@ -1,0 +1,194 @@
+{
+  "app": "Ăn Là Mê",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Ưu đãi & mã giảm giá",
+      "description": "Lưu mã trước, dùng khi thanh toán. Mỗi đơn áp dụng một mã giảm giá và một mã freeship."
+    },
+    {
+      "block": "tabs",
+      "items": [
+        "Tất cả",
+        "Freeship",
+        "Giảm giá món",
+        "Thanh toán ví",
+        "Sắp hết hạn"
+      ],
+      "active": 0
+    },
+    {
+      "block": "vouchers",
+      "items": [
+        {
+          "value": "Giảm 30.000₫",
+          "condition": "Đơn từ 129.000₫, mọi quán",
+          "expires": "HSD 30/11/2026",
+          "action": "Lưu mã",
+          "tag": "GIẢM GIÁ"
+        },
+        {
+          "value": "Freeship 0₫",
+          "condition": "Đơn từ 79.000₫, quãng đường tới 5 km",
+          "expires": "HSD 05/12/2026",
+          "action": "Lưu mã",
+          "tag": "FREESHIP"
+        },
+        {
+          "value": "Giảm 15%",
+          "condition": "Tối đa 40.000₫, thanh toán bằng ví",
+          "expires": "HSD 15/12/2026",
+          "action": "Lưu mã",
+          "tag": "VÍ ĐIỆN TỬ"
+        },
+        {
+          "value": "Giảm 20.000₫",
+          "condition": "Đơn đầu tiên của bạn",
+          "expires": "HSD 31/12/2026",
+          "action": "Lưu mã",
+          "tag": "KHÁCH MỚI"
+        },
+        {
+          "value": "Mua 1 tặng 1",
+          "condition": "Trà sữa & cà phê, khung giờ 14:00 - 17:00",
+          "expires": "HSD 30/11/2026",
+          "action": "Lưu mã",
+          "tag": "ĐỒ UỐNG"
+        },
+        {
+          "value": "Hoàn 10% xu",
+          "condition": "Đơn từ 150.000₫, tối đa 25.000 xu",
+          "expires": "HSD 20/12/2026",
+          "action": "Lưu mã",
+          "tag": "HOÀN XU"
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "success",
+      "icon": "PiggyBank",
+      "title": "Tháng này bạn đã tiết kiệm 126.000₫",
+      "description": "Dùng thêm 2 mã nữa để nhận huy hiệu Thực khách tiết kiệm.",
+      "effect": {
+        "kind": "savings-coins"
+      }
+    },
+    {
+      "block": "fd-collections",
+      "title": "Khuyến mãi theo bữa",
+      "items": [
+        {
+          "title": "Giảm 50% bữa sáng",
+          "subtitle": "06:00 - 09:00",
+          "tone": "warning",
+          "images": [
+            "banh-mi/banh-mi-01.webp",
+            "coffee/coffee-04.webp",
+            "breakfast/breakfast-03.webp"
+          ],
+          "href": "fd-search"
+        },
+        {
+          "title": "Combo trưa 69k",
+          "subtitle": "11:00 - 13:30",
+          "tone": "accent",
+          "images": [
+            "com-tam/com-tam-05.webp",
+            "com-tam/com-tam-01.webp",
+            "pho/pho-05.webp"
+          ],
+          "href": "fd-search"
+        },
+        {
+          "title": "Trà chiều mua 1 tặng 1",
+          "subtitle": "14:00 - 17:00",
+          "tone": "chart",
+          "images": [
+            "bubble-tea/bubble-tea-04.webp",
+            "bubble-tea/bubble-tea-05.webp",
+            "bubble-tea/fruit-tea-03.webp"
+          ],
+          "href": "fd-search"
+        },
+        {
+          "title": "Đêm muộn giảm 20%",
+          "subtitle": "21:00 - 01:00",
+          "tone": "success",
+          "images": [
+            "lau/lau-01.webp",
+            "fried-chicken/fried-chicken-06.webp",
+            "pho/pho-02.webp"
+          ],
+          "href": "fd-search"
+        }
+      ]
+    },
+    {
+      "block": "fd-restaurants",
+      "title": "Quán đang giảm giá",
+      "link": "Xem tất cả",
+      "columns": 4,
+      "items": [
+        {
+          "name": "Phở Gánh Bà Tư",
+          "cuisine": "Phở bò · Phở gà",
+          "image": "pho/pho-01.webp",
+          "tone": "warning",
+          "rating": 4.8,
+          "reviews": "(2,3k)",
+          "eta": "15 phút",
+          "distance": "0,8 km",
+          "fee": "Miễn phí",
+          "promo": "Giảm 20k đơn từ 99k",
+          "tags": [
+            "Giao nhanh"
+          ],
+          "href": "fd-restaurant"
+        },
+        {
+          "name": "Pizza Lửa Củi Ý Nhà",
+          "cuisine": "Pizza · Mì Ý",
+          "image": "pizza/pizza-01.webp",
+          "tone": "accent",
+          "rating": 4.6,
+          "reviews": "(980)",
+          "eta": "28 phút",
+          "distance": "2,4 km",
+          "fee": "18.000₫",
+          "promo": "Giảm 30k",
+          "href": "fd-restaurant"
+        },
+        {
+          "name": "Cơm Tấm Sườn Cây Me",
+          "cuisine": "Cơm tấm · Cơm gà",
+          "image": "com-tam/com-tam-02.webp",
+          "tone": "warning",
+          "rating": 4.6,
+          "reviews": "(3,1k)",
+          "eta": "18 phút",
+          "distance": "1,0 km",
+          "fee": "8.000₫",
+          "promo": "Giảm 15%",
+          "tags": [
+            "Bán chạy"
+          ],
+          "href": "fd-restaurant"
+        },
+        {
+          "name": "Bếp Chay Hoa Sen",
+          "cuisine": "Món chay · Cơm chay",
+          "image": "salad/salad-03.webp",
+          "tone": "success",
+          "rating": 4.9,
+          "reviews": "(640)",
+          "eta": "24 phút",
+          "distance": "1,9 km",
+          "fee": "12.000₫",
+          "promo": "Giảm 10%",
+          "href": "fd-restaurant"
+        }
+      ]
+    }
+  ]
+}

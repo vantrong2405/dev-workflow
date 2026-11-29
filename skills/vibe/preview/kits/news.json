@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-rose",
+  "mode": "light",
+  "font": "Merriweather",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "workspace": {
+    "style": "market",
+    "shell": "top-nav",
+    "logo": {
+      "mark": "news"
+    },
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "href": "news-home"
+      },
+      {
+        "label": "Đô thị",
+        "href": "news-urban"
+      },
+      {
+        "label": "Văn hóa",
+        "href": "news-culture"
+      },
+      {
+        "label": "Đời sống",
+        "href": "news-life"
+      },
+      {
+        "label": "Đã lưu",
+        "href": "news-saved"
+      }
+    ],
+    "market": {
+      "home": "news-home",
+      "menu": [
+        {
+          "label": "Trang chủ",
+          "href": "news-home"
+        },
+        {
+          "label": "Đô thị",
+          "href": "news-urban"
+        },
+        {
+          "label": "Văn hóa",
+          "href": "news-culture"
+        },
+        {
+          "label": "Đời sống",
+          "href": "news-life"
+        },
+        {
+          "label": "Đã lưu",
+          "href": "news-saved"
+        }
+      ],
+      "actions": []
+    }
+  },
+  "screens": [
+    {
+      "id": "news-home",
+      "label": "Trang chủ",
+      "currentNavigation": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "folded-edition",
+            "title": "Đọc thành phố, từ những điều gần nhất",
+            "description": "Góc nhìn về đô thị, văn hóa và đời sống qua các câu chuyện quanh mình.",
+            "actions": [
+              {
+                "label": "Đọc câu chuyện chính",
+                "href": "news-river",
+                "primary": true
+              },
+              {
+                "label": "Xem chuyên mục đô thị",
+                "href": "news-urban"
+              }
+            ],
+            "height": 510,
+            "eyebrow": "Ấn bản cuối tuần · 27/11/2026"
+          },
+          {
+            "block": "press-edition",
+            "title": "Trong ấn bản",
+            "date": "Thứ Sáu, 27/11/2026",
+            "lead": {
+              "title": "Thành phố gần hơn từ lối đi ven sông",
+              "desk": "Đô thị",
+              "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
+              "time": "27/11/2026 · 6 phút đọc",
+              "image": "ho-chi-minh/skyline-02.webp",
+              "href": "news-river"
+            },
+            "items": [
+              {
+                "title": "Một buổi sáng cùng những người giữ phố cũ",
+                "desk": "Văn hóa",
+                "summary": "Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.",
+                "time": "27/11/2026 · 4 phút đọc",
+                "image": "ha-noi/old-quarter-01.webp",
+                "href": "news-old-town"
+              },
+              {
+                "title": "Từ hạt đến ly ở một xưởng rang nhỏ",
+                "desk": "Đời sống",
+                "summary": "Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.",
+                "time": "26/11/2026 · 5 phút đọc",
+                "image": "coffee/coffee-06.webp",
+                "href": "news-coffee"
+              },
+              {
+                "title": "Đà Nẵng qua những nhịp cầu",
+                "desk": "Đô thị",
+                "summary": "Quan sát thành phố từ những cây cầu nối khu dân cư với bờ biển và trung tâm.",
+                "time": "25/11/2026 · 6 phút đọc",
+                "image": "da-nang/dragon-bridge-02.webp",
+                "href": "news-bridges"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-urban",
+      "label": "Đô thị",
+      "currentNavigation": "Đô thị",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "press-list",
+                "title": "Đô thị",
+                "items": [
+                  {
+                    "title": "Thành phố gần hơn từ lối đi ven sông",
+                    "desk": "Đô thị",
+                    "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
+                    "time": "27/11/2026 · 6 phút đọc",
+                    "image": "ho-chi-minh/skyline-02.webp",
+                    "href": "news-river"
+                  },
+                  {
+                    "title": "Đà Nẵng qua những nhịp cầu",
+                    "desk": "Đô thị",
+                    "summary": "Quan sát thành phố từ những cây cầu nối khu dân cư với bờ biển và trung tâm.",
+                    "time": "25/11/2026 · 6 phút đọc",
+                    "image": "da-nang/dragon-bridge-02.webp",
+                    "href": "news-bridges"
+                  }
+                ]
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-donut",
+                "title": "Ấn bản cuối tuần",
+                "description": "Bốn bài viết, chia theo chuyên mục.",
+                "height": 230,
+                "config": {
+                  "values": [
+                    2,
+                    1,
+                    1
+                  ]
+                },
+                "legend": [
+                  {
+                    "label": "Đô thị",
+                    "value": "2"
+                  },
+                  {
+                    "label": "Văn hóa",
+                    "value": "1"
+                  },
+                  {
+                    "label": "Đời sống",
+                    "value": "1"
+                  }
+                ],
+                "action": {
+                  "label": "Xem ấn bản",
+                  "href": "news-home"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-culture",
+      "label": "Văn hóa",
+      "currentNavigation": "Văn hóa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "block": "press-list",
+            "title": "Văn hóa",
+            "items": [
+              {
+                "title": "Một buổi sáng cùng những người giữ phố cũ",
+                "desk": "Văn hóa",
+                "summary": "Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.",
+                "time": "27/11/2026 · 4 phút đọc",
+                "image": "ha-noi/old-quarter-01.webp",
+                "href": "news-old-town"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-life",
+      "label": "Đời sống",
+      "currentNavigation": "Đời sống",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "block": "press-list",
+            "title": "Đời sống",
+            "items": [
+              {
+                "title": "Từ hạt đến ly ở một xưởng rang nhỏ",
+                "desk": "Đời sống",
+                "summary": "Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.",
+                "time": "26/11/2026 · 5 phút đọc",
+                "image": "coffee/coffee-06.webp",
+                "href": "news-coffee"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-river",
+      "label": "Thành phố gần hơn từ lối đi ven sông",
+      "currentNavigation": "Đô thị",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "title": "Thành phố gần hơn từ lối đi ven sông",
+            "desk": "Đô thị",
+            "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
+            "time": "27/11/2026 · 6 phút đọc",
+            "image": "ho-chi-minh/skyline-02.webp",
+            "block": "press-story",
+            "author": "Ban biên tập Mạch Phố",
+            "caption": "Ảnh minh họa cho bài viết mẫu.",
+            "paragraphs": [
+              "Khi trời còn dịu, người đi bộ thường chọn mép sông để tránh đường xe đông. Một đoạn đường ngắn có thể phục vụ nhiều người cùng lúc nếu đủ rộng để hai nhóm đi ngược chiều và có chỗ nghỉ ngoài luồng di chuyển.",
+              "Trong thiết kế bờ sông, sự kết nối với các ngõ và điểm dừng xe buýt quan trọng không kém cảnh quan. Bậc cao hoặc lối rẽ khó tìm có thể buộc người dùng xe lăn, xe đẩy trẻ em hoặc xe đạp đi vòng.",
+              "Bóng mát, ánh sáng và một chỗ ngồi vừa đủ có thể giúp người dân nán lại lâu hơn. Những chi tiết đó cũng tạo ra nhiều lý do để quay lại vào ngày hôm sau."
+            ],
+            "back": {
+              "label": "Về chuyên mục Đô thị",
+              "href": "news-urban"
+            }
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Newspaper",
+            "title": "Nhận ấn bản cuối tuần",
+            "description": "Những câu chuyện về đô thị, văn hóa và đời sống, gửi vào sáng thứ Sáu.",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-old-town",
+      "label": "Một buổi sáng cùng những người giữ phố cũ",
+      "currentNavigation": "Văn hóa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "title": "Một buổi sáng cùng những người giữ phố cũ",
+            "desk": "Văn hóa",
+            "summary": "Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.",
+            "time": "27/11/2026 · 4 phút đọc",
+            "image": "ha-noi/old-quarter-01.webp",
+            "block": "press-story",
+            "author": "Ban biên tập Mạch Phố",
+            "caption": "Ảnh minh họa cho bài viết mẫu.",
+            "paragraphs": [
+              "Khi các cửa hàng bắt đầu mở, người giao hàng và khách đi bộ cùng chia sẻ khoảng đường nhỏ trước hiên. Nhiều chủ nhà tận dụng bậc cửa như một chỗ ngồi để trò chuyện với hàng xóm.",
+              "Ở phố cũ, việc sửa ngôi nhà thường bắt đầu từ những chi tiết nhỏ như cửa sổ, biển hiệu hoặc mái che. Mỗi thay đổi đều ảnh hưởng tới cách cả dãy phố đón nắng và cách người qua đường nhìn thấy các mặt tiền.",
+              "Đi bộ chậm là một cách để nhận ra những chi tiết đó. Một cánh cửa đã vá, một vệt gạch khác màu hay chiếc ghế gỗ trước cửa đều kể một phần câu chuyện của khu phố."
+            ],
+            "back": {
+              "label": "Về chuyên mục Văn hóa",
+              "href": "news-culture"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-coffee",
+      "label": "Từ hạt đến ly ở một xưởng rang nhỏ",
+      "currentNavigation": "Đời sống",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "title": "Từ hạt đến ly ở một xưởng rang nhỏ",
+            "desk": "Đời sống",
+            "summary": "Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.",
+            "time": "26/11/2026 · 5 phút đọc",
+            "image": "coffee/coffee-06.webp",
+            "block": "press-story",
+            "author": "Ban biên tập Mạch Phố",
+            "caption": "Ảnh minh họa cho bài viết mẫu.",
+            "paragraphs": [
+              "Mỗi mẻ bắt đầu bằng việc cân hạt và ghi thời gian. Người rang theo dõi nhiệt và mùi ngay từ những phút đầu để biết tốc độ biến đổi của hạt và điều chỉnh lượng khí nóng.",
+              "Sau khi hạt nguội, xưởng nếm thử các mẻ với cùng một cách pha. Nhiệt, thời gian ủ và tỷ lệ nước được giữ cố định để người nếm dễ nhận ra sự thay đổi giữa các mẻ.",
+              "Một cuốn sổ ghi lại đường nhiệt, màu và vị sau khi pha. Những lần thử sau dựa vào đó để kiểm tra xem mẻ rang đã giữ được đặc tính mong muốn hay chưa."
+            ],
+            "back": {
+              "label": "Về chuyên mục Đời sống",
+              "href": "news-life"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-bridges",
+      "label": "Đà Nẵng qua những nhịp cầu",
+      "currentNavigation": "Đô thị",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "title": "Đà Nẵng qua những nhịp cầu",
+            "desk": "Đô thị",
+            "summary": "Quan sát thành phố từ những cây cầu nối khu dân cư với bờ biển và trung tâm.",
+            "time": "25/11/2026 · 6 phút đọc",
+            "image": "da-nang/dragon-bridge-02.webp",
+            "block": "press-story",
+            "author": "Ban biên tập Mạch Phố",
+            "caption": "Ảnh minh họa cho bài viết mẫu.",
+            "paragraphs": [
+              "Từ một nhịp cầu nhìn xuống, có thể thấy cách những con đường gom luồng xe từ nhiều khu phố khác nhau. Khi xuống bờ sông, góc nhìn đó thay đổi: các lối đi và dải cây xanh trở thành phần dễ nhận ra nhất.",
+              "Mỗi nhịp cầu cũng là một điểm định hướng. Người đi bộ có thể dùng nó để ước lượng khoảng cách tới công viên, bến xe buýt hoặc đường rẽ dẫn sang bờ bên kia.",
+              "Ánh sáng từ mặt nước và các dãy nhà tạo ra khung cảnh khác nhau trong ngày. Buổi sáng dễ quan sát luồng giao thông hơn, còn lúc chạng vạng cho thấy rõ vị trí của các tuyến đường ven sông."
+            ],
+            "back": {
+              "label": "Về chuyên mục Đô thị",
+              "href": "news-urban"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-saved",
+      "label": "Bài đã lưu · trống",
+      "currentNavigation": "Đã lưu",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-09"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Bài đã lưu",
+            "description": "Lưu bài viết để đọc lại khi bạn có thời gian.",
+            "effect": {
+              "kind": "ui-empty-box"
+            }
+          },
+          {
+            "block": "press-notice",
+            "title": "Bạn chưa lưu bài viết nào",
+            "description": "Bài đã lưu sẽ xuất hiện ở đây khi tính năng được kết nối.",
+            "icon": "Bookmark",
+            "action": {
+              "label": "Xem ấn bản cuối tuần",
+              "href": "news-home"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

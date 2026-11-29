@@ -1,0 +1,65 @@
+{
+  "app": "Sóng Âm",
+  "blocks": [
+    {
+      "kind": "vinyl-deck",
+      "config": {
+        "label": "SÓNG ÂM"
+      },
+      "block": "fx-stage",
+      "eyebrow": "Tuyển tập tháng 11",
+      "title": "Thành phố chậm lại.",
+      "description": "Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ.",
+      "actions": [
+        {
+          "label": "Mở tuyển tập",
+          "href": "mu-playlist",
+          "primary": true
+        },
+        {
+          "label": "Khám phá",
+          "href": "mu-discover"
+        }
+      ],
+      "height": 480,
+      "tone": "dark",
+      "image": "ho-chi-minh/skyline-03.webp"
+    },
+    {
+      "block": "mu-collection",
+      "title": "Chọn một nhịp để nghe",
+      "action": {
+        "label": "Xem bộ sưu tập",
+        "href": "mu-discover"
+      },
+      "items": [
+        {
+          "title": "Sài Gòn sau 10 giờ",
+          "detail": "4 bài · Nhạc cho đường về muộn",
+          "image": "ho-chi-minh/skyline-03.webp",
+          "genre": "Lo-fi",
+          "href": "mu-playlist"
+        },
+        {
+          "title": "Chạm vào sương",
+          "detail": "Lam Vũ · EP",
+          "image": "da-lat/mist-01.webp",
+          "genre": "Ambient",
+          "href": "mu-album"
+        },
+        {
+          "title": "Đèn qua hiên",
+          "detail": "Guitar và tiếng phố nhỏ",
+          "image": "hoi-an/lanterns-02.webp",
+          "genre": "Acoustic"
+        },
+        {
+          "title": "Gió đổi chiều",
+          "detail": "Không lời cho giờ tập trung",
+          "image": "ha-long/bay-04.webp",
+          "genre": "Chillhop"
+        }
+      ]
+    }
+  ]
+}

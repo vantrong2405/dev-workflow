@@ -1,0 +1,292 @@
+{
+  "app": "Học Hay",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Chào Minh An, tiếp tục nào!",
+      "description": "Bạn còn 2 giờ 30 phút để đạt mục tiêu tuần này.",
+      "actions": [
+        {
+          "label": "Đặt mục tiêu",
+          "icon": "Target",
+          "variant": "outline"
+        },
+        {
+          "label": "Khám phá khóa mới",
+          "icon": "Search",
+          "variant": "primary"
+        }
+      ]
+    },
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Giờ học tuần này",
+          "value": "6,5 giờ",
+          "trend": "+1,2 giờ",
+          "icon": "Clock",
+          "hue": "blue"
+        },
+        {
+          "label": "Khóa đang học",
+          "value": "3",
+          "hint": "2 khóa sắp xong",
+          "icon": "BookOpen",
+          "hue": "violet"
+        },
+        {
+          "label": "Bài đã hoàn thành",
+          "value": "48",
+          "trend": "+9 tuần này",
+          "icon": "CircleCheck",
+          "hue": "green"
+        },
+        {
+          "label": "Chứng chỉ",
+          "value": "2",
+          "hint": "1 đang chờ cấp",
+          "icon": "Award",
+          "hue": "amber"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "ln-progress",
+          "title": "Đang học dở",
+          "link": "Tất cả khóa học",
+          "items": [
+            {
+              "title": "Lập trình Python từ con số 0",
+              "instructor": "Nguyễn Thanh Hà",
+              "image": "course-coding/course-coding-01.webp",
+              "tone": "success",
+              "value": 9,
+              "display": "9%",
+              "lesson": "Bài 14/148",
+              "next": "Tiếp theo: Vòng lặp for và range()",
+              "cta": "Tiếp tục học",
+              "href": "ln-lesson"
+            },
+            {
+              "title": "Thiết kế giao diện UI/UX với Figma",
+              "instructor": "Lê Minh Quân",
+              "image": "course-design/course-design-02.webp",
+              "tone": "chart",
+              "value": 64,
+              "display": "64%",
+              "lesson": "Bài 61/96",
+              "next": "Tiếp theo: Auto layout nâng cao",
+              "cta": "Tiếp tục học",
+              "href": "ln-lesson"
+            },
+            {
+              "title": "Tiếng Anh giao tiếp công sở",
+              "instructor": "Trần Bảo Châu",
+              "image": "course-language/course-language-03.webp",
+              "tone": "accent",
+              "value": 91,
+              "display": "91%",
+              "lesson": "Bài 76/84",
+              "next": "Tiếp theo: Thuyết trình ngắn",
+              "cta": "Gần xong",
+              "href": "ln-lesson"
+            }
+          ]
+        },
+        {
+          "block": "ln-streak",
+          "title": "Chuỗi ngày học",
+          "streak": "12",
+          "unit": "ngày liên tiếp",
+          "note": "Kỷ lục của bạn là 21 ngày. Học 15 phút hôm nay để giữ chuỗi.",
+          "days": [
+            {
+              "label": "T2",
+              "state": "done"
+            },
+            {
+              "label": "T3",
+              "state": "done"
+            },
+            {
+              "label": "T4",
+              "state": "done"
+            },
+            {
+              "label": "T5",
+              "state": "done"
+            },
+            {
+              "label": "T6",
+              "state": "today"
+            },
+            {
+              "label": "T7",
+              "state": "todo"
+            },
+            {
+              "label": "CN",
+              "state": "todo"
+            }
+          ],
+          "goal": {
+            "label": "Mục tiêu tuần",
+            "done": 6.5,
+            "total": 9,
+            "display": "6,5 / 9 giờ",
+            "hint": "Còn 2 giờ 30 phút, bạn làm được!"
+          }
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "kind": "ui-bars",
+          "config": {
+            "values": [
+              75,
+              50,
+              95,
+              60,
+              110,
+              0,
+              0
+            ],
+            "labels": [
+              "T2",
+              "T3",
+              "T4",
+              "T5",
+              "T6",
+              "T7",
+              "CN"
+            ],
+            "unit": "p",
+            "highlight": 4
+          },
+          "block": "fx-panel",
+          "title": "Thời gian học trong tuần",
+          "description": "Phút học mỗi ngày",
+          "height": 280,
+          "legend": [
+            {
+              "label": "Tổng tuần này",
+              "value": "6,5 giờ"
+            },
+            {
+              "label": "Mục tiêu",
+              "value": "9 giờ"
+            }
+          ]
+        },
+        {
+          "block": "ln-achievements",
+          "title": "Thành tích",
+          "link": "Xem tất cả",
+          "items": [
+            {
+              "title": "Chuỗi lửa 10 ngày",
+              "description": "Học liên tiếp 10 ngày",
+              "icon": "Flame",
+              "earned": true
+            },
+            {
+              "title": "Người tiên phong",
+              "description": "Hoàn thành khóa đầu tiên",
+              "icon": "Flag",
+              "earned": true
+            },
+            {
+              "title": "Cú đêm",
+              "description": "Học sau 22:00 năm lần",
+              "icon": "Moon",
+              "earned": true
+            },
+            {
+              "title": "Chuỗi lửa 30 ngày",
+              "description": "Học liên tiếp 30 ngày",
+              "icon": "Trophy",
+              "progress": "12/30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "ln-courses",
+      "title": "Gợi ý tiếp theo cho bạn",
+      "link": "Xem thêm",
+      "columns": 4,
+      "items": [
+        {
+          "title": "Machine Learning cơ bản với Python",
+          "instructor": "Nguyễn Thanh Hà",
+          "image": "course-data/course-data-03.webp",
+          "tone": "chart",
+          "level": "Nâng cao",
+          "duration": "40 giờ",
+          "lessons": "160 bài",
+          "rating": 4.8,
+          "reviews": "(4,6k)",
+          "students": "19k học viên",
+          "price": "699.000₫",
+          "oldPrice": "1.290.000₫",
+          "href": "ln-course"
+        },
+        {
+          "title": "Phân tích dữ liệu với Excel và Power BI",
+          "instructor": "Phạm Thu Trang",
+          "image": "course-data/course-data-02.webp",
+          "tone": "warning",
+          "level": "Cơ bản",
+          "duration": "24 giờ",
+          "lessons": "112 bài",
+          "rating": 4.8,
+          "reviews": "(9,1k)",
+          "students": "41k học viên",
+          "price": "299.000₫",
+          "oldPrice": "590.000₫",
+          "href": "ln-course"
+        },
+        {
+          "title": "Quản lý thời gian và làm việc hiệu quả",
+          "instructor": "Hoàng Ngọc Mai",
+          "image": "course-business/course-business-01.webp",
+          "tone": "warning",
+          "level": "Mọi trình độ",
+          "duration": "6 giờ",
+          "lessons": "30 bài",
+          "rating": 4.7,
+          "reviews": "(3,9k)",
+          "students": "21k học viên",
+          "price": "149.000₫",
+          "href": "ln-course"
+        },
+        {
+          "title": "Tài chính cá nhân cho người đi làm",
+          "instructor": "Lý Quốc Khánh",
+          "image": "course-finance/course-finance-05.webp",
+          "tone": "success",
+          "level": "Cơ bản",
+          "duration": "10 giờ",
+          "lessons": "46 bài",
+          "rating": 4.8,
+          "reviews": "(6,8k)",
+          "students": "30k học viên",
+          "price": "229.000₫",
+          "oldPrice": "399.000₫",
+          "href": "ln-course"
+        }
+      ]
+    }
+  ]
+}

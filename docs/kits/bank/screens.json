@@ -1,0 +1,72 @@
+{
+  "theme": "fin-blue",
+  "mode": "light",
+  "font": "Plus Jakarta Sans",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "bank-home",
+      "label": "Tổng quan",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Tổng quan",
+      "file": "bank-home.html"
+    },
+    {
+      "id": "bank-accounts",
+      "label": "Tài khoản",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Tài khoản",
+      "file": "bank-accounts.html"
+    },
+    {
+      "id": "bank-transfer",
+      "label": "Thông tin chuyển tiền",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Chuyển tiền",
+      "file": "bank-transfer.html"
+    },
+    {
+      "id": "bank-review",
+      "label": "Kiểm tra giao dịch",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Chuyển tiền",
+      "file": "bank-review.html"
+    },
+    {
+      "id": "bank-receipt",
+      "label": "Biên nhận mẫu",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Chuyển tiền",
+      "file": "bank-receipt.html"
+    },
+    {
+      "id": "bank-activity",
+      "label": "Lịch sử giao dịch",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Giao dịch",
+      "file": "bank-activity.html"
+    },
+    {
+      "id": "bank-empty",
+      "label": "Giao dịch · trống",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Giao dịch",
+      "file": "bank-empty.html"
+    }
+  ]
+}

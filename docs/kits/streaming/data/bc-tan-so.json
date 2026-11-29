@@ -1,0 +1,72 @@
+{
+  "app": "Bản Chiếu",
+  "blocks": [
+    {
+      "block": "me-detail",
+      "id": "tan-so-cuoi-cung",
+      "title": "Tần số cuối cùng",
+      "image": "film-stills/tan-so-cuoi-cung.webp",
+      "synopsis": "Trong đêm cuối trước khi đài phát thanh ven biển đóng cửa, một kỹ thuật viên bắt được tín hiệu có giọng của chính mình.",
+      "meta": "Khoa học viễn tưởng · 96 phút · 2026",
+      "category": "Khoa học viễn tưởng",
+      "facts": [
+        {
+          "label": "Đạo diễn",
+          "value": "Lâm Diệp"
+        },
+        {
+          "label": "Ngôn ngữ",
+          "value": "Tiếng Việt"
+        },
+        {
+          "label": "Phân loại",
+          "value": "T13"
+        }
+      ],
+      "primary": {
+        "label": "Phát trailer mẫu",
+        "href": "bc-trailer"
+      },
+      "secondary": {
+        "label": "Danh sách đã lưu",
+        "href": "bc-da-luu"
+      },
+      "save": true,
+      "playable": true
+    },
+    {
+      "block": "me-shelf",
+      "title": "Xem thêm",
+      "items": [
+        {
+          "id": "song-duoi-deo-suong",
+          "title": "Sống dưới đèo sương",
+          "meta": "Tài liệu · 64 phút · 2025",
+          "category": "Tài liệu",
+          "image": "da-lat/mist-01.webp",
+          "href": "bc-deo-suong",
+          "rating": "P",
+          "saved": true
+        },
+        {
+          "id": "be-song-thang-ba",
+          "title": "Bờ sông tháng ba",
+          "meta": "Tâm lý · 88 phút · 2026",
+          "category": "Tâm lý",
+          "image": "hoi-an/river-01.webp",
+          "href": "bc-bo-song",
+          "rating": "T13"
+        },
+        {
+          "id": "phia-sau-binh-minh",
+          "title": "Phía sau bình minh",
+          "meta": "Tài liệu · 54 phút · 2025",
+          "category": "Tài liệu",
+          "image": "ha-long/bay-04.webp",
+          "href": "bc-binh-minh",
+          "rating": "P"
+        }
+      ]
+    }
+  ]
+}

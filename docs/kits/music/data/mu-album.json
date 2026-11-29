@@ -1,0 +1,79 @@
+{
+  "app": "Sóng Âm",
+  "blocks": [
+    {
+      "block": "mu-record",
+      "title": "Chạm vào sương",
+      "eyebrow": "EP · Ambient",
+      "artist": "Lam Vũ",
+      "description": "Ba bản thu nhỏ được viết vào những buổi sáng mờ sương, với piano và tiếng dây ngân nhẹ.",
+      "image": "da-lat/mist-01.webp",
+      "meta": "2026 · 3 bài · 10 phút 02 giây",
+      "action": {
+        "label": "Nghe thử EP",
+        "href": "mu-player"
+      }
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "mu-tracks",
+          "title": "Danh sách bài hát",
+          "items": [
+            {
+              "title": "Qua ô cửa sổ",
+              "artist": "Lam Vũ",
+              "duration": "02:48",
+              "image": "da-lat/mist-01.webp",
+              "href": "mu-player"
+            },
+            {
+              "title": "Bên sườn đồi",
+              "artist": "Lam Vũ",
+              "duration": "03:28",
+              "image": "da-lat/mist-01.webp"
+            },
+            {
+              "title": "Nắng tới muộn",
+              "artist": "Lam Vũ",
+              "duration": "03:46",
+              "image": "da-lat/mist-01.webp"
+            }
+          ]
+        },
+        {
+          "kind": "ui-donut",
+          "config": {
+            "values": [
+              168,
+              208,
+              226
+            ],
+            "center": "10:02",
+            "caption": "3 bài"
+          },
+          "block": "fx-panel",
+          "title": "Thời lượng EP",
+          "description": "Mỗi bài chiếm bao nhiêu trong 10 phút 02 giây.",
+          "height": 240,
+          "legend": [
+            {
+              "label": "Qua ô cửa sổ",
+              "value": "02:48"
+            },
+            {
+              "label": "Bên sườn đồi",
+              "value": "03:28"
+            },
+            {
+              "label": "Nắng tới muộn",
+              "value": "03:46"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

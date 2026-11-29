@@ -1,0 +1,34 @@
+[
+ {
+  "file": "team/team-01.webp",
+  "set": "team",
+  "pexels": 7652040,
+  "url": "https://www.pexels.com/photo/7652040/",
+  "w": 1000,
+  "h": 666
+ },
+ {
+  "file": "team/team-02.webp",
+  "set": "team",
+  "pexels": 7652048,
+  "url": "https://www.pexels.com/photo/7652048/",
+  "w": 1000,
+  "h": 666
+ },
+ {
+  "file": "team/team-03.webp",
+  "set": "team",
+  "pexels": 7793667,
+  "url": "https://www.pexels.com/photo/7793667/",
+  "w": 1000,
+  "h": 666
+ },
+ {
+  "file": "team/team-04.webp",
+  "set": "team",
+  "pexels": 7792803,
+  "url": "https://www.pexels.com/photo/7792803/",
+  "w": 1000,
+  "h": 666
+ }
+]

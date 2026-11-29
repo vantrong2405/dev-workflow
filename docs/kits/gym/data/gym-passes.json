@@ -1,0 +1,62 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "block": "fitness-passes",
+      "title": "Gói hội viên theo tháng",
+      "items": [
+        {
+          "name": "Tập tự do",
+          "price": "490.000₫",
+          "interval": "/ tháng",
+          "features": [
+            "Dùng khu tạ và cardio",
+            "Tủ khóa trong ngày"
+          ],
+          "action": {
+            "label": "Xem gói Tập tự do",
+            "href": "gym-pass-basic"
+          }
+        },
+        {
+          "name": "Studio",
+          "price": "790.000₫",
+          "interval": "/ tháng",
+          "features": [
+            "Dùng khu tạ và cardio",
+            "Tham gia các lớp nhóm",
+            "Một buổi định hướng với HLV"
+          ],
+          "featured": true,
+          "action": {
+            "label": "Xem gói Studio",
+            "href": "gym-pass-studio"
+          }
+        },
+        {
+          "name": "Studio Plus",
+          "price": "1.290.000₫",
+          "interval": "/ tháng",
+          "features": [
+            "Toàn bộ quyền lợi Studio",
+            "Hai buổi huấn luyện cá nhân"
+          ],
+          "action": {
+            "label": "Xem gói Studio Plus",
+            "href": "gym-pass-plus"
+          }
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "ShieldCheck",
+      "title": "Thanh toán bảo mật",
+      "description": "Thông tin thẻ được mã hóa khi bạn đăng ký gói hội viên.",
+      "effect": {
+        "kind": "ui-lock"
+      }
+    }
+  ]
+}

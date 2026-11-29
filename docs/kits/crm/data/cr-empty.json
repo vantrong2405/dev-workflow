@@ -1,0 +1,80 @@
+{
+  "app": "Khách Quý",
+  "blocks": [
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "Info",
+      "title": "Đây là pipeline \"Chiến dịch Tết 2027\" vừa tạo",
+      "description": "Kéo deal giữa các cột để cập nhật giai đoạn. Cột trống sẽ hiện chỗ thả khi bạn đang kéo."
+    },
+    {
+      "block": "cr-kanban",
+      "title": "Chiến dịch Tết 2027",
+      "summary": "1 deal đang mở · 48.000.000₫",
+      "filters": [
+        "Tất cả",
+        "Của tôi"
+      ],
+      "primary": "Thêm deal",
+      "columns": [
+        {
+          "label": "Mới",
+          "hue": "blue",
+          "total": "Tổng 48.000.000₫",
+          "cards": [
+            {
+              "company": "Du lịch Sao Biển",
+              "deal": "Gói Starter · 8 người dùng",
+              "value": "48.000.000₫",
+              "owner": "Nguyễn Bảo Ngọc",
+              "due": "07/12",
+              "dueTone": "neutral",
+              "prob": 10,
+              "tag": "Webinar"
+            }
+          ]
+        },
+        {
+          "label": "Liên hệ",
+          "hue": "violet",
+          "total": "Tổng 0₫",
+          "drop": "Thả deal vào đây",
+          "empty": "Chưa có deal",
+          "cards": []
+        },
+        {
+          "label": "Báo giá",
+          "hue": "amber",
+          "total": "Tổng 0₫",
+          "empty": "Chưa có deal nào cần báo giá",
+          "cards": []
+        },
+        {
+          "label": "Đàm phán",
+          "hue": "red",
+          "total": "Tổng 0₫",
+          "empty": "Chưa có deal đàm phán",
+          "cards": []
+        },
+        {
+          "label": "Thắng",
+          "hue": "green",
+          "total": "Tổng 0₫",
+          "empty": "Deal thắng sẽ hiện ở đây",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "block": "empty",
+      "icon": "Contact",
+      "title": "Chưa có liên hệ nào trong chiến dịch",
+      "description": "Nhập danh sách từ Excel hoặc chọn từ 1.284 liên hệ hiện có để bắt đầu chăm sóc.",
+      "action": "Nhập liên hệ từ Excel",
+      "effect": {
+        "kind": "ui-empty-box"
+      }
+    }
+  ]
+}

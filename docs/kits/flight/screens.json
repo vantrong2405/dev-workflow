@@ -1,0 +1,81 @@
+{
+  "theme": "fin-blue",
+  "mode": "light",
+  "font": "Lexend",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "fl-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "file": "fl-home.html"
+    },
+    {
+      "id": "fl-results",
+      "label": "Kết quả tìm kiếm",
+      "acceptance": [
+        "AC-02"
+      ],
+      "file": "fl-results.html"
+    },
+    {
+      "id": "fl-fares",
+      "label": "Chọn hạng vé",
+      "acceptance": [
+        "AC-03"
+      ],
+      "file": "fl-fares.html"
+    },
+    {
+      "id": "fl-passengers",
+      "label": "Thông tin hành khách",
+      "acceptance": [
+        "AC-04"
+      ],
+      "file": "fl-passengers.html"
+    },
+    {
+      "id": "fl-seats",
+      "label": "Chọn ghế",
+      "acceptance": [
+        "AC-05"
+      ],
+      "file": "fl-seats.html"
+    },
+    {
+      "id": "fl-payment",
+      "label": "Thanh toán",
+      "acceptance": [
+        "AC-06"
+      ],
+      "file": "fl-payment.html"
+    },
+    {
+      "id": "fl-confirmed",
+      "label": "Đặt vé thành công",
+      "acceptance": [
+        "AC-07"
+      ],
+      "file": "fl-confirmed.html"
+    },
+    {
+      "id": "fl-trips",
+      "label": "Chuyến của tôi",
+      "acceptance": [
+        "AC-08"
+      ],
+      "file": "fl-trips.html"
+    },
+    {
+      "id": "fl-empty",
+      "label": "Không có chuyến bay",
+      "acceptance": [
+        "AC-09"
+      ],
+      "file": "fl-empty.html"
+    }
+  ]
+}

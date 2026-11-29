@@ -1,0 +1,103 @@
+{
+  "app": "Vạch Đỏ",
+  "blocks": [
+    {
+      "block": "lst-compare",
+      "title": "So sánh dòng xe",
+      "description": "Thông số và mức giá mẫu của từng phiên bản.",
+      "rows": [
+        {
+          "label": "Kiểu thân xe",
+          "values": [
+            "Fastback",
+            "SUV",
+            "Sedan"
+          ]
+        },
+        {
+          "label": "Giá tham khảo",
+          "values": [
+            "1,49 tỷ ₫",
+            "1,28 tỷ ₫",
+            "1,19 tỷ ₫"
+          ]
+        },
+        {
+          "label": "Tầm hoạt động",
+          "values": [
+            "520 km",
+            "480 km",
+            "560 km"
+          ]
+        },
+        {
+          "label": "0–100 km/h",
+          "values": [
+            "4,2 giây",
+            "6,8 giây",
+            "6,2 giây"
+          ]
+        },
+        {
+          "label": "Công suất",
+          "values": [
+            "340 kW",
+            "210 kW",
+            "235 kW"
+          ]
+        },
+        {
+          "label": "Dung lượng pin",
+          "values": [
+            "82 kWh",
+            "74 kWh",
+            "77 kWh"
+          ]
+        },
+        {
+          "label": "Sạc nhanh DC",
+          "values": [
+            "Tối đa 200 kW",
+            "Tối đa 150 kW",
+            "Tối đa 175 kW"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "label": "Quartz GT",
+          "href": "va-quartz"
+        },
+        {
+          "label": "Tidal X",
+          "href": "va-tidal"
+        },
+        {
+          "label": "Lumen S",
+          "href": "va-lumen"
+        }
+      ]
+    },
+    {
+      "kind": "ui-bars",
+      "config": {
+        "values": [
+          520,
+          480,
+          560
+        ],
+        "labels": [
+          "Quartz GT",
+          "Tidal X",
+          "Lumen S"
+        ],
+        "unit": " km",
+        "highlight": 2
+      },
+      "block": "fx-panel",
+      "title": "Tầm hoạt động mỗi lần sạc",
+      "description": "Lumen S đi xa nhất nhờ dáng mui thoải và bộ pin 77 kWh.",
+      "height": 280
+    }
+  ]
+}

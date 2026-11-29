@@ -1,0 +1,99 @@
+{
+  "app": "Túi Tiền",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "fields",
+          "icon": "Plus",
+          "hue": "blue",
+          "title": "Ghi một giao dịch",
+          "description": "Mất chưa đầy 10 giây",
+          "columns": 2,
+          "fields": [
+            {
+              "label": "Số tiền",
+              "kind": "input",
+              "value": "",
+              "placeholder": "0₫",
+              "error": "Nhập số tiền lớn hơn 0.",
+              "span": 2
+            },
+            {
+              "label": "Loại",
+              "kind": "select",
+              "value": "Chi tiêu"
+            },
+            {
+              "label": "Nhóm",
+              "kind": "select",
+              "value": "Ăn uống"
+            },
+            {
+              "label": "Ví",
+              "kind": "select",
+              "value": "Techcombank"
+            },
+            {
+              "label": "Ngày",
+              "kind": "input",
+              "value": "Hôm nay, 27/11"
+            },
+            {
+              "label": "Ghi chú",
+              "kind": "textarea",
+              "placeholder": "Ví dụ: ăn trưa với đồng nghiệp",
+              "span": 2
+            },
+            {
+              "label": "Lặp lại mỗi tháng",
+              "kind": "check",
+              "span": 2
+            }
+          ],
+          "actions": [
+            {
+              "label": "Hủy",
+              "variant": "outline"
+            },
+            {
+              "label": "Lưu giao dịch",
+              "variant": "primary"
+            }
+          ]
+        },
+        {
+          "block": "rank-bars",
+          "title": "Hay ghi gần đây",
+          "icon": "Sparkles",
+          "hue": "amber",
+          "items": [
+            {
+              "label": "Cà phê",
+              "icon": "Coffee",
+              "amount": "18 lần",
+              "share": 80,
+              "hue": "amber"
+            },
+            {
+              "label": "Gửi xe",
+              "icon": "Car",
+              "amount": "12 lần",
+              "share": 56,
+              "hue": "violet"
+            },
+            {
+              "label": "Siêu thị",
+              "icon": "ShoppingBag",
+              "amount": "6 lần",
+              "share": 30,
+              "hue": "green"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

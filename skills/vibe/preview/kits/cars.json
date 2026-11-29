@@ -1,0 +1,816 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-rose",
+  "mode": "dark",
+  "font": "Be Vietnam Pro",
+  "workspace": {
+    "shell": "top-nav",
+    "style": "market",
+    "logo": {
+      "mark": "gauge"
+    },
+    "navigation": [
+      {
+        "label": "Showroom",
+        "href": "va-home",
+        "icon": "Gauge"
+      },
+      {
+        "label": "Dòng xe",
+        "href": "va-inventory",
+        "icon": "LayoutGrid"
+      },
+      {
+        "label": "So sánh",
+        "href": "va-compare",
+        "icon": "ArrowLeftRight"
+      },
+      {
+        "label": "Lái thử",
+        "href": "va-visit",
+        "icon": "CalendarDays"
+      }
+    ],
+    "market": {
+      "home": "va-home",
+      "menu": [
+        {
+          "label": "Showroom",
+          "href": "va-home"
+        },
+        {
+          "label": "Dòng xe",
+          "href": "va-inventory"
+        },
+        {
+          "label": "So sánh",
+          "href": "va-compare"
+        },
+        {
+          "label": "Lái thử",
+          "href": "va-visit"
+        }
+      ],
+      "actions": [
+        {
+          "icon": "CalendarClock",
+          "label": "Lịch hẹn của tôi",
+          "href": "va-appointments"
+        }
+      ],
+      "blurb": "Showroom xe điện và trải nghiệm lái thử tại Đà Nẵng.",
+      "footer": [
+        {
+          "title": "Địa điểm",
+          "links": [
+            "Hải Châu, Đà Nẵng"
+          ]
+        },
+        {
+          "title": "Giờ tiếp khách",
+          "links": [
+            "Thứ Hai – Chủ Nhật",
+            "09:00 – 18:00"
+          ]
+        }
+      ]
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "va-home",
+      "label": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Showroom",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "showroom",
+            "tone": "dark",
+            "height": 540,
+            "image": "va-cars/coupe.webp",
+            "eyebrow": "Quartz GT · Fastback điện",
+            "title": "Khoảnh khắc sau tay lái.",
+            "description": "Khám phá ba dòng xe điện, so thông số và chọn mẫu bạn muốn trực tiếp cầm lái.",
+            "actions": [
+              {
+                "label": "Khám phá Quartz GT",
+                "href": "va-quartz",
+                "primary": true
+              },
+              {
+                "label": "Đặt lịch lái thử",
+                "href": "va-visit"
+              }
+            ],
+            "stats": [
+              {
+                "value": "520 km",
+                "label": "Tầm hoạt động"
+              },
+              {
+                "value": "4,2 giây",
+                "label": "0–100 km/h"
+              }
+            ]
+          },
+          {
+            "block": "lst-inventory",
+            "title": "Dòng xe điện",
+            "style": "vehicle",
+            "items": [
+              {
+                "href": "va-quartz",
+                "title": "Quartz GT",
+                "subtitle": "Fastback điện · Đỏ núi lửa",
+                "tag": "Fastback",
+                "image": "va-cars/coupe.webp",
+                "price": "1,49 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Tầm hoạt động",
+                    "value": "520 km",
+                    "icon": "Route"
+                  },
+                  {
+                    "label": "0–100 km/h",
+                    "value": "4,2 giây",
+                    "icon": "Gauge"
+                  },
+                  {
+                    "label": "Công suất",
+                    "value": "340 kW",
+                    "icon": "Zap"
+                  }
+                ]
+              },
+              {
+                "href": "va-tidal",
+                "title": "Tidal X",
+                "subtitle": "SUV điện · Xanh băng",
+                "tag": "SUV",
+                "image": "va-cars/suv.webp",
+                "price": "1,28 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Tầm hoạt động",
+                    "value": "480 km",
+                    "icon": "Route"
+                  },
+                  {
+                    "label": "0–100 km/h",
+                    "value": "6,8 giây",
+                    "icon": "Gauge"
+                  },
+                  {
+                    "label": "Công suất",
+                    "value": "210 kW",
+                    "icon": "Zap"
+                  }
+                ]
+              },
+              {
+                "href": "va-lumen",
+                "title": "Lumen S",
+                "subtitle": "Sedan điện · Bạc champagne",
+                "tag": "Sedan",
+                "image": "va-cars/sedan.webp",
+                "price": "1,19 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Tầm hoạt động",
+                    "value": "560 km",
+                    "icon": "Route"
+                  },
+                  {
+                    "label": "0–100 km/h",
+                    "value": "6,2 giây",
+                    "icon": "Gauge"
+                  },
+                  {
+                    "label": "Công suất",
+                    "value": "235 kW",
+                    "icon": "Zap"
+                  }
+                ]
+              }
+            ],
+            "action": {
+              "label": "Xem danh mục",
+              "href": "va-inventory"
+            }
+          },
+          {
+            "block": "lst-collections",
+            "title": "Trải nghiệm tại showroom",
+            "style": "vehicle",
+            "items": [
+              {
+                "label": "So sánh thông số",
+                "href": "va-compare",
+                "icon": "ArrowLeftRight",
+                "description": "Tầm hoạt động, dung lượng pin và công suất"
+              },
+              {
+                "label": "Xem xe tại showroom",
+                "href": "va-inventory",
+                "icon": "CarFront",
+                "description": "Ba phiên bản với ba kiểu thân xe"
+              },
+              {
+                "label": "Đặt lịch lái thử",
+                "href": "va-visit",
+                "icon": "CalendarDays",
+                "description": "Chọn mẫu xe và khung giờ của bạn"
+              }
+            ]
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-01"
+      ]
+    },
+    {
+      "id": "va-inventory",
+      "label": "Khám phá dòng xe",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Dòng xe",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "lst-inventory",
+            "title": "Khám phá dòng xe",
+            "style": "vehicle",
+            "items": [
+              {
+                "href": "va-quartz",
+                "title": "Quartz GT",
+                "subtitle": "Fastback điện · Đỏ núi lửa",
+                "tag": "Fastback",
+                "image": "va-cars/coupe.webp",
+                "price": "1,49 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Tầm hoạt động",
+                    "value": "520 km",
+                    "icon": "Route"
+                  },
+                  {
+                    "label": "0–100 km/h",
+                    "value": "4,2 giây",
+                    "icon": "Gauge"
+                  },
+                  {
+                    "label": "Công suất",
+                    "value": "340 kW",
+                    "icon": "Zap"
+                  }
+                ]
+              },
+              {
+                "href": "va-tidal",
+                "title": "Tidal X",
+                "subtitle": "SUV điện · Xanh băng",
+                "tag": "SUV",
+                "image": "va-cars/suv.webp",
+                "price": "1,28 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Tầm hoạt động",
+                    "value": "480 km",
+                    "icon": "Route"
+                  },
+                  {
+                    "label": "0–100 km/h",
+                    "value": "6,8 giây",
+                    "icon": "Gauge"
+                  },
+                  {
+                    "label": "Công suất",
+                    "value": "210 kW",
+                    "icon": "Zap"
+                  }
+                ]
+              },
+              {
+                "href": "va-lumen",
+                "title": "Lumen S",
+                "subtitle": "Sedan điện · Bạc champagne",
+                "tag": "Sedan",
+                "image": "va-cars/sedan.webp",
+                "price": "1,19 tỷ ₫",
+                "facts": [
+                  {
+                    "label": "Tầm hoạt động",
+                    "value": "560 km",
+                    "icon": "Route"
+                  },
+                  {
+                    "label": "0–100 km/h",
+                    "value": "6,2 giây",
+                    "icon": "Gauge"
+                  },
+                  {
+                    "label": "Công suất",
+                    "value": "235 kW",
+                    "icon": "Zap"
+                  }
+                ]
+              }
+            ],
+            "lead": true,
+            "description": "Từ fastback bốn chỗ đến SUV gia đình. Chọn mẫu xe để xem cấu hình, khả năng sạc và lịch lái thử.",
+            "action": {
+              "label": "So sánh dòng xe",
+              "href": "va-compare"
+            }
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Gauge",
+            "title": "Chưa chắc chọn dòng nào?",
+            "description": "Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.",
+            "action": "So sánh dòng xe",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-02"
+      ]
+    },
+    {
+      "id": "va-quartz",
+      "label": "Quartz GT",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Dòng xe",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "lst-detail",
+            "style": "vehicle",
+            "title": "Quartz GT",
+            "subtitle": "Fastback điện · Đỏ núi lửa",
+            "tag": "Fastback",
+            "image": "va-cars/coupe.webp",
+            "price": "1,49 tỷ ₫",
+            "description": "Một chiếc fastback gầm thấp với mui kính và trọng tâm gần mặt đường. Cabin bốn chỗ dùng vải dệt kỹ thuật và các nút vật lý cho điều hòa.",
+            "facts": [
+              {
+                "label": "Tầm hoạt động",
+                "value": "520 km",
+                "icon": "Route"
+              },
+              {
+                "label": "0–100 km/h",
+                "value": "4,2 giây",
+                "icon": "Gauge"
+              },
+              {
+                "label": "Công suất",
+                "value": "340 kW",
+                "icon": "Zap"
+              },
+              {
+                "label": "Dẫn động",
+                "value": "Hai mô-tơ AWD",
+                "icon": "Settings"
+              },
+              {
+                "label": "Pin",
+                "value": "82 kWh",
+                "icon": "Zap"
+              },
+              {
+                "label": "Sạc DC",
+                "value": "Tối đa 200 kW",
+                "icon": "Fuel"
+              }
+            ],
+            "primary": {
+              "label": "Lái thử",
+              "href": "va-visit"
+            },
+            "back": {
+              "label": "Dòng xe",
+              "href": "va-inventory"
+            }
+          },
+          {
+            "block": "fx-panel",
+            "kind": "cars-turntable",
+            "title": "Quartz GT trên bệ xoay",
+            "description": "Kéo để xoay quanh thân xe, nhìn rõ mui kính và bộ mâm bảy chấu.",
+            "height": 360,
+            "legend": [
+              {
+                "label": "Tầm hoạt động",
+                "value": "520 km"
+              },
+              {
+                "label": "0–100 km/h",
+                "value": "4,2 giây"
+              },
+              {
+                "label": "Công suất",
+                "value": "340 kW"
+              }
+            ],
+            "action": {
+              "label": "Đăng ký lái thử",
+              "href": "va-visit"
+            },
+            "config": {
+              "scale": 1.3,
+              "y": -0.35
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-03"
+      ]
+    },
+    {
+      "id": "va-tidal",
+      "label": "Tidal X",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Dòng xe",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "lst-detail",
+            "style": "vehicle",
+            "title": "Tidal X",
+            "subtitle": "SUV điện · Xanh băng",
+            "tag": "SUV",
+            "image": "va-cars/suv.webp",
+            "price": "1,28 tỷ ₫",
+            "description": "SUV năm chỗ dành cho chuyến đi dài. Ghế hàng sau gập phẳng, cửa hậu mở cao và camera quan sát toàn cảnh để đỗ xe trong phố.",
+            "facts": [
+              {
+                "label": "Tầm hoạt động",
+                "value": "480 km",
+                "icon": "Route"
+              },
+              {
+                "label": "0–100 km/h",
+                "value": "6,8 giây",
+                "icon": "Gauge"
+              },
+              {
+                "label": "Công suất",
+                "value": "210 kW",
+                "icon": "Zap"
+              },
+              {
+                "label": "Dẫn động",
+                "value": "Cầu sau",
+                "icon": "Settings"
+              },
+              {
+                "label": "Pin",
+                "value": "74 kWh",
+                "icon": "Zap"
+              },
+              {
+                "label": "Sạc DC",
+                "value": "Tối đa 150 kW",
+                "icon": "Fuel"
+              }
+            ],
+            "primary": {
+              "label": "Lái thử",
+              "href": "va-visit"
+            },
+            "back": {
+              "label": "Dòng xe",
+              "href": "va-inventory"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-04"
+      ]
+    },
+    {
+      "id": "va-lumen",
+      "label": "Lumen S",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Dòng xe",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "lst-detail",
+            "style": "vehicle",
+            "title": "Lumen S",
+            "subtitle": "Sedan điện · Bạc champagne",
+            "tag": "Sedan",
+            "image": "va-cars/sedan.webp",
+            "price": "1,19 tỷ ₫",
+            "description": "Sedan thân dài với kính cách âm và khoảng để chân rộng phía sau. Dáng mui thoải giúp đi xa hơn với bộ pin dung lượng 77 kWh.",
+            "facts": [
+              {
+                "label": "Tầm hoạt động",
+                "value": "560 km",
+                "icon": "Route"
+              },
+              {
+                "label": "0–100 km/h",
+                "value": "6,2 giây",
+                "icon": "Gauge"
+              },
+              {
+                "label": "Công suất",
+                "value": "235 kW",
+                "icon": "Zap"
+              },
+              {
+                "label": "Dẫn động",
+                "value": "Cầu sau",
+                "icon": "Settings"
+              },
+              {
+                "label": "Pin",
+                "value": "77 kWh",
+                "icon": "Zap"
+              },
+              {
+                "label": "Sạc DC",
+                "value": "Tối đa 175 kW",
+                "icon": "Fuel"
+              }
+            ],
+            "primary": {
+              "label": "Lái thử",
+              "href": "va-visit"
+            },
+            "back": {
+              "label": "Dòng xe",
+              "href": "va-inventory"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-05"
+      ]
+    },
+    {
+      "id": "va-compare",
+      "label": "So sánh dòng xe",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "So sánh",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "lst-compare",
+            "title": "So sánh dòng xe",
+            "description": "Thông số và mức giá mẫu của từng phiên bản.",
+            "items": [
+              {
+                "label": "Quartz GT",
+                "href": "va-quartz"
+              },
+              {
+                "label": "Tidal X",
+                "href": "va-tidal"
+              },
+              {
+                "label": "Lumen S",
+                "href": "va-lumen"
+              }
+            ],
+            "rows": [
+              {
+                "label": "Kiểu thân xe",
+                "values": [
+                  "Fastback",
+                  "SUV",
+                  "Sedan"
+                ]
+              },
+              {
+                "label": "Giá tham khảo",
+                "values": [
+                  "1,49 tỷ ₫",
+                  "1,28 tỷ ₫",
+                  "1,19 tỷ ₫"
+                ]
+              },
+              {
+                "label": "Tầm hoạt động",
+                "values": [
+                  "520 km",
+                  "480 km",
+                  "560 km"
+                ]
+              },
+              {
+                "label": "0–100 km/h",
+                "values": [
+                  "4,2 giây",
+                  "6,8 giây",
+                  "6,2 giây"
+                ]
+              },
+              {
+                "label": "Công suất",
+                "values": [
+                  "340 kW",
+                  "210 kW",
+                  "235 kW"
+                ]
+              },
+              {
+                "label": "Dung lượng pin",
+                "values": [
+                  "82 kWh",
+                  "74 kWh",
+                  "77 kWh"
+                ]
+              },
+              {
+                "label": "Sạc nhanh DC",
+                "values": [
+                  "Tối đa 200 kW",
+                  "Tối đa 150 kW",
+                  "Tối đa 175 kW"
+                ]
+              }
+            ]
+          },
+          {
+            "block": "fx-panel",
+            "kind": "ui-bars",
+            "title": "Tầm hoạt động mỗi lần sạc",
+            "description": "Lumen S đi xa nhất nhờ dáng mui thoải và bộ pin 77 kWh.",
+            "height": 280,
+            "config": {
+              "values": [
+                520,
+                480,
+                560
+              ],
+              "labels": [
+                "Quartz GT",
+                "Tidal X",
+                "Lumen S"
+              ],
+              "unit": " km",
+              "highlight": 2
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-06"
+      ]
+    },
+    {
+      "id": "va-visit",
+      "label": "Đăng ký lái thử",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Lái thử",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "lst-visit",
+            "style": "vehicle",
+            "title": "Đăng ký lái thử",
+            "description": "Chọn mẫu xe và khung giờ bạn muốn đến showroom. Bạn có thể dùng dữ liệu mẫu để thử luồng đăng ký.",
+            "contextTitle": "Mẫu xe",
+            "image": "va-cars/coupe.webp",
+            "locations": [
+              "Quartz GT",
+              "Tidal X",
+              "Lumen S"
+            ],
+            "slots": [
+              "Thứ Sáu · 04/12 · 09:30",
+              "Thứ Bảy · 05/12 · 10:00",
+              "Chủ Nhật · 06/12 · 15:30"
+            ],
+            "submit": {
+              "label": "Xác nhận lịch",
+              "href": "va-confirmed"
+            }
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-07"
+      ]
+    },
+    {
+      "id": "va-confirmed",
+      "label": "Xác nhận",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Lái thử",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:2",
+            "children": [
+              {
+                "block": "fx-panel",
+                "kind": "ui-success",
+                "height": 420
+              },
+              {
+                "block": "lst-status",
+                "title": "Đã hoàn tất đăng ký lái thử",
+                "icon": "CalendarCheck",
+                "description": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
+                "action": {
+                  "label": "Về trang chủ",
+                  "href": "va-home"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-08"
+      ]
+    },
+    {
+      "id": "va-appointments",
+      "label": "Lịch hẹn của tôi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "currentNavigation": "Lái thử",
+      "data": {
+        "app": "Vạch Đỏ",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:2",
+            "children": [
+              {
+                "block": "fx-panel",
+                "kind": "cars-turntable",
+                "height": 420,
+                "config": {
+                  "scale": 1.6,
+                  "y": -1
+                }
+              },
+              {
+                "block": "lst-status",
+                "title": "Bạn chưa có lịch lái thử",
+                "description": "Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.",
+                "icon": "CalendarDays",
+                "action": {
+                  "label": "Lái thử",
+                  "href": "va-visit"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "acceptance": [
+        "AC-09"
+      ]
+    }
+  ]
+}

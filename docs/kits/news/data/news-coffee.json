@@ -1,0 +1,24 @@
+{
+  "app": "Mạch Phố",
+  "blocks": [
+    {
+      "block": "press-story",
+      "title": "Từ hạt đến ly ở một xưởng rang nhỏ",
+      "desk": "Đời sống",
+      "summary": "Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.",
+      "time": "26/11/2026 · 5 phút đọc",
+      "author": "Ban biên tập Mạch Phố",
+      "image": "coffee/coffee-06.webp",
+      "caption": "Ảnh minh họa cho bài viết mẫu.",
+      "paragraphs": [
+        "Mỗi mẻ bắt đầu bằng việc cân hạt và ghi thời gian. Người rang theo dõi nhiệt và mùi ngay từ những phút đầu để biết tốc độ biến đổi của hạt và điều chỉnh lượng khí nóng.",
+        "Sau khi hạt nguội, xưởng nếm thử các mẻ với cùng một cách pha. Nhiệt, thời gian ủ và tỷ lệ nước được giữ cố định để người nếm dễ nhận ra sự thay đổi giữa các mẻ.",
+        "Một cuốn sổ ghi lại đường nhiệt, màu và vị sau khi pha. Những lần thử sau dựa vào đó để kiểm tra xem mẻ rang đã giữ được đặc tính mong muốn hay chưa."
+      ],
+      "back": {
+        "label": "Về chuyên mục Đời sống",
+        "href": "news-life"
+      }
+    }
+  ]
+}

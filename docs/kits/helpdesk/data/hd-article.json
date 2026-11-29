@@ -1,0 +1,107 @@
+{
+  "app": "Hỗ Trợ Nhanh",
+  "blocks": [
+    {
+      "block": "hd-article",
+      "crumbs": [
+        "Trung tâm trợ giúp",
+        "Tài khoản và bảo mật",
+        "Đổi số điện thoại"
+      ],
+      "title": "Đổi số điện thoại đăng nhập khi mất SIM cũ",
+      "intro": "Nếu bạn không còn nhận được mã OTP ở số điện thoại cũ, hãy làm theo hướng dẫn dưới đây để cập nhật số mới mà không mất dữ liệu cửa hàng.",
+      "author": {
+        "name": "Vũ Hải Yến",
+        "role": "Trưởng nhóm hỗ trợ"
+      },
+      "updated": "Cập nhật 20/11/2026",
+      "readTime": "Đọc 3 phút",
+      "tocTitle": "Trong bài này",
+      "sections": [
+        {
+          "heading": "Trước khi bắt đầu",
+          "paragraphs": [
+            "Chỉ chủ tài khoản hoặc người được ủy quyền mới có thể đổi số điện thoại. Hãy chuẩn bị giấy tờ để chúng tôi xác minh."
+          ],
+          "steps": [
+            "Email đã đăng ký tài khoản",
+            "Mã số thuế hoặc số điện thoại cũ của cửa hàng",
+            "4 số cuối CCCD của chủ tài khoản"
+          ]
+        },
+        {
+          "heading": "Gửi yêu cầu đổi số",
+          "steps": [
+            "Mở trang Đăng nhập và chọn \"Không nhận được mã OTP\".",
+            "Chọn \"Đổi số điện thoại\" rồi nhập email đăng ký.",
+            "Điền số điện thoại mới và tải ảnh giấy tờ xác minh.",
+            "Bấm \"Gửi yêu cầu\", hệ thống tạo ticket và gửi mã theo dõi qua email."
+          ],
+          "tip": "Mẹo: yêu cầu gửi trước 17:00 sẽ được xử lý trong ngày làm việc. Khách gói Business được ưu tiên phản hồi trong 30 phút."
+        },
+        {
+          "heading": "Sau khi được duyệt",
+          "paragraphs": [
+            "Bạn sẽ nhận email xác nhận. Đăng nhập lại, mã OTP lúc này gửi về số mới. Các thiết bị đang đăng nhập bằng số cũ sẽ tự đăng xuất để đảm bảo an toàn."
+          ],
+          "tip": "Lưu ý: không chia sẻ mã OTP cho bất kỳ ai, kể cả nhân viên hỗ trợ.",
+          "tipTone": "warning"
+        }
+      ],
+      "helpful": {
+        "question": "Bài viết này có hữu ích không?",
+        "yes": "Có, đã giải quyết",
+        "no": "Chưa, cần hỗ trợ thêm",
+        "note": "94% trong 1.236 lượt đánh giá thấy bài này hữu ích."
+      }
+    },
+    {
+      "block": "hd-articles",
+      "title": "Bài viết liên quan",
+      "layout": "grid",
+      "items": [
+        {
+          "title": "Bật xác thực hai bước cho tài khoản",
+          "excerpt": "Thêm một lớp bảo vệ bằng ứng dụng xác thực.",
+          "category": "Tài khoản",
+          "views": "4,2 nghìn",
+          "helpful": "95%",
+          "updated": "15/11",
+          "icon": "ShieldCheck",
+          "tone": "success"
+        },
+        {
+          "title": "Phân quyền nhân viên theo chi nhánh",
+          "excerpt": "Giới hạn dữ liệu mỗi nhân viên được xem.",
+          "category": "Tài khoản",
+          "views": "1,2 nghìn",
+          "helpful": "96%",
+          "updated": "Hôm qua",
+          "icon": "Users",
+          "tone": "accent"
+        },
+        {
+          "title": "Khôi phục tài khoản khi quên mật khẩu",
+          "excerpt": "Đặt lại mật khẩu qua email hoặc số điện thoại.",
+          "category": "Tài khoản",
+          "views": "8,9 nghìn",
+          "helpful": "92%",
+          "updated": "02/11",
+          "icon": "Key",
+          "tone": "warning",
+          "href": "hd-article"
+        },
+        {
+          "title": "Liên hệ đội hỗ trợ khi cần gấp",
+          "excerpt": "Hotline, chat và giờ làm việc của các nhóm.",
+          "category": "Bắt đầu",
+          "views": "3,1 nghìn",
+          "helpful": "88%",
+          "updated": "10/11",
+          "icon": "Phone",
+          "tone": "chart"
+        }
+      ]
+    }
+  ]
+}

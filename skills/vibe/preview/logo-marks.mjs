@@ -1,0 +1,26 @@
+// Logo marks: original geometric symbols on a 32x32 grid, drawn with the theme accent (`.l2` = lighter second tone,
+// `.knock` = cut-out in the panel color). A brand = one mark + the app name as a wordmark. No icon-font glyphs.
+export const logoMarks = {
+  wing: '<path d="M16 19C12 11 6 7 1 8c4 3 6 8 7 14 3-1 5-2.500 8-3z"/><path class="l2" d="M16 19c4-8 10-12 15-11-4 3-6 8-7 14-3-1-5-2.500-8-3z"/><path d="M13 21.500 16 30l3-8.500c-1.200.5-4.800.5-6 0z"/>',
+  cloud: '<circle class="l2" cx="9.5" cy="18" r="6"/><circle cx="17" cy="13" r="8"/><circle class="l2" cx="24" cy="19" r="5.5"/><rect x="5" y="18" width="24" height="8" rx="4"/>',
+  bowl: '<path d="M3 16h26a13 13 0 0 1-26 0z"/><path class="l2" d="M9 5.5c-2 2.2 2 3.3 0 5.5M16 3.5c-2 2.2 2 3.3 0 5.5M23 5.5c-2 2.2 2 3.3 0 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
+  book: '<path d="M16 8C12 5.5 7 5.5 3 7v17c4-1.5 9-1.5 13 1z"/><path class="l2" d="M16 8c4-2.5 9-2.5 13-1v17c-4-1.5-9-1.5-13 1z"/>',
+  gem: '<path d="M9 5h14l6 8H3z"/><path class="l2" d="M3 13h26L16 28z"/>',
+  chat: '<path d="M6 4h20a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H17l-7.5 6V24H6a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z"/><circle class="knock" cx="9.5" cy="14" r="2"/><circle class="knock" cx="16" cy="14" r="2"/><circle class="knock" cx="22.5" cy="14" r="2"/>',
+  bars: '<rect class="l2" x="3" y="17" width="7" height="12" rx="3.5"/><rect x="12.5" y="9" width="7" height="20" rx="3.5"/><rect x="22" y="2" width="7" height="27" rx="3.5"/>',
+  team: '<circle cx="11" cy="9" r="4.500"/><path d="M2 27c0-6 4-10 9-10s9 4 9 10z"/><circle class="l2" cx="22.500" cy="11" r="3.800"/><path class="l2" d="M17 18c1.600-1 3.400-1.500 5.500-1.500 4.500 0 7.500 3.500 7.500 10.500h-8.500c0-3.500-1.300-7-4.500-9z"/>',
+  speech: '<path d="M4 4h16a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-7l-5 5v-5H4a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"/><path class="l2" d="M13 11h15a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-3v4.500L20.500 25H16a3 3 0 0 1-3-3z"/>',
+  play: '<circle class="l2" cx="16" cy="16" r="14"/><path d="M12.500 8.500c0-1.200 1.300-1.900 2.300-1.300l10 7.500c.9.600.9 2 0 2.600l-10 7.500c-1 .7-2.300-.1-2.300-1.300z"/>',
+  wave: '<rect class="l2" x="2" y="12" width="4.500" height="8" rx="2.250"/><rect x="8.500" y="6" width="4.500" height="20" rx="2.250"/><rect class="l2" x="15" y="2" width="4.500" height="28" rx="2.250"/><rect x="21.500" y="8" width="4.500" height="16" rx="2.250"/><rect class="l2" x="28" y="13" width="3" height="6" rx="1.500"/>',
+  house: '<path d="M16 2.500 1.500 15.500H6V29h20V15.500h4.500z"/><rect class="knock" x="12.500" y="18" width="7" height="11" rx="1.500"/><path class="l2" d="M16 2.500 30.500 15.500H1.500z"/>',
+  gauge: '<path class="l2" d="M3 22a13 13 0 1 1 26 0z"/><path d="M16 22 22.500 10" stroke="currentColor" stroke-width="3.200" stroke-linecap="round" fill="none"/><circle cx="16" cy="22" r="3.500"/><rect x="3" y="25" width="26" height="3.500" rx="1.750"/>',
+  pulse: '<rect class="l2" x="1" y="3" width="30" height="26" rx="8"/><path d="M3 17h7l3-8 5 15 3.500-10 1.500 3H29" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+  dumbbell: '<rect x="2" y="10" width="5" height="12" rx="2"/><rect class="l2" x="7" y="7" width="5" height="18" rx="2"/><rect x="11" y="14" width="10" height="4" rx="1"/><rect class="l2" x="20" y="7" width="5" height="18" rx="2"/><rect x="25" y="10" width="5" height="12" rx="2"/>',
+  columns: '<path d="M16 2 2 9v3h28V9z"/><rect class="l2" x="4.500" y="14" width="4.500" height="11"/><rect class="l2" x="13.750" y="14" width="4.500" height="11"/><rect class="l2" x="23" y="14" width="4.500" height="11"/><rect x="2" y="27" width="28" height="3.500" rx="1"/>',
+  news: '<rect x="2" y="3" width="28" height="9" rx="2"/><rect class="l2" x="2" y="15" width="13" height="14" rx="2"/><rect class="l2" x="18" y="15" width="12" height="3.500" rx="1.750"/><rect class="l2" x="18" y="21" width="12" height="3.500" rx="1.750"/><rect class="l2" x="18" y="26.500" width="8" height="2.500" rx="1.250"/>',
+  ticket: '<path d="M3 7a2 2 0 0 1 2-2h22a2 2 0 0 1 2 2v5a4 4 0 0 0 0 8v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5a4 4 0 0 0 0-8z"/><path class="knock" d="M20 6v3.500M20 14.250v3.500M20 22.500V26" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>',
+  venn: '<circle cx="12" cy="16" r="9.5"/><circle class="l2" cx="20" cy="16" r="9.5"/>',
+  awning: '<path d="M4 3h24l3 9a4 4 0 0 1-7.8.7 4 4 0 0 1-7.4 0 4 4 0 0 1-7.4 0A4 4 0 0 1 1 12z"/><path class="l2" d="M4 17h24v11a1.5 1.5 0 0 1-1.5 1.5h-21A1.5 1.5 0 0 1 4 28z"/><rect class="knock" x="12" y="20" width="8" height="9.5" rx="1"/>',
+  pouch: '<circle cx="16" cy="16" r="13.500"/><path class="knock" d="M5.500 21c5-9 13-11.500 21-8-7-.5-14 1.500-18.500 10z"/><circle class="l2" cx="21.500" cy="21" r="3"/>',
+};
+export const logoMarkNames = Object.keys(logoMarks);

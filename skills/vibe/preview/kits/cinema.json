@@ -1,0 +1,777 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-orange",
+  "font": "Be Vietnam Pro",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "workspace": {
+    "logo": {
+      "mark": "ticket"
+    },
+    "shell": "top-nav",
+    "style": "market",
+    "market": {
+      "menu": [
+        {
+          "label": "Trang chủ",
+          "href": "rh-home"
+        },
+        {
+          "label": "Lịch chiếu",
+          "href": "rh-lich"
+        },
+        {
+          "label": "Về rạp",
+          "href": "rh-rap"
+        }
+      ],
+      "home": "rh-home",
+      "actions": [
+        {
+          "icon": "Ticket",
+          "label": "Chọn suất chiếu",
+          "href": "rh-lich"
+        }
+      ]
+    },
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "href": "rh-home"
+      }
+    ]
+  },
+  "screens": [
+    {
+      "id": "rh-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Rạp Hừng",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "cinema-marquee",
+            "title": "Một tối ở Rạp Hừng",
+            "description": "Ghé rạp nhỏ, chọn một bộ phim Việt và dành trọn buổi tối cho màn ảnh rộng.",
+            "height": 485,
+            "image": "film-stills/rap-hung.webp",
+            "config": {
+              "brand": "Rạp Hừng"
+            },
+            "actions": [
+              {
+                "label": "Xem lịch chiếu",
+                "href": "rh-lich",
+                "primary": true
+              },
+              {
+                "label": "Về rạp",
+                "href": "rh-rap"
+              }
+            ]
+          },
+          {
+            "block": "me-showtimes",
+            "title": "Lịch chiếu cuối tuần",
+            "description": "Chọn suất để xem vị trí ghế còn trống.",
+            "checkout": "rh-ghe",
+            "soldOut": "rh-het-ve",
+            "days": [
+              {
+                "label": "Thứ bảy",
+                "date": "28/11/2026",
+                "shows": [
+                  {
+                    "id": "sb-1700",
+                    "title": "Bờ sông tháng ba",
+                    "date": "28/11/2026",
+                    "time": "17:00",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "sb-1930",
+                    "title": "Tần số cuối cùng",
+                    "date": "28/11/2026",
+                    "time": "19:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "sb-2130",
+                    "title": "Tần số cuối cùng",
+                    "date": "28/11/2026",
+                    "time": "21:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt",
+                    "soldOut": true
+                  }
+                ]
+              },
+              {
+                "label": "Chủ nhật",
+                "date": "29/11/2026",
+                "shows": [
+                  {
+                    "id": "cn-1530",
+                    "title": "Sống dưới đèo sương",
+                    "date": "29/11/2026",
+                    "time": "15:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "cn-1830",
+                    "title": "Tần số cuối cùng",
+                    "date": "29/11/2026",
+                    "time": "18:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rh-lich",
+      "label": "Lịch chiếu",
+      "acceptance": [
+        "AC-02"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Rạp Hừng",
+        "blocks": [
+          {
+            "block": "me-showtimes",
+            "title": "Lịch chiếu cuối tuần",
+            "description": "Chọn suất để xem vị trí ghế còn trống.",
+            "checkout": "rh-ghe",
+            "soldOut": "rh-het-ve",
+            "days": [
+              {
+                "label": "Thứ bảy",
+                "date": "28/11/2026",
+                "shows": [
+                  {
+                    "id": "sb-1700",
+                    "title": "Bờ sông tháng ba",
+                    "date": "28/11/2026",
+                    "time": "17:00",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "sb-1930",
+                    "title": "Tần số cuối cùng",
+                    "date": "28/11/2026",
+                    "time": "19:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "sb-2130",
+                    "title": "Tần số cuối cùng",
+                    "date": "28/11/2026",
+                    "time": "21:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt",
+                    "soldOut": true
+                  }
+                ]
+              },
+              {
+                "label": "Chủ nhật",
+                "date": "29/11/2026",
+                "shows": [
+                  {
+                    "id": "cn-1530",
+                    "title": "Sống dưới đèo sương",
+                    "date": "29/11/2026",
+                    "time": "15:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "cn-1830",
+                    "title": "Tần số cuối cùng",
+                    "date": "29/11/2026",
+                    "time": "18:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  }
+                ]
+              }
+            ],
+            "pageTitle": true
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Sparkles",
+            "title": "Hàng D và E là ghế ưu tiên",
+            "description": "Ghế rộng hơn, ngay giữa tầm nhìn màn chiếu. Giá 125.000 đ một ghế.",
+            "action": "Chọn ghế",
+            "effect": {
+              "kind": "ui-waves",
+              "config": {
+                "amplitude": 0.3
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rh-ghe",
+      "label": "Chọn ghế",
+      "acceptance": [
+        "AC-03"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Rạp Hừng",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Chọn ghế",
+            "description": "Hàng A gần màn chiếu nhất. Hàng D và E là ghế ưu tiên.",
+            "effect": {
+              "kind": "cinema-seats",
+              "config": {
+                "selected": [
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    3,
+                    4
+                  ]
+                ]
+              }
+            }
+          },
+          {
+            "block": "me-seats",
+            "venue": "Rạp Hừng",
+            "shows": [
+              {
+                "id": "sb-1930",
+                "title": "Tần số cuối cùng",
+                "date": "28/11/2026",
+                "time": "19:30",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt"
+              },
+              {
+                "id": "sb-1700",
+                "title": "Bờ sông tháng ba",
+                "date": "28/11/2026",
+                "time": "17:00",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt"
+              },
+              {
+                "id": "sb-2130",
+                "title": "Tần số cuối cùng",
+                "date": "28/11/2026",
+                "time": "21:30",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt",
+                "soldOut": true
+              },
+              {
+                "id": "cn-1530",
+                "title": "Sống dưới đèo sương",
+                "date": "29/11/2026",
+                "time": "15:30",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt"
+              },
+              {
+                "id": "cn-1830",
+                "title": "Tần số cuối cùng",
+                "date": "29/11/2026",
+                "time": "18:30",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt"
+              }
+            ],
+            "seatRows": [
+              {
+                "label": "A",
+                "kind": "standard",
+                "count": 10,
+                "unavailable": [
+                  1,
+                  2,
+                  6,
+                  7
+                ]
+              },
+              {
+                "label": "B",
+                "kind": "standard",
+                "count": 10,
+                "unavailable": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "label": "C",
+                "kind": "standard",
+                "count": 10,
+                "unavailable": [
+                  2,
+                  5,
+                  6,
+                  8
+                ]
+              },
+              {
+                "label": "D",
+                "kind": "plus",
+                "count": 10,
+                "unavailable": [
+                  2,
+                  3,
+                  7,
+                  8
+                ]
+              },
+              {
+                "label": "E",
+                "kind": "plus",
+                "count": 10,
+                "unavailable": [
+                  1,
+                  7,
+                  8
+                ]
+              },
+              {
+                "label": "F",
+                "kind": "standard",
+                "count": 10,
+                "unavailable": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "prices": {
+              "standard": 95000,
+              "plus": 125000
+            },
+            "next": "rh-ve"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rh-ve",
+      "label": "Xem vé mẫu",
+      "acceptance": [
+        "AC-04"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Rạp Hừng",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Vé xem phim mẫu",
+            "description": "Kiểm tra suất chiếu, ghế và giá trước khi đặt.",
+            "effect": {
+              "kind": "ui-success"
+            }
+          },
+          {
+            "block": "me-ticket",
+            "venue": "Rạp Hừng",
+            "shows": [
+              {
+                "id": "sb-1930",
+                "title": "Tần số cuối cùng",
+                "date": "28/11/2026",
+                "time": "19:30",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt"
+              },
+              {
+                "id": "sb-1700",
+                "title": "Bờ sông tháng ba",
+                "date": "28/11/2026",
+                "time": "17:00",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt"
+              },
+              {
+                "id": "sb-2130",
+                "title": "Tần số cuối cùng",
+                "date": "28/11/2026",
+                "time": "21:30",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt",
+                "soldOut": true
+              },
+              {
+                "id": "cn-1530",
+                "title": "Sống dưới đèo sương",
+                "date": "29/11/2026",
+                "time": "15:30",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt"
+              },
+              {
+                "id": "cn-1830",
+                "title": "Tần số cuối cùng",
+                "date": "29/11/2026",
+                "time": "18:30",
+                "room": "Phòng Vòm",
+                "format": "2D · Tiếng Việt"
+              }
+            ],
+            "seatRows": [
+              {
+                "label": "A",
+                "kind": "standard",
+                "count": 10,
+                "unavailable": [
+                  1,
+                  2,
+                  6,
+                  7
+                ]
+              },
+              {
+                "label": "B",
+                "kind": "standard",
+                "count": 10,
+                "unavailable": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "label": "C",
+                "kind": "standard",
+                "count": 10,
+                "unavailable": [
+                  2,
+                  5,
+                  6,
+                  8
+                ]
+              },
+              {
+                "label": "D",
+                "kind": "plus",
+                "count": 10,
+                "unavailable": [
+                  2,
+                  3,
+                  7,
+                  8
+                ]
+              },
+              {
+                "label": "E",
+                "kind": "plus",
+                "count": 10,
+                "unavailable": [
+                  1,
+                  7,
+                  8
+                ]
+              },
+              {
+                "label": "F",
+                "kind": "standard",
+                "count": 10,
+                "unavailable": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "prices": {
+              "standard": 95000,
+              "plus": 125000
+            },
+            "sampleSeats": [
+              "D5",
+              "D6"
+            ],
+            "image": "film-stills/rap-hung.webp",
+            "back": {
+              "label": "Về lịch chiếu",
+              "href": "rh-lich"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rh-rap",
+      "label": "Về rạp",
+      "acceptance": [
+        "AC-05"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Rạp Hừng",
+        "blocks": [
+          {
+            "block": "me-venue",
+            "title": "Phòng Vòm",
+            "address": "12 Hẻm Bờ Kè · địa chỉ minh họa",
+            "description": "Phòng chiếu 60 ghế với sảnh nhỏ để trò chuyện sau phim.",
+            "image": "film-stills/rap-hung.webp",
+            "amenities": [
+              {
+                "title": "Màn chiếu",
+                "description": "Máy chiếu số 2K, màn rộng, âm thanh 5.1."
+              },
+              {
+                "title": "Tiếp cận",
+                "description": "Lối vào bằng phẳng từ sảnh. Liên hệ rạp để hỏi về vị trí xe lăn."
+              },
+              {
+                "title": "Mở cửa",
+                "description": "45 phút trước suất đầu tiên mỗi ngày."
+              }
+            ],
+            "action": {
+              "label": "Xem lịch chiếu",
+              "href": "rh-lich"
+            }
+          },
+          {
+            "block": "fx-panel",
+            "kind": "cinema-seats",
+            "title": "Bên trong Phòng Vòm",
+            "description": "60 ghế xếp bậc trên 6 hàng, hàng nào cũng nhìn rõ màn chiếu.",
+            "height": 300,
+            "config": {
+              "rows": 6,
+              "cols": 10,
+              "taken": [],
+              "selected": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  4,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  4
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  7
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  3,
+                  8
+                ],
+                [
+                  4,
+                  8
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  9
+                ]
+              ],
+              "scale": 1.3
+            },
+            "legend": [
+              {
+                "label": "Ghế thường · hàng A, B, C, F",
+                "value": "95.000 đ"
+              },
+              {
+                "label": "Ghế ưu tiên · hàng D, E",
+                "value": "125.000 đ"
+              },
+              {
+                "label": "Âm thanh",
+                "value": "5.1"
+              }
+            ],
+            "action": {
+              "label": "Chọn suất chiếu",
+              "href": "rh-lich"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rh-het-ve",
+      "label": "Suất đã hết vé",
+      "acceptance": [
+        "AC-06"
+      ],
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "data": {
+        "app": "Rạp Hừng",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Suất đã hết vé",
+            "description": "Chọn suất khác trong lịch cuối tuần."
+          },
+          {
+            "block": "empty",
+            "icon": "Ticket",
+            "title": "Không còn ghế trống",
+            "description": "Suất bạn chọn đã kín chỗ. Các suất bên dưới vẫn còn vé.",
+            "effect": {
+              "kind": "cinema-seats",
+              "config": {
+                "soldOut": true,
+                "tag": "Hết vé"
+              }
+            }
+          },
+          {
+            "block": "me-showtimes",
+            "title": "Các suất còn vé",
+            "description": "Chọn suất để xem vị trí ghế còn trống.",
+            "checkout": "rh-ghe",
+            "soldOut": "rh-het-ve",
+            "days": [
+              {
+                "label": "Thứ bảy",
+                "date": "28/11/2026",
+                "shows": [
+                  {
+                    "id": "sb-1700",
+                    "title": "Bờ sông tháng ba",
+                    "date": "28/11/2026",
+                    "time": "17:00",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "sb-1930",
+                    "title": "Tần số cuối cùng",
+                    "date": "28/11/2026",
+                    "time": "19:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  }
+                ]
+              },
+              {
+                "label": "Chủ nhật",
+                "date": "29/11/2026",
+                "shows": [
+                  {
+                    "id": "cn-1530",
+                    "title": "Sống dưới đèo sương",
+                    "date": "29/11/2026",
+                    "time": "15:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "cn-1830",
+                    "title": "Tần số cuối cùng",
+                    "date": "29/11/2026",
+                    "time": "18:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

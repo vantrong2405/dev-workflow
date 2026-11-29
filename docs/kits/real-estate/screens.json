@@ -1,0 +1,81 @@
+{
+  "theme": "hh-kraft",
+  "mode": "light",
+  "font": "Merriweather",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "hien-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Khám phá",
+      "file": "hien-home.html"
+    },
+    {
+      "id": "hien-inventory",
+      "label": "Nhà đang mở bán",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Nhà đang mở bán",
+      "file": "hien-inventory.html"
+    },
+    {
+      "id": "hien-an-vien",
+      "label": "Biệt thự An Viên",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Nhà đang mở bán",
+      "file": "hien-an-vien.html"
+    },
+    {
+      "id": "hien-song-han",
+      "label": "Căn hộ Sông Hàn",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Nhà đang mở bán",
+      "file": "hien-song-han.html"
+    },
+    {
+      "id": "hien-gach-nung",
+      "label": "Nhà phố Gạch Nung",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Nhà đang mở bán",
+      "file": "hien-gach-nung.html"
+    },
+    {
+      "id": "hien-visit",
+      "label": "Đặt lịch xem nhà",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Đặt lịch xem",
+      "file": "hien-visit.html"
+    },
+    {
+      "id": "hien-confirmed",
+      "label": "Xác nhận",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Đặt lịch xem",
+      "file": "hien-confirmed.html"
+    },
+    {
+      "id": "hien-appointments",
+      "label": "Lịch hẹn của tôi",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Đặt lịch xem",
+      "file": "hien-appointments.html"
+    }
+  ]
+}

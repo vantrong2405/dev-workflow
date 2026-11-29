@@ -1,0 +1,90 @@
+{
+  "app": "Hiên Nhà",
+  "blocks": [
+    {
+      "block": "lst-detail",
+      "style": "property",
+      "title": "Biệt thự An Viên",
+      "subtitle": "Hòa Hải, Ngũ Hành Sơn",
+      "tag": "Biệt thự",
+      "price": "12,8 tỷ ₫",
+      "description": "Nếp nhà hai tầng ôm lấy khoảng sân trong. Mái hiên sâu che nắng buổi trưa, cửa kính lớn đón gió từ khu vườn, phòng khách nối liền bếp và bàn ăn.",
+      "image": "hien-homes/villa.webp",
+      "gallery": [
+        {
+          "image": "hien-homes/villa-living.webp",
+          "caption": "Phòng khách nhìn ra sân trong"
+        },
+        {
+          "image": "hien-homes/villa-bedroom.webp",
+          "caption": "Phòng ngủ tầng hai"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Diện tích",
+          "value": "240 m²",
+          "icon": "Layers"
+        },
+        {
+          "label": "Phòng ngủ",
+          "value": "4",
+          "icon": "BedDouble"
+        },
+        {
+          "label": "Hướng",
+          "value": "Đông Nam",
+          "icon": "Compass"
+        },
+        {
+          "label": "Sân vườn",
+          "value": "68 m²",
+          "icon": "Sprout"
+        },
+        {
+          "label": "Chỗ đỗ xe",
+          "value": "2 ô tô",
+          "icon": "Car"
+        },
+        {
+          "label": "Bàn giao",
+          "value": "Hoàn thiện nội thất",
+          "icon": "Key"
+        }
+      ],
+      "primary": {
+        "label": "Đặt lịch xem",
+        "href": "hien-visit"
+      },
+      "back": {
+        "label": "Nhà đang mở bán",
+        "href": "hien-inventory"
+      }
+    },
+    {
+      "kind": "real-estate-model",
+      "block": "fx-panel",
+      "title": "Mô hình Biệt thự An Viên",
+      "description": "Nếp nhà hai tầng ôm lấy sân trong. Kéo để xoay và nhìn mái hiên từ mọi phía.",
+      "height": 360,
+      "legend": [
+        {
+          "label": "Diện tích",
+          "value": "240 m²"
+        },
+        {
+          "label": "Sân vườn",
+          "value": "68 m²"
+        },
+        {
+          "label": "Phòng ngủ",
+          "value": "4"
+        }
+      ],
+      "action": {
+        "label": "Đặt lịch xem",
+        "href": "hien-visit"
+      }
+    }
+  ]
+}

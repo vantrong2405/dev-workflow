@@ -1,0 +1,82 @@
+{
+  "app": "Rạp Hừng",
+  "blocks": [
+    {
+      "block": "me-showtimes",
+      "title": "Lịch chiếu cuối tuần",
+      "description": "Chọn suất để xem vị trí ghế còn trống.",
+      "checkout": "rh-ghe",
+      "soldOut": "rh-het-ve",
+      "pageTitle": true,
+      "days": [
+        {
+          "label": "Thứ bảy",
+          "date": "28/11/2026",
+          "shows": [
+            {
+              "id": "sb-1700",
+              "title": "Bờ sông tháng ba",
+              "date": "28/11/2026",
+              "time": "17:00",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            },
+            {
+              "id": "sb-1930",
+              "title": "Tần số cuối cùng",
+              "date": "28/11/2026",
+              "time": "19:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            },
+            {
+              "id": "sb-2130",
+              "title": "Tần số cuối cùng",
+              "date": "28/11/2026",
+              "time": "21:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt",
+              "soldOut": true
+            }
+          ]
+        },
+        {
+          "label": "Chủ nhật",
+          "date": "29/11/2026",
+          "shows": [
+            {
+              "id": "cn-1530",
+              "title": "Sống dưới đèo sương",
+              "date": "29/11/2026",
+              "time": "15:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            },
+            {
+              "id": "cn-1830",
+              "title": "Tần số cuối cùng",
+              "date": "29/11/2026",
+              "time": "18:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "Sparkles",
+      "title": "Hàng D và E là ghế ưu tiên",
+      "description": "Ghế rộng hơn, ngay giữa tầm nhìn màn chiếu. Giá 125.000 đ một ghế.",
+      "action": "Chọn ghế",
+      "effect": {
+        "kind": "ui-waves",
+        "config": {
+          "amplitude": 0.3
+        }
+      }
+    }
+  ]
+}

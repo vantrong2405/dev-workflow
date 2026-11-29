@@ -1,0 +1,2715 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "market-indigo",
+  "font": "Plus Jakarta Sans",
+  "workspace": {
+    "mark": "C",
+    "shell": "top-nav",
+    "style": "market",
+    "search": "Tìm sản phẩm, thương hiệu hoặc cửa hàng",
+    "user": {
+      "name": "minh.an"
+    },
+    "market": {
+      "promo": "Miễn phí giao hàng đơn từ 299k  ·  Đổi trả trong 30 ngày  ·  Mã -100k cho khách mới",
+      "menu": [
+        "Tất cả danh mục",
+        "Thời trang",
+        "Điện thoại",
+        "Laptop & PC",
+        "Gia dụng",
+        "Làm đẹp",
+        "Mẹ & bé",
+        "Thể thao",
+        "Sách",
+        "Giờ vàng giá sốc"
+      ],
+      "home": "shop-home",
+      "cart": "shop-cart",
+      "cartBadge": "3",
+      "footer": [
+        {
+          "title": "Hỗ trợ",
+          "links": [
+            "Trung tâm trợ giúp",
+            "Hướng dẫn mua hàng",
+            "Vận chuyển",
+            "Đổi trả & hoàn tiền"
+          ]
+        },
+        {
+          "title": "Về chúng tôi",
+          "links": [
+            "Giới thiệu",
+            "Tuyển dụng",
+            "Điều khoản",
+            "Chính sách bảo mật"
+          ]
+        },
+        {
+          "title": "Thanh toán",
+          "links": [
+            "Ví điện tử",
+            "Thẻ ngân hàng",
+            "Chuyển khoản",
+            "Trả khi nhận hàng"
+          ]
+        }
+      ],
+      "category": {
+        "label": "Danh mục",
+        "icon": "LayoutGrid"
+      },
+      "blurb": "Mua sắm gọn, giao nhanh, đổi trả dễ."
+    },
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "current": true
+      }
+    ],
+    "logo": {
+      "mark": "awning"
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "shop-home",
+      "label": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "carousel",
+            "slides": [
+              {
+                "eyebrow": "Mega Sale 11.11",
+                "title": "Giảm đến 50% toàn sàn",
+                "description": "Mã giảm 100k cho đơn từ 0Đ. Giao nhanh mọi đơn.",
+                "cta": "Mua ngay",
+                "tone": "accent",
+                "href": "shop-flash",
+                "image": "banner-sale/banner-sale-02.webp",
+                "effect": {
+                  "kind": "parcel-stack"
+                }
+              },
+              {
+                "title": "Sale 12.12",
+                "tone": "chart",
+                "image": "banner-sale/banner-sale-03.webp"
+              },
+              {
+                "title": "Hàng mới",
+                "tone": "success",
+                "image": "banner-sale/banner-sale-04.webp"
+              }
+            ],
+            "side": [
+              {
+                "title": "Tặng mã 100K",
+                "subtitle": "Cho khách hàng mới",
+                "tone": "warning",
+                "href": "shop-vouchers",
+                "image": "banner-sale/banner-sale-01.webp"
+              },
+              {
+                "title": "Giao nhanh 2h",
+                "subtitle": "Không giới hạn đơn",
+                "tone": "success",
+                "image": "banner-delivery/banner-delivery-02.webp"
+              }
+            ]
+          },
+          {
+            "block": "category-grid",
+            "title": "Danh mục",
+            "items": [
+              {
+                "label": "Thời Trang Nam",
+                "tone": "accent",
+                "href": "shop-category",
+                "image": "polo/polo-06.webp"
+              },
+              {
+                "label": "Điện Thoại & Phụ Kiện",
+                "tone": "chart",
+                "href": "shop-category",
+                "image": "smartphone/smartphone-01.webp"
+              },
+              {
+                "label": "Thiết Bị Điện Tử",
+                "tone": "success",
+                "href": "shop-category",
+                "image": "earbuds-speaker/earbuds-speaker-01.webp"
+              },
+              {
+                "label": "Máy Tính & Laptop",
+                "tone": "warning",
+                "href": "shop-category",
+                "image": "laptop/laptop-03.webp"
+              },
+              {
+                "label": "Máy Ảnh & Quay Phim",
+                "tone": "accent",
+                "href": "shop-category",
+                "image": "camera/camera-03.webp"
+              },
+              {
+                "label": "Đồng Hồ",
+                "tone": "chart",
+                "href": "shop-category",
+                "image": "watch/watch-02.webp"
+              },
+              {
+                "label": "Giày Dép Nam",
+                "tone": "success",
+                "href": "shop-category",
+                "image": "sneakers/sneakers-06.webp"
+              },
+              {
+                "label": "Thiết Bị Gia Dụng",
+                "tone": "warning",
+                "href": "shop-category",
+                "image": "cookware/cookware-02.webp"
+              },
+              {
+                "label": "Thể Thao & Du Lịch",
+                "tone": "accent",
+                "href": "shop-category",
+                "image": "sport/sport-03.webp"
+              },
+              {
+                "label": "Ô Tô & Xe Máy",
+                "tone": "chart",
+                "href": "shop-category",
+                "image": "courier/courier-01.webp"
+              },
+              {
+                "label": "Thời Trang Nữ",
+                "tone": "success",
+                "href": "shop-category",
+                "image": "dress/dress-02.webp"
+              },
+              {
+                "label": "Mẹ & Bé",
+                "tone": "warning",
+                "href": "shop-category",
+                "image": "baby/baby-01.webp"
+              },
+              {
+                "label": "Nhà Cửa & Đời Sống",
+                "tone": "accent",
+                "href": "shop-category",
+                "image": "furniture/furniture-01.webp"
+              },
+              {
+                "label": "Sắc Đẹp",
+                "tone": "chart",
+                "href": "shop-category",
+                "image": "skincare/skincare-02.webp"
+              },
+              {
+                "label": "Sức Khỏe",
+                "tone": "success",
+                "href": "shop-category",
+                "image": "sport/sport-04.webp"
+              },
+              {
+                "label": "Giày Dép Nữ",
+                "tone": "warning",
+                "href": "shop-category",
+                "image": "shoes-women/shoes-women-02.webp"
+              },
+              {
+                "label": "Túi Ví Nữ",
+                "tone": "accent",
+                "href": "shop-category",
+                "image": "handbag/handbag-01.webp"
+              },
+              {
+                "label": "Phụ Kiện & Trang Sức",
+                "tone": "chart",
+                "href": "shop-category",
+                "image": "ring-jewelry/ring-jewelry-01.webp"
+              },
+              {
+                "label": "Bách Hóa Online",
+                "tone": "success",
+                "href": "shop-category",
+                "image": "salad/salad-01.webp"
+              },
+              {
+                "label": "Nhà Sách Online",
+                "tone": "warning",
+                "href": "shop-category",
+                "image": "book/book-01.webp"
+              }
+            ]
+          },
+          {
+            "block": "flash-sale",
+            "title": "Giờ vàng giá sốc",
+            "endsIn": {
+              "h": "02",
+              "m": "15",
+              "s": "09"
+            },
+            "link": "Xem tất cả",
+            "items": [
+              {
+                "price": "89.000",
+                "oldPrice": "199.000",
+                "discount": "-55%",
+                "sold": 210,
+                "total": 300,
+                "tone": "accent",
+                "href": "shop-product",
+                "image": "tshirt/tshirt-02.webp"
+              },
+              {
+                "price": "259.000",
+                "oldPrice": "790.000",
+                "discount": "-67%",
+                "sold": 295,
+                "total": 300,
+                "tone": "success",
+                "href": "shop-product",
+                "image": "headphones/headphones-03.webp"
+              },
+              {
+                "price": "39.000",
+                "oldPrice": "89.000",
+                "discount": "-56%",
+                "sold": 120,
+                "total": 300,
+                "tone": "chart",
+                "href": "shop-product",
+                "image": "smartphone/smartphone-04.webp"
+              },
+              {
+                "price": "149.000",
+                "oldPrice": "359.000",
+                "discount": "-58%",
+                "sold": 180,
+                "total": 300,
+                "tone": "warning",
+                "href": "shop-product",
+                "image": "sneakers/sneakers-04.webp"
+              },
+              {
+                "price": "119.000",
+                "oldPrice": "299.000",
+                "discount": "-60%",
+                "sold": 270,
+                "total": 300,
+                "tone": "neutral",
+                "href": "shop-product",
+                "image": "backpack/backpack-03.webp"
+              },
+              {
+                "price": "49.000",
+                "oldPrice": "99.000",
+                "discount": "-50%",
+                "sold": 90,
+                "total": 300,
+                "tone": "accent",
+                "href": "shop-product",
+                "image": "cap/cap-05.webp"
+              }
+            ]
+          },
+          {
+            "block": "market-products",
+            "title": "Gợi ý hôm nay",
+            "columns": 6,
+            "items": [
+              {
+                "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                "price": "189.000",
+                "tone": "accent",
+                "oldPrice": "249.000",
+                "discount": "-24%",
+                "sold": "Đã bán 12,4k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "tshirt/tshirt-01.webp"
+              },
+              {
+                "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+                "price": "359.000",
+                "tone": "chart",
+                "oldPrice": "520.000",
+                "discount": "-31%",
+                "sold": "Đã bán 8,1k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Mã -20k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "sneakers/sneakers-02.webp"
+              },
+              {
+                "name": "Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ",
+                "price": "429.000",
+                "tone": "success",
+                "oldPrice": "790.000",
+                "discount": "-46%",
+                "sold": "Đã bán 25,3k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h",
+                  "Hoàn điểm"
+                ],
+                "rating": 4.7,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "headphones/headphones-02.webp"
+              },
+              {
+                "name": "Đồng hồ nam dây da mặt tròn chống nước 3ATM",
+                "price": "289.000",
+                "tone": "warning",
+                "oldPrice": "450.000",
+                "discount": "-36%",
+                "sold": "Đã bán 3,2k",
+                "location": "Đà Nẵng",
+                "rating": 4.6,
+                "href": "shop-product",
+                "image": "watch/watch-05.webp"
+              },
+              {
+                "name": "Balo laptop 15.6 inch chống nước nhiều ngăn có cổng USB",
+                "price": "245.000",
+                "tone": "neutral",
+                "oldPrice": "329.000",
+                "discount": "-26%",
+                "sold": "Đã bán 6,7k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "mall": true,
+                "image": "backpack/backpack-02.webp"
+              },
+              {
+                "name": "Kính mát gọng tròn chống tia UV400 thời trang",
+                "price": "99.000",
+                "tone": "chart",
+                "oldPrice": "159.000",
+                "discount": "-38%",
+                "sold": "Đã bán 1,9k",
+                "location": "Hà Nội",
+                "rating": 4.5,
+                "href": "shop-product",
+                "image": "sunglasses/sunglasses-04.webp"
+              },
+              {
+                "name": "Bình giữ nhiệt inox 304 500ml nắp bật tiện lợi",
+                "price": "139.000",
+                "tone": "warning",
+                "oldPrice": "199.000",
+                "discount": "-30%",
+                "sold": "Đã bán 15,6k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Mã -10k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "bottle-cup/bottle-cup-02.webp"
+              },
+              {
+                "name": "Đèn bàn LED chống cận 3 chế độ sáng cảm ứng",
+                "price": "175.000",
+                "tone": "success",
+                "oldPrice": "260.000",
+                "discount": "-33%",
+                "sold": "Đã bán 4,4k",
+                "location": "Hà Nội",
+                "rating": 4.7,
+                "href": "shop-product",
+                "image": "lamp/lamp-01.webp"
+              },
+              {
+                "name": "Ốp lưng iPhone 15 Pro Max trong suốt chống sốc",
+                "price": "45.000",
+                "tone": "chart",
+                "oldPrice": "89.000",
+                "discount": "-49%",
+                "sold": "Đã bán 31,2k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "image": "phone-case/phone-case-03.webp"
+              },
+              {
+                "name": "Nồi chiên không dầu 6L điện tử màn hình cảm ứng",
+                "price": "1.190.000",
+                "tone": "accent",
+                "oldPrice": "1.990.000",
+                "discount": "-40%",
+                "sold": "Đã bán 9,8k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Hoàn điểm"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "airfryer/airfryer-01.webp"
+              },
+              {
+                "name": "Son kem lì mịn môi lâu trôi bộ 12 màu",
+                "price": "79.000",
+                "tone": "accent",
+                "oldPrice": "149.000",
+                "discount": "-47%",
+                "sold": "Đã bán 18,9k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "lipstick/lipstick-03.webp"
+              },
+              {
+                "name": "Gấu bông Teddy cao cấp mềm mịn 80cm",
+                "price": "165.000",
+                "tone": "warning",
+                "oldPrice": "250.000",
+                "discount": "-34%",
+                "sold": "Đã bán 7,5k",
+                "location": "Đà Nẵng",
+                "rating": 4.9,
+                "href": "shop-product",
+                "image": "toy/toy-01.webp"
+              }
+            ],
+            "more": "Xem thêm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-flash",
+      "label": "Giờ vàng giá sốc",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "tabs",
+            "items": [
+              "09:00 · Đang diễn ra",
+              "12:00 · Sắp diễn ra",
+              "15:00 · Sắp diễn ra",
+              "18:00 · Sắp diễn ra",
+              "21:00 · Sắp diễn ra"
+            ],
+            "active": 0
+          },
+          {
+            "block": "flash-sale",
+            "title": "Giờ vàng giá sốc",
+            "endsIn": {
+              "h": "02",
+              "m": "15",
+              "s": "09"
+            },
+            "link": "Xem tất cả",
+            "items": [
+              {
+                "price": "89.000",
+                "oldPrice": "199.000",
+                "discount": "-55%",
+                "sold": 210,
+                "total": 300,
+                "tone": "accent",
+                "href": "shop-product",
+                "image": "tshirt/tshirt-02.webp"
+              },
+              {
+                "price": "259.000",
+                "oldPrice": "790.000",
+                "discount": "-67%",
+                "sold": 295,
+                "total": 300,
+                "tone": "success",
+                "href": "shop-product",
+                "image": "headphones/headphones-03.webp"
+              },
+              {
+                "price": "39.000",
+                "oldPrice": "89.000",
+                "discount": "-56%",
+                "sold": 120,
+                "total": 300,
+                "tone": "chart",
+                "href": "shop-product",
+                "image": "smartphone/smartphone-04.webp"
+              },
+              {
+                "price": "149.000",
+                "oldPrice": "359.000",
+                "discount": "-58%",
+                "sold": 180,
+                "total": 300,
+                "tone": "warning",
+                "href": "shop-product",
+                "image": "sneakers/sneakers-04.webp"
+              },
+              {
+                "price": "119.000",
+                "oldPrice": "299.000",
+                "discount": "-60%",
+                "sold": 270,
+                "total": 300,
+                "tone": "neutral",
+                "href": "shop-product",
+                "image": "backpack/backpack-03.webp"
+              },
+              {
+                "price": "49.000",
+                "oldPrice": "99.000",
+                "discount": "-50%",
+                "sold": 90,
+                "total": 300,
+                "tone": "accent",
+                "href": "shop-product",
+                "image": "cap/cap-05.webp"
+              }
+            ]
+          },
+          {
+            "block": "market-products",
+            "title": "Sản phẩm đang giảm sốc",
+            "columns": 6,
+            "items": [
+              {
+                "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                "price": "189.000",
+                "tone": "accent",
+                "oldPrice": "249.000",
+                "discount": "-24%",
+                "sold": "Đã bán 12,4k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "tshirt/tshirt-01.webp"
+              },
+              {
+                "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+                "price": "359.000",
+                "tone": "chart",
+                "oldPrice": "520.000",
+                "discount": "-31%",
+                "sold": "Đã bán 8,1k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Mã -20k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "sneakers/sneakers-02.webp"
+              },
+              {
+                "name": "Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ",
+                "price": "429.000",
+                "tone": "success",
+                "oldPrice": "790.000",
+                "discount": "-46%",
+                "sold": "Đã bán 25,3k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h",
+                  "Hoàn điểm"
+                ],
+                "rating": 4.7,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "headphones/headphones-02.webp"
+              },
+              {
+                "name": "Đồng hồ nam dây da mặt tròn chống nước 3ATM",
+                "price": "289.000",
+                "tone": "warning",
+                "oldPrice": "450.000",
+                "discount": "-36%",
+                "sold": "Đã bán 3,2k",
+                "location": "Đà Nẵng",
+                "rating": 4.6,
+                "href": "shop-product",
+                "image": "watch/watch-05.webp"
+              },
+              {
+                "name": "Balo laptop 15.6 inch chống nước nhiều ngăn có cổng USB",
+                "price": "245.000",
+                "tone": "neutral",
+                "oldPrice": "329.000",
+                "discount": "-26%",
+                "sold": "Đã bán 6,7k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "mall": true,
+                "image": "backpack/backpack-02.webp"
+              },
+              {
+                "name": "Kính mát gọng tròn chống tia UV400 thời trang",
+                "price": "99.000",
+                "tone": "chart",
+                "oldPrice": "159.000",
+                "discount": "-38%",
+                "sold": "Đã bán 1,9k",
+                "location": "Hà Nội",
+                "rating": 4.5,
+                "href": "shop-product",
+                "image": "sunglasses/sunglasses-04.webp"
+              },
+              {
+                "name": "Bình giữ nhiệt inox 304 500ml nắp bật tiện lợi",
+                "price": "139.000",
+                "tone": "warning",
+                "oldPrice": "199.000",
+                "discount": "-30%",
+                "sold": "Đã bán 15,6k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Mã -10k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "bottle-cup/bottle-cup-02.webp"
+              },
+              {
+                "name": "Đèn bàn LED chống cận 3 chế độ sáng cảm ứng",
+                "price": "175.000",
+                "tone": "success",
+                "oldPrice": "260.000",
+                "discount": "-33%",
+                "sold": "Đã bán 4,4k",
+                "location": "Hà Nội",
+                "rating": 4.7,
+                "href": "shop-product",
+                "image": "lamp/lamp-01.webp"
+              },
+              {
+                "name": "Ốp lưng iPhone 15 Pro Max trong suốt chống sốc",
+                "price": "45.000",
+                "tone": "chart",
+                "oldPrice": "89.000",
+                "discount": "-49%",
+                "sold": "Đã bán 31,2k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "image": "phone-case/phone-case-03.webp"
+              },
+              {
+                "name": "Nồi chiên không dầu 6L điện tử màn hình cảm ứng",
+                "price": "1.190.000",
+                "tone": "accent",
+                "oldPrice": "1.990.000",
+                "discount": "-40%",
+                "sold": "Đã bán 9,8k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Hoàn điểm"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "airfryer/airfryer-01.webp"
+              },
+              {
+                "name": "Son kem lì mịn môi lâu trôi bộ 12 màu",
+                "price": "79.000",
+                "tone": "accent",
+                "oldPrice": "149.000",
+                "discount": "-47%",
+                "sold": "Đã bán 18,9k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "lipstick/lipstick-03.webp"
+              },
+              {
+                "name": "Gấu bông Teddy cao cấp mềm mịn 80cm",
+                "price": "165.000",
+                "tone": "warning",
+                "oldPrice": "250.000",
+                "discount": "-34%",
+                "sold": "Đã bán 7,5k",
+                "location": "Đà Nẵng",
+                "rating": 4.9,
+                "href": "shop-product",
+                "image": "toy/toy-01.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-category",
+      "label": "Thời Trang Nam",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Chợ Xinh",
+              "Thời Trang Nam",
+              "Áo Thun"
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:5",
+            "children": [
+              {
+                "block": "facets",
+                "groups": [
+                  {
+                    "title": "Danh mục",
+                    "options": [
+                      {
+                        "label": "Áo Thun",
+                        "count": 1280,
+                        "checked": true
+                      },
+                      {
+                        "label": "Áo Sơ Mi",
+                        "count": 942
+                      },
+                      {
+                        "label": "Quần Jean",
+                        "count": 611
+                      },
+                      {
+                        "label": "Áo Khoác",
+                        "count": 488
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Nơi bán",
+                    "options": [
+                      {
+                        "label": "TP. Hồ Chí Minh",
+                        "count": 3210,
+                        "checked": true
+                      },
+                      {
+                        "label": "Hà Nội",
+                        "count": 2780
+                      },
+                      {
+                        "label": "Đà Nẵng",
+                        "count": 412
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Đơn vị vận chuyển",
+                    "options": [
+                      {
+                        "label": "Hỏa Tốc",
+                        "count": 980
+                      },
+                      {
+                        "label": "Nhanh",
+                        "count": 4120
+                      },
+                      {
+                        "label": "Tiết Kiệm",
+                        "count": 2750
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Đánh giá",
+                    "options": [
+                      {
+                        "label": "Từ 5 sao",
+                        "count": 1520
+                      },
+                      {
+                        "label": "Từ 4 sao",
+                        "count": 3390,
+                        "checked": true
+                      }
+                    ]
+                  }
+                ],
+                "price": {
+                  "title": "Khoảng giá",
+                  "min": "₫ TỪ",
+                  "max": "₫ ĐẾN",
+                  "from": 8,
+                  "to": 55
+                }
+              },
+              {
+                "block": "market-products",
+                "columns": 5,
+                "sort": {
+                  "label": "Sắp xếp",
+                  "items": [
+                    "Phổ biến",
+                    "Mới nhất",
+                    "Bán chạy",
+                    "Giá"
+                  ],
+                  "active": 0,
+                  "page": "1/17"
+                },
+                "items": [
+                  {
+                    "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                    "price": "189.000",
+                    "tone": "accent",
+                    "oldPrice": "249.000",
+                    "discount": "-24%",
+                    "sold": "Đã bán 12,4k",
+                    "location": "TP. Hồ Chí Minh",
+                    "tags": [
+                      "Giao nhanh 2h"
+                    ],
+                    "rating": 4.8,
+                    "href": "shop-product",
+                    "favorite": true,
+                    "image": "tshirt/tshirt-01.webp"
+                  },
+                  {
+                    "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+                    "price": "359.000",
+                    "tone": "chart",
+                    "oldPrice": "520.000",
+                    "discount": "-31%",
+                    "sold": "Đã bán 8,1k",
+                    "location": "Hà Nội",
+                    "tags": [
+                      "Mã -20k"
+                    ],
+                    "rating": 4.9,
+                    "href": "shop-product",
+                    "mall": true,
+                    "image": "sneakers/sneakers-02.webp"
+                  },
+                  {
+                    "name": "Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ",
+                    "price": "429.000",
+                    "tone": "success",
+                    "oldPrice": "790.000",
+                    "discount": "-46%",
+                    "sold": "Đã bán 25,3k",
+                    "location": "TP. Hồ Chí Minh",
+                    "tags": [
+                      "Giao nhanh 2h",
+                      "Hoàn điểm"
+                    ],
+                    "rating": 4.7,
+                    "href": "shop-product",
+                    "favorite": true,
+                    "image": "headphones/headphones-02.webp"
+                  },
+                  {
+                    "name": "Đồng hồ nam dây da mặt tròn chống nước 3ATM",
+                    "price": "289.000",
+                    "tone": "warning",
+                    "oldPrice": "450.000",
+                    "discount": "-36%",
+                    "sold": "Đã bán 3,2k",
+                    "location": "Đà Nẵng",
+                    "rating": 4.6,
+                    "href": "shop-product",
+                    "image": "watch/watch-05.webp"
+                  },
+                  {
+                    "name": "Balo laptop 15.6 inch chống nước nhiều ngăn có cổng USB",
+                    "price": "245.000",
+                    "tone": "neutral",
+                    "oldPrice": "329.000",
+                    "discount": "-26%",
+                    "sold": "Đã bán 6,7k",
+                    "location": "TP. Hồ Chí Minh",
+                    "tags": [
+                      "Giao nhanh 2h"
+                    ],
+                    "rating": 4.8,
+                    "href": "shop-product",
+                    "mall": true,
+                    "image": "backpack/backpack-02.webp"
+                  },
+                  {
+                    "name": "Kính mát gọng tròn chống tia UV400 thời trang",
+                    "price": "99.000",
+                    "tone": "chart",
+                    "oldPrice": "159.000",
+                    "discount": "-38%",
+                    "sold": "Đã bán 1,9k",
+                    "location": "Hà Nội",
+                    "rating": 4.5,
+                    "href": "shop-product",
+                    "image": "sunglasses/sunglasses-04.webp"
+                  },
+                  {
+                    "name": "Bình giữ nhiệt inox 304 500ml nắp bật tiện lợi",
+                    "price": "139.000",
+                    "tone": "warning",
+                    "oldPrice": "199.000",
+                    "discount": "-30%",
+                    "sold": "Đã bán 15,6k",
+                    "location": "TP. Hồ Chí Minh",
+                    "tags": [
+                      "Mã -10k"
+                    ],
+                    "rating": 4.9,
+                    "href": "shop-product",
+                    "favorite": true,
+                    "image": "bottle-cup/bottle-cup-02.webp"
+                  },
+                  {
+                    "name": "Đèn bàn LED chống cận 3 chế độ sáng cảm ứng",
+                    "price": "175.000",
+                    "tone": "success",
+                    "oldPrice": "260.000",
+                    "discount": "-33%",
+                    "sold": "Đã bán 4,4k",
+                    "location": "Hà Nội",
+                    "rating": 4.7,
+                    "href": "shop-product",
+                    "image": "lamp/lamp-01.webp"
+                  },
+                  {
+                    "name": "Ốp lưng iPhone 15 Pro Max trong suốt chống sốc",
+                    "price": "45.000",
+                    "tone": "chart",
+                    "oldPrice": "89.000",
+                    "discount": "-49%",
+                    "sold": "Đã bán 31,2k",
+                    "location": "TP. Hồ Chí Minh",
+                    "tags": [
+                      "Giao nhanh 2h"
+                    ],
+                    "rating": 4.8,
+                    "href": "shop-product",
+                    "image": "phone-case/phone-case-03.webp"
+                  },
+                  {
+                    "name": "Nồi chiên không dầu 6L điện tử màn hình cảm ứng",
+                    "price": "1.190.000",
+                    "tone": "accent",
+                    "oldPrice": "1.990.000",
+                    "discount": "-40%",
+                    "sold": "Đã bán 9,8k",
+                    "location": "Hà Nội",
+                    "tags": [
+                      "Hoàn điểm"
+                    ],
+                    "rating": 4.9,
+                    "href": "shop-product",
+                    "mall": true,
+                    "image": "airfryer/airfryer-01.webp"
+                  },
+                  {
+                    "name": "Son kem lì mịn môi lâu trôi bộ 12 màu",
+                    "price": "79.000",
+                    "tone": "accent",
+                    "oldPrice": "149.000",
+                    "discount": "-47%",
+                    "sold": "Đã bán 18,9k",
+                    "location": "TP. Hồ Chí Minh",
+                    "tags": [
+                      "Giao nhanh 2h"
+                    ],
+                    "rating": 4.8,
+                    "href": "shop-product",
+                    "favorite": true,
+                    "image": "lipstick/lipstick-03.webp"
+                  },
+                  {
+                    "name": "Gấu bông Teddy cao cấp mềm mịn 80cm",
+                    "price": "165.000",
+                    "tone": "warning",
+                    "oldPrice": "250.000",
+                    "discount": "-34%",
+                    "sold": "Đã bán 7,5k",
+                    "location": "Đà Nẵng",
+                    "rating": 4.9,
+                    "href": "shop-product",
+                    "image": "toy/toy-01.webp"
+                  },
+                  {
+                    "name": "Sách đắc nhân tâm bản đặc biệt bìa cứng",
+                    "price": "76.000",
+                    "tone": "neutral",
+                    "oldPrice": "118.000",
+                    "discount": "-36%",
+                    "sold": "Đã bán 40,1k",
+                    "location": "Hà Nội",
+                    "tags": [
+                      "Mã -5k"
+                    ],
+                    "rating": 4.9,
+                    "href": "shop-product",
+                    "mall": true,
+                    "image": "book/book-03.webp"
+                  },
+                  {
+                    "name": "Máy hút bụi cầm tay không dây lực hút 12000Pa",
+                    "price": "689.000",
+                    "tone": "chart",
+                    "oldPrice": "1.290.000",
+                    "discount": "-47%",
+                    "sold": "Đã bán 2,3k",
+                    "location": "TP. Hồ Chí Minh",
+                    "rating": 4.6,
+                    "href": "shop-product",
+                    "image": "vacuum/vacuum-01.webp"
+                  },
+                  {
+                    "name": "Bộ ga gối cotton đũi 1m6 mềm mát",
+                    "price": "259.000",
+                    "tone": "accent",
+                    "oldPrice": "420.000",
+                    "discount": "-38%",
+                    "sold": "Đã bán 5,1k",
+                    "location": "TP. Hồ Chí Minh",
+                    "tags": [
+                      "Giao nhanh 2h"
+                    ],
+                    "rating": 4.7,
+                    "href": "shop-product",
+                    "image": "bedding/bedding-01.webp"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-product",
+      "label": "Chi tiết sản phẩm",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Chợ Xinh",
+              "Thời Trang Nam",
+              "Áo Thun",
+              "Áo Thun Nam Cotton Cổ Tròn Basic"
+            ]
+          },
+          {
+            "block": "product-page",
+            "name": "Áo thun nam cotton cổ tròn basic form rộng unisex nhiều màu",
+            "favorite": true,
+            "rating": "4,8",
+            "ratingCount": "3,4k",
+            "sold": "12,4k",
+            "tone": "accent",
+            "price": "189.000",
+            "oldPrice": "249.000",
+            "discount": "24% giảm",
+            "vouchers": [
+              "Giảm ₫20k",
+              "Giảm 5%",
+              "Hoàn 200 điểm"
+            ],
+            "shipping": {
+              "to": "Quận 1, TP. Hồ Chí Minh",
+              "fee": "₫0",
+              "eta": "28 Th11 - 30 Th11"
+            },
+            "options": [
+              {
+                "label": "Màu sắc",
+                "values": [
+                  "Trắng",
+                  "Đen",
+                  "Xanh rêu",
+                  "Be",
+                  "Xám"
+                ],
+                "selected": 0
+              },
+              {
+                "label": "Kích cỡ",
+                "values": [
+                  "S",
+                  "M",
+                  "L",
+                  "XL",
+                  "2XL"
+                ],
+                "selected": 1
+              }
+            ],
+            "stock": "2.318 sản phẩm có sẵn",
+            "primary": "Thêm vào giỏ",
+            "secondary": "Mua ngay",
+            "perks": [
+              "Đổi ý miễn phí 15 ngày",
+              "Chính hãng 100%",
+              "Miễn phí vận chuyển"
+            ],
+            "specs": [
+              {
+                "label": "Danh Mục",
+                "value": "Chợ Xinh > Thời Trang Nam > Áo Thun"
+              },
+              {
+                "label": "Chất liệu",
+                "value": "Cotton 100%"
+              },
+              {
+                "label": "Xuất xứ",
+                "value": "Việt Nam"
+              },
+              {
+                "label": "Kho",
+                "value": "2.318"
+              }
+            ],
+            "description": [
+              "Áo thun cotton 100% mềm mại, thoáng mát, thấm hút mồ hôi tốt. Form rộng unisex dễ phối cùng quần jean, short, quần tây.",
+              "Đường may chắc chắn, không xù lông sau nhiều lần giặt. Giặt máy thoải mái ở 30°C."
+            ],
+            "image": "tshirt/tshirt-01.webp",
+            "gallery": [
+              "tshirt/tshirt-02.webp",
+              "tshirt/tshirt-03.webp",
+              "tshirt/tshirt-04.webp",
+              "tshirt/tshirt-06.webp"
+            ]
+          },
+          {
+            "block": "shop-card",
+            "name": "Áo thun store official",
+            "status": "Online 5 phút trước",
+            "mall": true,
+            "stats": [
+              {
+                "label": "Đánh giá",
+                "value": "128,4k"
+              },
+              {
+                "label": "Tỉ Lệ Phản Hồi",
+                "value": "98%"
+              },
+              {
+                "label": "Tham Gia",
+                "value": "4 năm trước"
+              },
+              {
+                "label": "Sản Phẩm",
+                "value": "312"
+              },
+              {
+                "label": "Thời Gian Phản Hồi",
+                "value": "trong vài phút"
+              },
+              {
+                "label": "Người Theo Dõi",
+                "value": "96,2k"
+              }
+            ],
+            "actions": [
+              {
+                "label": "Nhắn tin",
+                "icon": "MessageCircle",
+                "primary": true
+              },
+              {
+                "label": "Xem cửa hàng",
+                "icon": "Store"
+              }
+            ],
+            "href": "shop-store",
+            "image": "avatar-shop/avatar-shop-01.webp"
+          },
+          {
+            "block": "reviews",
+            "title": "Đánh giá sản phẩm",
+            "rating": "4,8",
+            "stars": 4.8,
+            "filters": [
+              {
+                "label": "Tất cả",
+                "active": true
+              },
+              {
+                "label": "5 sao (2,8k)"
+              },
+              {
+                "label": "4 sao (412)"
+              },
+              {
+                "label": "Có hình ảnh (900)"
+              },
+              {
+                "label": "Có bình luận (1,6k)"
+              }
+            ],
+            "items": [
+              {
+                "user": "nguyen***an",
+                "stars": 5,
+                "variant": "Trắng, M",
+                "text": "Áo mặc mát, vải dày dặn, đúng size. Shop giao nhanh, đóng gói cẩn thận. Sẽ ủng hộ tiếp!",
+                "date": "2026-11-20 14:32",
+                "likes": "24"
+              },
+              {
+                "user": "tran***hoa",
+                "stars": 5,
+                "variant": "Đen, L",
+                "text": "Chất vải đẹp hơn mong đợi, giặt không bị xù. Mua thêm 3 cái nữa cho cả nhà.",
+                "date": "2026-11-18 09:10",
+                "likes": "11"
+              },
+              {
+                "user": "le***tuan",
+                "stars": 4,
+                "variant": "Xám, XL",
+                "text": "Áo ổn, màu hơi nhạt hơn ảnh một chút nhưng chất lượng tốt so với giá.",
+                "date": "2026-11-15 20:45",
+                "likes": "3"
+              }
+            ]
+          },
+          {
+            "block": "market-products",
+            "title": "Sản phẩm khác của shop",
+            "link": "Xem tất cả",
+            "columns": 6,
+            "items": [
+              {
+                "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                "price": "189.000",
+                "tone": "accent",
+                "oldPrice": "249.000",
+                "discount": "-24%",
+                "sold": "Đã bán 12,4k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "tshirt/tshirt-01.webp"
+              },
+              {
+                "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+                "price": "359.000",
+                "tone": "chart",
+                "oldPrice": "520.000",
+                "discount": "-31%",
+                "sold": "Đã bán 8,1k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Mã -20k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "sneakers/sneakers-02.webp"
+              },
+              {
+                "name": "Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ",
+                "price": "429.000",
+                "tone": "success",
+                "oldPrice": "790.000",
+                "discount": "-46%",
+                "sold": "Đã bán 25,3k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h",
+                  "Hoàn điểm"
+                ],
+                "rating": 4.7,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "headphones/headphones-02.webp"
+              },
+              {
+                "name": "Đồng hồ nam dây da mặt tròn chống nước 3ATM",
+                "price": "289.000",
+                "tone": "warning",
+                "oldPrice": "450.000",
+                "discount": "-36%",
+                "sold": "Đã bán 3,2k",
+                "location": "Đà Nẵng",
+                "rating": 4.6,
+                "href": "shop-product",
+                "image": "watch/watch-05.webp"
+              },
+              {
+                "name": "Balo laptop 15.6 inch chống nước nhiều ngăn có cổng USB",
+                "price": "245.000",
+                "tone": "neutral",
+                "oldPrice": "329.000",
+                "discount": "-26%",
+                "sold": "Đã bán 6,7k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "mall": true,
+                "image": "backpack/backpack-02.webp"
+              },
+              {
+                "name": "Kính mát gọng tròn chống tia UV400 thời trang",
+                "price": "99.000",
+                "tone": "chart",
+                "oldPrice": "159.000",
+                "discount": "-38%",
+                "sold": "Đã bán 1,9k",
+                "location": "Hà Nội",
+                "rating": 4.5,
+                "href": "shop-product",
+                "image": "sunglasses/sunglasses-04.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-store",
+      "label": "Trang cửa hàng",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "shop-card",
+            "name": "Áo thun store official",
+            "status": "Online 5 phút trước",
+            "mall": true,
+            "stats": [
+              {
+                "label": "Đánh giá",
+                "value": "128,4k"
+              },
+              {
+                "label": "Tỉ Lệ Phản Hồi",
+                "value": "98%"
+              },
+              {
+                "label": "Tham Gia",
+                "value": "4 năm trước"
+              },
+              {
+                "label": "Sản Phẩm",
+                "value": "312"
+              },
+              {
+                "label": "Thời Gian Phản Hồi",
+                "value": "trong vài phút"
+              },
+              {
+                "label": "Người Theo Dõi",
+                "value": "96,2k"
+              }
+            ],
+            "actions": [
+              {
+                "label": "Nhắn tin",
+                "icon": "MessageCircle",
+                "primary": true
+              },
+              {
+                "label": "Xem cửa hàng",
+                "icon": "Store"
+              }
+            ],
+            "href": "shop-store",
+            "image": "avatar-shop/avatar-shop-01.webp"
+          },
+          {
+            "block": "tabs",
+            "items": [
+              "Dạo",
+              "Tất cả sản phẩm",
+              "Áo Thun Nam",
+              "Áo Polo",
+              "Quần Short",
+              "Phụ kiện"
+            ],
+            "active": 1
+          },
+          {
+            "block": "vouchers",
+            "title": "Mã giảm giá của shop",
+            "items": [
+              {
+                "value": "Giảm 20k",
+                "condition": "Đơn tối thiểu 199k",
+                "expires": "HSD: 30/11/2026",
+                "action": "Lưu",
+                "tag": "CHỢ XINH"
+              },
+              {
+                "value": "Giảm 10%",
+                "condition": "Tối đa 50k · Đơn từ 99k",
+                "expires": "HSD: 05/12/2026",
+                "action": "Lưu",
+                "tag": "FREESHIP"
+              },
+              {
+                "value": "Hoàn 15% điểm",
+                "condition": "Tối đa 100k điểm · Đơn từ 0Đ",
+                "expires": "HSD: 31/12/2026",
+                "action": "Lưu",
+                "tag": "HOÀN XU"
+              }
+            ]
+          },
+          {
+            "block": "market-products",
+            "title": "Gợi ý cho bạn",
+            "columns": 6,
+            "sort": {
+              "label": "Sắp xếp",
+              "items": [
+                "Phổ biến",
+                "Mới nhất",
+                "Bán chạy",
+                "Giá"
+              ],
+              "active": 0,
+              "page": "1/17"
+            },
+            "items": [
+              {
+                "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                "price": "189.000",
+                "tone": "accent",
+                "oldPrice": "249.000",
+                "discount": "-24%",
+                "sold": "Đã bán 12,4k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "tshirt/tshirt-01.webp"
+              },
+              {
+                "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+                "price": "359.000",
+                "tone": "chart",
+                "oldPrice": "520.000",
+                "discount": "-31%",
+                "sold": "Đã bán 8,1k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Mã -20k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "sneakers/sneakers-02.webp"
+              },
+              {
+                "name": "Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ",
+                "price": "429.000",
+                "tone": "success",
+                "oldPrice": "790.000",
+                "discount": "-46%",
+                "sold": "Đã bán 25,3k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h",
+                  "Hoàn điểm"
+                ],
+                "rating": 4.7,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "headphones/headphones-02.webp"
+              },
+              {
+                "name": "Đồng hồ nam dây da mặt tròn chống nước 3ATM",
+                "price": "289.000",
+                "tone": "warning",
+                "oldPrice": "450.000",
+                "discount": "-36%",
+                "sold": "Đã bán 3,2k",
+                "location": "Đà Nẵng",
+                "rating": 4.6,
+                "href": "shop-product",
+                "image": "watch/watch-05.webp"
+              },
+              {
+                "name": "Balo laptop 15.6 inch chống nước nhiều ngăn có cổng USB",
+                "price": "245.000",
+                "tone": "neutral",
+                "oldPrice": "329.000",
+                "discount": "-26%",
+                "sold": "Đã bán 6,7k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "mall": true,
+                "image": "backpack/backpack-02.webp"
+              },
+              {
+                "name": "Kính mát gọng tròn chống tia UV400 thời trang",
+                "price": "99.000",
+                "tone": "chart",
+                "oldPrice": "159.000",
+                "discount": "-38%",
+                "sold": "Đã bán 1,9k",
+                "location": "Hà Nội",
+                "rating": 4.5,
+                "href": "shop-product",
+                "image": "sunglasses/sunglasses-04.webp"
+              },
+              {
+                "name": "Bình giữ nhiệt inox 304 500ml nắp bật tiện lợi",
+                "price": "139.000",
+                "tone": "warning",
+                "oldPrice": "199.000",
+                "discount": "-30%",
+                "sold": "Đã bán 15,6k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Mã -10k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "bottle-cup/bottle-cup-02.webp"
+              },
+              {
+                "name": "Đèn bàn LED chống cận 3 chế độ sáng cảm ứng",
+                "price": "175.000",
+                "tone": "success",
+                "oldPrice": "260.000",
+                "discount": "-33%",
+                "sold": "Đã bán 4,4k",
+                "location": "Hà Nội",
+                "rating": 4.7,
+                "href": "shop-product",
+                "image": "lamp/lamp-01.webp"
+              },
+              {
+                "name": "Ốp lưng iPhone 15 Pro Max trong suốt chống sốc",
+                "price": "45.000",
+                "tone": "chart",
+                "oldPrice": "89.000",
+                "discount": "-49%",
+                "sold": "Đã bán 31,2k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "image": "phone-case/phone-case-03.webp"
+              },
+              {
+                "name": "Nồi chiên không dầu 6L điện tử màn hình cảm ứng",
+                "price": "1.190.000",
+                "tone": "accent",
+                "oldPrice": "1.990.000",
+                "discount": "-40%",
+                "sold": "Đã bán 9,8k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Hoàn điểm"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "airfryer/airfryer-01.webp"
+              },
+              {
+                "name": "Son kem lì mịn môi lâu trôi bộ 12 màu",
+                "price": "79.000",
+                "tone": "accent",
+                "oldPrice": "149.000",
+                "discount": "-47%",
+                "sold": "Đã bán 18,9k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "lipstick/lipstick-03.webp"
+              },
+              {
+                "name": "Gấu bông Teddy cao cấp mềm mịn 80cm",
+                "price": "165.000",
+                "tone": "warning",
+                "oldPrice": "250.000",
+                "discount": "-34%",
+                "sold": "Đã bán 7,5k",
+                "location": "Đà Nẵng",
+                "rating": 4.9,
+                "href": "shop-product",
+                "image": "toy/toy-01.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-cart",
+      "label": "Giỏ hàng",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "cart-groups",
+            "groups": [
+              {
+                "shop": "Áo Thun Store Official",
+                "favorite": true,
+                "voucher": "Voucher giảm 20k cho đơn từ 199k · Xem thêm",
+                "lines": [
+                  {
+                    "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                    "variant": "Trắng, M",
+                    "price": "189.000",
+                    "oldPrice": "249.000",
+                    "qty": 2,
+                    "total": "378.000",
+                    "tone": "accent",
+                    "href": "shop-product",
+                    "image": "tshirt/tshirt-01.webp"
+                  },
+                  {
+                    "name": "Nón lưỡi trai thêu chữ unisex phong cách",
+                    "variant": "Đen",
+                    "price": "59.000",
+                    "oldPrice": "99.000",
+                    "qty": 1,
+                    "total": "59.000",
+                    "tone": "neutral",
+                    "href": "shop-product",
+                    "image": "cap/cap-04.webp"
+                  }
+                ]
+              },
+              {
+                "shop": "Sneaker Việt",
+                "voucher": "Giao nhanh 2h: giảm tối đa 30k phí vận chuyển",
+                "lines": [
+                  {
+                    "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+                    "variant": "Trắng, 42",
+                    "price": "359.000",
+                    "oldPrice": "520.000",
+                    "qty": 1,
+                    "total": "359.000",
+                    "tone": "chart",
+                    "href": "shop-product",
+                    "image": "sneakers/sneakers-02.webp"
+                  }
+                ]
+              }
+            ],
+            "bar": {
+              "selected": "Đã chọn 3 sản phẩm",
+              "total": "₫796.000",
+              "saved": "₫256.000",
+              "cta": "Thanh toán"
+            }
+          },
+          {
+            "block": "market-products",
+            "title": "Có thể bạn cũng thích",
+            "link": "Xem tất cả",
+            "columns": 6,
+            "items": [
+              {
+                "name": "Ốp lưng iPhone 15 Pro Max trong suốt chống sốc",
+                "price": "45.000",
+                "tone": "chart",
+                "oldPrice": "89.000",
+                "discount": "-49%",
+                "sold": "Đã bán 31,2k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "image": "phone-case/phone-case-03.webp"
+              },
+              {
+                "name": "Nồi chiên không dầu 6L điện tử màn hình cảm ứng",
+                "price": "1.190.000",
+                "tone": "accent",
+                "oldPrice": "1.990.000",
+                "discount": "-40%",
+                "sold": "Đã bán 9,8k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Hoàn điểm"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "airfryer/airfryer-01.webp"
+              },
+              {
+                "name": "Son kem lì mịn môi lâu trôi bộ 12 màu",
+                "price": "79.000",
+                "tone": "accent",
+                "oldPrice": "149.000",
+                "discount": "-47%",
+                "sold": "Đã bán 18,9k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "lipstick/lipstick-03.webp"
+              },
+              {
+                "name": "Gấu bông Teddy cao cấp mềm mịn 80cm",
+                "price": "165.000",
+                "tone": "warning",
+                "oldPrice": "250.000",
+                "discount": "-34%",
+                "sold": "Đã bán 7,5k",
+                "location": "Đà Nẵng",
+                "rating": 4.9,
+                "href": "shop-product",
+                "image": "toy/toy-01.webp"
+              },
+              {
+                "name": "Sách đắc nhân tâm bản đặc biệt bìa cứng",
+                "price": "76.000",
+                "tone": "neutral",
+                "oldPrice": "118.000",
+                "discount": "-36%",
+                "sold": "Đã bán 40,1k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Mã -5k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "book/book-03.webp"
+              },
+              {
+                "name": "Máy hút bụi cầm tay không dây lực hút 12000Pa",
+                "price": "689.000",
+                "tone": "chart",
+                "oldPrice": "1.290.000",
+                "discount": "-47%",
+                "sold": "Đã bán 2,3k",
+                "location": "TP. Hồ Chí Minh",
+                "rating": 4.6,
+                "href": "shop-product",
+                "image": "vacuum/vacuum-01.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-cart-empty",
+      "label": "Giỏ hàng trống",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "empty",
+            "icon": "ShoppingCart",
+            "title": "Giỏ hàng của bạn còn trống",
+            "description": "Hãy chọn vài sản phẩm bạn thích rồi quay lại đây để thanh toán.",
+            "action": "Mua ngay",
+            "effect": {
+              "kind": "ui-empty-box"
+            }
+          },
+          {
+            "block": "market-products",
+            "title": "Có thể bạn cũng thích",
+            "link": "Xem tất cả",
+            "columns": 6,
+            "items": [
+              {
+                "name": "Ốp lưng iPhone 15 Pro Max trong suốt chống sốc",
+                "price": "45.000",
+                "tone": "chart",
+                "oldPrice": "89.000",
+                "discount": "-49%",
+                "sold": "Đã bán 31,2k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "image": "phone-case/phone-case-03.webp"
+              },
+              {
+                "name": "Nồi chiên không dầu 6L điện tử màn hình cảm ứng",
+                "price": "1.190.000",
+                "tone": "accent",
+                "oldPrice": "1.990.000",
+                "discount": "-40%",
+                "sold": "Đã bán 9,8k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Hoàn điểm"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "airfryer/airfryer-01.webp"
+              },
+              {
+                "name": "Son kem lì mịn môi lâu trôi bộ 12 màu",
+                "price": "79.000",
+                "tone": "accent",
+                "oldPrice": "149.000",
+                "discount": "-47%",
+                "sold": "Đã bán 18,9k",
+                "location": "TP. Hồ Chí Minh",
+                "tags": [
+                  "Giao nhanh 2h"
+                ],
+                "rating": 4.8,
+                "href": "shop-product",
+                "favorite": true,
+                "image": "lipstick/lipstick-03.webp"
+              },
+              {
+                "name": "Gấu bông Teddy cao cấp mềm mịn 80cm",
+                "price": "165.000",
+                "tone": "warning",
+                "oldPrice": "250.000",
+                "discount": "-34%",
+                "sold": "Đã bán 7,5k",
+                "location": "Đà Nẵng",
+                "rating": 4.9,
+                "href": "shop-product",
+                "image": "toy/toy-01.webp"
+              },
+              {
+                "name": "Sách đắc nhân tâm bản đặc biệt bìa cứng",
+                "price": "76.000",
+                "tone": "neutral",
+                "oldPrice": "118.000",
+                "discount": "-36%",
+                "sold": "Đã bán 40,1k",
+                "location": "Hà Nội",
+                "tags": [
+                  "Mã -5k"
+                ],
+                "rating": 4.9,
+                "href": "shop-product",
+                "mall": true,
+                "image": "book/book-03.webp"
+              },
+              {
+                "name": "Máy hút bụi cầm tay không dây lực hút 12000Pa",
+                "price": "689.000",
+                "tone": "chart",
+                "oldPrice": "1.290.000",
+                "discount": "-47%",
+                "sold": "Đã bán 2,3k",
+                "location": "TP. Hồ Chí Minh",
+                "rating": 4.6,
+                "href": "shop-product",
+                "image": "vacuum/vacuum-01.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-checkout",
+      "label": "Thanh toán",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "address",
+            "title": "Địa chỉ nhận hàng",
+            "name": "Nguyễn Minh An",
+            "phone": "(+84) 901 234 567",
+            "address": "25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+            "tag": "Mặc định",
+            "change": "Thay đổi"
+          },
+          {
+            "block": "order-cards",
+            "orders": [
+              {
+                "shop": "Áo Thun Store Official",
+                "favorite": true,
+                "status": "Vận chuyển Nhanh",
+                "statusTone": "accent",
+                "lines": [
+                  {
+                    "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                    "variant": "Trắng, M",
+                    "price": "189.000",
+                    "oldPrice": "249.000",
+                    "qty": 2,
+                    "tone": "accent",
+                    "href": "shop-product",
+                    "image": "tshirt/tshirt-01.webp"
+                  },
+                  {
+                    "name": "Nón lưỡi trai thêu chữ unisex phong cách",
+                    "variant": "Đen",
+                    "price": "59.000",
+                    "oldPrice": "99.000",
+                    "qty": 1,
+                    "tone": "neutral",
+                    "href": "shop-product",
+                    "image": "cap/cap-04.webp"
+                  }
+                ],
+                "total": "₫437.000",
+                "caption": "Nhận hàng vào 28 Th11 - 30 Th11",
+                "actions": []
+              },
+              {
+                "shop": "Sneaker Việt",
+                "status": "Vận chuyển Nhanh",
+                "statusTone": "accent",
+                "lines": [
+                  {
+                    "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+                    "variant": "Trắng, 42",
+                    "price": "359.000",
+                    "oldPrice": "520.000",
+                    "qty": 1,
+                    "tone": "chart",
+                    "image": "sneakers/sneakers-02.webp"
+                  }
+                ],
+                "total": "₫359.000",
+                "actions": []
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "payment",
+                "title": "Phương thức thanh toán",
+                "items": [
+                  {
+                    "label": "Thanh toán khi nhận hàng",
+                    "hint": "Phí thu hộ ₫0",
+                    "selected": true,
+                    "icon": "Banknote"
+                  },
+                  {
+                    "label": "Ví Chợ Pay",
+                    "hint": "Số dư ₫1.250.000",
+                    "icon": "Wallet"
+                  },
+                  {
+                    "label": "Thẻ tín dụng/ghi nợ",
+                    "hint": "Visa, Mastercard, JCB",
+                    "icon": "CreditCard"
+                  },
+                  {
+                    "label": "Chuyển khoản ngân hàng",
+                    "hint": "Quét mã QR VietQR",
+                    "icon": "Landmark"
+                  }
+                ]
+              },
+              {
+                "block": "summary",
+                "title": "Tổng thanh toán",
+                "rows": [
+                  {
+                    "label": "Tổng tiền hàng",
+                    "value": "₫796.000"
+                  },
+                  {
+                    "label": "Phí vận chuyển",
+                    "value": "₫30.000"
+                  },
+                  {
+                    "label": "Giảm giá phí vận chuyển",
+                    "value": "-₫30.000",
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Voucher của Shop",
+                    "value": "-₫20.000",
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Tổng thanh toán",
+                    "value": "₫776.000",
+                    "strong": true
+                  }
+                ],
+                "cta": "Xác nhận đặt hàng",
+                "note": "Nhấn \"Xác nhận\" đồng nghĩa với việc bạn đồng ý tuân theo Điều khoản Chợ Xinh"
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "ShieldCheck",
+            "title": "Thanh toán an toàn",
+            "description": "Kiểm tra lại địa chỉ, phương thức thanh toán và mã giảm giá trước khi đặt hàng.",
+            "effect": {
+              "kind": "ui-lock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-orders",
+      "label": "Đơn mua",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-09"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:5",
+            "children": [
+              {
+                "block": "account-menu",
+                "user": {
+                  "name": "minh.an",
+                  "sub": "Sửa hồ sơ",
+                  "image": "portrait-man/portrait-man-04.webp"
+                },
+                "items": [
+                  {
+                    "label": "Tài khoản của tôi",
+                    "icon": "User",
+                    "active": false,
+                    "href": "shop-account"
+                  },
+                  {
+                    "label": "Đơn mua",
+                    "icon": "Receipt",
+                    "active": true,
+                    "href": "shop-orders"
+                  },
+                  {
+                    "label": "Thông báo",
+                    "icon": "Bell",
+                    "badge": "5"
+                  },
+                  {
+                    "label": "Kho voucher",
+                    "icon": "Ticket",
+                    "active": false,
+                    "href": "shop-vouchers"
+                  },
+                  {
+                    "label": "Điểm thưởng",
+                    "icon": "Banknote"
+                  }
+                ]
+              },
+              {
+                "block": "order-cards",
+                "tabs": {
+                  "items": [
+                    "Tất cả",
+                    "Chờ thanh toán",
+                    "Vận chuyển",
+                    "Chờ giao hàng",
+                    "Hoàn thành",
+                    "Đã hủy"
+                  ],
+                  "active": 0
+                },
+                "search": "Bạn có thể tìm kiếm theo tên Shop, ID đơn hàng hoặc Tên Sản phẩm",
+                "orders": [
+                  {
+                    "shop": "Áo Thun Store Official",
+                    "favorite": true,
+                    "status": "Hoàn thành",
+                    "statusTone": "success",
+                    "lines": [
+                      {
+                        "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                        "variant": "Trắng, M",
+                        "price": "189.000",
+                        "oldPrice": "249.000",
+                        "qty": 2,
+                        "tone": "accent",
+                        "href": "shop-product",
+                        "image": "tshirt/tshirt-01.webp"
+                      },
+                      {
+                        "name": "Nón lưỡi trai thêu chữ unisex phong cách",
+                        "variant": "Đen",
+                        "price": "59.000",
+                        "oldPrice": "99.000",
+                        "qty": 1,
+                        "tone": "neutral",
+                        "href": "shop-product",
+                        "image": "cap/cap-04.webp"
+                      }
+                    ],
+                    "total": "₫437.000",
+                    "caption": "Đánh giá sản phẩm trước 05/12/2026 để nhận 200 điểm",
+                    "actions": [
+                      {
+                        "label": "Đánh giá",
+                        "primary": true,
+                        "href": "shop-order-detail"
+                      },
+                      {
+                        "label": "Mua lại",
+                        "href": "shop-product"
+                      }
+                    ]
+                  },
+                  {
+                    "shop": "Sneaker Việt",
+                    "status": "Đang giao",
+                    "statusTone": "accent",
+                    "lines": [
+                      {
+                        "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+                        "variant": "Trắng, 42",
+                        "price": "359.000",
+                        "oldPrice": "520.000",
+                        "qty": 1,
+                        "tone": "chart",
+                        "href": "shop-product",
+                        "image": "sneakers/sneakers-02.webp"
+                      }
+                    ],
+                    "total": "₫359.000",
+                    "caption": "Dự kiến giao ngày 28/11",
+                    "actions": [
+                      {
+                        "label": "Xem chi tiết",
+                        "primary": true,
+                        "href": "shop-order-detail"
+                      }
+                    ]
+                  },
+                  {
+                    "shop": "Tai Nghe Zone",
+                    "status": "Đã hủy",
+                    "statusTone": "neutral",
+                    "lines": [
+                      {
+                        "name": "Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ",
+                        "variant": "Đen",
+                        "price": "429.000",
+                        "oldPrice": "790.000",
+                        "qty": 1,
+                        "tone": "success",
+                        "href": "shop-product",
+                        "image": "headphones/headphones-02.webp"
+                      }
+                    ],
+                    "total": "₫429.000",
+                    "caption": "Đã hủy bởi bạn",
+                    "actions": [
+                      {
+                        "label": "Mua lại",
+                        "primary": true,
+                        "href": "shop-product"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-order-detail",
+      "label": "Chi tiết đơn hàng",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-10"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:5",
+            "children": [
+              {
+                "block": "account-menu",
+                "user": {
+                  "name": "minh.an",
+                  "sub": "Sửa hồ sơ",
+                  "image": "portrait-man/portrait-man-04.webp"
+                },
+                "items": [
+                  {
+                    "label": "Tài khoản của tôi",
+                    "icon": "User",
+                    "active": false,
+                    "href": "shop-account"
+                  },
+                  {
+                    "label": "Đơn mua",
+                    "icon": "Receipt",
+                    "active": true,
+                    "href": "shop-orders"
+                  },
+                  {
+                    "label": "Thông báo",
+                    "icon": "Bell",
+                    "badge": "5"
+                  },
+                  {
+                    "label": "Kho voucher",
+                    "icon": "Ticket",
+                    "active": false,
+                    "href": "shop-vouchers"
+                  },
+                  {
+                    "label": "Điểm thưởng",
+                    "icon": "Banknote"
+                  }
+                ]
+              },
+              {
+                "block": "tracking",
+                "title": "Đơn 2611A8F3K9 · Đã hoàn thành",
+                "steps": [
+                  {
+                    "title": "Giao hàng thành công",
+                    "time": "28/11/2026 09:12",
+                    "note": "Đơn hàng đã được giao đến Nguyễn Minh An.",
+                    "done": true,
+                    "current": true
+                  },
+                  {
+                    "title": "Đang giao hàng",
+                    "time": "28/11/2026 07:40",
+                    "note": "Shipper Trần Văn B đang giao: 0912 345 678",
+                    "done": true
+                  },
+                  {
+                    "title": "Đã đến bưu cục Quận 1",
+                    "time": "27/11/2026 21:05",
+                    "done": true
+                  },
+                  {
+                    "title": "Đã rời kho phân loại TP. Hồ Chí Minh",
+                    "time": "27/11/2026 14:30",
+                    "done": true
+                  },
+                  {
+                    "title": "Người bán đã gửi hàng",
+                    "time": "26/11/2026 16:20",
+                    "done": true
+                  },
+                  {
+                    "title": "Đã đặt hàng",
+                    "time": "26/11/2026 10:02",
+                    "done": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "success",
+            "icon": "CircleCheck",
+            "title": "Đơn hàng đã giao thành công",
+            "description": "Giao đến Nguyễn Minh An lúc 09:12 ngày 28/11/2026. Kiểm tra hàng và đánh giá để giúp người mua khác.",
+            "action": "Đánh giá",
+            "effect": {
+              "kind": "ui-success"
+            }
+          },
+          {
+            "block": "address",
+            "title": "Địa chỉ nhận hàng",
+            "name": "Nguyễn Minh An",
+            "phone": "(+84) 901 234 567",
+            "address": "25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh"
+          },
+          {
+            "block": "order-cards",
+            "orders": [
+              {
+                "shop": "Áo Thun Store Official",
+                "favorite": true,
+                "status": "Hoàn thành",
+                "statusTone": "success",
+                "lines": [
+                  {
+                    "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+                    "variant": "Trắng, M",
+                    "price": "189.000",
+                    "oldPrice": "249.000",
+                    "qty": 2,
+                    "tone": "accent",
+                    "href": "shop-product",
+                    "image": "tshirt/tshirt-01.webp"
+                  },
+                  {
+                    "name": "Nón lưỡi trai thêu chữ unisex phong cách",
+                    "variant": "Đen",
+                    "price": "59.000",
+                    "oldPrice": "99.000",
+                    "qty": 1,
+                    "tone": "neutral",
+                    "href": "shop-product",
+                    "image": "cap/cap-04.webp"
+                  }
+                ],
+                "total": "₫437.000",
+                "caption": "Đánh giá sản phẩm trước 05/12/2026 để nhận 200 điểm",
+                "actions": [
+                  {
+                    "label": "Đánh giá",
+                    "primary": true,
+                    "href": "shop-order-detail"
+                  },
+                  {
+                    "label": "Mua lại",
+                    "href": "shop-product"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-account",
+      "label": "Hồ sơ của tôi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-11"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:5",
+            "children": [
+              {
+                "block": "account-menu",
+                "user": {
+                  "name": "minh.an",
+                  "sub": "Sửa hồ sơ",
+                  "image": "portrait-man/portrait-man-04.webp"
+                },
+                "items": [
+                  {
+                    "label": "Tài khoản của tôi",
+                    "icon": "User",
+                    "active": true,
+                    "href": "shop-account"
+                  },
+                  {
+                    "label": "Đơn mua",
+                    "icon": "Receipt",
+                    "active": false,
+                    "href": "shop-orders"
+                  },
+                  {
+                    "label": "Thông báo",
+                    "icon": "Bell",
+                    "badge": "5"
+                  },
+                  {
+                    "label": "Kho voucher",
+                    "icon": "Ticket",
+                    "active": false,
+                    "href": "shop-vouchers"
+                  },
+                  {
+                    "label": "Điểm thưởng",
+                    "icon": "Banknote"
+                  }
+                ]
+              },
+              {
+                "block": "fields",
+                "title": "Hồ sơ của tôi",
+                "description": "Quản lý thông tin hồ sơ để bảo mật tài khoản",
+                "icon": "User",
+                "columns": 2,
+                "fields": [
+                  {
+                    "label": "Tên đăng nhập",
+                    "kind": "input",
+                    "value": "minh.an"
+                  },
+                  {
+                    "label": "Tên",
+                    "kind": "input",
+                    "value": "Nguyễn Minh An"
+                  },
+                  {
+                    "label": "Email",
+                    "kind": "input",
+                    "value": "an***@gmail.com"
+                  },
+                  {
+                    "label": "Số điện thoại",
+                    "kind": "input",
+                    "value": "********67"
+                  },
+                  {
+                    "label": "Giới tính",
+                    "kind": "select",
+                    "value": "Nam"
+                  },
+                  {
+                    "label": "Ngày sinh",
+                    "kind": "input",
+                    "value": "15/08/1996"
+                  },
+                  {
+                    "label": "Địa chỉ giao hàng mặc định",
+                    "kind": "textarea",
+                    "value": "25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+                    "span": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "label": "Lưu",
+                    "variant": "primary"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shop-vouchers",
+      "label": "Kho voucher",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-12"
+      ],
+      "data": {
+        "app": "Chợ Xinh",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:5",
+            "children": [
+              {
+                "block": "account-menu",
+                "user": {
+                  "name": "minh.an",
+                  "sub": "Sửa hồ sơ",
+                  "image": "portrait-man/portrait-man-04.webp"
+                },
+                "items": [
+                  {
+                    "label": "Tài khoản của tôi",
+                    "icon": "User",
+                    "active": false,
+                    "href": "shop-account"
+                  },
+                  {
+                    "label": "Đơn mua",
+                    "icon": "Receipt",
+                    "active": false,
+                    "href": "shop-orders"
+                  },
+                  {
+                    "label": "Thông báo",
+                    "icon": "Bell",
+                    "badge": "5"
+                  },
+                  {
+                    "label": "Kho voucher",
+                    "icon": "Ticket",
+                    "active": true,
+                    "href": "shop-vouchers"
+                  },
+                  {
+                    "label": "Điểm thưởng",
+                    "icon": "Banknote"
+                  }
+                ]
+              },
+              {
+                "block": "vouchers",
+                "title": "Kho voucher của tôi",
+                "items": [
+                  {
+                    "value": "Giảm 20k",
+                    "condition": "Đơn tối thiểu 199k",
+                    "expires": "HSD: 30/11/2026",
+                    "action": "Lưu",
+                    "tag": "CHỢ XINH"
+                  },
+                  {
+                    "value": "Giảm 10%",
+                    "condition": "Tối đa 50k · Đơn từ 99k",
+                    "expires": "HSD: 05/12/2026",
+                    "action": "Lưu",
+                    "tag": "FREESHIP"
+                  },
+                  {
+                    "value": "Hoàn 15% điểm",
+                    "condition": "Tối đa 100k điểm · Đơn từ 0Đ",
+                    "expires": "HSD: 31/12/2026",
+                    "action": "Lưu",
+                    "tag": "HOÀN XU"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "Ticket",
+            "title": "Mã mới mở theo từng khung giờ vàng",
+            "description": "Săn mã lúc 09:00, 12:00, 15:00, 18:00 và 21:00 mỗi ngày, số lượng có hạn.",
+            "action": "Xem giờ vàng",
+            "effect": {
+              "kind": "ui-waves"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

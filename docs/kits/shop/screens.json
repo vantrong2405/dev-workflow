@@ -1,0 +1,105 @@
+{
+  "theme": "market-indigo",
+  "mode": "light",
+  "font": "Plus Jakarta Sans",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "shop-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "file": "shop-home.html"
+    },
+    {
+      "id": "shop-flash",
+      "label": "Giờ vàng giá sốc",
+      "acceptance": [
+        "AC-02"
+      ],
+      "file": "shop-flash.html"
+    },
+    {
+      "id": "shop-category",
+      "label": "Thời Trang Nam",
+      "acceptance": [
+        "AC-03"
+      ],
+      "file": "shop-category.html"
+    },
+    {
+      "id": "shop-product",
+      "label": "Chi tiết sản phẩm",
+      "acceptance": [
+        "AC-04"
+      ],
+      "file": "shop-product.html"
+    },
+    {
+      "id": "shop-store",
+      "label": "Trang cửa hàng",
+      "acceptance": [
+        "AC-05"
+      ],
+      "file": "shop-store.html"
+    },
+    {
+      "id": "shop-cart",
+      "label": "Giỏ hàng",
+      "acceptance": [
+        "AC-06"
+      ],
+      "file": "shop-cart.html"
+    },
+    {
+      "id": "shop-cart-empty",
+      "label": "Giỏ hàng trống",
+      "acceptance": [
+        "AC-07"
+      ],
+      "file": "shop-cart-empty.html"
+    },
+    {
+      "id": "shop-checkout",
+      "label": "Thanh toán",
+      "acceptance": [
+        "AC-08"
+      ],
+      "file": "shop-checkout.html"
+    },
+    {
+      "id": "shop-orders",
+      "label": "Đơn mua",
+      "acceptance": [
+        "AC-09"
+      ],
+      "file": "shop-orders.html"
+    },
+    {
+      "id": "shop-order-detail",
+      "label": "Chi tiết đơn hàng",
+      "acceptance": [
+        "AC-10"
+      ],
+      "file": "shop-order-detail.html"
+    },
+    {
+      "id": "shop-account",
+      "label": "Hồ sơ của tôi",
+      "acceptance": [
+        "AC-11"
+      ],
+      "file": "shop-account.html"
+    },
+    {
+      "id": "shop-vouchers",
+      "label": "Kho voucher",
+      "acceptance": [
+        "AC-12"
+      ],
+      "file": "shop-vouchers.html"
+    }
+  ]
+}

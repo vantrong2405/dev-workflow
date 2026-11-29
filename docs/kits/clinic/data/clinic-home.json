@@ -1,0 +1,52 @@
+{
+  "app": "An Mạch",
+  "blocks": [
+    {
+      "kind": "heart-signal",
+      "block": "fx-stage",
+      "eyebrow": "Phòng khám đa khoa",
+      "title": "Chăm sóc sức khỏe, gần bạn hơn",
+      "description": "Chọn chuyên khoa, tham khảo lịch bác sĩ và tìm khung giờ khám phù hợp.",
+      "actions": [
+        {
+          "label": "Tìm lịch khám",
+          "href": "clinic-specialties",
+          "primary": true
+        },
+        {
+          "label": "Xem đội ngũ",
+          "href": "clinic-team"
+        }
+      ],
+      "height": 520
+    },
+    {
+      "block": "care-specialties",
+      "title": "Khám theo chuyên khoa",
+      "action": {
+        "label": "Xem đội ngũ",
+        "href": "clinic-team"
+      },
+      "items": [
+        {
+          "title": "Nội tổng quát",
+          "description": "Khám định kỳ và theo dõi sức khỏe người lớn.",
+          "icon": "Stethoscope",
+          "href": "clinic-general"
+        },
+        {
+          "title": "Tim mạch",
+          "description": "Tư vấn sức khỏe tim mạch và theo dõi huyết áp.",
+          "icon": "HeartPulse",
+          "href": "clinic-cardiology"
+        },
+        {
+          "title": "Nhi khoa",
+          "description": "Khám định kỳ và theo dõi phát triển của trẻ.",
+          "icon": "Baby",
+          "href": "clinic-pediatrics"
+        }
+      ]
+    }
+  ]
+}

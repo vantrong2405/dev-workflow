@@ -1,0 +1,213 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Nhóm Mây v2.0",
+      "description": "6 thành viên · tuần 23 – 29/11/2026",
+      "actions": [
+        {
+          "label": "Xuất báo cáo",
+          "icon": "Download",
+          "variant": "outline"
+        },
+        {
+          "label": "Mời thành viên",
+          "icon": "UserPlus"
+        }
+      ],
+      "effect": {
+        "kind": "team-network"
+      }
+    },
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Thành viên",
+          "value": "6",
+          "badge": "2 làm từ xa",
+          "icon": "Users",
+          "hue": "violet"
+        },
+        {
+          "label": "Năng lực tuần",
+          "value": "232 giờ",
+          "badge": "trừ nghỉ phép",
+          "icon": "Clock",
+          "hue": "blue"
+        },
+        {
+          "label": "Đã phân bổ",
+          "value": "188 giờ",
+          "badge": "81% năng lực",
+          "icon": "Activity",
+          "hue": "green"
+        },
+        {
+          "label": "Đang quá tải",
+          "value": "1",
+          "badge": "Minh Quân +6 giờ",
+          "icon": "Flame",
+          "hue": "red"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "pj-workload",
+          "title": "Khối lượng và năng lực",
+          "description": "Vùng nhạt là năng lực, thanh đậm là công việc được giao",
+          "icon": "Gauge",
+          "range": "Tuần này",
+          "unit": "giờ",
+          "items": [
+            {
+              "name": "Minh Quân",
+              "role": "Frontend",
+              "initials": "MQ",
+              "hue": "blue",
+              "load": 46,
+              "capacity": 40,
+              "tasks": "7 việc",
+              "note": "Quá tải +6 giờ"
+            },
+            {
+              "name": "Tuấn Kiệt",
+              "role": "Mobile",
+              "initials": "TK",
+              "hue": "blue",
+              "load": 38,
+              "capacity": 40,
+              "tasks": "6 việc",
+              "note": "Gần đầy"
+            },
+            {
+              "name": "Thu Hà",
+              "role": "Backend",
+              "initials": "TH",
+              "hue": "green",
+              "load": 34,
+              "capacity": 40,
+              "tasks": "5 việc"
+            },
+            {
+              "name": "Đức Anh",
+              "role": "QA",
+              "initials": "ĐA",
+              "hue": "amber",
+              "load": 30,
+              "capacity": 40,
+              "tasks": "9 việc"
+            },
+            {
+              "name": "Lan Anh",
+              "role": "Quản lý dự án",
+              "initials": "LA",
+              "hue": "violet",
+              "load": 20,
+              "capacity": 24,
+              "tasks": "4 việc"
+            },
+            {
+              "name": "Bảo Châu",
+              "role": "Thiết kế",
+              "initials": "BC",
+              "hue": "red",
+              "load": 18,
+              "capacity": 32,
+              "tasks": "3 việc",
+              "note": "Còn trống 14 giờ"
+            }
+          ]
+        },
+        {
+          "block": "activity",
+          "icon": "CalendarClock",
+          "hue": "amber",
+          "title": "Vắng mặt sắp tới",
+          "items": [
+            {
+              "title": "Thu Hà · nghỉ phép",
+              "meta": "01/12 – 03/12 · 3 ngày",
+              "icon": "Umbrella",
+              "tone": "warning"
+            },
+            {
+              "title": "Đức Anh · làm từ xa",
+              "meta": "30/11 · cả ngày",
+              "icon": "Laptop",
+              "tone": "chart"
+            },
+            {
+              "title": "Bảo Châu · nghỉ nửa ngày",
+              "meta": "28/11 · buổi chiều",
+              "icon": "Clock",
+              "tone": "accent"
+            },
+            {
+              "title": "Cả nhóm · họp tổng kết sprint",
+              "meta": "01/12 · 14:00",
+              "icon": "Presentation",
+              "tone": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "table",
+      "icon": "Users",
+      "hue": "violet",
+      "title": "Thành viên",
+      "search": "Tìm thành viên",
+      "columns": [
+        "Thành viên",
+        "Việc mở",
+        "Trạng thái"
+      ],
+      "rows": [
+        [
+          "Minh Quân · Frontend",
+          "7",
+          "Quá tải"
+        ],
+        [
+          "Tuấn Kiệt · Mobile",
+          "6",
+          "Sẵn sàng"
+        ],
+        [
+          "Thu Hà · Backend",
+          "5",
+          "Sẵn sàng"
+        ],
+        [
+          "Đức Anh · QA",
+          "9",
+          "Sẵn sàng"
+        ],
+        [
+          "Lan Anh · Quản lý",
+          "4",
+          "Sẵn sàng"
+        ],
+        [
+          "Bảo Châu · Thiết kế",
+          "3",
+          "Nghỉ phép"
+        ]
+      ],
+      "statusColumn": 2,
+      "statusTones": {
+        "Sẵn sàng": "success",
+        "Quá tải": "warning",
+        "Nghỉ phép": "neutral"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "app": "Bản Chiếu",
+  "blocks": [
+    {
+      "block": "me-detail",
+      "id": "song-duoi-deo-suong",
+      "title": "Sống dưới đèo sương",
+      "image": "da-lat/mist-01.webp",
+      "synopsis": "Ở một xóm nhỏ cạnh đèo, ba thế hệ thay nhau giữ một trạm đo mưa. Chiếc sổ đo dần trở thành nhật ký chung của cả làng.",
+      "meta": "Tài liệu · 64 phút · 2025",
+      "category": "Tài liệu",
+      "facts": [
+        {
+          "label": "Đạo diễn",
+          "value": "Vũ Trinh"
+        },
+        {
+          "label": "Ngôn ngữ",
+          "value": "Tiếng Việt"
+        },
+        {
+          "label": "Phân loại",
+          "value": "P"
+        }
+      ],
+      "primary": {
+        "label": "Xem bộ sưu tập",
+        "href": "bc-kham-pha"
+      },
+      "save": true,
+      "saved": true
+    }
+  ]
+}

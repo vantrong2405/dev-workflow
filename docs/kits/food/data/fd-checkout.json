@@ -1,0 +1,156 @@
+{
+  "app": "Ăn Là Mê",
+  "blocks": [
+    {
+      "block": "steps",
+      "items": [
+        "Giỏ hàng",
+        "Thanh toán",
+        "Theo dõi đơn"
+      ],
+      "current": 1
+    },
+    {
+      "block": "row",
+      "widths": "1:1:1",
+      "children": [
+        {
+          "block": "address",
+          "title": "Giao đến",
+          "name": "Nguyễn Minh An",
+          "phone": "0903 123 456",
+          "address": "12 Lê Lợi, P. Bến Nghé, Q.1, TP.HCM · Tòa Sunrise, tầng 7",
+          "tag": "Văn phòng",
+          "change": "Đổi"
+        },
+        {
+          "block": "payment",
+          "title": "Thời gian giao",
+          "items": [
+            {
+              "label": "Giao ngay",
+              "hint": "Dự kiến 15 - 25 phút",
+              "icon": "Zap",
+              "selected": true
+            },
+            {
+              "label": "Hẹn giờ",
+              "hint": "Chọn khung giờ hôm nay",
+              "icon": "Clock"
+            },
+            {
+              "label": "Nhận tại quán",
+              "hint": "Không mất phí giao",
+              "icon": "Store"
+            }
+          ]
+        },
+        {
+          "block": "payment",
+          "title": "Phương thức thanh toán",
+          "items": [
+            {
+              "label": "Ví MeoPay",
+              "hint": "Số dư 540.000₫",
+              "icon": "Wallet",
+              "selected": true
+            },
+            {
+              "label": "Thẻ •••• 4821",
+              "hint": "Visa, hết hạn 09/28",
+              "icon": "CreditCard"
+            },
+            {
+              "label": "Tiền mặt",
+              "hint": "Trả khi nhận hàng",
+              "icon": "Banknote"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "fd-cart",
+          "title": "Món đã chọn",
+          "restaurant": "Phở Gánh Bà Tư · 45 Nguyễn Thượng Hiền, Q.3",
+          "add": "Thêm món",
+          "addHref": "fd-restaurant",
+          "lines": [
+            {
+              "name": "Phở bò đặc biệt",
+              "note": "Tô vừa · Trứng chần, quẩy · Ít cay",
+              "qty": 2,
+              "price": "188.000₫",
+              "image": "pho/pho-01.webp",
+              "tone": "warning",
+              "href": "fd-dish"
+            },
+            {
+              "name": "Chả giò tôm thịt",
+              "note": "3 cuốn · Thêm nước chấm",
+              "qty": 1,
+              "price": "35.000₫",
+              "image": "goi-cuon/goi-cuon-02.webp",
+              "tone": "success"
+            },
+            {
+              "name": "Trà táo đá",
+              "note": "Ít đường, ít đá",
+              "qty": 1,
+              "price": "18.000₫",
+              "image": "bubble-tea/fruit-tea-01.webp",
+              "tone": "success"
+            }
+          ]
+        },
+        {
+          "block": "fd-cart",
+          "title": "Tóm tắt đơn hàng",
+          "lines": [],
+          "rows": [
+            {
+              "label": "Tạm tính (4 món)",
+              "value": "241.000₫"
+            },
+            {
+              "label": "Phí giao hàng",
+              "value": "12.000₫"
+            },
+            {
+              "label": "Phí dịch vụ",
+              "value": "3.000₫"
+            },
+            {
+              "label": "Giảm giá EMLAN30",
+              "value": "-30.000₫",
+              "tone": "success"
+            },
+            {
+              "label": "Tổng cộng",
+              "value": "226.000₫",
+              "strong": true
+            }
+          ],
+          "coupon": "Mã EMLAN30: giảm 30.000₫",
+          "note": "Bằng việc đặt món, bạn đồng ý với điều khoản sử dụng của Ăn Là Mê.",
+          "cta": "Đặt đơn · 226.000₫",
+          "ctaHref": "fd-tracking"
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "ShieldCheck",
+      "title": "Thanh toán được bảo vệ",
+      "description": "Tiền chỉ chuyển cho quán khi đơn giao thành công. Đơn bị hủy được hoàn về ví MeoPay.",
+      "effect": {
+        "kind": "ui-lock"
+      }
+    }
+  ]
+}

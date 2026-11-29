@@ -1,0 +1,48 @@
+{
+  "app": "Hải Đăng",
+  "blocks": [
+    {
+      "kind": "bank-card",
+      "block": "fx-stage",
+      "eyebrow": "Ngân hàng số · Bản mẫu",
+      "title": "Ngân hàng trong tầm tay",
+      "description": "Theo dõi số dư, khoản tiết kiệm và giao dịch hằng ngày trong một nơi.",
+      "actions": [
+        {
+          "label": "Xem tài khoản",
+          "href": "bank-accounts",
+          "primary": true
+        },
+        {
+          "label": "Xem luồng chuyển tiền",
+          "href": "bank-transfer"
+        }
+      ],
+      "height": 520
+    },
+    {
+      "block": "bank-services",
+      "title": "Dịch vụ",
+      "items": [
+        {
+          "title": "Tài khoản và tiết kiệm",
+          "description": "Số dư, khoản gửi và ngày đáo hạn.",
+          "icon": "Wallet",
+          "href": "bank-accounts"
+        },
+        {
+          "title": "Chuyển tiền",
+          "description": "Thông tin người nhận, kiểm tra và biên nhận.",
+          "icon": "ArrowLeftRight",
+          "href": "bank-transfer"
+        },
+        {
+          "title": "Lịch sử giao dịch",
+          "description": "Các khoản tiền ra và tiền vào.",
+          "icon": "ReceiptText",
+          "href": "bank-activity"
+        }
+      ]
+    }
+  ]
+}

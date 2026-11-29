@@ -1,0 +1,247 @@
+{
+  "app": "Khách Quý",
+  "blocks": [
+    {
+      "block": "chips",
+      "items": [
+        "Quý 4 / 2026",
+        "Tháng 11",
+        "Quý 3 / 2026",
+        "Năm 2026"
+      ],
+      "active": 0
+    },
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Doanh thu quý",
+          "value": "1,6 tỷ ₫",
+          "badge": "64% chỉ tiêu 2,5 tỷ",
+          "icon": "Banknote",
+          "hue": "green"
+        },
+        {
+          "label": "Deal đã thắng",
+          "value": "21",
+          "badge": "+4 so với quý 3",
+          "icon": "Trophy",
+          "hue": "violet"
+        },
+        {
+          "label": "Tỷ lệ thắng",
+          "value": "34%",
+          "badge": "+2 điểm",
+          "icon": "Percent",
+          "hue": "blue"
+        },
+        {
+          "label": "Chu kỳ chốt TB",
+          "value": "31 ngày",
+          "badge": "-4 ngày",
+          "icon": "Timer",
+          "hue": "amber"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "kind": "ui-donut",
+          "config": {
+            "values": [
+              31,
+              24,
+              17,
+              14,
+              9,
+              5
+            ],
+            "center": "412",
+            "caption": "lead"
+          },
+          "block": "fx-panel",
+          "title": "Nguồn lead hiệu quả",
+          "description": "Quý 4 · tỷ lệ theo nguồn",
+          "height": 200,
+          "legend": [
+            {
+              "label": "Giới thiệu",
+              "value": "31%"
+            },
+            {
+              "label": "Website",
+              "value": "24%"
+            },
+            {
+              "label": "Hội thảo",
+              "value": "17%"
+            },
+            {
+              "label": "Facebook",
+              "value": "14%"
+            },
+            {
+              "label": "Zalo",
+              "value": "9%"
+            },
+            {
+              "label": "Khác",
+              "value": "5%"
+            }
+          ]
+        },
+        {
+          "block": "chart",
+          "title": "Tỷ lệ thắng theo nhân viên",
+          "icon": "Trophy",
+          "hue": "green",
+          "range": "Quý 4",
+          "kind": "bar",
+          "series": [
+            {
+              "key": "tyle",
+              "label": "Tỷ lệ thắng (%)",
+              "hue": "violet"
+            }
+          ],
+          "data": [
+            {
+              "nhanvien": "Hoàng Nam",
+              "tyle": 38
+            },
+            {
+              "nhanvien": "Minh Châu",
+              "tyle": 41
+            },
+            {
+              "nhanvien": "Thu Hà",
+              "tyle": 29
+            },
+            {
+              "nhanvien": "Đức Anh",
+              "tyle": 33
+            },
+            {
+              "nhanvien": "Bảo Ngọc",
+              "tyle": 27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "chart",
+          "title": "Dự báo doanh thu 6 tháng",
+          "icon": "TrendingUp",
+          "hue": "blue",
+          "range": "Có trọng số",
+          "legend": [
+            {
+              "label": "Thực tế",
+              "hue": "violet"
+            },
+            {
+              "label": "Dự báo",
+              "hue": "amber"
+            }
+          ],
+          "kind": "bar",
+          "stacked": true,
+          "series": [
+            {
+              "key": "thucte",
+              "label": "Thực tế (triệu ₫)",
+              "hue": "violet"
+            },
+            {
+              "key": "dubao",
+              "label": "Dự báo (triệu ₫)",
+              "hue": "amber"
+            }
+          ],
+          "data": [
+            {
+              "thang": "Th.9",
+              "thucte": 720,
+              "dubao": 0
+            },
+            {
+              "thang": "Th.10",
+              "thucte": 610,
+              "dubao": 0
+            },
+            {
+              "thang": "Th.11",
+              "thucte": 720,
+              "dubao": 720
+            },
+            {
+              "thang": "Th.12",
+              "thucte": 0,
+              "dubao": 1380
+            },
+            {
+              "thang": "Th.1",
+              "thucte": 0,
+              "dubao": 1120
+            },
+            {
+              "thang": "Th.2",
+              "thucte": 0,
+              "dubao": 870
+            }
+          ]
+        },
+        {
+          "block": "progress-list",
+          "icon": "Target",
+          "hue": "violet",
+          "title": "Chỉ tiêu quý theo nhân viên",
+          "items": [
+            {
+              "label": "Lê Hoàng Nam",
+              "value": 420,
+              "max": 600,
+              "display": "420 / 600 tr",
+              "hint": "Còn 180 tr · deal 1,45 tỷ đang đàm phán"
+            },
+            {
+              "label": "Trần Minh Châu",
+              "value": 480,
+              "max": 600,
+              "display": "480 / 600 tr",
+              "hint": "Dẫn đầu quý"
+            },
+            {
+              "label": "Phạm Thu Hà",
+              "value": 230,
+              "max": 450,
+              "display": "230 / 450 tr"
+            },
+            {
+              "label": "Võ Đức Anh",
+              "value": 270,
+              "max": 450,
+              "display": "270 / 450 tr"
+            },
+            {
+              "label": "Nguyễn Bảo Ngọc",
+              "value": 200,
+              "max": 400,
+              "display": "200 / 400 tr",
+              "hint": "Cần thêm 2 deal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

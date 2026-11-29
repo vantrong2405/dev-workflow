@@ -1,0 +1,202 @@
+{
+  "app": "Nhân Hòa",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Tuyển dụng",
+      "description": "Kỹ sư phần mềm Backend · 3 vị trí · hạn 31/12/2026",
+      "actions": [
+        {
+          "label": "Đăng tin",
+          "icon": "Megaphone",
+          "variant": "outline"
+        },
+        {
+          "label": "Thêm ứng viên",
+          "icon": "UserPlus"
+        }
+      ]
+    },
+    {
+      "block": "chips",
+      "items": [
+        "Kỹ sư Backend 3",
+        "Chuyên viên Marketing 2",
+        "Kế toán 1",
+        "Thiết kế UI 2",
+        "Tất cả 9"
+      ],
+      "active": 0
+    },
+    {
+      "block": "hr-pipeline",
+      "columns": [
+        {
+          "title": "Ứng tuyển",
+          "tone": "accent",
+          "total": "23 hồ sơ",
+          "cards": [
+            {
+              "name": "Nguyễn Hoài Nam",
+              "initials": "HN",
+              "hue": "violet",
+              "role": "Backend · 4 năm",
+              "source": "TopCV",
+              "rating": 3,
+              "age": "2 ngày",
+              "tags": [
+                "Java"
+              ],
+              "href": "hr-profile"
+            },
+            {
+              "name": "Phan Thu Hiền",
+              "initials": "TH",
+              "hue": "green",
+              "role": "Backend · 6 năm",
+              "source": "Giới thiệu",
+              "rating": 4,
+              "age": "3 ngày",
+              "tags": [
+                "Go",
+                "Kafka"
+              ],
+              "note": "Người giới thiệu: Khoa TM",
+              "noteIcon": "UserCheck",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Trịnh Quang Vinh",
+              "initials": "QV",
+              "hue": "blue",
+              "role": "Backend · 2 năm",
+              "source": "LinkedIn",
+              "rating": 2,
+              "age": "5 ngày",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Lâm Bích Ngọc",
+              "initials": "BN",
+              "hue": "amber",
+              "role": "Backend · 5 năm",
+              "source": "TopCV",
+              "rating": 3,
+              "age": "6 ngày",
+              "tags": [
+                "Node.js"
+              ],
+              "href": "hr-profile"
+            }
+          ]
+        },
+        {
+          "title": "Phỏng vấn",
+          "tone": "warning",
+          "total": "4 vòng",
+          "cards": [
+            {
+              "name": "Đoàn Minh Triết",
+              "initials": "MT",
+              "hue": "blue",
+              "role": "Backend · 7 năm",
+              "source": "Giới thiệu",
+              "rating": 5,
+              "age": "Vòng 2",
+              "tags": [
+                "Go"
+              ],
+              "note": "Thứ Hai 30/11 · 14:00",
+              "noteIcon": "CalendarClock",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Vương Tú Anh",
+              "initials": "TA",
+              "hue": "violet",
+              "role": "Backend · 5 năm",
+              "source": "LinkedIn",
+              "rating": 4,
+              "age": "Vòng 1",
+              "tags": [
+                "Java"
+              ],
+              "note": "Thứ Ba 01/12 · 10:00",
+              "noteIcon": "CalendarClock",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Kiều Đức Mạnh",
+              "initials": "ĐM",
+              "hue": "green",
+              "role": "Backend · 3 năm",
+              "source": "TopCV",
+              "rating": 3,
+              "age": "Vòng 1",
+              "note": "Chờ phản hồi lịch",
+              "noteIcon": "Clock",
+              "href": "hr-profile"
+            }
+          ]
+        },
+        {
+          "title": "Offer",
+          "tone": "success",
+          "total": "2 thư mời",
+          "cards": [
+            {
+              "name": "Hồ Thanh Bình",
+              "initials": "TB",
+              "hue": "green",
+              "role": "Backend · 8 năm",
+              "source": "Giới thiệu",
+              "rating": 5,
+              "age": "Gửi 25/11",
+              "tags": [
+                "Java",
+                "AWS"
+              ],
+              "note": "Hạn phản hồi 02/12",
+              "noteIcon": "Hourglass",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Đinh Khánh Linh",
+              "initials": "KL",
+              "hue": "red",
+              "role": "Backend · 5 năm",
+              "source": "LinkedIn",
+              "rating": 4,
+              "age": "Gửi 24/11",
+              "tags": [
+                "Go"
+              ],
+              "note": "Đang thương lượng lương",
+              "noteIcon": "Banknote",
+              "href": "hr-profile"
+            }
+          ]
+        },
+        {
+          "title": "Nhận việc",
+          "tone": "success",
+          "total": "Tháng 12",
+          "cards": [
+            {
+              "name": "Mai Văn Toàn",
+              "initials": "VT",
+              "hue": "amber",
+              "role": "Backend · 4 năm",
+              "source": "TopCV",
+              "rating": 4,
+              "age": "Vào 07/12",
+              "note": "Hoàn tất hồ sơ 4 / 6",
+              "noteIcon": "ClipboardCheck",
+              "href": "hr-profile"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "app": "Sóng Âm",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Khám phá âm nhạc",
+      "description": "Tuyển tập theo tâm trạng và những bản thu mới từ nghệ sĩ độc lập."
+    },
+    {
+      "block": "mu-collection",
+      "title": "Tuyển tập và phát hành mới",
+      "items": [
+        {
+          "title": "Sài Gòn sau 10 giờ",
+          "detail": "4 bài · Nhạc cho đường về muộn",
+          "image": "ho-chi-minh/skyline-03.webp",
+          "genre": "Lo-fi",
+          "href": "mu-playlist"
+        },
+        {
+          "title": "Chạm vào sương",
+          "detail": "Lam Vũ · EP",
+          "image": "da-lat/mist-01.webp",
+          "genre": "Ambient",
+          "href": "mu-album"
+        },
+        {
+          "title": "Đèn qua hiên",
+          "detail": "Guitar và tiếng phố nhỏ",
+          "image": "hoi-an/lanterns-02.webp",
+          "genre": "Acoustic"
+        },
+        {
+          "title": "Gió đổi chiều",
+          "detail": "Không lời cho giờ tập trung",
+          "image": "ha-long/bay-04.webp",
+          "genre": "Chillhop"
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "Headphones",
+      "title": "Phát hành mới mỗi thứ Sáu",
+      "description": "Nghệ sĩ độc lập gửi bản thu mới vào cuối tuần. Lưu tuyển tập để nghe lại khi bạn cần chậm lại.",
+      "effect": {
+        "kind": "ui-waves"
+      }
+    },
+    {
+      "block": "mu-tracks",
+      "title": "Bản thu có thể nghe thử",
+      "items": [
+        {
+          "title": "Qua ô cửa sổ",
+          "artist": "Lam Vũ",
+          "duration": "02:48",
+          "image": "da-lat/mist-01.webp",
+          "href": "mu-player"
+        }
+      ]
+    }
+  ]
+}

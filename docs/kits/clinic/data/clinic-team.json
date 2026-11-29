@@ -1,0 +1,33 @@
+{
+  "app": "An Mạch",
+  "blocks": [
+    {
+      "block": "care-team",
+      "title": "Đội ngũ bác sĩ",
+      "description": "Hồ sơ và ảnh minh họa dùng trong prototype.",
+      "items": [
+        {
+          "name": "BS. Lê Minh Dung",
+          "specialty": "Nội tổng quát",
+          "schedule": "Thứ 2, 4, 6 · 08:00–11:30",
+          "image": "portrait-woman/portrait-woman-05.webp",
+          "href": "clinic-general"
+        },
+        {
+          "name": "BS. Nguyễn Trần An",
+          "specialty": "Tim mạch",
+          "schedule": "Thứ 3, 5 · 13:30–17:00",
+          "image": "portrait-man/portrait-man-04.webp",
+          "href": "clinic-cardiology"
+        },
+        {
+          "name": "BS. Trần Bảo Nhi",
+          "specialty": "Nhi khoa",
+          "schedule": "Thứ 3, 5, 7 · 08:00–11:30",
+          "image": "portrait-woman/portrait-woman-10.webp",
+          "href": "clinic-pediatrics"
+        }
+      ]
+    }
+  ]
+}

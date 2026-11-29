@@ -1,0 +1,152 @@
+{
+  "app": "Học Hay",
+  "blocks": [
+    {
+      "block": "banner",
+      "tone": "success",
+      "icon": "Award",
+      "title": "Chúc mừng bạn đã hoàn thành khóa học!",
+      "description": "Chứng chỉ được cấp ngày 27/11/2026 và có thể xác minh công khai.",
+      "effect": {
+        "kind": "ui-success"
+      }
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "ln-certificate",
+          "org": "Học Hay Academy",
+          "title": "Chứng nhận hoàn thành",
+          "intro": "Học Hay xin trân trọng chứng nhận",
+          "name": "Nguyễn Minh An",
+          "course": "Thiết kế giao diện UI/UX với Figma",
+          "detail": "đã hoàn thành xuất sắc khóa học",
+          "date": "27/11/2026",
+          "code": "HH-2026-UX-084217",
+          "image": "certificate-bg/certificate-bg-01.webp",
+          "signatory": {
+            "name": "Lê Minh Quân",
+            "role": "Giảng viên phụ trách"
+          },
+          "verify": "hochay.example/xac-minh"
+        },
+        {
+          "block": "kv",
+          "title": "Chi tiết chứng chỉ",
+          "items": [
+            {
+              "label": "Khóa học",
+              "value": "Thiết kế UI/UX với Figma"
+            },
+            {
+              "label": "Thời lượng",
+              "value": "18 giờ · 96 bài"
+            },
+            {
+              "label": "Điểm bài kiểm tra",
+              "value": "92 / 100"
+            },
+            {
+              "label": "Ngày hoàn thành",
+              "value": "27/11/2026"
+            },
+            {
+              "label": "Mã xác minh",
+              "value": "HH-2026-UX-084217"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "heading",
+      "title": "Chia sẻ thành tích",
+      "description": "Thêm vào hồ sơ nghề nghiệp hoặc tải bản PDF để in.",
+      "actions": [
+        {
+          "label": "Tải PDF",
+          "icon": "Download",
+          "variant": "primary"
+        },
+        {
+          "label": "In chứng chỉ",
+          "icon": "Printer",
+          "variant": "outline"
+        },
+        {
+          "label": "Chia sẻ",
+          "icon": "Share2",
+          "variant": "outline"
+        }
+      ]
+    },
+    {
+      "block": "ln-courses",
+      "title": "Học tiếp để nâng cấp kỹ năng",
+      "columns": 4,
+      "items": [
+        {
+          "title": "UX Research thực chiến",
+          "instructor": "Lê Minh Quân",
+          "image": "course-design/course-design-01.webp",
+          "tone": "chart",
+          "level": "Trung cấp",
+          "duration": "12 giờ",
+          "lessons": "60 bài",
+          "rating": 4.8,
+          "reviews": "(2,1k)",
+          "students": "8k học viên",
+          "price": "329.000₫",
+          "href": "ln-course"
+        },
+        {
+          "title": "Thiết kế giao diện UI/UX với Figma",
+          "instructor": "Lê Minh Quân",
+          "image": "course-design/course-design-02.webp",
+          "tone": "chart",
+          "level": "Trung cấp",
+          "duration": "18 giờ",
+          "lessons": "96 bài",
+          "rating": 4.7,
+          "reviews": "(6,2k)",
+          "students": "24k học viên",
+          "price": "349.000₫",
+          "oldPrice": "690.000₫",
+          "tag": "Mới",
+          "href": "ln-course"
+        },
+        {
+          "title": "Xây dựng Portfolio thiết kế",
+          "instructor": "Lê Minh Quân",
+          "image": "course-design/course-design-03.webp",
+          "tone": "warning",
+          "level": "Trung cấp",
+          "duration": "6 giờ",
+          "lessons": "28 bài",
+          "rating": 4.9,
+          "reviews": "(1,4k)",
+          "students": "5k học viên",
+          "price": "199.000₫",
+          "href": "ln-course"
+        },
+        {
+          "title": "Digital Marketing căn bản cho người mới",
+          "instructor": "Đỗ Hoàng Long",
+          "image": "course-marketing/course-marketing-01.webp",
+          "tone": "accent",
+          "level": "Cơ bản",
+          "duration": "16 giờ",
+          "lessons": "72 bài",
+          "rating": 4.5,
+          "reviews": "(5,3k)",
+          "students": "27k học viên",
+          "price": "279.000₫",
+          "oldPrice": "550.000₫",
+          "href": "ln-course"
+        }
+      ]
+    }
+  ]
+}

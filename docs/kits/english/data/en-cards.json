@@ -1,0 +1,63 @@
+{
+  "app": "Nói Mỗi Ngày",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Thẻ từ vựng",
+      "description": "Bài 1 · Gọi món ở quán cà phê"
+    },
+    {
+      "block": "li-flashcards",
+      "title": "Từ và cụm từ trong bài",
+      "description": "Thử nhớ nghĩa trước khi mở từng thẻ.",
+      "items": [
+        {
+          "word": "iced latte",
+          "sound": "/aɪst ˈlɑːteɪ/",
+          "type": "Cụm danh từ",
+          "meaning": "Latte đá",
+          "example": "Could I have an iced latte, please?"
+        },
+        {
+          "word": "to go",
+          "sound": "/tə ɡoʊ/",
+          "type": "Cụm từ",
+          "meaning": "Mang đi",
+          "example": "Two coffees to go, please."
+        },
+        {
+          "word": "for here",
+          "sound": "/fər hɪr/",
+          "type": "Cụm từ",
+          "meaning": "Dùng tại chỗ",
+          "example": "A small tea for here, please."
+        },
+        {
+          "word": "please",
+          "sound": "/pliːz/",
+          "type": "Trạng từ",
+          "meaning": "Làm ơn, nhé",
+          "example": "A glass of water, please."
+        },
+        {
+          "word": "of course",
+          "sound": "/əv kɔːrs/",
+          "type": "Cụm từ",
+          "meaning": "Tất nhiên",
+          "example": "Of course. Anything else?"
+        },
+        {
+          "word": "thank you",
+          "sound": "/ˈθæŋk juː/",
+          "type": "Cụm từ",
+          "meaning": "Cảm ơn",
+          "example": "Thank you for your help."
+        }
+      ],
+      "action": {
+        "label": "Kiểm tra nhanh",
+        "href": "en-review"
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "app": "Rạp Hừng",
+  "blocks": [
+    {
+      "block": "me-venue",
+      "title": "Phòng Vòm",
+      "address": "12 Hẻm Bờ Kè · địa chỉ minh họa",
+      "description": "Phòng chiếu 60 ghế với sảnh nhỏ để trò chuyện sau phim.",
+      "image": "film-stills/rap-hung.webp",
+      "amenities": [
+        {
+          "title": "Màn chiếu",
+          "description": "Máy chiếu số 2K, màn rộng, âm thanh 5.1."
+        },
+        {
+          "title": "Tiếp cận",
+          "description": "Lối vào bằng phẳng từ sảnh. Liên hệ rạp để hỏi về vị trí xe lăn."
+        },
+        {
+          "title": "Mở cửa",
+          "description": "45 phút trước suất đầu tiên mỗi ngày."
+        }
+      ],
+      "action": {
+        "label": "Xem lịch chiếu",
+        "href": "rh-lich"
+      }
+    },
+    {
+      "kind": "cinema-seats",
+      "config": {
+        "rows": 6,
+        "cols": 10,
+        "taken": [],
+        "selected": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "scale": 1.3
+      },
+      "block": "fx-panel",
+      "title": "Bên trong Phòng Vòm",
+      "description": "60 ghế xếp bậc trên 6 hàng, hàng nào cũng nhìn rõ màn chiếu.",
+      "height": 300,
+      "legend": [
+        {
+          "label": "Ghế thường · hàng A, B, C, F",
+          "value": "95.000 đ"
+        },
+        {
+          "label": "Ghế ưu tiên · hàng D, E",
+          "value": "125.000 đ"
+        },
+        {
+          "label": "Âm thanh",
+          "value": "5.1"
+        }
+      ],
+      "action": {
+        "label": "Chọn suất chiếu",
+        "href": "rh-lich"
+      }
+    }
+  ]
+}

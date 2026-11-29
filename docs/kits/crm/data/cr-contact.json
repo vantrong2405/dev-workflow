@@ -1,0 +1,264 @@
+{
+  "app": "Khách Quý",
+  "blocks": [
+    {
+      "block": "cr-profile",
+      "name": "Phạm Quốc Bảo",
+      "role": "Giám đốc vận hành",
+      "company": "Bất động sản An Khang",
+      "status": "Đang đàm phán",
+      "statusTone": "error",
+      "tags": [
+        "Quyết định",
+        "VIP",
+        "Đối tác"
+      ],
+      "actions": [
+        {
+          "label": "Gọi",
+          "icon": "Phone"
+        },
+        {
+          "label": "Gửi email",
+          "icon": "Mail"
+        },
+        {
+          "label": "Ghi chú",
+          "icon": "Pencil"
+        },
+        {
+          "label": "Tạo deal",
+          "icon": "Plus"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Email",
+          "value": "bao.pham@ankhang.vn",
+          "icon": "Mail"
+        },
+        {
+          "label": "Điện thoại",
+          "value": "0903 482 117",
+          "icon": "Phone"
+        },
+        {
+          "label": "Địa chỉ",
+          "value": "Quận 7, TP. Hồ Chí Minh",
+          "icon": "MapPin"
+        },
+        {
+          "label": "Phụ trách",
+          "value": "Lê Hoàng Nam",
+          "icon": "UserCheck"
+        },
+        {
+          "label": "Nguồn",
+          "value": "Đối tác giới thiệu",
+          "icon": "Handshake"
+        },
+        {
+          "label": "Liên hệ gần nhất",
+          "value": "Hôm nay, 09:40",
+          "icon": "Clock"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Deal",
+          "value": "3"
+        },
+        {
+          "label": "Giá trị",
+          "value": "2,1 tỷ ₫"
+        },
+        {
+          "label": "Tương tác",
+          "value": "48"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "cr-timeline",
+          "title": "Lịch sử tương tác",
+          "icon": "MessageSquare",
+          "hue": "blue",
+          "range": "30 ngày",
+          "filters": [
+            "Tất cả",
+            "Cuộc gọi",
+            "Email",
+            "Họp",
+            "Ghi chú"
+          ],
+          "composer": "Ghi nhanh một cuộc trao đổi hoặc việc cần nhớ...",
+          "items": [
+            {
+              "icon": "Phone",
+              "tone": "success",
+              "type": "Cuộc gọi",
+              "title": "Gọi chốt điều khoản thanh toán · 18 phút",
+              "body": "Anh Bảo đồng ý thanh toán 3 đợt (40/40/20). Cần cập nhật phụ lục bảo trì trước thứ Hai.",
+              "who": "Lê Hoàng Nam",
+              "when": "09:40",
+              "day": "Hôm nay · 27/11"
+            },
+            {
+              "icon": "Mail",
+              "tone": "accent",
+              "type": "Email",
+              "title": "Gửi báo giá QT-0418 bản điều chỉnh",
+              "body": "Đã mở 3 lần, xem trang \"Triển khai\" 4 phút.",
+              "who": "Lê Hoàng Nam",
+              "when": "08:15",
+              "tag": "Đã mở"
+            },
+            {
+              "icon": "Video",
+              "tone": "accent",
+              "type": "Họp",
+              "title": "Họp video: trình bày kiến trúc tích hợp",
+              "who": "Lê Hoàng Nam",
+              "when": "25/11 · 15:00",
+              "day": "Hôm kia · 25/11"
+            },
+            {
+              "icon": "Pencil",
+              "tone": "warning",
+              "type": "Ghi chú",
+              "title": "Khách lo ngại thời gian đào tạo",
+              "body": "Yêu cầu đào tạo ngoài giờ cho ca đêm. Đề xuất gói 6 buổi tại chỗ.",
+              "who": "Trần Minh Châu",
+              "when": "24/11 · 17:20"
+            },
+            {
+              "icon": "FileCheck",
+              "tone": "success",
+              "type": "Deal",
+              "title": "Deal chuyển sang giai đoạn Đàm phán",
+              "who": "Lê Hoàng Nam",
+              "when": "22/11 · 10:05",
+              "day": "Tuần trước"
+            },
+            {
+              "icon": "Phone",
+              "tone": "neutral",
+              "type": "Cuộc gọi",
+              "title": "Gọi không nghe máy",
+              "who": "Lê Hoàng Nam",
+              "when": "20/11 · 14:30"
+            }
+          ]
+        },
+        {
+          "block": "cr-deal-list",
+          "title": "Deal liên quan",
+          "icon": "Briefcase",
+          "hue": "violet",
+          "items": [
+            {
+              "company": "Gói Enterprise · 120 người dùng",
+              "deal": "Đàm phán · dự kiến 12/12",
+              "value": "1.450.000.000₫",
+              "stage": "Đàm phán",
+              "stageTone": "error",
+              "owner": "Lê Hoàng Nam",
+              "prob": 75,
+              "icon": "Package",
+              "href": "cr-deal"
+            },
+            {
+              "company": "Mô-đun quản lý hợp đồng",
+              "deal": "Báo giá · dự kiến 20/12",
+              "value": "480.000.000₫",
+              "stage": "Báo giá",
+              "stageTone": "warning",
+              "owner": "Lê Hoàng Nam",
+              "prob": 40,
+              "icon": "FileText"
+            },
+            {
+              "company": "Gói Starter · chi nhánh Đà Nẵng",
+              "deal": "Thắng · 08/2026",
+              "value": "170.000.000₫",
+              "stage": "Thắng",
+              "stageTone": "success",
+              "owner": "Lê Hoàng Nam",
+              "prob": 100,
+              "icon": "Store"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "cr-tasks",
+          "title": "Việc liên quan",
+          "icon": "ListTodo",
+          "hue": "amber",
+          "items": [
+            {
+              "title": "Cập nhật phụ lục bảo trì vào hợp đồng",
+              "who": "Lê Hoàng Nam",
+              "due": "Thứ Hai",
+              "dueTone": "warning",
+              "tag": "Hợp đồng"
+            },
+            {
+              "title": "Gửi lịch đào tạo 6 buổi",
+              "who": "Trần Minh Châu",
+              "due": "01/12",
+              "tag": "Email"
+            },
+            {
+              "title": "Chuẩn bị bản demo cho ban giám đốc",
+              "who": "Lê Hoàng Nam",
+              "due": "03/12",
+              "tag": "Demo"
+            }
+          ]
+        },
+        {
+          "block": "kv",
+          "icon": "Building",
+          "hue": "blue",
+          "title": "Thông tin công ty",
+          "items": [
+            {
+              "label": "Công ty",
+              "value": "Bất động sản An Khang"
+            },
+            {
+              "label": "Lĩnh vực",
+              "value": "Bất động sản, môi giới"
+            },
+            {
+              "label": "Quy mô",
+              "value": "120 nhân sự, 6 chi nhánh"
+            },
+            {
+              "label": "Mã số thuế",
+              "value": "0316 482 905"
+            },
+            {
+              "label": "Doanh thu năm",
+              "value": "≈ 320 tỷ ₫"
+            },
+            {
+              "label": "Khách hàng từ",
+              "value": "08/2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

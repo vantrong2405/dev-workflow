@@ -1,0 +1,23 @@
+{
+  "app": "Mạch Phố",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Bài đã lưu",
+      "description": "Lưu bài viết để đọc lại khi bạn có thời gian.",
+      "effect": {
+        "kind": "ui-empty-box"
+      }
+    },
+    {
+      "block": "press-notice",
+      "title": "Bạn chưa lưu bài viết nào",
+      "description": "Bài đã lưu sẽ xuất hiện ở đây khi tính năng được kết nối.",
+      "icon": "Bookmark",
+      "action": {
+        "label": "Xem ấn bản cuối tuần",
+        "href": "news-home"
+      }
+    }
+  ]
+}
