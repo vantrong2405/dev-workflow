@@ -109,7 +109,7 @@ export const projectBlocks = [
     segments: z.array(z.strictObject({ label: text, value: z.number().min(0), display: text, hue })).min(2).max(4),
   }),
   z.strictObject({
-    block: z.literal('pj-projects'), columns: z.union([z.literal(2), z.literal(3)]),
+    block: z.literal('pj-projects'), columns: z.union([z.literal(2), z.literal(3)]), layout: z.enum(['cards', 'table']).optional(),
     items: z.array(z.strictObject({
       code: text, name: text, description: text, icon: icon.optional(), emoji: text.optional(), image: text.optional(), tone, href,
       lead: z.strictObject({ ...person }), members: z.array(z.strictObject({ ...person })).max(5), extra: text.optional(),
@@ -142,7 +142,7 @@ export const projectBlocks = [
   }),
   z.strictObject({
     block: z.literal('hr-balances'), title: text.optional(), columns: z.union([2, 3, 4].map(n => z.literal(n))).optional(),
-    items: z.array(z.strictObject({ label: text, icon, used: z.number().min(0), total: z.number().positive(), display: text, hint: text.optional(), hue })).min(2).max(8),
+    items: z.array(z.strictObject({ label: text, icon: icon.optional(), used: z.number().min(0), total: z.number().positive(), display: text, hint: text.optional(), hue })).min(2).max(8),
   }),
   z.strictObject({
     block: z.literal('hr-calendar'), title: text, description: text.optional(), icon: icon.optional(), range: text.optional(),

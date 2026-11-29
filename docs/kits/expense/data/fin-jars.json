@@ -11,7 +11,8 @@
     },
     {
       "block": "jars",
-      "columns": 3,
+      "title": "6 hũ · đã chi 21,99 / 26 tr",
+      "layout": "list",
       "items": [
         {
           "label": "Nhà ở",
@@ -68,8 +69,6 @@
     },
     {
       "block": "table",
-      "icon": "Repeat",
-      "hue": "violet",
       "title": "Quy tắc tự động",
       "primary": {
         "label": "Thêm quy tắc",

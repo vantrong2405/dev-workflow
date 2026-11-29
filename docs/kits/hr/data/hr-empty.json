@@ -3,8 +3,8 @@
   "blocks": [
     {
       "block": "heading",
-      "title": "Đơn nghỉ phép",
-      "description": "Phòng Kỹ thuật · tháng 11/2026",
+      "title": "Nghỉ phép",
+      "description": "Đơn nghỉ phép · Phòng Kỹ thuật · tháng 11/2026",
       "actions": [
         {
           "label": "Tạo đơn thay",
@@ -27,10 +27,7 @@
       "icon": "ClipboardCheck",
       "title": "Không còn yêu cầu nào chờ bạn duyệt",
       "description": "Tất cả đơn nghỉ phép, tăng ca và điều chỉnh công đã được xử lý. Khi nhân viên gửi đơn mới, bạn sẽ nhận thông báo và đơn xuất hiện ở đây.",
-      "action": "Xem đơn đã xử lý",
-      "effect": {
-        "kind": "ui-success"
-      }
+      "action": "Xem đơn đã xử lý"
     },
     {
       "block": "hr-balances",

@@ -2,15 +2,19 @@
   "app": "Mây Stay",
   "blocks": [
     {
-      "block": "banner",
-      "tone": "success",
-      "icon": "Percent",
+      "block": "photo-hero",
+      "image": "pool/pool-02.webp",
+      "eyebrow": "01/12 – 31/12/2026",
       "title": "Tuần lễ ưu đãi cuối năm",
-      "description": "Giảm đến 40% tại hơn 2.000 chỗ nghỉ. Áp dụng đến hết 31/12/2026.",
-      "action": "Xem điều kiện",
-      "effect": {
-        "kind": "ui-waves"
-      }
+      "description": "Giảm đến 40% tại hơn 2.000 chỗ nghỉ. Giá đã gồm thuế và phí, áp dụng cho đêm nghỉ đến hết 31/12/2026.",
+      "actions": [
+        {
+          "label": "Xem chỗ nghỉ đang giảm",
+          "href": "ho-results",
+          "primary": true
+        }
+      ],
+      "height": 360
     },
     {
       "block": "vouchers",

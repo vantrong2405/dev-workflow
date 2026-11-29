@@ -249,6 +249,88 @@
 </div>
 </div>
 </div>
+<div data-block="blocks.1" style="display: contents;">
+  <div class="banner" data-tone="accent">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ticket" aria-hidden="true">
+      <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z">
+    </path>
+    <path d="M13 5v2">
+  </path>
+  <path d="M13 17v2">
+</path>
+<path d="M13 11v2">
+</path>
+</svg>
+<div>
+  <b data-bind="$.blocks.1.title">Mã mới mở theo từng khung giờ vàng
+  </b>
+  <p data-bind="$.blocks.1.description">Săn mã lúc 09:00, 12:00, 15:00, 18:00 và 21:00 mỗi ngày, số lượng có hạn.
+  </p>
+</div>
+<button data-slot="button" data-variant="outline" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5" data-bind="$.blocks.1.action">Xem giờ vàng
+</button>
+</div>
+</div>
+<div data-block="blocks.2" style="display: contents;">
+  <section class="st-faq">
+    <div>
+      <h2 data-bind="$.blocks.2.title">Dùng voucher thế nào?
+      </h2>
+      <p data-bind="$.blocks.2.description">Mỗi đơn dùng được một mã Chợ Xinh, một mã FREESHIP và một mã của shop.
+      </p>
+    </div>
+    <div class="st-faq-list" data-each="$.blocks.2.items">
+      <details open="" data-item="">
+        <summary>
+          <span data-bind="q">Tôi áp mã ở đâu?
+          </span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+            <path d="m6 9 6 6 6-6">
+          </path>
+        </svg>
+      </summary>
+      <p data-bind="a">Ở bước Thanh toán, mở mục Voucher và chọn mã đã lưu. Mã không đủ điều kiện sẽ hiện màu xám kèm lý do.
+      </p>
+    </details>
+    <details data-item="">
+      <summary>
+        <span data-bind="q">Có dùng nhiều mã cho một đơn được không?
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+          <path d="m6 9 6 6 6-6">
+        </path>
+      </svg>
+    </summary>
+    <p data-bind="a">Được, tối đa ba mã: một mã Chợ Xinh, một mã FREESHIP và một mã của shop bán sản phẩm đó.
+    </p>
+  </details>
+  <details data-item="">
+    <summary>
+      <span data-bind="q">Hủy đơn thì mã có được hoàn lại không?
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+        <path d="m6 9 6 6 6-6">
+      </path>
+    </svg>
+  </summary>
+  <p data-bind="a">Mã còn hạn được hoàn vào Kho voucher sau khi đơn hủy thành công. Mã đã hết hạn sẽ không được hoàn.
+  </p>
+</details>
+<details data-item="">
+  <summary>
+    <span data-bind="q">Điểm thưởng từ mã HOÀN XU dùng thế nào?
+    </span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+      <path d="m6 9 6 6 6-6">
+    </path>
+  </svg>
+</summary>
+<p data-bind="a">Điểm được cộng sau khi bạn bấm Đã nhận hàng, mỗi 1 điểm trừ 1 ₫ ở đơn tiếp theo.
+</p>
+</details>
+</div>
+</section>
+</div>
 </div>
 </div>
 </main>
@@ -555,7 +637,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Chợ Xinh","blocks":[{"block":"row","widths":"1:5","children":[{"block":"account-menu","user":{"name":"minh.an","sub":"Sửa hồ sơ","image":"portrait-man/portrait-man-04.webp"},"items":[{"label":"Tài khoản của tôi","icon":"User","active":false,"href":"shop-account"},{"label":"Đơn mua","icon":"Receipt","active":false,"href":"shop-orders"},{"label":"Thông báo","icon":"Bell","badge":"5"},{"label":"Kho voucher","icon":"Ticket","active":true,"href":"shop-vouchers"},{"label":"Điểm thưởng","icon":"Banknote"}]},{"block":"vouchers","title":"Kho voucher của tôi","items":[{"value":"Giảm 20k","condition":"Đơn tối thiểu 199k","expires":"HSD: 30/11/2026","action":"Lưu","tag":"CHỢ XINH"},{"value":"Giảm 10%","condition":"Tối đa 50k · Đơn từ 99k","expires":"HSD: 05/12/2026","action":"Lưu","tag":"FREESHIP"},{"value":"Hoàn 15% điểm","condition":"Tối đa 100k điểm · Đơn từ 0Đ","expires":"HSD: 31/12/2026","action":"Lưu","tag":"HOÀN XU"}]}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Chợ Xinh","blocks":[{"block":"row","widths":"1:5","children":[{"block":"account-menu","user":{"name":"minh.an","sub":"Sửa hồ sơ","image":"portrait-man/portrait-man-04.webp"},"items":[{"label":"Tài khoản của tôi","icon":"User","active":false,"href":"shop-account"},{"label":"Đơn mua","icon":"Receipt","active":false,"href":"shop-orders"},{"label":"Thông báo","icon":"Bell","badge":"5"},{"label":"Kho voucher","icon":"Ticket","active":true,"href":"shop-vouchers"},{"label":"Điểm thưởng","icon":"Banknote"}]},{"block":"vouchers","title":"Kho voucher của tôi","items":[{"value":"Giảm 20k","condition":"Đơn tối thiểu 199k","expires":"HSD: 30/11/2026","action":"Lưu","tag":"CHỢ XINH"},{"value":"Giảm 10%","condition":"Tối đa 50k · Đơn từ 99k","expires":"HSD: 05/12/2026","action":"Lưu","tag":"FREESHIP"},{"value":"Hoàn 15% điểm","condition":"Tối đa 100k điểm · Đơn từ 0Đ","expires":"HSD: 31/12/2026","action":"Lưu","tag":"HOÀN XU"}]}]},{"block":"banner","tone":"accent","icon":"Ticket","title":"Mã mới mở theo từng khung giờ vàng","description":"Săn mã lúc 09:00, 12:00, 15:00, 18:00 và 21:00 mỗi ngày, số lượng có hạn.","action":"Xem giờ vàng"},{"block":"faq","title":"Dùng voucher thế nào?","description":"Mỗi đơn dùng được một mã Chợ Xinh, một mã FREESHIP và một mã của shop.","items":[{"q":"Tôi áp mã ở đâu?","a":"Ở bước Thanh toán, mở mục Voucher và chọn mã đã lưu. Mã không đủ điều kiện sẽ hiện màu xám kèm lý do."},{"q":"Có dùng nhiều mã cho một đơn được không?","a":"Được, tối đa ba mã: một mã Chợ Xinh, một mã FREESHIP và một mã của shop bán sản phẩm đó."},{"q":"Hủy đơn thì mã có được hoàn lại không?","a":"Mã còn hạn được hoàn vào Kho voucher sau khi đơn hủy thành công. Mã đã hết hạn sẽ không được hoàn."},{"q":"Điểm thưởng từ mã HOÀN XU dùng thế nào?","a":"Điểm được cộng sau khi bạn bấm Đã nhận hàng, mỗi 1 điểm trừ 1 ₫ ở đơn tiếp theo."}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo" selected>Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

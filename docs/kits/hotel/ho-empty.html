@@ -67,8 +67,8 @@
       <div data-block="blocks.0" style="display: contents;">
         <section class="tr-search" data-compact="true" data-photo="false">
           <div class="tr-searchcard">
-            <div class="tr-bar" style="--cols: 13;" data-each="$.blocks.0.fields">
-              <div class="tr-field" style="grid-column: span 4;" data-item="">
+            <div class="tr-bar" data-each="$.blocks.0.fields" style="--cols: 13;">
+              <div class="tr-field" data-item="" style="grid-column: span 4;">
                 <span class="tr-field-icon">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true" data-icon-from="icon">
                     <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
@@ -86,7 +86,7 @@
               </em>
             </div>
           </div>
-          <div class="tr-field" style="grid-column: span 3;" data-item="">
+          <div class="tr-field" data-item="" style="grid-column: span 3;">
             <span class="tr-field-icon">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true" data-icon-from="icon">
                 <path d="M8 2v3">
@@ -120,7 +120,7 @@
   </em>
 </div>
 </div>
-<div class="tr-field" style="grid-column: span 3;" data-item="">
+<div class="tr-field" data-item="" style="grid-column: span 3;">
   <span class="tr-field-icon">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true" data-icon-from="icon">
       <path d="M8 2v3">
@@ -154,7 +154,7 @@
   </em>
 </div>
 </div>
-<div class="tr-field" style="grid-column: span 3;" data-item="">
+<div class="tr-field" data-item="" style="grid-column: span 3;">
   <span class="tr-field-icon">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true" data-icon-from="icon">
       <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
@@ -191,18 +191,38 @@
 </section>
 </div>
 <div data-block="blocks.1" style="display: contents;">
-  <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground empty-block gap-2 py-12 shadow-none" data-effect="true">
-    <div data-fx="resort-miniature" data-fx-config="{}" class="fx-backdrop empty-fx" aria-hidden="true">
-      <div class="fx-host">
-      </div>
-    </div>
-    <h3 data-bind="$.blocks.1.title">Không còn phòng trống ở Côn Đảo
-    </h3>
-    <p data-bind="$.blocks.1.description">Ngày 31/12 - 02/01 là dịp cao điểm, các chỗ nghỉ đã kín. Hãy thử đổi ngày hoặc xem những nơi gần đó.
-    </p>
-    <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="$.blocks.1.action">Đổi ngày
-    </button>
-  </div>
+  <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground empty-block gap-2 py-12 shadow-none">
+    <div data-image="accent" class="tile empty-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hotel size-1/3 min-w-5 max-w-14" aria-hidden="true">
+        <path d="M10 22v-6.57">
+      </path>
+      <path d="M12 11h.01">
+    </path>
+    <path d="M12 7h.01">
+  </path>
+  <path d="M14 15.43V22">
+</path>
+<path d="M15 16a5 5 0 0 0-6 0">
+</path>
+<path d="M16 11h.01">
+</path>
+<path d="M16 7h.01">
+</path>
+<path d="M8 11h.01">
+</path>
+<path d="M8 7h.01">
+</path>
+<rect x="4" y="2" width="16" height="20" rx="2">
+</rect>
+</svg>
+</div>
+<h3 data-bind="$.blocks.1.title">Không còn phòng trống ở Côn Đảo
+</h3>
+<p data-bind="$.blocks.1.description">Ngày 31/12 - 02/01 là dịp cao điểm, các chỗ nghỉ đã kín. Hãy thử đổi ngày hoặc xem những nơi gần đó.
+</p>
+<button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="$.blocks.1.action">Đổi ngày
+</button>
+</div>
 </div>
 <div data-block="blocks.2" style="display: contents;">
   <div class="chips" role="list" data-each="$.blocks.2.items">
@@ -224,7 +244,7 @@
       <h2 data-bind="$.blocks.3.title">Còn phòng ở nơi khác
       </h2>
     </header>
-    <div class="tr-stays" data-layout="grid" style="--cols: 4;" data-each="$.blocks.3.items">
+    <div class="tr-stays" data-layout="grid" data-each="$.blocks.3.items" style="--cols: 4;">
       <a class="tr-card tr-stay" href="ho-property.html" data-item="">
         <div class="tr-stay-art">
           <div class="tr-art has-photo ">
@@ -902,10 +922,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Mây Stay","blocks":[{"block":"ho-search","compact":true,"fields":[{"label":"Điểm đến","value":"Côn Đảo","sub":"Bà Rịa - Vũng Tàu","icon":"MapPin","span":4},{"label":"Nhận phòng","value":"05/12/2026","sub":"Thứ Bảy","icon":"CalendarDays","span":3},{"label":"Trả phòng","value":"07/12/2026","sub":"2 đêm","icon":"CalendarDays","span":3},{"label":"Khách & phòng","value":"2 khách","sub":"1 phòng","icon":"Users","span":3}],"cta":"Tìm lại","href":"ho-results","image":"resort/resort-02.webp"},{"block":"empty","icon":"Hotel","title":"Không còn phòng trống ở Côn Đảo","description":"Ngày 31/12 - 02/01 là dịp cao điểm, các chỗ nghỉ đã kín. Hãy thử đổi ngày hoặc xem những nơi gần đó.","action":"Đổi ngày","effect":{"kind":"resort-miniature"}},{"block":"chips","items":["Xóa bộ lọc","Dời 1 ngày","Giảm số khách","Cả villa và homestay","Vũng Tàu"],"active":1},{"block":"ho-stays","title":"Còn phòng ở nơi khác","layout":"grid","columns":4,"items":[{"name":"Đồi Thông Retreat & Spa","type":"Resort","stars":4,"rating":"9,2","ratingLabel":"Tuyệt vời","reviews":"1.284 đánh giá","location":"Phường 3, Đà Lạt","distance":"Cách chợ 1,8 km","amenities":["Hồ bơi nước nóng","Bữa sáng","Spa"],"freeCancel":"Miễn phí hủy phòng","tag":"Ưu đãi cuối tuần","left":"Còn 3 phòng","price":"1.680.000₫","oldPrice":"1.950.000₫","discount":"-14%","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"pool/pool-05.webp","tone":"success","href":"ho-property"},{"name":"Nhà Gỗ Cà Phê Homestay","type":"Homestay","stars":3,"rating":"9,5","ratingLabel":"Xuất sắc","reviews":"418 đánh giá","location":"Phường 9, Đà Lạt","distance":"Cách trung tâm 3,2 km","amenities":["Bếp chung","Sân vườn","Cà phê miễn phí"],"freeCancel":"Miễn phí hủy phòng","left":"Còn 2 phòng","price":"720.000₫","oldPrice":"850.000₫","discount":"-15%","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"homestay/homestay-03.webp","tone":"warning","href":"ho-property"},{"name":"Thung Lũng Hoa Villa","type":"Villa","stars":5,"rating":"9,0","ratingLabel":"Tuyệt vời","reviews":"536 đánh giá","location":"Đường Hồ Tùng Mậu, Đà Lạt","distance":"Cách trung tâm 5 km","amenities":["Hồ bơi riêng","Bếp BBQ","View đồi"],"freeCancel":"Miễn phí hủy phòng","price":"3.250.000₫","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"mountain-lodge/lodge-01.webp","tone":"accent","href":"ho-property"},{"name":"Sương Mù Boutique Hotel","type":"Khách sạn","stars":4,"rating":"8,9","ratingLabel":"Rất tốt","reviews":"962 đánh giá","location":"Trung tâm Đà Lạt","distance":"Cách hồ Xuân Hương 600 m","amenities":["Wifi","Bữa sáng","Lễ tân 24h"],"freeCancel":"Miễn phí hủy phòng","price":"1.150.000₫","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"boutique/boutique-03.webp","tone":"chart","href":"ho-property"}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Mây Stay","blocks":[{"block":"ho-search","compact":true,"fields":[{"label":"Điểm đến","value":"Côn Đảo","sub":"Bà Rịa - Vũng Tàu","icon":"MapPin","span":4},{"label":"Nhận phòng","value":"05/12/2026","sub":"Thứ Bảy","icon":"CalendarDays","span":3},{"label":"Trả phòng","value":"07/12/2026","sub":"2 đêm","icon":"CalendarDays","span":3},{"label":"Khách & phòng","value":"2 khách","sub":"1 phòng","icon":"Users","span":3}],"cta":"Tìm lại","href":"ho-results","image":"resort/resort-02.webp"},{"block":"empty","icon":"Hotel","title":"Không còn phòng trống ở Côn Đảo","description":"Ngày 31/12 - 02/01 là dịp cao điểm, các chỗ nghỉ đã kín. Hãy thử đổi ngày hoặc xem những nơi gần đó.","action":"Đổi ngày"},{"block":"chips","items":["Xóa bộ lọc","Dời 1 ngày","Giảm số khách","Cả villa và homestay","Vũng Tàu"],"active":1},{"block":"ho-stays","title":"Còn phòng ở nơi khác","layout":"grid","columns":4,"items":[{"name":"Đồi Thông Retreat & Spa","type":"Resort","stars":4,"rating":"9,2","ratingLabel":"Tuyệt vời","reviews":"1.284 đánh giá","location":"Phường 3, Đà Lạt","distance":"Cách chợ 1,8 km","amenities":["Hồ bơi nước nóng","Bữa sáng","Spa"],"freeCancel":"Miễn phí hủy phòng","tag":"Ưu đãi cuối tuần","left":"Còn 3 phòng","price":"1.680.000₫","oldPrice":"1.950.000₫","discount":"-14%","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"pool/pool-05.webp","tone":"success","href":"ho-property"},{"name":"Nhà Gỗ Cà Phê Homestay","type":"Homestay","stars":3,"rating":"9,5","ratingLabel":"Xuất sắc","reviews":"418 đánh giá","location":"Phường 9, Đà Lạt","distance":"Cách trung tâm 3,2 km","amenities":["Bếp chung","Sân vườn","Cà phê miễn phí"],"freeCancel":"Miễn phí hủy phòng","left":"Còn 2 phòng","price":"720.000₫","oldPrice":"850.000₫","discount":"-15%","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"homestay/homestay-03.webp","tone":"warning","href":"ho-property"},{"name":"Thung Lũng Hoa Villa","type":"Villa","stars":5,"rating":"9,0","ratingLabel":"Tuyệt vời","reviews":"536 đánh giá","location":"Đường Hồ Tùng Mậu, Đà Lạt","distance":"Cách trung tâm 5 km","amenities":["Hồ bơi riêng","Bếp BBQ","View đồi"],"freeCancel":"Miễn phí hủy phòng","price":"3.250.000₫","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"mountain-lodge/lodge-01.webp","tone":"accent","href":"ho-property"},{"name":"Sương Mù Boutique Hotel","type":"Khách sạn","stars":4,"rating":"8,9","ratingLabel":"Rất tốt","reviews":"962 đánh giá","location":"Trung tâm Đà Lạt","distance":"Cách hồ Xuân Hương 600 m","amenities":["Wifi","Bữa sáng","Lễ tân 24h"],"freeCancel":"Miễn phí hủy phòng","price":"1.150.000₫","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"boutique/boutique-03.webp","tone":"chart","href":"ho-property"}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

@@ -25,6 +25,34 @@
           }
         }
       ]
+    },
+    {
+      "block": "photo-cards",
+      "title": "Bắt đầu với một mẫu xe",
+      "columns": 3,
+      "items": [
+        {
+          "image": "va-cars/coupe.webp",
+          "title": "Quartz GT",
+          "text": "520 km · 0–100 km/h trong 4,2 giây",
+          "meta": "Fastback · 1,49 tỷ ₫",
+          "href": "va-quartz"
+        },
+        {
+          "image": "va-cars/suv.webp",
+          "title": "Tidal X",
+          "text": "480 km · năm chỗ, ghế sau gập phẳng",
+          "meta": "SUV · 1,28 tỷ ₫",
+          "href": "va-tidal"
+        },
+        {
+          "image": "va-cars/sedan.webp",
+          "title": "Lumen S",
+          "text": "560 km · kính cách âm, hàng sau rộng",
+          "meta": "Sedan · 1,19 tỷ ₫",
+          "href": "va-lumen"
+        }
+      ]
     }
   ]
 }

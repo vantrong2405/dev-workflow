@@ -84,6 +84,14 @@
       ]
     },
     {
+      "block": "banner",
+      "tone": "success",
+      "icon": "CircleCheck",
+      "title": "Đơn hàng đã giao thành công",
+      "description": "Giao đến Nguyễn Minh An lúc 09:12 ngày 28/11/2026. Kiểm tra hàng và đánh giá để giúp người mua khác.",
+      "action": "Đánh giá"
+    },
+    {
       "block": "address",
       "title": "Địa chỉ nhận hàng",
       "name": "Nguyễn Minh An",

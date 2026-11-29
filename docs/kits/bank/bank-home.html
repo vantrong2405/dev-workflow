@@ -57,35 +57,353 @@
             </p>
             <h1 data-bind="$.blocks.0.title">Ngân hàng trong tầm tay
             </h1>
-            <p class="fx-desc" data-bind="$.blocks.0.description">Theo dõi số dư, khoản tiết kiệm và giao dịch hằng ngày trong một nơi.
+            <p class="fx-desc" data-bind="$.blocks.0.description">Mở tài khoản bằng CCCD gắn chip, chuyển tiền 24/7 và gửi tiết kiệm online ngay trên điện thoại.
             </p>
             <div class="fx-actions" data-each="$.blocks.0.actions">
               <a class="fx-btn" data-primary="true" href="bank-accounts.html" data-bind="label" data-item="">Xem tài khoản
               </a>
-              <a class="fx-btn" data-primary="false" href="bank-transfer.html" data-bind="label" data-item="">Xem luồng chuyển tiền
+              <a class="fx-btn" data-primary="false" href="bank-transfer.html" data-bind="label" data-item="">Chuyển tiền
               </a>
             </div>
+            <dl class="fx-stats" data-each="$.blocks.0.stats">
+              <div data-item="">
+                <dt data-bind="value">0₫
+                </dt>
+                <dd data-bind="label">Phí chuyển khoản
+                </dd>
+              </div>
+              <div data-item="">
+                <dt data-bind="value">5,2%/năm
+                </dt>
+                <dd data-bind="label">Tiết kiệm 6 tháng
+                </dd>
+              </div>
+              <div data-item="">
+                <dt data-bind="value">24/7
+                </dt>
+                <dd data-bind="label">Chuyển tiền nhanh
+                </dd>
+              </div>
+            </dl>
           </div>
         </section>
       </div>
       <div data-block="blocks.1" style="display: contents;">
-        <section class="bank-section">
-          <h2 data-bind="$.blocks.1.title">Dịch vụ
-          </h2>
-          <div class="bank-services" data-each="$.blocks.1.items">
-            <a href="bank-accounts.html" data-item="">
-              <span class="bank-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallet" aria-hidden="true" data-icon-from="icon">
-                  <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+        <section class="bk-feature">
+          <div class="bk-feature-media" data-mode="phone">
+            <div class="bk-phone" aria-hidden="true">
+              <div class="bk-phone-bar">
+                <span>9:41
+                </span>
+                <i>
+                </i>
+              </div>
+              <div class="bk-phone-screen">
+                <header>
+                  <b data-bind="$.blocks.1.phone.title">Chào buổi sáng, Minh Thư
+                  </b>
+                  <small data-bind="$.blocks.1.phone.sub">Thứ 6, 27/11/2026
+                  </small>
+                </header>
+                <div class="bk-phone-card">
+                  <small data-bind="$.blocks.1.phone.card.label">Tài khoản thanh toán •••• 0864
+                  </small>
+                  <strong data-bind="$.blocks.1.phone.card.value">24.380.500₫
+                  </strong>
+                  <span data-bind="$.blocks.1.phone.card.note">Tiết kiệm 6 tháng: 60.000.000₫
+                  </span>
+                </div>
+                <div class="bk-phone-actions" data-each="$.blocks.1.phone.actions">
+                  <span data-item="">
+                    <i>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left-right" aria-hidden="true" data-icon-from="icon">
+                        <path d="M8 3 4 7l4 4">
+                      </path>
+                      <path d="M4 7h16">
+                    </path>
+                    <path d="m16 21 4-4-4-4">
+                  </path>
+                  <path d="M20 17H4">
                 </path>
-                <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4">
-              </path>
-            </svg>
+              </svg>
+            </i>
+            <span data-bind="label">Chuyển tiền
+            </span>
           </span>
-          <h3 data-bind="title">Tài khoản và tiết kiệm
-          </h3>
-          <p data-bind="description">Số dư, khoản gửi và ngày đáo hạn.
-          </p>
+          <span data-item="">
+            <i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-qr-code" aria-hidden="true" data-icon-from="icon">
+                <rect width="5" height="5" x="3" y="3" rx="1">
+              </rect>
+              <rect width="5" height="5" x="16" y="3" rx="1">
+            </rect>
+            <rect width="5" height="5" x="3" y="16" rx="1">
+          </rect>
+          <path d="M21 16h-3a2 2 0 0 0-2 2v3">
+        </path>
+        <path d="M21 21v.01">
+      </path>
+      <path d="M12 7v3a2 2 0 0 1-2 2H7">
+    </path>
+    <path d="M3 12h.01">
+  </path>
+  <path d="M12 3h.01">
+</path>
+<path d="M12 16v.01">
+</path>
+<path d="M16 12h1">
+</path>
+<path d="M21 12v.01">
+</path>
+<path d="M12 21v-1">
+</path>
+</svg>
+</i>
+<span data-bind="label">Quét QR
+</span>
+</span>
+<span data-item="">
+  <i>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-piggy-bank" aria-hidden="true" data-icon-from="icon">
+      <path d="M11 17h3v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a3.16 3.16 0 0 0 2-2h1a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-1a5 5 0 0 0-2-4V3a4 4 0 0 0-3.2 1.6l-.3.4H11a6 6 0 0 0-6 6v1a5 5 0 0 0 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1z">
+    </path>
+    <path d="M16 10h.01">
+  </path>
+  <path d="M2 8v1a2 2 0 0 0 2 2h1">
+</path>
+</svg>
+</i>
+<span data-bind="label">Tiết kiệm
+</span>
+</span>
+<span data-item="">
+  <i>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card" aria-hidden="true" data-icon-from="icon">
+      <rect width="20" height="14" x="2" y="5" rx="2">
+    </rect>
+    <line x1="2" x2="22" y1="10" y2="10">
+  </line>
+  <path d="M6 14h2">
+</path>
+</svg>
+</i>
+<span data-bind="label">Thẻ
+</span>
+</span>
+</div>
+<ul class="bk-phone-rows" data-each="$.blocks.1.phone.rows">
+  <li data-item="">
+    <span>
+      <b data-bind="title">Chia tiền bữa tối
+      </b>
+      <small data-bind="meta">27/11 · Nguyễn Minh An
+      </small>
+    </span>
+    <em data-tone="out" data-bind="amount">−850.000₫
+    </em>
+  </li>
+  <li data-item="">
+    <span>
+      <b data-bind="title">Lương tháng 11
+      </b>
+      <small data-bind="meta">25/11 · Công ty Sao Mai
+      </small>
+    </span>
+    <em data-tone="in" data-bind="amount">+18.500.000₫
+    </em>
+  </li>
+  <li data-item="">
+    <span>
+      <b data-bind="title">Cà phê Cây Me
+      </b>
+      <small data-bind="meta">24/11 · Quét QR
+      </small>
+    </span>
+    <em data-tone="out" data-bind="amount">−72.000₫
+    </em>
+  </li>
+  <li data-item="">
+    <span>
+      <b data-bind="title">Cước Internet tháng 11
+      </b>
+      <small data-bind="meta">22/11 · Hóa đơn tự động
+      </small>
+    </span>
+    <em data-tone="out" data-bind="amount">−255.000₫
+    </em>
+  </li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bk-feature-copy">
+  <p class="bk-kicker" data-bind="$.blocks.1.eyebrow">Ứng dụng Hải Đăng
+  </p>
+  <h2 data-bind="$.blocks.1.title">Số dư, thẻ và tiết kiệm trên một màn hình
+  </h2>
+  <p data-bind="$.blocks.1.text">Mở ứng dụng là thấy ngay tiền khả dụng, khoản tiết kiệm sắp đáo hạn và bốn giao dịch gần nhất. Không cần vào từng mục để kiểm tra.
+  </p>
+  <ul data-each="$.blocks.1.bullets">
+    <li data-item="">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5">
+      </path>
+    </svg>
+    <span data-bind=".">Thông báo biến động số dư ngay khi tiền vào, tiền ra
+    </span>
+  </li>
+  <li data-item="">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+      <path d="M20 6 9 17l-5-5">
+    </path>
+  </svg>
+  <span data-bind=".">Khóa thẻ tạm thời bằng một chạm khi để quên ví
+  </span>
+</li>
+<li data-item="">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+    <path d="M20 6 9 17l-5-5">
+  </path>
+</svg>
+<span data-bind=".">Xem lại sao kê 12 tháng, tải file PDF
+</span>
+</li>
+</ul>
+<div class="press-actions" data-each="$.blocks.1.actions">
+  <a class="press-action" data-primary="true" href="bank-accounts.html" data-item="">
+    <span data-bind="label">Xem tài khoản
+    </span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+      <path d="M5 12h14">
+    </path>
+    <path d="m12 5 7 7-7 7">
+  </path>
+</svg>
+</a>
+<a class="press-action" href="bank-activity.html" data-item="">
+  <span data-bind="label">Lịch sử giao dịch
+  </span>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+    <path d="M5 12h14">
+  </path>
+  <path d="m12 5 7 7-7 7">
+</path>
+</svg>
+</a>
+</div>
+</div>
+</section>
+</div>
+<div data-block="blocks.2" style="display: contents;">
+  <section class="bk-feature" data-reverse="true">
+    <div class="bk-feature-media" data-mode="both">
+      <img class="pic-img " data-photo="bank-life/qr-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/bank-life/qr-01.webp" data-bind="$.blocks.2.image">
+      <div class="bk-phone" aria-hidden="true">
+        <div class="bk-phone-bar">
+          <span>9:41
+          </span>
+          <i>
+          </i>
+        </div>
+        <div class="bk-phone-screen">
+          <header>
+            <b data-bind="$.blocks.2.phone.title">Kiểm tra giao dịch
+            </b>
+            <small data-bind="$.blocks.2.phone.sub">Bước 2/3
+            </small>
+          </header>
+          <div class="bk-phone-card">
+            <small data-bind="$.blocks.2.phone.card.label">Chuyển tới NGUYỄN MINH AN
+            </small>
+            <strong data-bind="$.blocks.2.phone.card.value">850.000₫
+            </strong>
+          </div>
+          <dl class="bk-phone-fields" data-each="$.blocks.2.phone.fields">
+            <div data-item="">
+              <dt data-bind="label">Tài khoản nhận
+              </dt>
+              <dd data-bind="value">•••• 4206
+              </dd>
+            </div>
+            <div data-item="">
+              <dt data-bind="label">Nội dung
+              </dt>
+              <dd data-bind="value">Chia tiền bữa tối
+              </dd>
+            </div>
+            <div data-item="">
+              <dt data-bind="label">Phí
+              </dt>
+              <dd data-bind="value">0₫
+              </dd>
+            </div>
+          </dl>
+          <span class="bk-phone-button" data-bind="$.blocks.2.phone.button">Xác nhận bằng Smart OTP
+          </span>
+        </div>
+      </div>
+    </div>
+    <div class="bk-feature-copy">
+      <p class="bk-kicker" data-bind="$.blocks.2.eyebrow">Chuyển tiền
+      </p>
+      <h2 data-bind="$.blocks.2.title">Quét mã QR ở quán, chuyển cho bạn bè trong vài giây
+      </h2>
+      <p data-bind="$.blocks.2.text">Nhập số tài khoản hoặc quét mã QR, kiểm tra lại tên người nhận rồi xác nhận bằng Smart OTP. Chuyển nhanh 24/7 tới các ngân hàng trong nước.
+      </p>
+      <ul data-each="$.blocks.2.bullets">
+        <li data-item="">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5">
+          </path>
+        </svg>
+        <span data-bind=".">Miễn phí chuyển khoản trong nước, không giới hạn số lần
+        </span>
+      </li>
+      <li data-item="">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+          <path d="M20 6 9 17l-5-5">
+        </path>
+      </svg>
+      <span data-bind=".">Hiện đúng tên chủ tài khoản trước khi xác nhận
+      </span>
+    </li>
+    <li data-item="">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5">
+      </path>
+    </svg>
+    <span data-bind=".">Lưu người nhận thường xuyên, chia tiền theo nhóm
+    </span>
+  </li>
+</ul>
+<div class="press-actions">
+  <a class="press-action" data-primary="true" href="bank-transfer.html">
+    <span data-bind="$.blocks.2.actions.0.label">Thử luồng chuyển tiền
+    </span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+      <path d="M5 12h14">
+    </path>
+    <path d="m12 5 7 7-7 7">
+  </path>
+</svg>
+</a>
+</div>
+</div>
+</section>
+</div>
+<div data-block="blocks.3" style="display: contents;">
+  <section class="bk-rates">
+    <div class="bk-rates-copy">
+      <p class="bk-kicker" data-bind="$.blocks.3.eyebrow">Tiết kiệm online
+      </p>
+      <h2 data-bind="$.blocks.3.title">Lãi suất tiết kiệm online
+      </h2>
+      <p data-bind="$.blocks.3.text">Gửi từ 1.000.000₫ ngay trên ứng dụng, chọn lĩnh lãi cuối kỳ hoặc hằng tháng. Cần tiền gấp có thể tất toán trước hạn, hưởng lãi không kỳ hạn.
+      </p>
+      <div class="press-actions">
+        <a class="press-action" href="bank-accounts.html">
+          <span data-bind="$.blocks.3.action.label">Xem khoản tiết kiệm của bạn
+          </span>
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
             <path d="M5 12h14">
           </path>
@@ -93,60 +411,599 @@
         </path>
       </svg>
     </a>
-    <a href="bank-transfer.html" data-item="">
-      <span class="bank-icon">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left-right" aria-hidden="true" data-icon-from="icon">
-          <path d="M8 3 4 7l4 4">
-        </path>
-        <path d="M4 7h16">
-      </path>
-      <path d="m16 21 4-4-4-4">
-    </path>
-    <path d="M20 17H4">
-  </path>
-</svg>
-</span>
-<h3 data-bind="title">Chuyển tiền
-</h3>
-<p data-bind="description">Thông tin người nhận, kiểm tra và biên nhận.
-</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
-  <path d="M5 12h14">
-</path>
-<path d="m12 5 7 7-7 7">
-</path>
-</svg>
-</a>
-<a href="bank-activity.html" data-item="">
-  <span class="bank-icon">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-receipt-text" aria-hidden="true" data-icon-from="icon">
-      <path d="M13 16H8">
-    </path>
-    <path d="M14 8H8">
-  </path>
-  <path d="M16 12H8">
-</path>
-<path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z">
-</path>
-</svg>
-</span>
-<h3 data-bind="title">Lịch sử giao dịch
-</h3>
-<p data-bind="description">Các khoản tiền ra và tiền vào.
-</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
-  <path d="M5 12h14">
-</path>
-<path d="m12 5 7 7-7 7">
-</path>
-</svg>
-</a>
+  </div>
+</div>
+<div class="bk-rates-table">
+  <table>
+    <thead>
+      <tr data-each="$.blocks.3.columns">
+        <th scope="col" data-bind="." data-item="">Kỳ hạn
+        </th>
+        <th scope="col" data-bind="." data-item="">Lĩnh lãi hằng tháng
+        </th>
+        <th scope="col" data-bind="." data-item="">Lĩnh lãi cuối kỳ
+        </th>
+      </tr>
+    </thead>
+    <tbody data-each="$.blocks.3.rows">
+      <tr data-item="">
+        <th scope="row" data-bind="0">1 tháng
+        </th>
+        <td data-bind="1">—
+        </td>
+        <td data-bind="2">3,10%
+        </td>
+      </tr>
+      <tr data-item="">
+        <th scope="row" data-bind="0">3 tháng
+        </th>
+        <td data-bind="1">3,40%
+        </td>
+        <td data-bind="2">3,50%
+        </td>
+      </tr>
+      <tr data-on="true" data-item="">
+        <th scope="row" data-bind="0">6 tháng
+        </th>
+        <td data-bind="1">5,10%
+        </td>
+        <td data-bind="2">5,20%
+        </td>
+      </tr>
+      <tr data-item="">
+        <th scope="row" data-bind="0">9 tháng
+        </th>
+        <td data-bind="1">5,20%
+        </td>
+        <td data-bind="2">5,30%
+        </td>
+      </tr>
+      <tr data-item="">
+        <th scope="row" data-bind="0">12 tháng
+        </th>
+        <td data-bind="1">5,60%
+        </td>
+        <td data-bind="2">5,80%
+        </td>
+      </tr>
+      <tr data-item="">
+        <th scope="row" data-bind="0">24 tháng
+        </th>
+        <td data-bind="1">5,80%
+        </td>
+        <td data-bind="2">6,00%
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p data-bind="$.blocks.3.note">%/năm, khách hàng cá nhân gửi online. Cập nhật 27/11/2026, có thể thay đổi theo từng thời điểm.
+  </p>
 </div>
 </section>
+</div>
+<div data-block="blocks.4" style="display: contents;">
+  <section class="bk-steps">
+    <header>
+      <p class="bk-kicker" data-bind="$.blocks.4.eyebrow">Mở tài khoản
+      </p>
+      <h2 data-bind="$.blocks.4.title">Mở tài khoản trong khoảng 5 phút, không cần ra quầy
+      </h2>
+      <p data-bind="$.blocks.4.text">Chuẩn bị CCCD gắn chip và điện thoại có NFC. Số tài khoản dùng được ngay sau bước cuối.
+      </p>
+    </header>
+    <ol data-each="$.blocks.4.items">
+      <li data-item="">
+        <div class="bk-steps-shot">
+          <div class="bk-phone" aria-hidden="true">
+            <div class="bk-phone-bar">
+              <span>9:41
+              </span>
+              <i>
+              </i>
+            </div>
+            <div class="bk-phone-screen">
+              <header>
+                <b data-bind="phone.title">Xác minh danh tính
+                </b>
+                <small data-bind="phone.sub">Bước 1/3
+                </small>
+              </header>
+              <dl class="bk-phone-fields" data-each="phone.fields">
+                <div data-item="">
+                  <dt data-bind="label">Họ và tên
+                  </dt>
+                  <dd data-bind="value">TRẦN MINH THƯ
+                  </dd>
+                </div>
+                <div data-item="">
+                  <dt data-bind="label">Số CCCD
+                  </dt>
+                  <dd data-bind="value">079 •••• 2918
+                  </dd>
+                </div>
+                <div data-item="">
+                  <dt data-bind="label">Ngày sinh
+                  </dt>
+                  <dd data-bind="value">14/03/1996
+                  </dd>
+                </div>
+                <div data-item="">
+                  <dt data-bind="label">Quê quán
+                  </dt>
+                  <dd data-bind="value">Đà Nẵng
+                  </dd>
+                </div>
+              </dl>
+              <span class="bk-phone-button" data-bind="phone.button">Tiếp tục
+              </span>
+            </div>
+          </div>
+        </div>
+        <span class="bk-steps-n">01
+        </span>
+        <h3 data-bind="title">Quét CCCD gắn chip
+        </h3>
+        <p data-bind="text">Áp CCCD vào mặt sau điện thoại để đọc chip, thông tin cá nhân được điền sẵn.
+        </p>
+      </li>
+      <li data-item="">
+        <div class="bk-steps-shot">
+          <div class="bk-phone" aria-hidden="true">
+            <div class="bk-phone-bar">
+              <span>9:41
+              </span>
+              <i>
+              </i>
+            </div>
+            <div class="bk-phone-screen">
+              <header>
+                <b data-bind="phone.title">Nhập mã xác thực
+                </b>
+                <small data-bind="phone.sub">Đã gửi tới 090 ••• 0864
+                </small>
+              </header>
+              <div class="bk-phone-code">
+                <span>4
+                </span>
+                <span>8
+                </span>
+                <span>2
+                </span>
+                <span>9
+                </span>
+                <span>1
+                </span>
+                <span>5
+                </span>
+              </div>
+              <span class="bk-phone-button" data-bind="phone.button">Xác nhận
+              </span>
+            </div>
+          </div>
+        </div>
+        <span class="bk-steps-n">02
+        </span>
+        <h3 data-bind="title">Xác nhận số điện thoại
+        </h3>
+        <p data-bind="text">Nhập mã OTP gửi tới số điện thoại chính chủ để kích hoạt Smart OTP.
+        </p>
+      </li>
+      <li data-item="">
+        <div class="bk-steps-shot">
+          <div class="bk-phone" aria-hidden="true">
+            <div class="bk-phone-bar">
+              <span>9:41
+              </span>
+              <i>
+              </i>
+            </div>
+            <div class="bk-phone-screen">
+              <header>
+                <b data-bind="title">Chọn số tài khoản
+                </b>
+                <small data-bind="phone.sub">Bước 3/3
+                </small>
+              </header>
+              <ul class="bk-phone-rows" data-each="phone.rows">
+                <li data-item="">
+                  <span>
+                    <b data-bind="title">0901 0864
+                    </b>
+                    <small data-bind="meta">Theo số điện thoại
+                    </small>
+                  </span>
+                  <em data-bind="amount">Miễn phí
+                  </em>
+                </li>
+                <li data-item="">
+                  <span>
+                    <b data-bind="title">1403 1996
+                    </b>
+                    <small data-bind="meta">Theo ngày sinh
+                    </small>
+                  </span>
+                  <em data-bind="amount">Miễn phí
+                  </em>
+                </li>
+                <li data-item="">
+                  <span>
+                    <b data-bind="title">8686 6868
+                    </b>
+                    <small data-bind="meta">Số đẹp
+                    </small>
+                  </span>
+                  <em data-bind="amount">990.000₫
+                  </em>
+                </li>
+              </ul>
+              <span class="bk-phone-button" data-bind="phone.button">Hoàn tất mở tài khoản
+              </span>
+            </div>
+          </div>
+        </div>
+        <span class="bk-steps-n">03
+        </span>
+        <h3 data-bind="phone.title">Chọn số tài khoản
+        </h3>
+        <p data-bind="text">Lấy số ngẫu nhiên miễn phí hoặc chọn số theo ngày sinh, số điện thoại.
+        </p>
+      </li>
+    </ol>
+  </section>
+</div>
+<div data-block="blocks.5" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <p class="st-kicker" data-bind="$.blocks.5.eyebrow">Sản phẩm
+        </p>
+        <h2 data-bind="$.blocks.5.title">Cho chi tiêu hằng ngày và những khoản để dành
+        </h2>
+      </div>
+    </header>
+    <div class="st-cards" data-variant="card" style="--st-cols: 4;" data-each="$.blocks.5.items">
+      <a class="st-card" href="bank-accounts.html" data-item="">
+        <span class="st-card-media">
+          <img class="pic-img " data-photo="bank-life/phone-02.webp" alt="Thẻ ghi nợ nội địa" loading="lazy" decoding="async" src="assets/photos/bank-life/phone-02.webp" data-bind="image">
+        </span>
+        <span class="st-card-body">
+          <small data-bind="meta">Miễn phí phát hành
+          </small>
+          <b data-bind="title">Thẻ ghi nợ nội địa
+          </b>
+          <span data-bind="text">Rút tiền, thanh toán chạm tại cửa hàng và mua sắm online.
+          </span>
+        </span>
+      </a>
+      <a class="st-card" href="bank-accounts.html" data-item="">
+        <span class="st-card-media">
+          <img class="pic-img " data-photo="bank-life/couple-01.webp" alt="Tiết kiệm online" loading="lazy" decoding="async" src="assets/photos/bank-life/couple-01.webp" data-bind="image">
+        </span>
+        <span class="st-card-body">
+          <small data-bind="meta">Từ 1.000.000₫
+          </small>
+          <b data-bind="title">Tiết kiệm online
+          </b>
+          <span data-bind="text">Kỳ hạn 1 đến 24 tháng, lãi suất đến 6,00%/năm.
+          </span>
+        </span>
+      </a>
+      <a class="st-card" href="bank-activity.html" data-item="">
+        <span class="st-card-media">
+          <img class="pic-img " data-photo="bank-life/owner-02.webp" alt="Nhận tiền bằng mã QR" loading="lazy" decoding="async" src="assets/photos/bank-life/owner-02.webp" data-bind="image">
+        </span>
+        <span class="st-card-body">
+          <small data-bind="meta">Hộ kinh doanh
+          </small>
+          <b data-bind="title">Nhận tiền bằng mã QR
+          </b>
+          <span data-bind="text">In mã QR tại quầy, báo tiền về bằng loa và thông báo.
+          </span>
+        </span>
+      </a>
+      <a class="st-card" href="bank-transfer.html" data-item="">
+        <span class="st-card-media">
+          <img class="pic-img " data-photo="bank-life/cafe-01.webp" alt="Chạm để trả tiền" loading="lazy" decoding="async" src="assets/photos/bank-life/cafe-01.webp" data-bind="image">
+        </span>
+        <span class="st-card-body">
+          <small data-bind="meta">Thanh toán
+          </small>
+          <b data-bind="title">Chạm để trả tiền
+          </b>
+          <span data-bind="text">Thêm thẻ vào ví điện thoại, chạm máy POS là xong.
+          </span>
+        </span>
+      </a>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.6" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <h2 data-bind="$.blocks.6.title">Khách hàng nói gì
+        </h2>
+      </div>
+    </header>
+    <div class="st-quotes" data-each="$.blocks.6.items">
+      <figure class="st-quote" data-item="">
+        <span class="st-stars" aria-label="5 / 5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+          <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+        </path>
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+        <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+      </path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+</span>
+<blockquote data-bind="quote">Lương về là có thông báo, tôi chuyển ngay 5 triệu sang khoản tiết kiệm 6 tháng. Cả việc đó mất chưa tới một phút.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/woman-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-02.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Trần Minh Thư
+    </b>
+    <small data-bind="role">Nhân viên văn phòng, TP.HCM
+    </small>
+  </span>
+</figcaption>
+</figure>
+<figure class="st-quote" data-item="">
+  <span class="st-stars" aria-label="5 / 5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+</span>
+<blockquote data-bind="quote">Quán tôi dán mã QR ở quầy. Khách trả tiền xong là loa báo, cuối ngày đối soát trên app khỏi cần sổ sách.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/man-07.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-07.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Lê Quốc Bảo
+    </b>
+    <small data-bind="role">Chủ quán cà phê, Đà Nẵng
+    </small>
+  </span>
+</figcaption>
+</figure>
+<figure class="st-quote" data-item="">
+  <span class="st-stars" aria-label="4 / 5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="false">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+</span>
+<blockquote data-bind="quote">Mở tài khoản cho con gái đi học xa chỉ bằng CCCD, không phải xin nghỉ làm để ra quầy.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/woman-05.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-05.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Phạm Thu Hằng
+    </b>
+    <small data-bind="role">Giáo viên, Hà Nội
+    </small>
+  </span>
+</figcaption>
+</figure>
+</div>
+</section>
+</div>
+<div data-block="blocks.7" style="display: contents;">
+  <section class="st-split" data-reverse="false">
+    <div class="st-split-media" data-count="2">
+      <img class="pic-img " data-photo="bank-life/branch-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/bank-life/branch-01.webp" data-bind="$.blocks.7.image">
+      <img class="pic-img " data-photo="bank-life/branches-map.webp" alt="" loading="lazy" decoding="async" src="assets/photos/bank-life/branches-map.webp" data-bind="$.blocks.7.images.0">
+    </div>
+    <div class="st-split-copy">
+      <p class="st-kicker" data-bind="$.blocks.7.eyebrow">Điểm giao dịch
+      </p>
+      <h2 data-bind="$.blocks.7.title">Cần gặp trực tiếp? Ghé 3 chi nhánh của Hải Đăng
+      </h2>
+      <p data-bind="$.blocks.7.text">Đặt lịch trước trên ứng dụng để được chuyên viên tiếp ngay khi đến, không cần bốc số.
+      </p>
+      <ul data-each="$.blocks.7.bullets">
+        <li data-bind="." data-item="">Quận 1 · 86 Lê Thánh Tôn, TP.HCM · 08:00–17:00
+        </li>
+        <li data-bind="." data-item="">Hoàn Kiếm · 21 Lý Thường Kiệt, Hà Nội · 08:00–17:00
+        </li>
+        <li data-bind="." data-item="">Hải Châu · 112 Bạch Đằng, Đà Nẵng · 08:00–16:30
+        </li>
+        <li data-bind="." data-item="">Thứ 7 mở cửa buổi sáng, 08:00–11:30
+        </li>
+      </ul>
+      <div class="st-actions">
+        <a class="st-btn" data-primary="true" href="bank-accounts.html" data-bind="$.blocks.7.actions.0.label">Đặt lịch hẹn
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.8" style="display: contents;">
+  <section class="st-faq">
+    <div>
+      <h2 data-bind="$.blocks.8.title">Câu hỏi thường gặp
+      </h2>
+      <p data-bind="$.blocks.8.description">Không thấy câu trả lời? Gọi tổng đài 1900 6868, 24/7.
+      </p>
+    </div>
+    <div class="st-faq-list" data-each="$.blocks.8.items">
+      <details open="" data-item="">
+        <summary>
+          <span data-bind="q">Mở tài khoản online cần những gì?
+          </span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+            <path d="m6 9 6 6 6-6">
+          </path>
+        </svg>
+      </summary>
+      <p data-bind="a">CCCD gắn chip còn hạn, điện thoại có NFC và số điện thoại chính chủ. Toàn bộ thực hiện trên ứng dụng trong khoảng 5 phút.
+      </p>
+    </details>
+    <details data-item="">
+      <summary>
+        <span data-bind="q">Chuyển khoản có mất phí không?
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+          <path d="m6 9 6 6 6-6">
+        </path>
+      </svg>
+    </summary>
+    <p data-bind="a">Chuyển khoản trong nước qua ứng dụng miễn phí, không giới hạn số lần. Hạn mức mặc định 100.000.000₫ mỗi ngày, có thể điều chỉnh trong cài đặt.
+    </p>
+  </details>
+  <details data-item="">
+    <summary>
+      <span data-bind="q">Tất toán tiết kiệm trước hạn thì sao?
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+        <path d="m6 9 6 6 6-6">
+      </path>
+    </svg>
+  </summary>
+  <p data-bind="a">Bạn tất toán được bất cứ lúc nào trên ứng dụng. Phần lãi khi tất toán trước hạn tính theo lãi suất không kỳ hạn.
+  </p>
+</details>
+<details data-item="">
+  <summary>
+    <span data-bind="q">Mất điện thoại thì làm gì?
+    </span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+      <path d="m6 9 6 6 6-6">
+    </path>
+  </svg>
+</summary>
+<p data-bind="a">Gọi 1900 6868 để khóa tài khoản ngân hàng điện tử ngay, sau đó đăng nhập trên thiết bị mới và xác thực lại bằng CCCD.
+</p>
+</details>
+</div>
+</section>
+</div>
+<div data-block="blocks.9" style="display: contents;">
+  <section class="st-cta" data-photo="yes">
+    <img class="pic-img st-cta-bg" data-photo="bank-life/couple-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/bank-life/couple-02.webp" data-bind="$.blocks.9.image">
+    <div>
+      <p class="st-eyebrow" data-bind="$.blocks.9.eyebrow">Ứng dụng Hải Đăng
+      </p>
+      <h2 data-bind="$.blocks.9.title">Tải ứng dụng, mở tài khoản ngay hôm nay
+      </h2>
+      <p data-bind="$.blocks.9.text">Có trên iOS và Android. Mở tài khoản và nhận thẻ ghi nợ phi vật lý trong khoảng 5 phút.
+      </p>
+      <div class="st-actions" data-each="$.blocks.9.actions">
+        <a class="st-btn" data-primary="true" href="bank-accounts.html" data-bind="label" data-item="">Xem tài khoản
+        </a>
+        <a class="st-btn" data-primary="false" href="bank-transfer.html" data-bind="label" data-item="">Chuyển tiền
+        </a>
+      </div>
+    </div>
+  </section>
 </div>
 </div>
 </div>
 </main>
+<footer class="mk-footer">
+  <div class="mk-wrap">
+    <div class="mk-footer-brand">
+      <span class="logo logo-md " data-mark="columns">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2 2 9v3h28V9z">
+        </path>
+        <rect class="l2" x="4.500" y="14" width="4.500" height="11">
+      </rect>
+      <rect class="l2" x="13.750" y="14" width="4.500" height="11">
+    </rect>
+    <rect class="l2" x="23" y="14" width="4.500" height="11">
+  </rect>
+  <rect x="2" y="27" width="28" height="3.500" rx="1">
+</rect>
+</svg>
+<b class="logo-word">Hải Đăng
+</b>
+</span>
+<p>Ngân hàng số Hải Đăng. Tổng đài 1900 6868, hoạt động 24/7.
+</p>
+</div>
+<div>
+  <h4>Cá nhân
+  </h4>
+  <span>Tài khoản thanh toán
+  </span>
+  <span>Thẻ ghi nợ
+  </span>
+  <span>Tiết kiệm online
+  </span>
+  <span>Chuyển tiền
+  </span>
+</div>
+<div>
+  <h4>Hộ kinh doanh
+  </h4>
+  <span>Nhận tiền bằng QR
+  </span>
+  <span>Loa báo tiền
+  </span>
+  <span>Đối soát cuối ngày
+  </span>
+</div>
+<div>
+  <h4>Hỗ trợ
+  </h4>
+  <span>Biểu phí
+  </span>
+  <span>Lãi suất
+  </span>
+  <span>Điểm giao dịch
+  </span>
+  <span>Câu hỏi thường gặp
+  </span>
+</div>
+</div>
+</footer>
 </div>
 </div>
 </div>
@@ -394,7 +1251,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Hải Đăng","blocks":[{"kind":"bank-card","block":"fx-stage","eyebrow":"Ngân hàng số · Bản mẫu","title":"Ngân hàng trong tầm tay","description":"Theo dõi số dư, khoản tiết kiệm và giao dịch hằng ngày trong một nơi.","actions":[{"label":"Xem tài khoản","href":"bank-accounts","primary":true},{"label":"Xem luồng chuyển tiền","href":"bank-transfer"}],"height":520},{"block":"bank-services","title":"Dịch vụ","items":[{"title":"Tài khoản và tiết kiệm","description":"Số dư, khoản gửi và ngày đáo hạn.","icon":"Wallet","href":"bank-accounts"},{"title":"Chuyển tiền","description":"Thông tin người nhận, kiểm tra và biên nhận.","icon":"ArrowLeftRight","href":"bank-transfer"},{"title":"Lịch sử giao dịch","description":"Các khoản tiền ra và tiền vào.","icon":"ReceiptText","href":"bank-activity"}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Hải Đăng","blocks":[{"kind":"bank-card","block":"fx-stage","eyebrow":"Ngân hàng số · Bản mẫu","title":"Ngân hàng trong tầm tay","description":"Mở tài khoản bằng CCCD gắn chip, chuyển tiền 24/7 và gửi tiết kiệm online ngay trên điện thoại.","actions":[{"label":"Xem tài khoản","href":"bank-accounts","primary":true},{"label":"Chuyển tiền","href":"bank-transfer"}],"stats":[{"value":"0₫","label":"Phí chuyển khoản"},{"value":"5,2%/năm","label":"Tiết kiệm 6 tháng"},{"value":"24/7","label":"Chuyển tiền nhanh"}],"height":520},{"block":"bk-feature","eyebrow":"Ứng dụng Hải Đăng","title":"Số dư, thẻ và tiết kiệm trên một màn hình","text":"Mở ứng dụng là thấy ngay tiền khả dụng, khoản tiết kiệm sắp đáo hạn và bốn giao dịch gần nhất. Không cần vào từng mục để kiểm tra.","bullets":["Thông báo biến động số dư ngay khi tiền vào, tiền ra","Khóa thẻ tạm thời bằng một chạm khi để quên ví","Xem lại sao kê 12 tháng, tải file PDF"],"actions":[{"label":"Xem tài khoản","href":"bank-accounts","primary":true},{"label":"Lịch sử giao dịch","href":"bank-activity"}],"phone":{"title":"Chào buổi sáng, Minh Thư","sub":"Thứ 6, 27/11/2026","card":{"label":"Tài khoản thanh toán •••• 0864","value":"24.380.500₫","note":"Tiết kiệm 6 tháng: 60.000.000₫"},"actions":[{"label":"Chuyển tiền","icon":"ArrowLeftRight"},{"label":"Quét QR","icon":"QrCode"},{"label":"Tiết kiệm","icon":"PiggyBank"},{"label":"Thẻ","icon":"CreditCard"}],"rows":[{"title":"Chia tiền bữa tối","meta":"27/11 · Nguyễn Minh An","amount":"−850.000₫","tone":"out"},{"title":"Lương tháng 11","meta":"25/11 · Công ty Sao Mai","amount":"+18.500.000₫","tone":"in"},{"title":"Cà phê Cây Me","meta":"24/11 · Quét QR","amount":"−72.000₫","tone":"out"},{"title":"Cước Internet tháng 11","meta":"22/11 · Hóa đơn tự động","amount":"−255.000₫","tone":"out"}]}},{"block":"bk-feature","eyebrow":"Chuyển tiền","title":"Quét mã QR ở quán, chuyển cho bạn bè trong vài giây","text":"Nhập số tài khoản hoặc quét mã QR, kiểm tra lại tên người nhận rồi xác nhận bằng Smart OTP. Chuyển nhanh 24/7 tới các ngân hàng trong nước.","bullets":["Miễn phí chuyển khoản trong nước, không giới hạn số lần","Hiện đúng tên chủ tài khoản trước khi xác nhận","Lưu người nhận thường xuyên, chia tiền theo nhóm"],"actions":[{"label":"Thử luồng chuyển tiền","href":"bank-transfer","primary":true}],"image":"bank-life/qr-01.webp","phone":{"title":"Kiểm tra giao dịch","sub":"Bước 2/3","card":{"label":"Chuyển tới NGUYỄN MINH AN","value":"850.000₫"},"fields":[{"label":"Tài khoản nhận","value":"•••• 4206"},{"label":"Nội dung","value":"Chia tiền bữa tối"},{"label":"Phí","value":"0₫"}],"button":"Xác nhận bằng Smart OTP"},"reverse":true},{"block":"bk-rates","eyebrow":"Tiết kiệm online","title":"Lãi suất tiết kiệm online","text":"Gửi từ 1.000.000₫ ngay trên ứng dụng, chọn lĩnh lãi cuối kỳ hoặc hằng tháng. Cần tiền gấp có thể tất toán trước hạn, hưởng lãi không kỳ hạn.","columns":["Kỳ hạn","Lĩnh lãi hằng tháng","Lĩnh lãi cuối kỳ"],"rows":[["1 tháng","—","3,10%"],["3 tháng","3,40%","3,50%"],["6 tháng","5,10%","5,20%"],["9 tháng","5,20%","5,30%"],["12 tháng","5,60%","5,80%"],["24 tháng","5,80%","6,00%"]],"highlight":2,"note":"%/năm, khách hàng cá nhân gửi online. Cập nhật 27/11/2026, có thể thay đổi theo từng thời điểm.","action":{"label":"Xem khoản tiết kiệm của bạn","href":"bank-accounts"}},{"block":"bk-steps","eyebrow":"Mở tài khoản","title":"Mở tài khoản trong khoảng 5 phút, không cần ra quầy","text":"Chuẩn bị CCCD gắn chip và điện thoại có NFC. Số tài khoản dùng được ngay sau bước cuối.","items":[{"title":"Quét CCCD gắn chip","text":"Áp CCCD vào mặt sau điện thoại để đọc chip, thông tin cá nhân được điền sẵn.","phone":{"title":"Xác minh danh tính","sub":"Bước 1/3","fields":[{"label":"Họ và tên","value":"TRẦN MINH THƯ"},{"label":"Số CCCD","value":"079 •••• 2918"},{"label":"Ngày sinh","value":"14/03/1996"},{"label":"Quê quán","value":"Đà Nẵng"}],"button":"Tiếp tục"}},{"title":"Xác nhận số điện thoại","text":"Nhập mã OTP gửi tới số điện thoại chính chủ để kích hoạt Smart OTP.","phone":{"title":"Nhập mã xác thực","sub":"Đã gửi tới 090 ••• 0864","code":"482915","button":"Xác nhận"}},{"title":"Chọn số tài khoản","text":"Lấy số ngẫu nhiên miễn phí hoặc chọn số theo ngày sinh, số điện thoại.","phone":{"title":"Chọn số tài khoản","sub":"Bước 3/3","rows":[{"title":"0901 0864","meta":"Theo số điện thoại","amount":"Miễn phí"},{"title":"1403 1996","meta":"Theo ngày sinh","amount":"Miễn phí"},{"title":"8686 6868","meta":"Số đẹp","amount":"990.000₫"}],"button":"Hoàn tất mở tài khoản"}}]},{"block":"photo-cards","eyebrow":"Sản phẩm","title":"Cho chi tiêu hằng ngày và những khoản để dành","columns":4,"items":[{"image":"bank-life/phone-02.webp","title":"Thẻ ghi nợ nội địa","text":"Rút tiền, thanh toán chạm tại cửa hàng và mua sắm online.","meta":"Miễn phí phát hành","href":"bank-accounts"},{"image":"bank-life/couple-01.webp","title":"Tiết kiệm online","text":"Kỳ hạn 1 đến 24 tháng, lãi suất đến 6,00%/năm.","meta":"Từ 1.000.000₫","href":"bank-accounts"},{"image":"bank-life/owner-02.webp","title":"Nhận tiền bằng mã QR","text":"In mã QR tại quầy, báo tiền về bằng loa và thông báo.","meta":"Hộ kinh doanh","href":"bank-activity"},{"image":"bank-life/cafe-01.webp","title":"Chạm để trả tiền","text":"Thêm thẻ vào ví điện thoại, chạm máy POS là xong.","meta":"Thanh toán","href":"bank-transfer"}]},{"block":"testimonials","title":"Khách hàng nói gì","items":[{"quote":"Lương về là có thông báo, tôi chuyển ngay 5 triệu sang khoản tiết kiệm 6 tháng. Cả việc đó mất chưa tới một phút.","name":"Trần Minh Thư","role":"Nhân viên văn phòng, TP.HCM","image":"face/woman-02.webp","rating":5},{"quote":"Quán tôi dán mã QR ở quầy. Khách trả tiền xong là loa báo, cuối ngày đối soát trên app khỏi cần sổ sách.","name":"Lê Quốc Bảo","role":"Chủ quán cà phê, Đà Nẵng","image":"face/man-07.webp","rating":5},{"quote":"Mở tài khoản cho con gái đi học xa chỉ bằng CCCD, không phải xin nghỉ làm để ra quầy.","name":"Phạm Thu Hằng","role":"Giáo viên, Hà Nội","image":"face/woman-05.webp","rating":4}]},{"block":"split","image":"bank-life/branch-01.webp","images":["bank-life/branches-map.webp"],"eyebrow":"Điểm giao dịch","title":"Cần gặp trực tiếp? Ghé 3 chi nhánh của Hải Đăng","text":"Đặt lịch trước trên ứng dụng để được chuyên viên tiếp ngay khi đến, không cần bốc số.","bullets":["Quận 1 · 86 Lê Thánh Tôn, TP.HCM · 08:00–17:00","Hoàn Kiếm · 21 Lý Thường Kiệt, Hà Nội · 08:00–17:00","Hải Châu · 112 Bạch Đằng, Đà Nẵng · 08:00–16:30","Thứ 7 mở cửa buổi sáng, 08:00–11:30"],"actions":[{"label":"Đặt lịch hẹn","href":"bank-accounts","primary":true}]},{"block":"faq","title":"Câu hỏi thường gặp","description":"Không thấy câu trả lời? Gọi tổng đài 1900 6868, 24/7.","items":[{"q":"Mở tài khoản online cần những gì?","a":"CCCD gắn chip còn hạn, điện thoại có NFC và số điện thoại chính chủ. Toàn bộ thực hiện trên ứng dụng trong khoảng 5 phút."},{"q":"Chuyển khoản có mất phí không?","a":"Chuyển khoản trong nước qua ứng dụng miễn phí, không giới hạn số lần. Hạn mức mặc định 100.000.000₫ mỗi ngày, có thể điều chỉnh trong cài đặt."},{"q":"Tất toán tiết kiệm trước hạn thì sao?","a":"Bạn tất toán được bất cứ lúc nào trên ứng dụng. Phần lãi khi tất toán trước hạn tính theo lãi suất không kỳ hạn."},{"q":"Mất điện thoại thì làm gì?","a":"Gọi 1900 6868 để khóa tài khoản ngân hàng điện tử ngay, sau đó đăng nhập trên thiết bị mới và xác thực lại bằng CCCD."}]},{"block":"cta-band","image":"bank-life/couple-02.webp","eyebrow":"Ứng dụng Hải Đăng","title":"Tải ứng dụng, mở tài khoản ngay hôm nay","text":"Có trên iOS và Android. Mở tài khoản và nhận thẻ ghi nợ phi vật lý trong khoảng 5 phút.","actions":[{"label":"Xem tài khoản","href":"bank-accounts","primary":true},{"label":"Chuyển tiền","href":"bank-transfer"}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

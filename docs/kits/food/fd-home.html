@@ -119,272 +119,252 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <div class="mk-carousel">
-          <div class="mk-slides">
-            <a class="mk-slide has-photo mk-on-photo" href="fd-restaurant.html">
-              <img class="pic-img " data-photo="banner-delivery/banner-delivery-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/banner-delivery/banner-delivery-01.webp" data-bind="$.blocks.0.slides.0.image">
-              <div data-fx="steam-bowl" data-fx-config="{}" class="fx-backdrop mk-slide-fx" aria-hidden="true">
-                <div class="fx-host">
-                </div>
+        <section class="st-hero" data-align="left" style="--st-h: 540px;">
+          <img class="pic-img st-hero-bg" data-photo="food-table/spread-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/food-table/spread-03.webp" data-bind="$.blocks.0.image">
+          <div class="st-hero-inner">
+            <div class="st-hero-copy">
+              <p class="st-eyebrow" data-bind="$.blocks.0.eyebrow">Bữa trưa văn phòng · Freeship đơn từ 99.000₫
+              </p>
+              <h1 data-bind="$.blocks.0.title">Cơm trưa nóng hổi, giao tận bàn trong 20 phút
+              </h1>
+              <p class="st-lead" data-bind="$.blocks.0.description">1.200 quán quanh Quận 1 đang nhận đơn. Nhập EMLAN30 để giảm 30.000₫ cho đơn đầu tiên.
+              </p>
+            </div>
+          </div>
+          <div class="st-search" data-each="$.blocks.0.fields">
+            <div data-item="">
+              <small data-bind="label">Giao đến
+              </small>
+              <b data-bind="value">12 Lê Lợi, Quận 1
+              </b>
+            </div>
+            <div data-item="">
+              <small data-bind="label">Thời gian
+              </small>
+              <b data-bind="value">Giao ngay · 20–30 phút
+              </b>
+            </div>
+            <div data-item="">
+              <small data-bind="label">Bạn thèm gì
+              </small>
+              <b data-bind="value">Bún chả, phở, cơm tấm…
+              </b>
+            </div>
+            <span class="st-btn" data-primary="true" data-bind="$.blocks.0.cta">Tìm món
+            </span>
+          </div>
+        </section>
+      </div>
+      <div data-block="blocks.1" style="display: contents;">
+        <section class="mk-card mk-categories">
+          <h2 class="mk-section-title" data-bind="$.blocks.1.title">Hôm nay ăn gì?
+          </h2>
+          <div class="mk-category-grid" data-each="$.blocks.1.items">
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="pho/pho-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/pho/pho-02.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Phở &amp; Bún
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="com-tam/com-tam-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/com-tam/com-tam-03.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Cơm
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="banh-mi/banh-mi-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/banh-mi/banh-mi-04.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Bánh mì
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="bubble-tea/bubble-tea-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/bubble-tea/bubble-tea-04.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Trà sữa
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="pizza/pizza-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/pizza/pizza-03.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Pizza
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="burger/burger-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/burger/burger-04.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Burger &amp; Gà rán
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="sushi/sushi-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/sushi/sushi-02.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Sushi
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="salad/salad-05.webp" alt="" loading="eager" decoding="sync" src="assets/photos/salad/salad-05.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Món chay
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="goi-cuon/goi-cuon-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/goi-cuon/goi-cuon-03.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Ăn vặt
+              </b>
+            </a>
+            <a class="mk-category" href="fd-search.html" data-item="">
+              <span class="mk-cat-photo has-photo">
+                <img class="pic-img " data-photo="che/che-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/che/che-02.webp" data-bind="image">
+              </span>
+              <b data-bind="label">Chè &amp; Kem
+              </b>
+            </a>
+          </div>
+        </section>
+      </div>
+      <div data-block="blocks.2" style="display: contents;">
+        <section class="mk-card mk-vouchers">
+          <h2 class="mk-section-title" data-bind="$.blocks.2.title">Ưu đãi hôm nay
+          </h2>
+          <div class="mk-voucher-row" data-each="$.blocks.2.items">
+            <div class="mk-voucher" data-item="">
+              <div class="mk-voucher-side">
+                <b data-bind="tag">GIẢM GIÁ
+                </b>
               </div>
-              <div class="mk-slide-text">
-                <em data-bind="$.blocks.0.slides.0.eyebrow">Bữa trưa văn phòng
+              <div class="mk-voucher-body">
+                <strong data-bind="value">Giảm 30.000₫
+                </strong>
+                <small data-bind="condition">Đơn từ 129.000₫, mọi quán
+                </small>
+                <em data-bind="expires">HSD 30/11/2026
                 </em>
-                <h2 data-bind="$.blocks.0.slides.0.title">Freeship mọi đơn từ 99k
-                </h2>
-                <p data-bind="$.blocks.0.slides.0.description">Chọn món nóng hổi, giao tận bàn trong 20 phút. Nhập EMLAN30 giảm thêm 30k.
-                </p>
-                <span class="mk-cta">
-                  <span data-bind="$.blocks.0.slides.0.cta">Đặt ngay
-                  </span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-                    <path d="m9 18 6-6-6-6">
-                  </path>
-                </svg>
+              </div>
+              <span class="mk-voucher-action" data-bind="action">Lưu mã
               </span>
             </div>
-          </a>
-          <div class="mk-dots">
-            <i data-on="true">
-            </i>
-            <i data-on="false">
-            </i>
-            <i data-on="false">
-            </i>
+            <div class="mk-voucher" data-item="">
+              <div class="mk-voucher-side">
+                <b data-bind="tag">FREESHIP
+                </b>
+              </div>
+              <div class="mk-voucher-body">
+                <strong data-bind="value">Freeship 0₫
+                </strong>
+                <small data-bind="condition">Đơn từ 79.000₫, quãng đường tới 5 km
+                </small>
+                <em data-bind="expires">HSD 05/12/2026
+                </em>
+              </div>
+              <span class="mk-voucher-action" data-bind="action">Lưu mã
+              </span>
+            </div>
+            <div class="mk-voucher" data-item="">
+              <div class="mk-voucher-side">
+                <b data-bind="tag">VÍ ĐIỆN TỬ
+                </b>
+              </div>
+              <div class="mk-voucher-body">
+                <strong data-bind="value">Giảm 15%
+                </strong>
+                <small data-bind="condition">Tối đa 40.000₫, thanh toán bằng ví
+                </small>
+                <em data-bind="expires">HSD 15/12/2026
+                </em>
+              </div>
+              <span class="mk-voucher-action" data-bind="action">Lưu mã
+              </span>
+            </div>
           </div>
-        </div>
-        <div class="mk-side" data-each="$.blocks.0.side">
-          <a class="mk-side-item has-photo mk-on-photo" href="fd-promos.html" data-item="">
-            <img class="pic-img " data-photo="fried-chicken/fried-chicken-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/fried-chicken/fried-chicken-04.webp" data-bind="image">
-            <div>
-              <b data-bind="title">Mã giảm 30.000₫
-              </b>
-              <small data-bind="subtitle">Cho đơn đầu tiên
-              </small>
-            </div>
-          </a>
-          <a class="mk-side-item has-photo mk-on-photo" href="fd-search.html" data-item="">
-            <img class="pic-img " data-photo="banner-delivery/banner-delivery-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/banner-delivery/banner-delivery-02.webp" data-bind="image">
-            <div>
-              <b data-bind="title">Giao nhanh 15 phút
-              </b>
-              <small data-bind="subtitle">Quán trong bán kính 1 km
-              </small>
-            </div>
-          </a>
-        </div>
+        </section>
       </div>
-    </div>
-    <div data-block="blocks.1" style="display: contents;">
-      <section class="mk-card mk-categories">
-        <h2 class="mk-section-title" data-bind="$.blocks.1.title">Hôm nay ăn gì?
-        </h2>
-        <div class="mk-category-grid" data-each="$.blocks.1.items">
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="pho/pho-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/pho/pho-02.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Phở &amp; Bún
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="com-tam/com-tam-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/com-tam/com-tam-03.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Cơm
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="banh-mi/banh-mi-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/banh-mi/banh-mi-04.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Bánh mì
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="bubble-tea/bubble-tea-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/bubble-tea/bubble-tea-04.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Trà sữa
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="pizza/pizza-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/pizza/pizza-03.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Pizza
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="burger/burger-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/burger/burger-04.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Burger &amp; Gà rán
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="sushi/sushi-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/sushi/sushi-02.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Sushi
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="salad/salad-05.webp" alt="" loading="eager" decoding="sync" src="assets/photos/salad/salad-05.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Món chay
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="goi-cuon/goi-cuon-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/goi-cuon/goi-cuon-03.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Ăn vặt
-            </b>
-          </a>
-          <a class="mk-category" href="fd-search.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="che/che-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/che/che-02.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Chè &amp; Kem
-            </b>
-          </a>
-        </div>
-      </section>
-    </div>
-    <div data-block="blocks.2" style="display: contents;">
-      <section class="mk-card mk-vouchers">
-        <h2 class="mk-section-title" data-bind="$.blocks.2.title">Ưu đãi hôm nay
-        </h2>
-        <div class="mk-voucher-row" data-each="$.blocks.2.items">
-          <div class="mk-voucher" data-item="">
-            <div class="mk-voucher-side">
-              <b data-bind="tag">GIẢM GIÁ
-              </b>
-            </div>
-            <div class="mk-voucher-body">
-              <strong data-bind="value">Giảm 30.000₫
-              </strong>
-              <small data-bind="condition">Đơn từ 129.000₫, mọi quán
-              </small>
-              <em data-bind="expires">HSD 30/11/2026
-              </em>
-            </div>
-            <span class="mk-voucher-action" data-bind="action">Lưu mã
+      <div data-block="blocks.3" style="display: contents;">
+        <section class="fd-section">
+          <header class="co-head">
+            <h2 data-bind="$.blocks.3.title">Quán ngon gần bạn
+            </h2>
+            <span class="co-more">
+              <span data-bind="$.blocks.3.link">Xem tất cả
+              </span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+                <path d="m9 18 6-6-6-6">
+              </path>
+            </svg>
+          </span>
+        </header>
+        <div class="fd-rests" data-layout="grid" data-each="$.blocks.3.items" style="--cols: 4;">
+          <a class="fd-rest" href="fd-restaurant.html" data-closed="false" data-item="">
+            <div class="fd-rest-art">
+              <div class="mk-art pic ">
+                <img class="pic-img " data-photo="pho/pho-01.webp" alt="Phở Gánh Bà Tư" loading="eager" decoding="sync" src="assets/photos/pho/pho-01.webp" data-bind="image">
+              </div>
+              <span class="fd-promo-tag" data-bind="promo">Giảm 20k đơn từ 99k
+              </span>
+              <span class="fd-heart" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart" aria-hidden="true">
+                  <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+                </path>
+              </svg>
             </span>
           </div>
-          <div class="mk-voucher" data-item="">
-            <div class="mk-voucher-side">
-              <b data-bind="tag">FREESHIP
-              </b>
-            </div>
-            <div class="mk-voucher-body">
-              <strong data-bind="value">Freeship 0₫
-              </strong>
-              <small data-bind="condition">Đơn từ 79.000₫, quãng đường tới 5 km
-              </small>
-              <em data-bind="expires">HSD 05/12/2026
-              </em>
-            </div>
-            <span class="mk-voucher-action" data-bind="action">Lưu mã
+          <div class="fd-rest-body">
+            <h3 data-bind="name">Phở Gánh Bà Tư
+            </h3>
+            <small data-bind="cuisine">Phở bò · Phở gà
+            </small>
+            <div class="fd-meta">
+              <span class="co-rate">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true">
+                  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                </path>
+              </svg>
+              <span data-bind="rating">4.8
+              </span>
             </span>
-          </div>
-          <div class="mk-voucher" data-item="">
-            <div class="mk-voucher-side">
-              <b data-bind="tag">VÍ ĐIỆN TỬ
-              </b>
-            </div>
-            <div class="mk-voucher-body">
-              <strong data-bind="value">Giảm 15%
-              </strong>
-              <small data-bind="condition">Tối đa 40.000₫, thanh toán bằng ví
-              </small>
-              <em data-bind="expires">HSD 15/12/2026
-              </em>
-            </div>
-            <span class="mk-voucher-action" data-bind="action">Lưu mã
+            <span class="fd-reviews" data-bind="reviews">(2,3k)
             </span>
-          </div>
-        </div>
-      </section>
-    </div>
-    <div data-block="blocks.3" style="display: contents;">
-      <section class="fd-section">
-        <header class="co-head">
-          <h2 data-bind="$.blocks.3.title">Quán ngon gần bạn
-          </h2>
-          <span class="co-more">
-            <span data-bind="$.blocks.3.link">Xem tất cả
+            <span class="fd-dot" aria-hidden="true">
             </span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-              <path d="m9 18 6-6-6-6">
+            <span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true">
+                <circle cx="12" cy="12" r="10">
+              </circle>
+              <path d="M12 6v6l4 2">
             </path>
           </svg>
+          <span data-bind="eta">15 phút
+          </span>
         </span>
-      </header>
-      <div class="fd-rests" data-layout="grid" style="--cols: 4;" data-each="$.blocks.3.items">
-        <a class="fd-rest" href="fd-restaurant.html" data-closed="false" data-item="">
-          <div class="fd-rest-art">
-            <div class="mk-art pic ">
-              <img class="pic-img " data-photo="pho/pho-01.webp" alt="Phở Gánh Bà Tư" loading="eager" decoding="sync" src="assets/photos/pho/pho-01.webp" data-bind="image">
-            </div>
-            <span class="fd-promo-tag" data-bind="promo">Giảm 20k đơn từ 99k
-            </span>
-            <span class="fd-heart" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart" aria-hidden="true">
-                <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
-              </path>
-            </svg>
-          </span>
-        </div>
-        <div class="fd-rest-body">
-          <h3 data-bind="name">Phở Gánh Bà Tư
-          </h3>
-          <small data-bind="cuisine">Phở bò · Phở gà
-          </small>
-          <div class="fd-meta">
-            <span class="co-rate">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true">
-                <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-              </path>
-            </svg>
-            <span data-bind="rating">4.8
-            </span>
-          </span>
-          <span class="fd-reviews" data-bind="reviews">(2,3k)
-          </span>
-          <span class="fd-dot" aria-hidden="true">
-          </span>
-          <span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true">
-              <circle cx="12" cy="12" r="10">
-            </circle>
-            <path d="M12 6v6l4 2">
-          </path>
-        </svg>
-        <span data-bind="eta">15 phút
+        <span class="fd-dot" aria-hidden="true">
         </span>
-      </span>
-      <span class="fd-dot" aria-hidden="true">
-      </span>
-      <span data-bind="distance">0,8 km
-      </span>
-    </div>
-    <div class="fd-foot">
-      <span class="fd-fee">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bike" aria-hidden="true">
-          <circle cx="18.5" cy="17.5" r="3.5">
+        <span data-bind="distance">0,8 km
+        </span>
+      </div>
+      <div class="fd-foot">
+        <span class="fd-fee">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bike" aria-hidden="true">
+            <circle cx="18.5" cy="17.5" r="3.5">
+          </circle>
+          <circle cx="5.5" cy="17.5" r="3.5">
         </circle>
-        <circle cx="5.5" cy="17.5" r="3.5">
+        <circle cx="15" cy="5" r="1">
       </circle>
-      <circle cx="15" cy="5" r="1">
-    </circle>
-    <path d="M12 17.5V14l-3-3 4-3 2 3h2">
-  </path>
-</svg>
-<span data-bind="fee">Miễn phí
-</span>
+      <path d="M12 17.5V14l-3-3 4-3 2 3h2">
+    </path>
+  </svg>
+  <span data-bind="fee">Miễn phí
+  </span>
 </span>
 <i class="mk-chip" data-bind="tags.0">Giao nhanh
 </i>
@@ -854,72 +834,10 @@
 <div data-block="blocks.4" style="display: contents;">
   <section class="fd-section">
     <header class="co-head">
-      <h2 data-bind="$.blocks.4.title">Bộ sưu tập thèm ăn
-      </h2>
-    </header>
-    <div class="fd-collections" style="--n: 4;" data-each="$.blocks.4.items">
-      <a class="fd-collection has-photo" href="fd-search.html" data-item="">
-        <div class="fd-collage" data-n="3" data-each="images">
-          <img class="pic-img " data-photo="banh-mi/banh-mi-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/banh-mi/banh-mi-04.webp" data-bind="." data-item="">
-          <img class="pic-img " data-photo="coffee/coffee-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/coffee/coffee-01.webp" data-bind="." data-item="">
-          <img class="pic-img " data-photo="banh-mi/banh-mi-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/banh-mi/banh-mi-03.webp" data-bind="." data-item="">
-        </div>
-        <div>
-          <b data-bind="title">Bữa sáng no nê
-          </b>
-          <small data-bind="subtitle">24 quán
-          </small>
-        </div>
-      </a>
-      <a class="fd-collection has-photo" href="fd-search.html" data-item="">
-        <div class="fd-collage" data-n="3" data-each="images">
-          <img class="pic-img " data-photo="com-tam/com-tam-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/com-tam/com-tam-02.webp" data-bind="." data-item="">
-          <img class="pic-img " data-photo="com-tam/com-tam-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/com-tam/com-tam-03.webp" data-bind="." data-item="">
-          <img class="pic-img " data-photo="com-tam/com-tam-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/com-tam/com-tam-04.webp" data-bind="." data-item="">
-        </div>
-        <div>
-          <b data-bind="title">Cơm trưa dưới 60k
-          </b>
-          <small data-bind="subtitle">48 quán
-          </small>
-        </div>
-      </a>
-      <a class="fd-collection has-photo" href="fd-search.html" data-item="">
-        <div class="fd-collage" data-n="3" data-each="images">
-          <img class="pic-img " data-photo="lau/lau-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/lau/lau-03.webp" data-bind="." data-item="">
-          <img class="pic-img " data-photo="goi-cuon/goi-cuon-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/goi-cuon/goi-cuon-02.webp" data-bind="." data-item="">
-          <img class="pic-img " data-photo="pho/pho-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/pho/pho-02.webp" data-bind="." data-item="">
-        </div>
-        <div>
-          <b data-bind="title">Đêm muộn vẫn mở
-          </b>
-          <small data-bind="subtitle">17 quán
-          </small>
-        </div>
-      </a>
-      <a class="fd-collection has-photo" href="fd-search.html" data-item="">
-        <div class="fd-collage" data-n="3" data-each="images">
-          <img class="pic-img " data-photo="salad/salad-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/salad/salad-03.webp" data-bind="." data-item="">
-          <img class="pic-img " data-photo="salad/salad-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/salad/salad-02.webp" data-bind="." data-item="">
-          <img class="pic-img " data-photo="salad/salad-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/salad/salad-04.webp" data-bind="." data-item="">
-        </div>
-        <div>
-          <b data-bind="title">Ăn chay thanh đạm
-          </b>
-          <small data-bind="subtitle">12 quán
-          </small>
-        </div>
-      </a>
-    </div>
-  </section>
-</div>
-<div data-block="blocks.5" style="display: contents;">
-  <section class="fd-section">
-    <header class="co-head">
-      <h2 data-bind="$.blocks.5.title">Món được đặt nhiều tuần này
+      <h2 data-bind="$.blocks.4.title">Món được đặt nhiều tuần này
       </h2>
       <span class="co-more">
-        <span data-bind="$.blocks.5.link">Xem thêm
+        <span data-bind="$.blocks.4.link">Xem thêm
         </span>
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
           <path d="m9 18 6-6-6-6">
@@ -927,7 +845,7 @@
       </svg>
     </span>
   </header>
-  <div class="fd-popular" data-each="$.blocks.5.items">
+  <div class="fd-popular" data-each="$.blocks.4.items">
     <a class="fd-pop" href="fd-dish.html" data-item="">
       <div class="fd-pop-art">
         <div class="mk-art pic ">
@@ -1216,6 +1134,236 @@
 </a>
 </div>
 </section>
+</div>
+<div data-block="blocks.5" style="display: contents;">
+  <section class="fd-section">
+    <header class="co-head">
+      <h2 data-bind="$.blocks.5.title">Bộ sưu tập thèm ăn
+      </h2>
+    </header>
+    <div class="fd-collections" data-each="$.blocks.5.items" style="--n: 4;">
+      <a class="fd-collection has-photo" href="fd-search.html" data-item="">
+        <div class="fd-collage" data-n="3" data-each="images">
+          <img class="pic-img " data-photo="banh-mi/banh-mi-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/banh-mi/banh-mi-04.webp" data-bind="." data-item="">
+          <img class="pic-img " data-photo="coffee/coffee-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/coffee/coffee-01.webp" data-bind="." data-item="">
+          <img class="pic-img " data-photo="banh-mi/banh-mi-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/banh-mi/banh-mi-03.webp" data-bind="." data-item="">
+        </div>
+        <div>
+          <b data-bind="title">Bữa sáng no nê
+          </b>
+          <small data-bind="subtitle">24 quán
+          </small>
+        </div>
+      </a>
+      <a class="fd-collection has-photo" href="fd-search.html" data-item="">
+        <div class="fd-collage" data-n="3" data-each="images">
+          <img class="pic-img " data-photo="com-tam/com-tam-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/com-tam/com-tam-02.webp" data-bind="." data-item="">
+          <img class="pic-img " data-photo="com-tam/com-tam-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/com-tam/com-tam-03.webp" data-bind="." data-item="">
+          <img class="pic-img " data-photo="com-tam/com-tam-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/com-tam/com-tam-04.webp" data-bind="." data-item="">
+        </div>
+        <div>
+          <b data-bind="title">Cơm trưa dưới 60k
+          </b>
+          <small data-bind="subtitle">48 quán
+          </small>
+        </div>
+      </a>
+      <a class="fd-collection has-photo" href="fd-search.html" data-item="">
+        <div class="fd-collage" data-n="3" data-each="images">
+          <img class="pic-img " data-photo="lau/lau-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/lau/lau-03.webp" data-bind="." data-item="">
+          <img class="pic-img " data-photo="goi-cuon/goi-cuon-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/goi-cuon/goi-cuon-02.webp" data-bind="." data-item="">
+          <img class="pic-img " data-photo="pho/pho-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/pho/pho-02.webp" data-bind="." data-item="">
+        </div>
+        <div>
+          <b data-bind="title">Đêm muộn vẫn mở
+          </b>
+          <small data-bind="subtitle">17 quán
+          </small>
+        </div>
+      </a>
+      <a class="fd-collection has-photo" href="fd-search.html" data-item="">
+        <div class="fd-collage" data-n="3" data-each="images">
+          <img class="pic-img " data-photo="salad/salad-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/salad/salad-03.webp" data-bind="." data-item="">
+          <img class="pic-img " data-photo="salad/salad-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/salad/salad-02.webp" data-bind="." data-item="">
+          <img class="pic-img " data-photo="salad/salad-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/salad/salad-04.webp" data-bind="." data-item="">
+        </div>
+        <div>
+          <b data-bind="title">Ăn chay thanh đạm
+          </b>
+          <small data-bind="subtitle">12 quán
+          </small>
+        </div>
+      </a>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.6" style="display: contents;">
+  <section class="st-split" data-reverse="true">
+    <div class="st-split-media" data-count="2">
+      <img class="pic-img " data-photo="kitchen-chef/kitchen-chef-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/kitchen-chef/kitchen-chef-02.webp" data-bind="$.blocks.6.image">
+      <img class="pic-img " data-photo="courier/courier-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/courier/courier-06.webp" data-bind="$.blocks.6.images.0">
+      <div class="st-split-stat">
+        <b data-bind="$.blocks.6.stat.value">24 phút
+        </b>
+        <span data-bind="$.blocks.6.stat.label">thời gian giao trung bình ở Quận 1
+        </span>
+      </div>
+    </div>
+    <div class="st-split-copy">
+      <p class="st-kicker" data-bind="$.blocks.6.eyebrow">Từ bếp đến cửa
+      </p>
+      <h2 data-bind="$.blocks.6.title">Món rời bếp là có tài xế chờ sẵn
+      </h2>
+      <p data-bind="$.blocks.6.text">Ăn Là Mê báo đơn cho quán ngay khi bạn đặt và gọi tài xế gần nhất lúc món sắp xong, nên món đến tay bạn vẫn còn nóng.
+      </p>
+      <ul data-each="$.blocks.6.bullets">
+        <li data-bind="." data-item="">Theo dõi tài xế trên bản đồ từng phút
+        </li>
+        <li data-bind="." data-item="">Phí giao hiện trước khi đặt, không đổi theo giờ cao điểm
+        </li>
+        <li data-bind="." data-item="">Món thiếu hoặc sai được hoàn tiền trong mục Đơn hàng
+        </li>
+      </ul>
+      <div class="st-actions">
+        <a class="st-btn" data-primary="false" href="fd-tracking.html" data-bind="$.blocks.6.actions.0.label">Xem đơn đang giao
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.7" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <h2 data-bind="$.blocks.7.title">Thực khách nói gì
+        </h2>
+      </div>
+    </header>
+    <div class="st-quotes" data-each="$.blocks.7.items">
+      <figure class="st-quote" data-item="">
+        <span class="st-stars" aria-label="5 / 5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+          <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+        </path>
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+        <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+      </path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+</span>
+<blockquote data-bind="quote">Bún chả Hàng Than đến nơi chả vẫn còn xém cạnh, nước chấm để riêng không bị tràn. Trưa nào văn phòng cũng gọi.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/woman-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-01.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Minh An
+    </b>
+    <small data-bind="role">Nhân viên văn phòng · Quận 1
+    </small>
+  </span>
+</figcaption>
+</figure>
+<figure class="st-quote" data-item="">
+  <span class="st-stars" aria-label="5 / 5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+</span>
+<blockquote data-bind="quote">Phí giao hiện ngay từ đầu, tối mưa cũng không bị cộng thêm. Tài xế gọi trước khi tới cổng.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/man-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-02.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Đức Huy
+    </b>
+    <small data-bind="role">Đặt tối · Quận 3
+    </small>
+  </span>
+</figcaption>
+</figure>
+<figure class="st-quote" data-item="">
+  <span class="st-stars" aria-label="4 / 5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="false">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+</span>
+<blockquote data-bind="quote">Có lần thiếu một ly trà, mình báo trong ứng dụng và được hoàn 35.000₫ ngay hôm đó.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/woman-10.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-10.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Ngọc Trâm
+    </b>
+    <small data-bind="role">Đặt cho cả nhà · Bình Thạnh
+    </small>
+  </span>
+</figcaption>
+</figure>
+</div>
+</section>
+</div>
+<div data-block="blocks.8" style="display: contents;">
+  <section class="st-cta" data-photo="yes">
+    <img class="pic-img st-cta-bg" data-photo="kitchen-chef/kitchen-chef-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/kitchen-chef/kitchen-chef-01.webp" data-bind="$.blocks.8.image">
+    <div>
+      <p class="st-eyebrow" data-bind="$.blocks.8.eyebrow">Dành cho chủ quán
+      </p>
+      <h2 data-bind="$.blocks.8.title">Mở quán trên Ăn Là Mê, nhận đơn từ tuần sau
+      </h2>
+      <p data-bind="$.blocks.8.text">Đăng thực đơn, chọn giờ mở cửa và nhận tiền về tài khoản mỗi ngày. Đội ngũ đến chụp ảnh món tại quán.
+      </p>
+      <div class="st-actions">
+        <a class="st-btn" data-primary="true" href="fd-restaurant.html" data-bind="$.blocks.8.actions.0.label">Đăng ký mở quán
+        </a>
+      </div>
+    </div>
+  </section>
 </div>
 </div>
 </div>
@@ -1521,10 +1669,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Ăn Là Mê","blocks":[{"block":"carousel","slides":[{"eyebrow":"Bữa trưa văn phòng","title":"Freeship mọi đơn từ 99k","description":"Chọn món nóng hổi, giao tận bàn trong 20 phút. Nhập EMLAN30 giảm thêm 30k.","cta":"Đặt ngay","image":"banner-delivery/banner-delivery-01.webp","tone":"warning","href":"fd-restaurant","effect":{"kind":"steam-bowl"}},{"title":"Trà sữa mua 1 tặng 1","image":"bubble-tea/bubble-tea-05.webp","tone":"chart"},{"title":"Pizza giảm 30k","image":"pizza/pizza-04.webp","tone":"accent"}],"side":[{"title":"Mã giảm 30.000₫","subtitle":"Cho đơn đầu tiên","image":"fried-chicken/fried-chicken-04.webp","tone":"accent","href":"fd-promos"},{"title":"Giao nhanh 15 phút","subtitle":"Quán trong bán kính 1 km","image":"banner-delivery/banner-delivery-02.webp","tone":"success","href":"fd-search"}]},{"block":"category-grid","title":"Hôm nay ăn gì?","items":[{"label":"Phở & Bún","image":"pho/pho-02.webp","tone":"warning","href":"fd-search"},{"label":"Cơm","image":"com-tam/com-tam-03.webp","tone":"accent","href":"fd-search"},{"label":"Bánh mì","image":"banh-mi/banh-mi-04.webp","tone":"warning","href":"fd-search"},{"label":"Trà sữa","image":"bubble-tea/bubble-tea-04.webp","tone":"chart","href":"fd-search"},{"label":"Pizza","image":"pizza/pizza-03.webp","tone":"accent","href":"fd-search"},{"label":"Burger & Gà rán","image":"burger/burger-04.webp","tone":"warning","href":"fd-search"},{"label":"Sushi","image":"sushi/sushi-02.webp","tone":"success","href":"fd-search"},{"label":"Món chay","image":"salad/salad-05.webp","tone":"success","href":"fd-search"},{"label":"Ăn vặt","image":"goi-cuon/goi-cuon-03.webp","tone":"accent","href":"fd-search"},{"label":"Chè & Kem","image":"che/che-02.webp","tone":"chart","href":"fd-search"}]},{"block":"vouchers","title":"Ưu đãi hôm nay","items":[{"value":"Giảm 30.000₫","condition":"Đơn từ 129.000₫, mọi quán","expires":"HSD 30/11/2026","action":"Lưu mã","tag":"GIẢM GIÁ"},{"value":"Freeship 0₫","condition":"Đơn từ 79.000₫, quãng đường tới 5 km","expires":"HSD 05/12/2026","action":"Lưu mã","tag":"FREESHIP"},{"value":"Giảm 15%","condition":"Tối đa 40.000₫, thanh toán bằng ví","expires":"HSD 15/12/2026","action":"Lưu mã","tag":"VÍ ĐIỆN TỬ"}]},{"block":"fd-restaurants","title":"Quán ngon gần bạn","link":"Xem tất cả","columns":4,"items":[{"name":"Phở Gánh Bà Tư","cuisine":"Phở bò · Phở gà","image":"pho/pho-01.webp","tone":"warning","rating":4.8,"reviews":"(2,3k)","eta":"15 phút","distance":"0,8 km","fee":"Miễn phí","promo":"Giảm 20k đơn từ 99k","tags":["Giao nhanh"],"href":"fd-restaurant"},{"name":"Bún Chả Hàng Than","cuisine":"Bún chả · Nem rán","image":"bun-cha/bun-cha-01.webp","tone":"accent","rating":4.7,"reviews":"(1,8k)","eta":"20 phút","distance":"1,2 km","fee":"12.000₫","promo":"Freeship","href":"fd-restaurant"},{"name":"Cơm Tấm Sườn Cây Me","cuisine":"Cơm tấm · Cơm gà","image":"com-tam/com-tam-02.webp","tone":"warning","rating":4.6,"reviews":"(3,1k)","eta":"18 phút","distance":"1,0 km","fee":"8.000₫","promo":"Giảm 15%","tags":["Bán chạy"],"href":"fd-restaurant"},{"name":"Bánh Mì Lò Củi Hẻm 21","cuisine":"Bánh mì · Xôi","image":"banh-mi/banh-mi-04.webp","tone":"warning","rating":4.9,"reviews":"(5,2k)","eta":"10 phút","distance":"0,5 km","fee":"Miễn phí","tags":["Giòn nóng"],"href":"fd-restaurant"},{"name":"Trà Sữa Mây Chiều","cuisine":"Trà sữa · Trà trái cây","image":"bubble-tea/bubble-tea-02.webp","tone":"chart","rating":4.5,"reviews":"(4,7k)","eta":"12 phút","distance":"0,9 km","fee":"10.000₫","promo":"Mua 1 tặng 1","href":"fd-restaurant"},{"name":"Pizza Lửa Củi Ý Nhà","cuisine":"Pizza · Mì Ý","image":"pizza/pizza-01.webp","tone":"accent","rating":4.6,"reviews":"(980)","eta":"28 phút","distance":"2,4 km","fee":"18.000₫","promo":"Giảm 30k","href":"fd-restaurant"},{"name":"Sushi Kaze","cuisine":"Sushi · Sashimi","image":"sushi/sushi-05.webp","tone":"success","rating":4.8,"reviews":"(1,2k)","eta":"30 phút","distance":"3,1 km","fee":"22.000₫","tags":["Cao cấp"],"href":"fd-restaurant"},{"name":"Bún Bò Huế Cô Hoa","cuisine":"Bún bò · Bánh bèo","image":"noodles/noodles-03.webp","tone":"accent","rating":4.7,"reviews":"(2,0k)","eta":"22 phút","distance":"1,6 km","fee":"12.000₫","promo":"Freeship","href":"fd-restaurant"}]},{"block":"fd-collections","title":"Bộ sưu tập thèm ăn","items":[{"title":"Bữa sáng no nê","subtitle":"24 quán","tone":"warning","images":["banh-mi/banh-mi-04.webp","coffee/coffee-01.webp","banh-mi/banh-mi-03.webp"],"href":"fd-search"},{"title":"Cơm trưa dưới 60k","subtitle":"48 quán","tone":"accent","images":["com-tam/com-tam-02.webp","com-tam/com-tam-03.webp","com-tam/com-tam-04.webp"],"href":"fd-search"},{"title":"Đêm muộn vẫn mở","subtitle":"17 quán","tone":"chart","images":["lau/lau-03.webp","goi-cuon/goi-cuon-02.webp","pho/pho-02.webp"],"href":"fd-search"},{"title":"Ăn chay thanh đạm","subtitle":"12 quán","tone":"success","images":["salad/salad-03.webp","salad/salad-02.webp","salad/salad-04.webp"],"href":"fd-search"}]},{"block":"fd-popular","title":"Món được đặt nhiều tuần này","link":"Xem thêm","items":[{"name":"Phở bò đặc biệt","restaurant":"Phở Gánh Bà Tư","price":"79.000₫","image":"pho/pho-01.webp","tone":"warning","sold":"Đã bán 1,2k","rating":4.9,"href":"fd-dish"},{"name":"Bún chả nướng than","restaurant":"Bún Chả Hàng Than","price":"65.000₫","oldPrice":"75.000₫","image":"bun-cha/bun-cha-01.webp","tone":"accent","sold":"Đã bán 980","rating":4.8,"href":"fd-dish"},{"name":"Cơm tấm sườn nướng","restaurant":"Cơm Tấm Sườn Cây Me","price":"59.000₫","image":"com-tam/com-tam-03.webp","tone":"warning","sold":"Đã bán 2,1k","rating":4.7,"href":"fd-dish"},{"name":"Bánh mì thịt nướng","restaurant":"Bánh Mì Lò Củi Hẻm 21","price":"25.000₫","image":"banh-mi/banh-mi-01.webp","tone":"warning","sold":"Đã bán 5,4k","rating":4.9,"href":"fd-dish"},{"name":"Trà sữa trân châu đường đen","restaurant":"Trà Sữa Mây Chiều","price":"45.000₫","oldPrice":"55.000₫","image":"bubble-tea/bubble-tea-07.webp","tone":"chart","sold":"Đã bán 3,3k","rating":4.6,"href":"fd-dish"},{"name":"Pizza hải sản size M","restaurant":"Pizza Lửa Củi Ý Nhà","price":"149.000₫","oldPrice":"179.000₫","image":"pizza/pizza-04.webp","tone":"accent","sold":"Đã bán 410","rating":4.7,"href":"fd-dish"},{"name":"Set sushi 12 miếng","restaurant":"Sushi Kaze","price":"189.000₫","image":"sushi/sushi-01.webp","tone":"success","sold":"Đã bán 620","rating":4.8,"href":"fd-dish"},{"name":"Bún bò Huế giò heo","restaurant":"Bún Bò Huế Cô Hoa","price":"69.000₫","image":"noodles/noodles-02.webp","tone":"accent","sold":"Đã bán 1,5k","rating":4.8,"href":"fd-dish"}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Ăn Là Mê","blocks":[{"block":"photo-hero","image":"food-table/spread-03.webp","eyebrow":"Bữa trưa văn phòng · Freeship đơn từ 99.000₫","title":"Cơm trưa nóng hổi, giao tận bàn trong 20 phút","description":"1.200 quán quanh Quận 1 đang nhận đơn. Nhập EMLAN30 để giảm 30.000₫ cho đơn đầu tiên.","fields":[{"label":"Giao đến","value":"12 Lê Lợi, Quận 1"},{"label":"Thời gian","value":"Giao ngay · 20–30 phút"},{"label":"Bạn thèm gì","value":"Bún chả, phở, cơm tấm…"}],"cta":"Tìm món","height":540},{"block":"category-grid","title":"Hôm nay ăn gì?","items":[{"label":"Phở & Bún","image":"pho/pho-02.webp","tone":"warning","href":"fd-search"},{"label":"Cơm","image":"com-tam/com-tam-03.webp","tone":"accent","href":"fd-search"},{"label":"Bánh mì","image":"banh-mi/banh-mi-04.webp","tone":"warning","href":"fd-search"},{"label":"Trà sữa","image":"bubble-tea/bubble-tea-04.webp","tone":"chart","href":"fd-search"},{"label":"Pizza","image":"pizza/pizza-03.webp","tone":"accent","href":"fd-search"},{"label":"Burger & Gà rán","image":"burger/burger-04.webp","tone":"warning","href":"fd-search"},{"label":"Sushi","image":"sushi/sushi-02.webp","tone":"success","href":"fd-search"},{"label":"Món chay","image":"salad/salad-05.webp","tone":"success","href":"fd-search"},{"label":"Ăn vặt","image":"goi-cuon/goi-cuon-03.webp","tone":"accent","href":"fd-search"},{"label":"Chè & Kem","image":"che/che-02.webp","tone":"chart","href":"fd-search"}]},{"block":"vouchers","title":"Ưu đãi hôm nay","items":[{"value":"Giảm 30.000₫","condition":"Đơn từ 129.000₫, mọi quán","expires":"HSD 30/11/2026","action":"Lưu mã","tag":"GIẢM GIÁ"},{"value":"Freeship 0₫","condition":"Đơn từ 79.000₫, quãng đường tới 5 km","expires":"HSD 05/12/2026","action":"Lưu mã","tag":"FREESHIP"},{"value":"Giảm 15%","condition":"Tối đa 40.000₫, thanh toán bằng ví","expires":"HSD 15/12/2026","action":"Lưu mã","tag":"VÍ ĐIỆN TỬ"}]},{"block":"fd-restaurants","title":"Quán ngon gần bạn","link":"Xem tất cả","columns":4,"items":[{"name":"Phở Gánh Bà Tư","cuisine":"Phở bò · Phở gà","image":"pho/pho-01.webp","tone":"warning","rating":4.8,"reviews":"(2,3k)","eta":"15 phút","distance":"0,8 km","fee":"Miễn phí","promo":"Giảm 20k đơn từ 99k","tags":["Giao nhanh"],"href":"fd-restaurant"},{"name":"Bún Chả Hàng Than","cuisine":"Bún chả · Nem rán","image":"bun-cha/bun-cha-01.webp","tone":"accent","rating":4.7,"reviews":"(1,8k)","eta":"20 phút","distance":"1,2 km","fee":"12.000₫","promo":"Freeship","href":"fd-restaurant"},{"name":"Cơm Tấm Sườn Cây Me","cuisine":"Cơm tấm · Cơm gà","image":"com-tam/com-tam-02.webp","tone":"warning","rating":4.6,"reviews":"(3,1k)","eta":"18 phút","distance":"1,0 km","fee":"8.000₫","promo":"Giảm 15%","tags":["Bán chạy"],"href":"fd-restaurant"},{"name":"Bánh Mì Lò Củi Hẻm 21","cuisine":"Bánh mì · Xôi","image":"banh-mi/banh-mi-04.webp","tone":"warning","rating":4.9,"reviews":"(5,2k)","eta":"10 phút","distance":"0,5 km","fee":"Miễn phí","tags":["Giòn nóng"],"href":"fd-restaurant"},{"name":"Trà Sữa Mây Chiều","cuisine":"Trà sữa · Trà trái cây","image":"bubble-tea/bubble-tea-02.webp","tone":"chart","rating":4.5,"reviews":"(4,7k)","eta":"12 phút","distance":"0,9 km","fee":"10.000₫","promo":"Mua 1 tặng 1","href":"fd-restaurant"},{"name":"Pizza Lửa Củi Ý Nhà","cuisine":"Pizza · Mì Ý","image":"pizza/pizza-01.webp","tone":"accent","rating":4.6,"reviews":"(980)","eta":"28 phút","distance":"2,4 km","fee":"18.000₫","promo":"Giảm 30k","href":"fd-restaurant"},{"name":"Sushi Kaze","cuisine":"Sushi · Sashimi","image":"sushi/sushi-05.webp","tone":"success","rating":4.8,"reviews":"(1,2k)","eta":"30 phút","distance":"3,1 km","fee":"22.000₫","tags":["Cao cấp"],"href":"fd-restaurant"},{"name":"Bún Bò Huế Cô Hoa","cuisine":"Bún bò · Bánh bèo","image":"noodles/noodles-03.webp","tone":"accent","rating":4.7,"reviews":"(2,0k)","eta":"22 phút","distance":"1,6 km","fee":"12.000₫","promo":"Freeship","href":"fd-restaurant"}]},{"block":"fd-popular","title":"Món được đặt nhiều tuần này","link":"Xem thêm","items":[{"name":"Phở bò đặc biệt","restaurant":"Phở Gánh Bà Tư","price":"79.000₫","image":"pho/pho-01.webp","tone":"warning","sold":"Đã bán 1,2k","rating":4.9,"href":"fd-dish"},{"name":"Bún chả nướng than","restaurant":"Bún Chả Hàng Than","price":"65.000₫","oldPrice":"75.000₫","image":"bun-cha/bun-cha-01.webp","tone":"accent","sold":"Đã bán 980","rating":4.8,"href":"fd-dish"},{"name":"Cơm tấm sườn nướng","restaurant":"Cơm Tấm Sườn Cây Me","price":"59.000₫","image":"com-tam/com-tam-03.webp","tone":"warning","sold":"Đã bán 2,1k","rating":4.7,"href":"fd-dish"},{"name":"Bánh mì thịt nướng","restaurant":"Bánh Mì Lò Củi Hẻm 21","price":"25.000₫","image":"banh-mi/banh-mi-01.webp","tone":"warning","sold":"Đã bán 5,4k","rating":4.9,"href":"fd-dish"},{"name":"Trà sữa trân châu đường đen","restaurant":"Trà Sữa Mây Chiều","price":"45.000₫","oldPrice":"55.000₫","image":"bubble-tea/bubble-tea-07.webp","tone":"chart","sold":"Đã bán 3,3k","rating":4.6,"href":"fd-dish"},{"name":"Pizza hải sản size M","restaurant":"Pizza Lửa Củi Ý Nhà","price":"149.000₫","oldPrice":"179.000₫","image":"pizza/pizza-04.webp","tone":"accent","sold":"Đã bán 410","rating":4.7,"href":"fd-dish"},{"name":"Set sushi 12 miếng","restaurant":"Sushi Kaze","price":"189.000₫","image":"sushi/sushi-01.webp","tone":"success","sold":"Đã bán 620","rating":4.8,"href":"fd-dish"},{"name":"Bún bò Huế giò heo","restaurant":"Bún Bò Huế Cô Hoa","price":"69.000₫","image":"noodles/noodles-02.webp","tone":"accent","sold":"Đã bán 1,5k","rating":4.8,"href":"fd-dish"}]},{"block":"fd-collections","title":"Bộ sưu tập thèm ăn","items":[{"title":"Bữa sáng no nê","subtitle":"24 quán","tone":"warning","images":["banh-mi/banh-mi-04.webp","coffee/coffee-01.webp","banh-mi/banh-mi-03.webp"],"href":"fd-search"},{"title":"Cơm trưa dưới 60k","subtitle":"48 quán","tone":"accent","images":["com-tam/com-tam-02.webp","com-tam/com-tam-03.webp","com-tam/com-tam-04.webp"],"href":"fd-search"},{"title":"Đêm muộn vẫn mở","subtitle":"17 quán","tone":"chart","images":["lau/lau-03.webp","goi-cuon/goi-cuon-02.webp","pho/pho-02.webp"],"href":"fd-search"},{"title":"Ăn chay thanh đạm","subtitle":"12 quán","tone":"success","images":["salad/salad-03.webp","salad/salad-02.webp","salad/salad-04.webp"],"href":"fd-search"}]},{"block":"split","image":"kitchen-chef/kitchen-chef-02.webp","images":["courier/courier-06.webp"],"eyebrow":"Từ bếp đến cửa","title":"Món rời bếp là có tài xế chờ sẵn","text":"Ăn Là Mê báo đơn cho quán ngay khi bạn đặt và gọi tài xế gần nhất lúc món sắp xong, nên món đến tay bạn vẫn còn nóng.","bullets":["Theo dõi tài xế trên bản đồ từng phút","Phí giao hiện trước khi đặt, không đổi theo giờ cao điểm","Món thiếu hoặc sai được hoàn tiền trong mục Đơn hàng"],"actions":[{"label":"Xem đơn đang giao","href":"fd-tracking"}],"stat":{"value":"24 phút","label":"thời gian giao trung bình ở Quận 1"},"reverse":true},{"block":"testimonials","title":"Thực khách nói gì","items":[{"quote":"Bún chả Hàng Than đến nơi chả vẫn còn xém cạnh, nước chấm để riêng không bị tràn. Trưa nào văn phòng cũng gọi.","name":"Minh An","role":"Nhân viên văn phòng · Quận 1","image":"face/woman-01.webp","rating":5},{"quote":"Phí giao hiện ngay từ đầu, tối mưa cũng không bị cộng thêm. Tài xế gọi trước khi tới cổng.","name":"Đức Huy","role":"Đặt tối · Quận 3","image":"face/man-02.webp","rating":5},{"quote":"Có lần thiếu một ly trà, mình báo trong ứng dụng và được hoàn 35.000₫ ngay hôm đó.","name":"Ngọc Trâm","role":"Đặt cho cả nhà · Bình Thạnh","image":"face/woman-10.webp","rating":4}]},{"block":"cta-band","image":"kitchen-chef/kitchen-chef-01.webp","eyebrow":"Dành cho chủ quán","title":"Mở quán trên Ăn Là Mê, nhận đơn từ tuần sau","text":"Đăng thực đơn, chọn giờ mở cửa và nhận tiền về tài khoản mỗi ngày. Đội ngũ đến chụp ảnh món tại quán.","actions":[{"label":"Đăng ký mở quán","href":"fd-restaurant","primary":true}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange" selected>Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

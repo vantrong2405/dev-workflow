@@ -50,10 +50,7 @@
       "icon": "Rocket",
       "title": "Dự án này chưa có công việc nào",
       "description": "Tạo công việc đầu tiên, nhập từ tệp CSV hoặc bắt đầu bằng mẫu sprint 2 tuần. Bảng sẽ tự chia cột Backlog, Đang làm, Review và Xong.",
-      "action": "Tạo công việc đầu tiên",
-      "effect": {
-        "kind": "ui-empty-box"
-      }
+      "action": "Tạo công việc đầu tiên"
     },
     {
       "block": "pj-board",

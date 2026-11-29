@@ -12,6 +12,22 @@
           "time": "27/11/2026 · 4 phút đọc",
           "image": "ha-noi/old-quarter-01.webp",
           "href": "news-old-town"
+        },
+        {
+          "title": "Năm giờ sáng ở chợ nổi Cái Răng",
+          "desk": "Văn hóa",
+          "summary": "Những ghe hàng cắm cây bẹo từ đêm, người mua đến bằng xuồng trước khi trời sáng.",
+          "time": "22/11/2026 · 8 phút đọc",
+          "image": "news-photos/cai-rang.webp",
+          "href": "news-culture"
+        },
+        {
+          "title": "Xích lô còn chạy ở phố cổ, cho ai?",
+          "desk": "Văn hóa",
+          "summary": "Khoảng 300 chiếc xích lô còn hoạt động, phần lớn chở khách du lịch theo tuyến cố định quanh hồ Hoàn Kiếm.",
+          "time": "23/11/2026 · 6 phút đọc",
+          "image": "news-photos/cyclo-market.webp",
+          "href": "news-culture"
         }
       ]
     }

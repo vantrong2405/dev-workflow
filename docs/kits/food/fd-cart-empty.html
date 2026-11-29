@@ -119,93 +119,99 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground empty-block gap-2 py-12 shadow-none" data-effect="true">
-          <div data-fx="ui-empty-box" data-fx-config="{}" class="fx-backdrop empty-fx" aria-hidden="true">
-            <div class="fx-host">
-            </div>
-          </div>
-          <h3 data-bind="$.blocks.0.title">Giỏ hàng đang trống
-          </h3>
-          <p data-bind="$.blocks.0.description">Bạn chưa chọn món nào. Khám phá quán ngon gần bạn và đặt một bữa thật ngon.
-          </p>
-          <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="$.blocks.0.action">Khám phá quán ngon
-          </button>
-        </div>
-      </div>
-      <div data-block="blocks.1" style="display: contents;">
-        <section class="fd-section">
-          <header class="co-head">
-            <h2 data-bind="$.blocks.1.title">Gợi ý cho bữa này
-            </h2>
-            <span class="co-more">
-              <span data-bind="$.blocks.1.link">Xem tất cả
-              </span>
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-                <path d="m9 18 6-6-6-6">
-              </path>
-            </svg>
-          </span>
-        </header>
-        <div class="fd-rests" data-layout="grid" style="--cols: 4;" data-each="$.blocks.1.items">
-          <a class="fd-rest" href="fd-restaurant.html" data-closed="false" data-item="">
-            <div class="fd-rest-art">
-              <div class="mk-art pic ">
-                <img class="pic-img " data-photo="banh-mi/banh-mi-04.webp" alt="Bánh Mì Lò Củi Hẻm 21" loading="eager" decoding="sync" src="assets/photos/banh-mi/banh-mi-04.webp" data-bind="image">
-              </div>
-              <span class="fd-heart" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart" aria-hidden="true">
-                  <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
-                </path>
-              </svg>
-            </span>
-          </div>
-          <div class="fd-rest-body">
-            <h3 data-bind="name">Bánh Mì Lò Củi Hẻm 21
-            </h3>
-            <small data-bind="cuisine">Bánh mì · Xôi
-            </small>
-            <div class="fd-meta">
-              <span class="co-rate">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true">
-                  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-                </path>
-              </svg>
-              <span data-bind="rating">4.9
-              </span>
-            </span>
-            <span class="fd-reviews" data-bind="reviews">(5,2k)
-            </span>
-            <span class="fd-dot" aria-hidden="true">
-            </span>
-            <span>
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true">
-                <circle cx="12" cy="12" r="10">
-              </circle>
-              <path d="M12 6v6l4 2">
+        <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground empty-block gap-2 py-12 shadow-none">
+          <div data-image="accent" class="tile empty-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-1/3 min-w-5 max-w-14" aria-hidden="true">
+              <path d="M16 10a4 4 0 0 1-8 0">
             </path>
-          </svg>
-          <span data-bind="eta">10 phút
-          </span>
+            <path d="M3.103 6.034h17.794">
+          </path>
+          <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z">
+        </path>
+      </svg>
+    </div>
+    <h3 data-bind="$.blocks.0.title">Giỏ hàng đang trống
+    </h3>
+    <p data-bind="$.blocks.0.description">Bạn chưa chọn món nào. Khám phá quán ngon gần bạn và đặt một bữa thật ngon.
+    </p>
+    <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="$.blocks.0.action">Khám phá quán ngon
+    </button>
+  </div>
+</div>
+<div data-block="blocks.1" style="display: contents;">
+  <section class="fd-section">
+    <header class="co-head">
+      <h2 data-bind="$.blocks.1.title">Gợi ý cho bữa này
+      </h2>
+      <span class="co-more">
+        <span data-bind="$.blocks.1.link">Xem tất cả
         </span>
-        <span class="fd-dot" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+          <path d="m9 18 6-6-6-6">
+        </path>
+      </svg>
+    </span>
+  </header>
+  <div class="fd-rests" data-layout="grid" data-each="$.blocks.1.items" style="--cols: 4;">
+    <a class="fd-rest" href="fd-restaurant.html" data-closed="false" data-item="">
+      <div class="fd-rest-art">
+        <div class="mk-art pic ">
+          <img class="pic-img " data-photo="banh-mi/banh-mi-04.webp" alt="Bánh Mì Lò Củi Hẻm 21" loading="eager" decoding="sync" src="assets/photos/banh-mi/banh-mi-04.webp" data-bind="image">
+        </div>
+        <span class="fd-heart" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart" aria-hidden="true">
+            <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+          </path>
+        </svg>
+      </span>
+    </div>
+    <div class="fd-rest-body">
+      <h3 data-bind="name">Bánh Mì Lò Củi Hẻm 21
+      </h3>
+      <small data-bind="cuisine">Bánh mì · Xôi
+      </small>
+      <div class="fd-meta">
+        <span class="co-rate">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true">
+            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+        <span data-bind="rating">4.9
         </span>
-        <span data-bind="distance">0,5 km
-        </span>
-      </div>
-      <div class="fd-foot">
-        <span class="fd-fee">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bike" aria-hidden="true">
-            <circle cx="18.5" cy="17.5" r="3.5">
-          </circle>
-          <circle cx="5.5" cy="17.5" r="3.5">
+      </span>
+      <span class="fd-reviews" data-bind="reviews">(5,2k)
+      </span>
+      <span class="fd-dot" aria-hidden="true">
+      </span>
+      <span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true">
+          <circle cx="12" cy="12" r="10">
         </circle>
-        <circle cx="15" cy="5" r="1">
-      </circle>
-      <path d="M12 17.5V14l-3-3 4-3 2 3h2">
-    </path>
-  </svg>
-  <span data-bind="fee">Miễn phí
+        <path d="M12 6v6l4 2">
+      </path>
+    </svg>
+    <span data-bind="eta">10 phút
+    </span>
   </span>
+  <span class="fd-dot" aria-hidden="true">
+  </span>
+  <span data-bind="distance">0,5 km
+  </span>
+</div>
+<div class="fd-foot">
+  <span class="fd-fee">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bike" aria-hidden="true">
+      <circle cx="18.5" cy="17.5" r="3.5">
+    </circle>
+    <circle cx="5.5" cy="17.5" r="3.5">
+  </circle>
+  <circle cx="15" cy="5" r="1">
+</circle>
+<path d="M12 17.5V14l-3-3 4-3 2 3h2">
+</path>
+</svg>
+<span data-bind="fee">Miễn phí
+</span>
 </span>
 <i class="mk-chip" data-bind="tags.0">Giòn nóng
 </i>
@@ -905,10 +911,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Ăn Là Mê","blocks":[{"block":"empty","icon":"ShoppingBag","title":"Giỏ hàng đang trống","description":"Bạn chưa chọn món nào. Khám phá quán ngon gần bạn và đặt một bữa thật ngon.","action":"Khám phá quán ngon","effect":{"kind":"ui-empty-box"}},{"block":"fd-restaurants","title":"Gợi ý cho bữa này","link":"Xem tất cả","columns":4,"items":[{"name":"Bánh Mì Lò Củi Hẻm 21","cuisine":"Bánh mì · Xôi","image":"banh-mi/banh-mi-04.webp","tone":"warning","rating":4.9,"reviews":"(5,2k)","eta":"10 phút","distance":"0,5 km","fee":"Miễn phí","tags":["Giòn nóng"],"href":"fd-restaurant"},{"name":"Phở Gánh Bà Tư","cuisine":"Phở bò · Phở gà","image":"pho/pho-01.webp","tone":"warning","rating":4.8,"reviews":"(2,3k)","eta":"15 phút","distance":"0,8 km","fee":"Miễn phí","promo":"Giảm 20k đơn từ 99k","tags":["Giao nhanh"],"href":"fd-restaurant"},{"name":"Gà Rán Giòn Tan","cuisine":"Gà rán · Burger","image":"fried-chicken/fried-chicken-03.webp","tone":"warning","rating":4.4,"reviews":"(2,6k)","eta":"25 phút","distance":"2,0 km","fee":"15.000₫","promo":"Combo 99k","href":"fd-restaurant"},{"name":"Cà Phê Muối Hẻm Xanh","cuisine":"Cà phê · Bánh ngọt","image":"coffee/coffee-02.webp","tone":"neutral","rating":4.7,"reviews":"(3,4k)","eta":"9 phút","distance":"0,4 km","fee":"8.000₫","tags":["Yên tĩnh"],"href":"fd-restaurant"}]},{"block":"fd-popular","title":"Món bạn từng đặt","items":[{"name":"Phở bò đặc biệt","restaurant":"Phở Gánh Bà Tư","price":"79.000₫","image":"pho/pho-01.webp","tone":"warning","sold":"Đã bán 1,2k","rating":4.9,"href":"fd-dish"},{"name":"Bún chả nướng than","restaurant":"Bún Chả Hàng Than","price":"65.000₫","oldPrice":"75.000₫","image":"bun-cha/bun-cha-01.webp","tone":"accent","sold":"Đã bán 980","rating":4.8,"href":"fd-dish"},{"name":"Cơm tấm sườn nướng","restaurant":"Cơm Tấm Sườn Cây Me","price":"59.000₫","image":"com-tam/com-tam-03.webp","tone":"warning","sold":"Đã bán 2,1k","rating":4.7,"href":"fd-dish"},{"name":"Bánh mì thịt nướng","restaurant":"Bánh Mì Lò Củi Hẻm 21","price":"25.000₫","image":"banh-mi/banh-mi-01.webp","tone":"warning","sold":"Đã bán 5,4k","rating":4.9,"href":"fd-dish"},{"name":"Trà sữa trân châu đường đen","restaurant":"Trà Sữa Mây Chiều","price":"45.000₫","oldPrice":"55.000₫","image":"bubble-tea/bubble-tea-07.webp","tone":"chart","sold":"Đã bán 3,3k","rating":4.6,"href":"fd-dish"}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Ăn Là Mê","blocks":[{"block":"empty","icon":"ShoppingBag","title":"Giỏ hàng đang trống","description":"Bạn chưa chọn món nào. Khám phá quán ngon gần bạn và đặt một bữa thật ngon.","action":"Khám phá quán ngon"},{"block":"fd-restaurants","title":"Gợi ý cho bữa này","link":"Xem tất cả","columns":4,"items":[{"name":"Bánh Mì Lò Củi Hẻm 21","cuisine":"Bánh mì · Xôi","image":"banh-mi/banh-mi-04.webp","tone":"warning","rating":4.9,"reviews":"(5,2k)","eta":"10 phút","distance":"0,5 km","fee":"Miễn phí","tags":["Giòn nóng"],"href":"fd-restaurant"},{"name":"Phở Gánh Bà Tư","cuisine":"Phở bò · Phở gà","image":"pho/pho-01.webp","tone":"warning","rating":4.8,"reviews":"(2,3k)","eta":"15 phút","distance":"0,8 km","fee":"Miễn phí","promo":"Giảm 20k đơn từ 99k","tags":["Giao nhanh"],"href":"fd-restaurant"},{"name":"Gà Rán Giòn Tan","cuisine":"Gà rán · Burger","image":"fried-chicken/fried-chicken-03.webp","tone":"warning","rating":4.4,"reviews":"(2,6k)","eta":"25 phút","distance":"2,0 km","fee":"15.000₫","promo":"Combo 99k","href":"fd-restaurant"},{"name":"Cà Phê Muối Hẻm Xanh","cuisine":"Cà phê · Bánh ngọt","image":"coffee/coffee-02.webp","tone":"neutral","rating":4.7,"reviews":"(3,4k)","eta":"9 phút","distance":"0,4 km","fee":"8.000₫","tags":["Yên tĩnh"],"href":"fd-restaurant"}]},{"block":"fd-popular","title":"Món bạn từng đặt","items":[{"name":"Phở bò đặc biệt","restaurant":"Phở Gánh Bà Tư","price":"79.000₫","image":"pho/pho-01.webp","tone":"warning","sold":"Đã bán 1,2k","rating":4.9,"href":"fd-dish"},{"name":"Bún chả nướng than","restaurant":"Bún Chả Hàng Than","price":"65.000₫","oldPrice":"75.000₫","image":"bun-cha/bun-cha-01.webp","tone":"accent","sold":"Đã bán 980","rating":4.8,"href":"fd-dish"},{"name":"Cơm tấm sườn nướng","restaurant":"Cơm Tấm Sườn Cây Me","price":"59.000₫","image":"com-tam/com-tam-03.webp","tone":"warning","sold":"Đã bán 2,1k","rating":4.7,"href":"fd-dish"},{"name":"Bánh mì thịt nướng","restaurant":"Bánh Mì Lò Củi Hẻm 21","price":"25.000₫","image":"banh-mi/banh-mi-01.webp","tone":"warning","sold":"Đã bán 5,4k","rating":4.9,"href":"fd-dish"},{"name":"Trà sữa trân châu đường đen","restaurant":"Trà Sữa Mây Chiều","price":"45.000₫","oldPrice":"55.000₫","image":"bubble-tea/bubble-tea-07.webp","tone":"chart","sold":"Đã bán 3,3k","rating":4.6,"href":"fd-dish"}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange" selected>Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

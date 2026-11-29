@@ -153,9 +153,6 @@
           },
           {
             "block": "pj-overview",
-            "effect": {
-              "kind": "sprint-path"
-            },
             "code": "NH",
             "title": "Ra mắt ứng dụng Mây v2.0",
             "description": "Làm lại trải nghiệm mua sắm trên di động: giỏ hàng nhanh, thanh toán một chạm và thông báo đẩy cá nhân hóa. Mục tiêu phát hành chính thức trước 15/02/2027.",
@@ -1690,10 +1687,7 @@
                 "tone": "success",
                 "icon": "CircleCheck",
                 "title": "Đăng nhập & hồ sơ đã hoàn thành",
-                "description": "Hoàn thành sớm 3 ngày so với kế hoạch.",
-                "effect": {
-                  "kind": "ui-success"
-                }
+                "description": "Hoàn thành sớm 3 ngày so với kế hoạch."
               }
             ]
           }
@@ -2012,10 +2006,7 @@
                 "label": "Mời thành viên",
                 "icon": "UserPlus"
               }
-            ],
-            "effect": {
-              "kind": "team-network"
-            }
+            ]
           },
           {
             "block": "stats",
@@ -2426,7 +2417,8 @@
                 "icon": "Users",
                 "image": "team/team-03.webp"
               }
-            ]
+            ],
+            "layout": "table"
           }
         ]
       }
@@ -2493,10 +2485,7 @@
             "icon": "Rocket",
             "title": "Dự án này chưa có công việc nào",
             "description": "Tạo công việc đầu tiên, nhập từ tệp CSV hoặc bắt đầu bằng mẫu sprint 2 tuần. Bảng sẽ tự chia cột Backlog, Đang làm, Review và Xong.",
-            "action": "Tạo công việc đầu tiên",
-            "effect": {
-              "kind": "ui-empty-box"
-            }
+            "action": "Tạo công việc đầu tiên"
           },
           {
             "block": "pj-board",

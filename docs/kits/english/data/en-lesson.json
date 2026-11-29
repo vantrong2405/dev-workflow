@@ -43,10 +43,7 @@
       "tone": "accent",
       "icon": "Mic",
       "title": "Đến lượt bạn nói",
-      "description": "Đọc to lời của khách hai lần, lần sau nhanh hơn lần đầu. Nhịp câu quan trọng hơn phát âm hoàn hảo.",
-      "effect": {
-        "kind": "ui-waves"
-      }
+      "description": "Đọc to lời của khách hai lần, lần sau nhanh hơn lần đầu. Nhịp câu quan trọng hơn phát âm hoàn hảo."
     }
   ]
 }

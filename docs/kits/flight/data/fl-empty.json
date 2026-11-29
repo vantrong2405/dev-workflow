@@ -43,10 +43,7 @@
       "icon": "PlaneTakeoff",
       "title": "Không có chuyến bay nào ngày 24/12",
       "description": "Đường bay PQC - VCS không khai thác vào ngày này. Hãy thử ngày lân cận hoặc bay qua TP. Hồ Chí Minh (SGN).",
-      "action": "Xem chuyến qua SGN",
-      "effect": {
-        "kind": "ui-empty-box"
-      }
+      "action": "Xem chuyến qua SGN"
     },
     {
       "block": "fl-calendar",

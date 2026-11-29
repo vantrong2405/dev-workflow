@@ -11,10 +11,7 @@
           "icon": "Search",
           "variant": "primary"
         }
-      ],
-      "effect": {
-        "kind": "ui-orbit"
-      }
+      ]
     },
     {
       "block": "ho-bookings",

@@ -2,60 +2,43 @@
   "app": "Mây Stay",
   "blocks": [
     {
-      "block": "ho-search",
-      "eyebrow": "Ưu đãi cuối năm · giảm đến 40%",
+      "block": "photo-hero",
+      "image": "resort/resort-01.webp",
+      "eyebrow": "Mây Stay · Mùa lễ hội cuối năm",
       "title": "Chỗ nghỉ ấm áp cho mọi chuyến đi",
-      "description": "Từ homestay nhỏ trên đồi đến resort ven biển. Giá rõ ràng, hủy phòng linh hoạt.",
-      "tabs": {
-        "items": [
-          "Khách sạn",
-          "Homestay & Villa",
-          "Căn hộ"
-        ],
-        "active": 0
-      },
+      "description": "Hơn 2.000 chỗ nghỉ từ homestay trên đồi đến resort ven biển. Giá đã gồm thuế và phí, phần lớn hủy miễn phí đến 48 giờ trước ngày nhận phòng.",
+      "actions": [
+        {
+          "label": "Xem chỗ nghỉ ở Đà Lạt",
+          "href": "ho-results",
+          "primary": true
+        },
+        {
+          "label": "Ưu đãi tháng 12",
+          "href": "ho-deals"
+        }
+      ],
       "fields": [
         {
           "label": "Điểm đến",
-          "value": "Đà Lạt",
-          "sub": "Lâm Đồng, Việt Nam",
-          "icon": "MapPin",
-          "span": 4
+          "value": "Đà Lạt, Lâm Đồng"
         },
         {
           "label": "Nhận phòng",
-          "value": "05/12/2026",
-          "sub": "Thứ Bảy",
-          "icon": "CalendarDays",
-          "span": 3
+          "value": "T7, 05/12/2026"
         },
         {
           "label": "Trả phòng",
-          "value": "07/12/2026",
-          "sub": "2 đêm",
-          "icon": "CalendarDays",
-          "span": 3
+          "value": "T2, 07/12/2026"
         },
         {
-          "label": "Khách & phòng",
-          "value": "2 khách",
-          "sub": "1 phòng",
-          "icon": "Users",
-          "span": 3
+          "label": "Khách",
+          "value": "2 người lớn · 1 phòng"
         }
       ],
       "cta": "Tìm chỗ nghỉ",
-      "href": "ho-results",
-      "chips": [
-        "Miễn phí hủy phòng",
-        "Gồm bữa sáng",
-        "Thanh toán tại chỗ",
-        "Đã gồm thuế phí"
-      ],
-      "image": "resort/resort-02.webp",
-      "effect": {
-        "kind": "resort-miniature"
-      }
+      "height": 640,
+      "inset": "suite/suite-02.webp"
     },
     {
       "block": "ho-places",
@@ -105,60 +88,6 @@
           "price": "Từ 350.000₫",
           "image": "sapa/terraces-01.webp",
           "tone": "neutral",
-          "href": "ho-results"
-        }
-      ]
-    },
-    {
-      "block": "category-grid",
-      "title": "Tìm theo loại chỗ nghỉ",
-      "items": [
-        {
-          "label": "Khách sạn",
-          "image": "boutique/boutique-01.webp",
-          "tone": "accent",
-          "href": "ho-results"
-        },
-        {
-          "label": "Resort",
-          "image": "resort/resort-01.webp",
-          "tone": "chart",
-          "href": "ho-results"
-        },
-        {
-          "label": "Homestay",
-          "image": "homestay/homestay-02.webp",
-          "tone": "warning",
-          "href": "ho-results"
-        },
-        {
-          "label": "Villa",
-          "image": "villa/villa-05.webp",
-          "tone": "success",
-          "href": "ho-results"
-        },
-        {
-          "label": "Căn hộ",
-          "image": "suite/suite-05.webp",
-          "tone": "neutral",
-          "href": "ho-results"
-        },
-        {
-          "label": "Glamping",
-          "image": "mountain-lodge/lodge-05.webp",
-          "tone": "success",
-          "href": "ho-results"
-        },
-        {
-          "label": "Bungalow",
-          "image": "resort/resort-05.webp",
-          "tone": "warning",
-          "href": "ho-results"
-        },
-        {
-          "label": "Nhà trên cây",
-          "image": "mountain-lodge/lodge-03.webp",
-          "tone": "accent",
           "href": "ho-results"
         }
       ]
@@ -268,28 +197,162 @@
       ]
     },
     {
-      "block": "fl-perks",
-      "title": "Vì sao ở cùng Mây Stay",
+      "block": "photo-cards",
+      "eyebrow": "Loại chỗ nghỉ",
+      "title": "Ở kiểu nào cho chuyến này",
+      "link": {
+        "label": "Xem tất cả",
+        "href": "ho-results"
+      },
+      "columns": 4,
+      "variant": "tall",
       "items": [
         {
-          "icon": "BadgeCheck",
-          "title": "Ảnh và đánh giá thật",
-          "text": "Mọi đánh giá đến từ khách đã lưu trú. Ảnh được kiểm duyệt trước khi đăng."
+          "image": "resort/resort-05.webp",
+          "title": "Resort",
+          "text": "Hồ bơi, spa, bữa sáng tại chỗ",
+          "meta": "640 chỗ nghỉ · từ 1.150.000₫",
+          "href": "ho-results"
         },
         {
-          "icon": "RotateCcw",
-          "title": "Hủy phòng linh hoạt",
-          "text": "Hàng nghìn chỗ nghỉ miễn phí hủy đến 48 giờ trước ngày nhận phòng."
+          "image": "homestay/homestay-03.webp",
+          "title": "Homestay",
+          "text": "Phòng gỗ, chủ nhà người địa phương",
+          "meta": "1.080 chỗ nghỉ · từ 380.000₫",
+          "href": "ho-results"
         },
         {
-          "icon": "Tag",
-          "title": "Giá cuối cùng, rõ ràng",
-          "text": "Giá đã gồm thuế và phí dịch vụ. Không còn con số bất ngờ ở bước thanh toán."
+          "image": "mountain-lodge/lodge-05.webp",
+          "title": "Glamping & nhà gỗ",
+          "text": "Ngủ giữa đồi thông, có lò sưởi",
+          "meta": "210 chỗ nghỉ · từ 690.000₫",
+          "href": "ho-results"
         },
         {
-          "icon": "Headset",
-          "title": "Hỗ trợ tại chỗ",
-          "text": "Gặp sự cố khi nhận phòng? Chúng tôi làm việc trực tiếp với chủ nhà cho bạn."
+          "image": "suite/suite-07.webp",
+          "title": "Căn hộ & villa",
+          "text": "Có bếp, hợp gia đình và nhóm bạn",
+          "meta": "520 chỗ nghỉ · từ 890.000₫",
+          "href": "ho-results"
+        }
+      ]
+    },
+    {
+      "block": "split",
+      "image": "suite/suite-03.webp",
+      "images": [
+        "homestay/homestay-04.webp"
+      ],
+      "eyebrow": "Trước khi lên trang",
+      "title": "Ảnh chụp tại chỗ, giá không đổi ở bước thanh toán",
+      "text": "Đội ngũ Mây Stay đến từng chỗ nghỉ để chụp ảnh phòng, đo khoảng cách tới trung tâm và ghi lại chính sách hủy bằng tiếng Việt.",
+      "bullets": [
+        "Ảnh phòng cập nhật mỗi 6 tháng",
+        "Giá hiển thị đã gồm thuế VAT và phí dịch vụ",
+        "Đánh giá chỉ đến từ khách đã lưu trú",
+        "Đổi phòng khác khi phòng không đúng mô tả"
+      ],
+      "actions": [
+        {
+          "label": "Xem chỗ nghỉ mẫu",
+          "href": "ho-property"
+        }
+      ],
+      "stat": {
+        "value": "9,1/10",
+        "label": "điểm hài lòng trung bình năm 2026"
+      }
+    },
+    {
+      "block": "testimonials",
+      "title": "Khách đã ở nói gì",
+      "description": "Trích từ đánh giá sau lưu trú, tháng 10–11/2026.",
+      "items": [
+        {
+          "quote": "Sáng mở cửa ban công là thấy cả rừng thông trong sương. Phòng y như ảnh trên trang.",
+          "name": "Hạnh Nguyễn",
+          "role": "Gia đình · Đồi Thông Retreat, Đà Lạt",
+          "image": "face/woman-02.webp",
+          "rating": 5
+        },
+        {
+          "quote": "Đặt phòng hai phút, đến nơi lễ tân đã có sẵn tên. Giá đúng như lúc xem, không thêm phí.",
+          "name": "Quốc Bảo",
+          "role": "Công tác · Hội An",
+          "image": "face/man-03.webp",
+          "rating": 5
+        },
+        {
+          "quote": "Đổi lịch bay nên phải hủy, tiền về thẻ sau ba ngày làm việc, không cần gọi ai.",
+          "name": "Thu Trang",
+          "role": "Cặp đôi · Phú Quốc",
+          "image": "face/woman-05.webp",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "block": "stats-band",
+      "image": "resort/resort-02.webp",
+      "title": "Mây Stay trong năm 2026",
+      "items": [
+        {
+          "value": "2.140",
+          "label": "chỗ nghỉ đã kiểm tra tận nơi"
+        },
+        {
+          "value": "186.000",
+          "label": "đêm nghỉ đã đặt"
+        },
+        {
+          "value": "9,1",
+          "label": "điểm hài lòng trung bình"
+        },
+        {
+          "value": "24/7",
+          "label": "hỗ trợ bằng tiếng Việt"
+        }
+      ]
+    },
+    {
+      "block": "faq",
+      "title": "Câu hỏi thường gặp",
+      "description": "Chưa thấy câu trả lời? Nhắn cho Mây Stay trong mục Trợ giúp.",
+      "open": 0,
+      "items": [
+        {
+          "q": "Giá hiển thị đã gồm thuế chưa?",
+          "a": "Đã gồm thuế VAT và phí dịch vụ. Số tiền ở bước thanh toán đúng bằng giá bạn thấy khi chọn phòng."
+        },
+        {
+          "q": "Tôi được hủy miễn phí đến khi nào?",
+          "a": "Phần lớn chỗ nghỉ cho hủy miễn phí đến 48 giờ trước ngày nhận phòng. Hạn hủy của từng phòng ghi rõ trước khi bạn đặt."
+        },
+        {
+          "q": "Có thanh toán tại chỗ nghỉ được không?",
+          "a": "Được với các chỗ nghỉ có nhãn Thanh toán tại chỗ. Bạn cũng có thể trả bằng thẻ nội địa, thẻ quốc tế hoặc ví điện tử."
+        },
+        {
+          "q": "Khi nào tôi nhận được tiền hoàn?",
+          "a": "Tiền hoàn về thẻ hoặc ví trong 3–7 ngày làm việc kể từ khi hủy thành công."
+        }
+      ]
+    },
+    {
+      "block": "cta-band",
+      "image": "travel-hero/hero-02.webp",
+      "eyebrow": "Ưu đãi thành viên",
+      "title": "Giảm thêm 10% cho đêm đầu tiên",
+      "text": "Đăng nhập để thấy giá thành viên ở hơn 600 chỗ nghỉ, áp dụng đến hết 31/12/2026.",
+      "actions": [
+        {
+          "label": "Xem ưu đãi",
+          "href": "ho-deals",
+          "primary": true
+        },
+        {
+          "label": "Đặt phòng của tôi",
+          "href": "ho-bookings"
         }
       ]
     }

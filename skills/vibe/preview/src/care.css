@@ -34,8 +34,16 @@
 .care-notice p { max-width: 40rem; }
 .fitness-schedule { border-block: 2px solid var(--ink); }
 .fitness-schedule li + li { border-top: 1px solid var(--rule); }
-.fitness-schedule a { display: grid; grid-template-columns: minmax(4rem, 8rem) 1fr auto auto; align-items: center; gap: 1rem; padding: .9rem; text-decoration: none; color: var(--ink); }
+.fitness-schedule a, .fitness-schedule li > div { display: grid; grid-template-columns: minmax(4rem, 8rem) 1fr auto minmax(5.5rem, auto) 1rem; align-items: center; gap: 1rem; padding: .9rem; text-decoration: none; color: var(--ink); }
 .fitness-schedule a:hover { background: var(--accent-soft); }
+.fitness-schedule li[data-full] { color: var(--muted); }
+.fitness-schedule li[data-full] .fitness-open { color: var(--muted); }
+.fitness-schedule li[data-full] strong { color: var(--muted); }
+.fitness-coach { width: 2.6rem; height: 2.6rem; border-radius: 50%; object-fit: cover; object-position: center 20%; }
+.fitness-open { text-align: right; }
+.fitness-days { display: flex; gap: .4rem; margin: 0; padding: 0; list-style: none; overflow-x: auto; }
+.fitness-days li { flex: 1 0 auto; padding: .55rem .9rem; border: 1px solid var(--rule); border-radius: .65rem; font-size: .85rem; font-weight: 650; text-align: center; color: var(--muted); white-space: nowrap; }
+.fitness-days li[aria-current] { border-color: var(--ink); background: var(--ink); color: var(--canvas); }
 .fitness-time, .fitness-class { display: grid; gap: .1rem; }
 .fitness-class strong, .fitness-time strong { font-size: clamp(1rem, 2vw, 1.35rem); letter-spacing: -.02em; }
 .fitness-class small, .fitness-open { color: var(--accent-ink); font-weight: 700; font-size: .77rem; }
@@ -48,9 +56,160 @@
 .fitness-price span { color: var(--muted); font-size: .82rem; }
 .fitness-passes li { display: flex; align-items: center; gap: .4rem; padding-block: .25rem; font-size: .9rem; }
 .fitness-passes li svg { width: 1rem; height: 1rem; color: var(--accent-ink); flex: none; }
+/* Class page / booking receipt */
+.fitness-classpage { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.25rem, 4vw, 3rem); align-items: start; padding-block: .5rem; }
+.fitness-class-photo { width: 100%; height: 100%; min-height: 22rem; max-height: 36rem; border-radius: 1rem; object-fit: cover; }
+.fitness-class-copy { display: grid; gap: 1rem; align-content: start; }
+.fitness-class-copy h1 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.05; letter-spacing: -.04em; }
+.fitness-kicker { margin: 0; color: var(--accent-ink); font-size: .78rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+.fitness-status { display: inline-flex; align-items: center; gap: .45rem; width: fit-content; margin: 0; color: var(--accent-ink); font-weight: 700; font-size: .9rem; }
+.fitness-status svg { width: 1.1rem; height: 1.1rem; }
+.fitness-lead { margin: 0; color: var(--muted); font-size: 1.02rem; line-height: 1.6; max-width: 36rem; }
+.fitness-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; border-top: 1px solid var(--rule); }
+.fitness-facts div { padding: .75rem 0; border-bottom: 1px solid var(--rule); }
+.fitness-facts div:nth-child(odd) { padding-right: 1rem; }
+.fitness-facts dt { color: var(--muted); font-size: .78rem; }
+.fitness-facts dd { margin: .15rem 0 0; font-weight: 650; }
+.fitness-coachcard { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; align-items: center; padding: .9rem; border: 1px solid var(--rule); border-radius: 1rem; background: var(--panel); }
+.fitness-coachcard img { width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; object-position: center 22%; }
+.fitness-coachcard small { color: var(--accent-ink); font-size: .75rem; font-weight: 700; }
+.fitness-coachcard strong { display: block; font-size: 1.02rem; }
+.fitness-coachcard p { margin: .2rem 0 0; color: var(--muted); font-size: .86rem; line-height: 1.5; }
+.fitness-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.care-action[data-primary] { color: var(--on-accent); background: var(--accent); }
+.fitness-note { margin: 0; color: var(--muted); font-size: .84rem; line-height: 1.5; }
+
+/* Coaches */
+.fitness-coaches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.fitness-coach-card { display: grid; grid-template-rows: auto 1fr; overflow: hidden; border: 1px solid var(--rule); border-radius: 1rem; background: var(--panel); color: inherit; text-decoration: none; }
+.fitness-coach-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; }
+.fitness-coach-card > div { display: grid; gap: .3rem; align-content: start; padding: .9rem 1rem 1.1rem; }
+.fitness-coach-card small { color: var(--accent-ink); font-size: .74rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.fitness-coach-card h3 { margin: 0; font-size: 1.1rem; }
+.fitness-coach-card p { margin: 0; color: var(--muted); font-size: .87rem; line-height: 1.5; }
+.fitness-coach-card span { margin-top: .35rem; padding-top: .6rem; border-top: 1px solid var(--rule); font-size: .82rem; font-weight: 600; }
+
+/* Gallery mosaic */
+.fitness-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 13rem; gap: .75rem; }
+.fitness-gallery figure { position: relative; margin: 0; overflow: hidden; border-radius: .9rem; }
+.fitness-gallery figure:first-child { grid-column: span 2; grid-row: span 2; }
+.fitness-gallery[data-count="6"] figure:nth-child(4) { grid-row: span 2; }
+.fitness-gallery img { width: 100%; height: 100%; object-fit: cover; }
+.fitness-gallery figcaption { position: absolute; left: .6rem; bottom: .6rem; padding: .25rem .6rem; border-radius: .45rem; background: rgb(8 10 16 / .62); color: #fff; font-size: .78rem; font-weight: 600; }
+
+/* Visit */
+.fitness-visit { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2rem); align-items: stretch; }
+.fitness-visit figure { position: relative; margin: 0; min-height: 20rem; overflow: hidden; border: 1px solid var(--rule); border-radius: 1rem; }
+.fitness-visit figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fitness-pin { position: absolute; left: 50%; top: 50%; width: 2.4rem; height: 2.4rem; transform: translate(-50%, -100%); color: var(--accent); fill: var(--panel); filter: drop-shadow(0 4px 6px rgb(0 0 0 / .35)); }
+.fitness-visit figcaption { position: absolute; right: .4rem; bottom: .4rem; padding: .1rem .4rem; border-radius: .3rem; background: rgb(255 255 255 / .85); color: #222; font-size: .68rem; }
+.fitness-visit > div { display: grid; gap: 1rem; align-content: start; }
+.fitness-address { display: flex; gap: .5rem; margin: 0; font-size: 1.05rem; font-weight: 650; line-height: 1.45; }
+.fitness-address svg { flex: none; width: 1.1rem; height: 1.1rem; margin-top: .2rem; color: var(--accent-ink); }
+.fitness-hours { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.fitness-hours caption { text-align: left; padding-bottom: .4rem; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.fitness-hours th, .fitness-hours td { padding: .55rem 0; border-top: 1px solid var(--rule); text-align: left; font-weight: 500; }
+.fitness-hours td { text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; }
+.fitness-contacts { display: grid; gap: .5rem; margin: 0; }
+.fitness-contacts div { display: flex; justify-content: space-between; gap: 1rem; font-size: .9rem; }
+.fitness-contacts dt { color: var(--muted); }
+.fitness-contacts dd { margin: 0; font-weight: 650; }
+
+@media (max-width: 52rem) {
+  .fitness-classpage, .fitness-visit { grid-template-columns: 1fr; }
+  .fitness-class-photo { min-height: 15rem; max-height: 20rem; }
+  .fitness-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 9rem; }
+}
 @media (max-width: 38rem) {
+  .fitness-schedule a, .fitness-schedule li > div { grid-template-columns: 3.6rem 1fr auto; }
+  .fitness-schedule .fitness-coach, .fitness-schedule li > * > svg, .fitness-schedule li > * > span:empty { display: none; }
   .care-appointments li { grid-template-columns: auto 1fr; }
   .care-appointments li .care-action { grid-column: 2; justify-self: start; }
   .fitness-schedule a { gap: .65rem; padding-inline: .4rem; }
   .fitness-open { max-width: 4rem; }
+}
+
+/* Specialty photo cards and richer doctor cards (clinic) */
+.care-specialty[data-photo] { padding: 0; overflow: hidden; grid-template-rows: auto 1fr; gap: 0; }
+.care-specialty[data-photo] .pic-img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.care-specialty[data-photo] > div { display: grid; gap: .3rem; padding: 1rem 1.15rem 1.2rem; }
+.care-specialty[data-photo] small { color: var(--accent-ink); font-size: .76rem; font-weight: 700; }
+.care-specialty[data-photo] h3 { font-size: 1.12rem; }
+.care-team { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.care-team .care-profile img { height: auto; aspect-ratio: 4 / 4.4; object-position: center 22%; }
+.care-profile em { color: var(--muted); font-size: .8rem; font-style: normal; }
+.care-profile h3 { font-size: 1.05rem; margin-top: .1rem; }
+.care-bio { display: block; margin-block: .35rem .5rem; color: var(--ink); font-size: .86rem; line-height: 1.5; padding-right: 1.2rem; }
+
+/* ---------- cx-: clinic ---------- */
+.cx-prices, .cx-doctor, .cx-slots, .cx-booking { margin-top: clamp(1rem, 2.6vw, 2.25rem); }
+.cx-kicker { margin: 0; color: var(--accent-ink); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.cx-prices h2, .cx-doctor h2, .cx-slots h2 { margin: 0; font-size: clamp(1.4rem, 2.5vw, 2rem); font-weight: 750; letter-spacing: -.03em; line-height: 1.15; }
+.cx-prices { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.6fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.cx-prices-copy { display: grid; gap: .8rem; justify-items: start; }
+.cx-prices-copy > p { margin: 0; color: var(--muted); line-height: 1.6; }
+.cx-prices-table { display: grid; gap: 1.2rem; }
+.cx-prices table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.cx-prices caption { padding-bottom: .5rem; text-align: left; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom: 2px solid var(--ink); }
+.cx-prices tr { border-bottom: 1px solid var(--rule); }
+.cx-prices th, .cx-prices td { padding: .75rem 0; vertical-align: top; }
+.cx-prices th { display: grid; gap: .15rem; text-align: left; font-weight: 400; }
+.cx-prices th b { font-weight: 650; }
+.cx-prices th small { color: var(--muted); font-size: .84rem; }
+.cx-prices td { color: var(--muted); font-size: .86rem; white-space: nowrap; padding-left: 1.25rem; }
+.cx-prices td:last-child { color: var(--ink); font-size: 1rem; font-weight: 750; text-align: right; }
+.cx-note { margin: 0; color: var(--muted); font-size: .8rem; }
+
+.cx-doctor { display: grid; grid-template-columns: minmax(12rem, 18rem) 1fr; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; padding: clamp(1rem, 2.5vw, 1.75rem); border: 1px solid var(--rule); border-radius: 1rem; background: var(--panel); }
+.cx-doctor .pic-img { width: 100%; aspect-ratio: 4 / 5; border-radius: .8rem; object-fit: cover; object-position: center 20%; }
+.cx-doctor > div { display: grid; gap: .55rem; }
+.cx-doctor em { color: var(--muted); font-style: normal; font-size: .9rem; }
+.cx-doctor p:not(.cx-kicker) { margin: 0; line-height: 1.65; max-width: 44rem; }
+.cx-doctor dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .1rem 1.5rem; margin: .4rem 0 0; }
+.cx-doctor dl div { padding-block: .55rem; border-top: 1px solid var(--rule); }
+.cx-doctor dt { color: var(--muted); font-size: .76rem; }
+.cx-doctor dd { margin: .1rem 0 0; font-weight: 650; font-size: .92rem; }
+.cx-doctor blockquote { margin: .5rem 0 0; padding-left: 1rem; border-left: 3px solid var(--accent); color: var(--muted); font-style: italic; line-height: 1.6; }
+
+.cx-slots { display: grid; gap: 1.1rem; padding: clamp(1rem, 2.5vw, 1.75rem); border: 1px solid var(--rule); border-radius: 1rem; background: var(--panel); }
+.cx-slots header p { margin: .3rem 0 0; color: var(--muted); }
+.cx-days { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.cx-days li { display: grid; gap: .05rem; padding: .6rem .8rem; border: 1px solid var(--rule); border-radius: .7rem; }
+.cx-days li[data-on] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); }
+.cx-days small { color: var(--muted); font-size: .76rem; }
+.cx-days li[data-on] small { color: inherit; }
+.cx-days b { font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.cx-days span { font-size: .74rem; color: var(--muted); }
+.cx-days li[data-on] span { color: inherit; }
+.cx-times { display: grid; gap: .5rem; }
+.cx-times h3 { margin: 0; font-size: .82rem; color: var(--muted); font-weight: 650; }
+.cx-times > div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.cx-times :is(a, span) { min-width: 5.2rem; padding: .55rem .8rem; border: 1px solid var(--rule); border-radius: .6rem; text-align: center; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--ink); text-decoration: none; }
+.cx-times [data-state="full"] { color: var(--muted); background: var(--canvas); text-decoration: line-through; font-weight: 400; }
+.cx-times [data-state="picked"] { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+.cx-times a[data-state="open"]:hover { border-color: var(--accent); color: var(--accent-ink); }
+.cx-slots footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .8rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.cx-slots footer p { margin: 0; color: var(--muted); font-size: .88rem; }
+
+.cx-booking { display: grid; gap: 1.1rem; margin-top: 0; padding: clamp(1.1rem, 3vw, 2rem); border: 1px solid var(--rule); border-radius: 1rem; background: var(--panel); }
+.cx-booking > header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; }
+.cx-booking-status { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .7rem; border-radius: 999px; background: var(--success-soft); color: var(--success); font-size: .82rem; font-weight: 700; }
+.cx-booking-status svg { width: .95rem; height: .95rem; }
+.cx-booking > header small { color: var(--muted); font-size: .84rem; }
+.cx-booking > header b { color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.cx-booking-who { display: flex; align-items: center; gap: 1rem; }
+.cx-booking-who .pic-img { width: 4rem; height: 4rem; border-radius: 999px; object-fit: cover; object-position: center 18%; }
+.cx-booking-who h2 { margin: 0; font-size: 1.45rem; letter-spacing: -.03em; }
+.cx-booking-who p { margin: .1rem 0 0; color: var(--muted); }
+.cx-booking dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0 1.5rem; margin: 0; }
+.cx-booking dl div { padding-block: .65rem; border-top: 1px solid var(--rule); }
+.cx-booking dt { color: var(--muted); font-size: .76rem; }
+.cx-booking dd { margin: .15rem 0 0; font-weight: 650; }
+.cx-booking-notes { padding: .9rem 1.1rem; border-radius: .8rem; background: var(--canvas); }
+.cx-booking-notes h3 { margin: 0 0 .4rem; font-size: .9rem; }
+.cx-booking-notes ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .9rem; line-height: 1.7; }
+.cx-booking footer { display: flex; flex-wrap: wrap; gap: .6rem; }
+@media (max-width: 860px) {
+  .cx-prices, .cx-doctor { grid-template-columns: 1fr; }
+  .cx-doctor .pic-img { max-width: 14rem; }
 }

@@ -9,13 +9,52 @@
       "height": 260
     },
     {
-      "block": "care-notice",
-      "title": "Xác nhận giữ chỗ",
-      "description": "Lịch mẫu: Giãn cơ và phục hồi, 18:30 ngày 07/12 tại Studio 3 · Tầng 2. Đây là bản xem trước.",
-      "icon": "CircleCheck",
-      "action": {
+      "block": "fitness-class",
+      "image": "gym-class/mobility-02.webp",
+      "discipline": "MOBILITY",
+      "title": "Giãn cơ và phục hồi",
+      "description": "Lịch mẫu. Đây là bản xem trước, chưa giữ chỗ thật.",
+      "facts": [
+        {
+          "label": "Giờ tập",
+          "value": "07/12 · 18:30 · 50 phút"
+        },
+        {
+          "label": "Địa điểm",
+          "value": "Studio 3 · Tầng 2"
+        },
+        {
+          "label": "Huấn luyện viên",
+          "value": "HLV Bảo Linh"
+        },
+        {
+          "label": "Cấp độ",
+          "value": "Mọi cấp độ"
+        },
+        {
+          "label": "Chỗ trống",
+          "value": "3 / 20"
+        },
+        {
+          "label": "Mang theo",
+          "value": "Quần áo co giãn"
+        }
+      ],
+      "coach": {
+        "name": "HLV Bảo Linh",
+        "role": "Mobility",
+        "image": "gym-coach/c5.webp",
+        "bio": "Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều."
+      },
+      "status": "Đã giữ chỗ · Mã LS-1830",
+      "note": "Đến sớm 10 phút để khởi động. Hủy miễn phí trước giờ học 2 tiếng.",
+      "primary": {
         "label": "Quay lại lịch lớp",
         "href": "gym-schedule"
+      },
+      "secondary": {
+        "label": "Lịch của tôi",
+        "href": "gym-empty"
       }
     }
   ]

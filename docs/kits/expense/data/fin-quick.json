@@ -7,8 +7,6 @@
       "children": [
         {
           "block": "fields",
-          "icon": "Plus",
-          "hue": "blue",
           "title": "Ghi một giao dịch",
           "description": "Mất chưa đầy 10 giây",
           "columns": 2,
@@ -66,9 +64,7 @@
         },
         {
           "block": "rank-bars",
-          "title": "Hay ghi gần đây",
-          "icon": "Sparkles",
-          "hue": "amber",
+          "title": "Hay ghi trong tháng",
           "items": [
             {
               "label": "Cà phê",

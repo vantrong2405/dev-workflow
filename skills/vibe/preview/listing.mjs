@@ -66,6 +66,19 @@ export const listingBlocks = [
     slots: z.array(text).min(1).max(8),
     submit: action,
   }),
+  // A confirmed appointment: photo of what is being visited, the booking details and what to bring.
+  z.strictObject({
+    block: z.literal("lst-booking"),
+    style,
+    status: text,
+    title: text,
+    subtitle: text.optional(),
+    image: text,
+    rows: z.array(z.strictObject({ label: text, value: text })).min(2).max(8),
+    notes: z.array(text).max(5).optional(),
+    note: text.optional(),
+    actions: z.array(action).min(1).max(2),
+  }),
   z.strictObject({
     block: z.literal("lst-status"),
     title: text,

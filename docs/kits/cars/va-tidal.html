@@ -77,6 +77,23 @@
       <div class="lst-detail-layout">
         <div class="lst-gallery">
           <img class="pic-img " data-photo="va-cars/suv.webp" alt="Tidal X" loading="eager" decoding="async" src="assets/photos/va-cars/suv.webp" data-bind="$.blocks.0.image">
+          <div class="lst-gallery-strip" data-each="$.blocks.0.gallery">
+            <figure data-item="">
+              <img class="pic-img " data-photo="va-life/cabin-sunroof.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/cabin-sunroof.webp" data-bind="image">
+              <figcaption data-bind="caption">Khoang lái hàng trước
+              </figcaption>
+            </figure>
+            <figure data-item="">
+              <img class="pic-img " data-photo="va-life/cabin-beige.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/cabin-beige.webp" data-bind="image">
+              <figcaption data-bind="caption">Hàng ghế sau rộng cho ba người lớn
+              </figcaption>
+            </figure>
+            <figure data-item="">
+              <img class="pic-img " data-photo="va-life/charging-indoor.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/charging-indoor.webp" data-bind="image">
+              <figcaption data-bind="caption">Sạc qua đêm tại nhà
+              </figcaption>
+            </figure>
+          </div>
         </div>
         <div class="lst-detail-copy">
           <span class="lst-tag" data-bind="$.blocks.0.tag">SUV
@@ -191,6 +208,52 @@
 </div>
 </article>
 </div>
+<div data-block="blocks.1" style="display: contents;">
+  <section class="st-split" data-reverse="true">
+    <div class="st-split-media" data-count="1">
+      <img class="pic-img " data-photo="va-life/showroom-couple.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/showroom-couple.webp" data-bind="$.blocks.1.image">
+    </div>
+    <div class="st-split-copy">
+      <p class="st-kicker" data-bind="$.blocks.1.eyebrow">Cho cả nhà
+      </p>
+      <h2 data-bind="$.blocks.1.title">Năm chỗ, cốp rộng, đỗ xe trong hẻm
+      </h2>
+      <p data-bind="$.blocks.1.text">Tidal X dành cho những chuyến đi dài cuối tuần: ghế sau gập phẳng khi cần chở đồ, cửa hậu mở cao, camera toàn cảnh khi đỗ trong phố.
+      </p>
+      <ul data-each="$.blocks.1.bullets">
+        <li data-bind="." data-item="">Tầm hoạt động 480 km
+        </li>
+        <li data-bind="." data-item="">Pin 74 kWh · sạc DC tối đa 150 kW
+        </li>
+        <li data-bind="." data-item="">Dẫn động cầu sau
+        </li>
+      </ul>
+      <div class="st-actions">
+        <a class="st-btn" data-primary="false" href="va-compare.html" data-bind="$.blocks.1.actions.0.label">So sánh dòng xe
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.2" style="display: contents;">
+  <section class="st-cta" data-photo="yes">
+    <img class="pic-img st-cta-bg" data-photo="va-cars/suv.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-cars/suv.webp" data-bind="$.blocks.2.image">
+    <div>
+      <p class="st-eyebrow" data-bind="$.blocks.2.eyebrow">Showroom Hải Châu
+      </p>
+      <h2 data-bind="$.blocks.2.title">Lái thử Tidal X cuối tuần này
+      </h2>
+      <p data-bind="$.blocks.2.text">Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.
+      </p>
+      <div class="st-actions" data-each="$.blocks.2.actions">
+        <a class="st-btn" data-primary="true" href="va-visit.html" data-bind="label" data-item="">Đặt lịch lái thử
+        </a>
+        <a class="st-btn" data-primary="false" href="va-compare.html" data-bind="label" data-item="">So sánh dòng xe
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
 </div>
 </div>
 </main>
@@ -215,17 +278,33 @@
 </p>
 </div>
 <div>
-  <h4>Địa điểm
+  <h4>Dòng xe
   </h4>
-  <span>Hải Châu, Đà Nẵng
+  <span>Quartz GT · Fastback
+  </span>
+  <span>Tidal X · SUV
+  </span>
+  <span>Lumen S · Sedan
   </span>
 </div>
 <div>
-  <h4>Giờ tiếp khách
+  <h4>Showroom
   </h4>
+  <span>Hải Châu, Đà Nẵng
+  </span>
   <span>Thứ Hai – Chủ Nhật
   </span>
   <span>09:00 – 18:00
+  </span>
+</div>
+<div>
+  <h4>Liên hệ
+  </h4>
+  <span>Hotline 0236 3 888 120
+  </span>
+  <span>Lái thử &amp; tư vấn
+  </span>
+  <span>Lịch hẹn của tôi
   </span>
 </div>
 </div>
@@ -477,7 +556,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-detail","style":"vehicle","title":"Tidal X","subtitle":"SUV điện · Xanh băng","tag":"SUV","price":"1,28 tỷ ₫","description":"SUV năm chỗ dành cho chuyến đi dài. Ghế hàng sau gập phẳng, cửa hậu mở cao và camera quan sát toàn cảnh để đỗ xe trong phố.","image":"va-cars/suv.webp","facts":[{"label":"Tầm hoạt động","value":"480 km","icon":"Route"},{"label":"0–100 km/h","value":"6,8 giây","icon":"Gauge"},{"label":"Công suất","value":"210 kW","icon":"Zap"},{"label":"Dẫn động","value":"Cầu sau","icon":"Settings"},{"label":"Pin","value":"74 kWh","icon":"Zap"},{"label":"Sạc DC","value":"Tối đa 150 kW","icon":"Fuel"}],"primary":{"label":"Lái thử","href":"va-visit"},"back":{"label":"Dòng xe","href":"va-inventory"}}]}</script>
+<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-detail","style":"vehicle","title":"Tidal X","subtitle":"SUV điện · Xanh băng","tag":"SUV","price":"1,28 tỷ ₫","description":"SUV năm chỗ dành cho chuyến đi dài. Ghế hàng sau gập phẳng, cửa hậu mở cao và camera quan sát toàn cảnh để đỗ xe trong phố.","image":"va-cars/suv.webp","gallery":[{"image":"va-life/cabin-sunroof.webp","caption":"Khoang lái hàng trước"},{"image":"va-life/cabin-beige.webp","caption":"Hàng ghế sau rộng cho ba người lớn"},{"image":"va-life/charging-indoor.webp","caption":"Sạc qua đêm tại nhà"}],"facts":[{"label":"Tầm hoạt động","value":"480 km","icon":"Route"},{"label":"0–100 km/h","value":"6,8 giây","icon":"Gauge"},{"label":"Công suất","value":"210 kW","icon":"Zap"},{"label":"Dẫn động","value":"Cầu sau","icon":"Settings"},{"label":"Pin","value":"74 kWh","icon":"Zap"},{"label":"Sạc DC","value":"Tối đa 150 kW","icon":"Fuel"}],"primary":{"label":"Lái thử","href":"va-visit"},"back":{"label":"Dòng xe","href":"va-inventory"}},{"block":"split","image":"va-life/showroom-couple.webp","eyebrow":"Cho cả nhà","title":"Năm chỗ, cốp rộng, đỗ xe trong hẻm","text":"Tidal X dành cho những chuyến đi dài cuối tuần: ghế sau gập phẳng khi cần chở đồ, cửa hậu mở cao, camera toàn cảnh khi đỗ trong phố.","bullets":["Tầm hoạt động 480 km","Pin 74 kWh · sạc DC tối đa 150 kW","Dẫn động cầu sau"],"actions":[{"label":"So sánh dòng xe","href":"va-compare"}],"reverse":true},{"block":"cta-band","image":"va-cars/suv.webp","eyebrow":"Showroom Hải Châu","title":"Lái thử Tidal X cuối tuần này","text":"Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.","actions":[{"label":"Đặt lịch lái thử","href":"va-visit","primary":true},{"label":"So sánh dòng xe","href":"va-compare"}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

@@ -7,10 +7,7 @@
       "icon": "CircleCheck",
       "title": "Thanh toán thành công, vé đã được xuất",
       "description": "Vé điện tử đã gửi đến lananh.nguyen@mail.vn. Mã đặt chỗ của bạn là CE7K9P.",
-      "action": "Gửi lại email",
-      "effect": {
-        "kind": "ui-success"
-      }
+      "action": "Gửi lại email"
     },
     {
       "block": "fl-boarding",

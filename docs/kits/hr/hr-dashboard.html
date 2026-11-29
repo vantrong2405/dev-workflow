@@ -321,10 +321,6 @@
       </circle>
     </svg>
   </span>
-  <div data-fx="team-network" data-fx-config="{}" class="fx-backdrop stat-tile-effect" aria-hidden="true">
-    <div class="fx-host">
-    </div>
-  </div>
   <div data-slot="card-content" class="p-3">
     <div class="tile-head">
       <span class="hue-chip " data-hue="green" data-hue-from="hue">
@@ -1154,52 +1150,623 @@
 </section>
 </div>
 <div data-block="blocks.2.children.1" style="display: contents;">
-  <section class="fx-panel">
-    <header>
-      <h3 data-bind="$.blocks.2.children.1.title">Loại hợp đồng
-      </h3>
-      <p data-bind="$.blocks.2.children.1.description">Tháng 11
-      </p>
-    </header>
-    <div data-fx="ui-donut" data-fx-config="{&quot;values&quot;:[62,28,7,3],&quot;center&quot;:&quot;248&quot;,&quot;caption&quot;:&quot;nhân sự&quot;}" class="fx-panel-scene" aria-hidden="true" style="height: 230px;">
-      <div class="fx-host">
-      </div>
+  <section data-slot="card" class="pj-panel ">
+    <div class="panel-head pj-head">
+      <div class="panel-title">
+        <span class="hue-chip" data-hue="green">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true">
+            <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z">
+          </path>
+          <path d="M14 2v5a1 1 0 0 0 1 1h5">
+        </path>
+        <path d="M10 9H8">
+      </path>
+      <path d="M16 13H8">
+    </path>
+    <path d="M16 17H8">
+  </path>
+</svg>
+</span>
+<div>
+  <h3 data-bind="$.blocks.2.children.1.title">Loại hợp đồng
+  </h3>
+  <p data-bind="$.blocks.2.children.1.description">Tháng 11 · toàn công ty
+  </p>
+</div>
+</div>
+<div class="panel-tools">
+  <b class="pj-count" data-bind="$.blocks.2.children.1.total">248 người
+  </b>
+</div>
+</div>
+<div class="pj-split" role="img">
+  <i data-hue="green" style="flex-grow: 154; width: 62.0968%;">
+  </i>
+  <i data-hue="blue" style="flex-grow: 69; width: 27.8226%;">
+  </i>
+  <i data-hue="amber" style="flex-grow: 17; width: 6.85484%;">
+  </i>
+  <i data-hue="violet" style="flex-grow: 8; width: 3.22581%;">
+  </i>
+</div>
+<ul class="pj-split-legend" data-each="$.blocks.2.children.1.segments">
+  <li data-hue="green" data-item="" data-hue-from="hue">
+    <i>
+    </i>
+    <span data-bind="label">Không thời hạn
+    </span>
+    <b data-bind="display">154 · 62%
+    </b>
+  </li>
+  <li data-hue="blue" data-item="" data-hue-from="hue">
+    <i>
+    </i>
+    <span data-bind="label">Có thời hạn
+    </span>
+    <b data-bind="display">69 · 28%
+    </b>
+  </li>
+  <li data-hue="amber" data-item="" data-hue-from="hue">
+    <i>
+    </i>
+    <span data-bind="label">Thử việc
+    </span>
+    <b data-bind="display">17 · 7%
+    </b>
+  </li>
+  <li data-hue="violet" data-item="" data-hue-from="hue">
+    <i>
+    </i>
+    <span data-bind="label">Cộng tác viên
+    </span>
+    <b data-bind="display">8 · 3%
+    </b>
+  </li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+<div data-block="blocks.3" style="display: contents;">
+  <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
+    <div data-block="blocks.3.children.0" style="display: contents;">
+      <section data-slot="card" class="pj-panel ">
+        <div class="panel-head pj-head">
+          <div class="panel-title">
+            <span class="hue-chip" data-hue="blue">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true">
+                <path d="M8 2v3">
+              </path>
+              <path d="M16 2v3">
+            </path>
+            <rect x="3" y="3" width="18" height="18" rx="2">
+          </rect>
+          <path d="M3 9h18">
+        </path>
+        <path d="M8 13h.01">
+      </path>
+      <path d="M12 13h.01">
+    </path>
+    <path d="M16 13h.01">
+  </path>
+  <path d="M8 17h.01">
+</path>
+<path d="M12 17h.01">
+</path>
+<path d="M16 17h.01">
+</path>
+</svg>
+</span>
+<div>
+  <h3 data-bind="$.blocks.3.children.0.title">Ai vắng mặt
+  </h3>
+  <p data-bind="$.blocks.3.children.0.description">Phòng Kỹ thuật và Kinh doanh · 2 tuần tới
+  </p>
+</div>
+</div>
+<div class="panel-tools">
+  <ul class="hr-legend" data-each="$.blocks.3.children.0.legend">
+    <li data-kind="leave" data-item="">
+      <i>
+      </i>
+      <span data-bind="label">Nghỉ phép
+      </span>
+    </li>
+    <li data-kind="sick" data-item="">
+      <i>
+      </i>
+      <span data-bind="label">Nghỉ ốm
+      </span>
+    </li>
+    <li data-kind="wfh" data-item="">
+      <i>
+      </i>
+      <span data-bind="label">Làm từ xa
+      </span>
+    </li>
+  </ul>
+  <span class="range-select" data-bind="$.blocks.3.children.0.range">2 tuần
+  </span>
+</div>
+</div>
+<div class="hr-cal-scroll">
+  <div class="hr-cal" data-each="$.blocks.3.children.0.rows" style="--n: 14;">
+    <div class="hr-cal-row hr-cal-head" data-each="$.blocks.3.children.0.days">
+      <span>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T2
+        </small>
+        <b data-bind="date">23
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T3
+        </small>
+        <b data-bind="date">24
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T4
+        </small>
+        <b data-bind="date">25
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T5
+        </small>
+        <b data-bind="date">26
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="true" data-item="">
+        <small data-bind="label">T6
+        </small>
+        <b data-bind="date">27
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="true" data-today="false" data-item="">
+        <small data-bind="label">T7
+        </small>
+        <b data-bind="date">28
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="true" data-today="false" data-item="">
+        <small data-bind="label">CN
+        </small>
+        <b data-bind="date">29
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T2
+        </small>
+        <b data-bind="date">30
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T3
+        </small>
+        <b data-bind="date">1
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T4
+        </small>
+        <b data-bind="date">2
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T5
+        </small>
+        <b data-bind="date">3
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="false" data-today="false" data-item="">
+        <small data-bind="label">T6
+        </small>
+        <b data-bind="date">4
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="true" data-today="false" data-item="">
+        <small data-bind="label">T7
+        </small>
+        <b data-bind="date">5
+        </b>
+      </span>
+      <span class="hr-day" data-weekend="true" data-today="false" data-item="">
+        <small data-bind="label">CN
+        </small>
+        <b data-bind="date">6
+        </b>
+      </span>
     </div>
-    <ul class="fx-legend" data-each="$.blocks.2.children.1.legend">
-      <li data-item="">
-        <i data-n="0">
-        </i>
-        <span data-bind="label">Không thời hạn
+    <div class="hr-cal-row" data-item="">
+      <span class="hr-cal-who">
+        <span class="pj-av has-photo" data-hue="blue" data-size="sm" role="img" aria-label="Trần Minh Khoa" title="Trần Minh Khoa" data-hue-from="hue">
+          <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
         </span>
-        <b data-bind="value">62%
-        </b>
-      </li>
-      <li data-item="">
-        <i data-n="1">
-        </i>
-        <span data-bind="label">Có thời hạn
+        <span data-bind="name">Trần Minh Khoa
         </span>
-        <b data-bind="value">28%
-        </b>
-      </li>
-      <li data-item="">
-        <i data-n="2">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="true">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="leave" data-run="start">
         </i>
-        <span data-bind="label">Thử việc
-        </span>
-        <b data-bind="value">7%
-        </b>
-      </li>
-      <li data-item="">
-        <i data-n="3">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="leave" data-run="mid">
         </i>
-        <span data-bind="label">Cộng tác viên
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="leave" data-run="end">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+    </div>
+    <div class="hr-cal-row" data-item="">
+      <span class="hr-cal-who">
+        <span class="pj-av has-photo" data-hue="green" data-size="sm" role="img" aria-label="Lê Thu Trang" title="Lê Thu Trang" data-hue-from="hue">
+          <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
         </span>
-        <b data-bind="value">3%
+        <span data-bind="name">Lê Thu Trang
+        </span>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="true">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+    </div>
+    <div class="hr-cal-row" data-item="">
+      <span class="hr-cal-who">
+        <span class="pj-av has-photo" data-hue="red" data-size="sm" role="img" aria-label="Võ Ngọc Anh" title="Võ Ngọc Anh" data-hue-from="hue">
+          <img class="pic-img " data-photo="face/woman-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-06.webp">
+        </span>
+        <span data-bind="name">Võ Ngọc Anh
+        </span>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="sick" data-run="start">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="sick" data-run="mid">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="sick" data-run="end">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="true">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+    </div>
+    <div class="hr-cal-row" data-item="">
+      <span class="hr-cal-who">
+        <span class="pj-av has-photo" data-hue="blue" data-size="sm" role="img" aria-label="Bùi Thanh Tùng" title="Bùi Thanh Tùng" data-hue-from="hue">
+          <img class="pic-img " data-photo="face/man-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-03.webp">
+        </span>
+        <span data-bind="name">Bùi Thanh Tùng
+        </span>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="wfh" data-run="start">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="wfh" data-run="end">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="true">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="wfh" data-run="start">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="wfh" data-run="end">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+    </div>
+    <div class="hr-cal-row" data-item="">
+      <span class="hr-cal-who">
+        <span class="pj-av has-photo" data-hue="violet" data-size="sm" role="img" aria-label="Hoàng Mai Phương" title="Hoàng Mai Phương" data-hue-from="hue">
+          <img class="pic-img " data-photo="face/woman-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-01.webp">
+        </span>
+        <span data-bind="name">Hoàng Mai Phương
+        </span>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="true">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+        <i data-kind="leave" data-run="start">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+        <i data-kind="leave" data-run="mid">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+        <i data-kind="leave" data-run="end">
+        </i>
+      </span>
+    </div>
+    <div class="hr-cal-row" data-item="">
+      <span class="hr-cal-who">
+        <span class="pj-av has-photo" data-hue="violet" data-size="sm" role="img" aria-label="Đặng Gia Hân" title="Đặng Gia Hân" data-hue-from="hue">
+          <img class="pic-img " data-photo="face/woman-09.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-09.webp">
+        </span>
+        <span data-bind="name">Đặng Gia Hân
+        </span>
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="true">
+        <i data-kind="leave" data-run="single">
+        </i>
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="false" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+      <span class="hr-cell" data-weekend="true" data-today="false">
+      </span>
+    </div>
+  </div>
+</div>
+</section>
+</div>
+<div data-block="blocks.3.children.1" style="display: contents;">
+  <section data-slot="card" class="pj-panel hr-people" data-variant="list">
+    <div class="panel-head pj-head">
+      <div class="panel-title">
+        <span class="hue-chip" data-hue="green">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hourglass" aria-hidden="true">
+            <path d="M5 22h14">
+          </path>
+          <path d="M5 2h14">
+        </path>
+        <path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22">
+      </path>
+      <path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2">
+    </path>
+  </svg>
+</span>
+<div>
+  <h3 data-bind="$.blocks.3.children.1.title">Sắp hết thử việc
+  </h3>
+</div>
+</div>
+<div class="panel-tools">
+  <span class="link" data-bind="$.blocks.3.children.1.link">Xem tất cả 5
+  </span>
+</div>
+</div>
+<ul class="hr-list" data-each="$.blocks.3.children.1.items">
+  <li data-item="">
+    <a class="hr-list-row" href="hr-profile.html">
+      <span class="pj-av has-photo" data-hue="amber" role="img" aria-label="Phạm Quốc Bảo" title="Phạm Quốc Bảo" data-hue-from="hue">
+        <img class="pic-img " data-photo="face/man-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-02.webp">
+      </span>
+      <span>
+        <b data-bind="name">Phạm Quốc Bảo
         </b>
-      </li>
-    </ul>
-  </section>
+        <small>
+          <span data-bind="role">Chuyên viên Marketing
+          </span> ·
+          <span data-bind="dept">Marketing
+          </span>
+        </small>
+      </span>
+      <em data-tone="warning">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-clock" aria-hidden="true">
+          <path d="M16 2v3">
+        </path>
+        <path d="M17 15.5v1.7l1 .625">
+      </path>
+      <path d="M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935">
+    </path>
+    <path d="M3 9h9.873">
+  </path>
+  <path d="M8 2v3">
+</path>
+<circle cx="17" cy="17" r="5">
+</circle>
+</svg>
+<span data-bind="note">Đánh giá · 01/12
+</span>
+</em>
+</a>
+</li>
+<li data-item="">
+  <a class="hr-list-row" href="hr-profile.html">
+    <span class="pj-av has-photo" data-hue="violet" role="img" aria-label="Lý Bảo Ngọc" title="Lý Bảo Ngọc" data-hue-from="hue">
+      <img class="pic-img " data-photo="face/woman-10.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-10.webp">
+    </span>
+    <span>
+      <b data-bind="name">Lý Bảo Ngọc
+      </b>
+      <small>
+        <span data-bind="role">Chuyên viên tuyển dụng
+        </span> ·
+        <span data-bind="dept">Nhân sự
+        </span>
+      </small>
+    </span>
+    <em data-tone="accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-clock" aria-hidden="true">
+        <path d="M16 2v3">
+      </path>
+      <path d="M17 15.5v1.7l1 .625">
+    </path>
+    <path d="M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935">
+  </path>
+  <path d="M3 9h9.873">
+</path>
+<path d="M8 2v3">
+</path>
+<circle cx="17" cy="17" r="5">
+</circle>
+</svg>
+<span data-bind="note">Đánh giá · 15/12
+</span>
+</em>
+</a>
+</li>
+<li data-item="">
+  <a class="hr-list-row" href="hr-profile.html">
+    <span class="pj-av has-photo" data-hue="blue" role="img" aria-label="Đỗ Văn Hiếu" title="Đỗ Văn Hiếu" data-hue-from="hue">
+      <img class="pic-img " data-photo="face/teacher-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/teacher-06.webp">
+    </span>
+    <span>
+      <b data-bind="name">Đỗ Văn Hiếu
+      </b>
+      <small>
+        <span data-bind="role">Kỹ sư kiểm thử
+        </span> ·
+        <span data-bind="dept">Kỹ thuật
+        </span>
+      </small>
+    </span>
+    <em data-tone="accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-clock" aria-hidden="true">
+        <path d="M16 2v3">
+      </path>
+      <path d="M17 15.5v1.7l1 .625">
+    </path>
+    <path d="M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935">
+  </path>
+  <path d="M3 9h9.873">
+</path>
+<path d="M8 2v3">
+</path>
+<circle cx="17" cy="17" r="5">
+</circle>
+</svg>
+<span data-bind="note">Đánh giá · 02/01
+</span>
+</em>
+</a>
+</li>
+</ul>
+</section>
 </div>
 </div>
 </div>
@@ -1453,10 +2020,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Nhân Hòa","blocks":[{"block":"stats","variant":"tile","items":[{"label":"Tổng nhân sự","value":"248","badge":"+12 so với quý trước","icon":"Users","hue":"green","effect":{"kind":"team-network"}},{"label":"Nhân viên mới","value":"12","badge":"Tháng 11 · 5 thử việc","icon":"UserPlus","hue":"blue"},{"label":"Tỷ lệ nghỉ việc","value":"1,8%","badge":"-0,4 điểm","icon":"TrendingDown","hue":"amber"},{"label":"Vị trí đang tuyển","value":"9","badge":"23 hồ sơ mới","icon":"Briefcase","hue":"violet"}]},{"block":"row","widths":"2:1","children":[{"block":"chart","title":"Nhân sự theo phòng ban","description":"Tổng 248 người tại 3 văn phòng","icon":"Building","hue":"green","range":"Tháng 11","kind":"bar","series":[{"key":"nhansu","label":"Nhân sự","hue":"green"}],"data":[{"phong":"Kỹ thuật","nhansu":86},{"phong":"Kinh doanh","nhansu":58},{"phong":"Vận hành","nhansu":42},{"phong":"Marketing","nhansu":24},{"phong":"Tài chính","nhansu":18},{"phong":"Nhân sự","nhansu":12},{"phong":"Sản phẩm","nhansu":8}]},{"block":"hr-people","variant":"list","title":"Sinh nhật và kỷ niệm","link":"Xem lịch","icon":"Cake","items":[{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","role":"Chuyên viên Nhân sự","dept":"Nhân sự","statusTone":"accent","note":"Sinh nhật · 28/11","noteIcon":"Cake","href":"hr-profile"},{"name":"Lê Thu Trang","initials":"TT","hue":"green","role":"Trưởng nhóm Kinh doanh","dept":"Kinh doanh","statusTone":"success","note":"7 năm · 02/12","noteIcon":"Award","href":"hr-profile"},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","role":"Thiết kế sản phẩm","dept":"Sản phẩm","statusTone":"accent","note":"Sinh nhật · 30/11","noteIcon":"Cake","href":"hr-profile"},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","role":"Kế toán tổng hợp","dept":"Tài chính","statusTone":"success","note":"8 năm · 11/12","noteIcon":"Award","href":"hr-profile"},{"name":"Ngô Đức Long","initials":"ĐL","hue":"green","role":"Nhân viên Kinh doanh","dept":"Kinh doanh","statusTone":"accent","note":"Sinh nhật · 05/12","noteIcon":"Cake","href":"hr-profile"}]}]},{"block":"row","widths":"2:1","children":[{"block":"hr-approvals","title":"Chờ bạn phê duyệt","description":"3 yêu cầu · cũ nhất 2 ngày","icon":"ClipboardCheck","range":"Hôm nay","approve":"Duyệt","reject":"Từ chối","items":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","type":"Nghỉ phép năm","typeHue":"blue","range":"01/12 – 03/12","days":"3 ngày","reason":"Về quê dự đám cưới em gái.","sent":"Gửi 2 ngày trước","state":"pending","href":"hr-leave"},{"name":"Lê Thu Trang","initials":"TT","hue":"green","type":"Làm thêm giờ","typeHue":"amber","range":"28/11","days":"4 giờ","reason":"Chốt báo giá cho khách hàng lớn.","sent":"Gửi hôm qua","state":"pending","href":"hr-leave"},{"name":"Phạm Quốc Bảo","initials":"QB","hue":"amber","type":"Xin đi muộn","typeHue":"violet","range":"30/11","days":"1 giờ","sent":"Gửi 2 giờ trước","state":"pending","href":"hr-leave"}]},{"kind":"ui-donut","config":{"values":[62,28,7,3],"center":"248","caption":"nhân sự"},"block":"fx-panel","title":"Loại hợp đồng","description":"Tháng 11","height":230,"legend":[{"label":"Không thời hạn","value":"62%"},{"label":"Có thời hạn","value":"28%"},{"label":"Thử việc","value":"7%"},{"label":"Cộng tác viên","value":"3%"}]}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Nhân Hòa","blocks":[{"block":"stats","variant":"tile","items":[{"label":"Tổng nhân sự","value":"248","badge":"+12 so với quý trước","icon":"Users","hue":"green"},{"label":"Nhân viên mới","value":"12","badge":"Tháng 11 · 5 thử việc","icon":"UserPlus","hue":"blue"},{"label":"Tỷ lệ nghỉ việc","value":"1,8%","badge":"-0,4 điểm","icon":"TrendingDown","hue":"amber"},{"label":"Vị trí đang tuyển","value":"9","badge":"23 hồ sơ mới","icon":"Briefcase","hue":"violet"}]},{"block":"row","widths":"2:1","children":[{"block":"chart","title":"Nhân sự theo phòng ban","description":"Tổng 248 người tại 3 văn phòng","icon":"Building","hue":"green","range":"Tháng 11","kind":"bar","series":[{"key":"nhansu","label":"Nhân sự","hue":"green"}],"data":[{"phong":"Kỹ thuật","nhansu":86},{"phong":"Kinh doanh","nhansu":58},{"phong":"Vận hành","nhansu":42},{"phong":"Marketing","nhansu":24},{"phong":"Tài chính","nhansu":18},{"phong":"Nhân sự","nhansu":12},{"phong":"Sản phẩm","nhansu":8}]},{"block":"hr-people","variant":"list","title":"Sinh nhật và kỷ niệm","link":"Xem lịch","icon":"Cake","items":[{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","role":"Chuyên viên Nhân sự","dept":"Nhân sự","statusTone":"accent","note":"Sinh nhật · 28/11","noteIcon":"Cake","href":"hr-profile"},{"name":"Lê Thu Trang","initials":"TT","hue":"green","role":"Trưởng nhóm Kinh doanh","dept":"Kinh doanh","statusTone":"success","note":"7 năm · 02/12","noteIcon":"Award","href":"hr-profile"},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","role":"Thiết kế sản phẩm","dept":"Sản phẩm","statusTone":"accent","note":"Sinh nhật · 30/11","noteIcon":"Cake","href":"hr-profile"},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","role":"Kế toán tổng hợp","dept":"Tài chính","statusTone":"success","note":"8 năm · 11/12","noteIcon":"Award","href":"hr-profile"},{"name":"Ngô Đức Long","initials":"ĐL","hue":"green","role":"Nhân viên Kinh doanh","dept":"Kinh doanh","statusTone":"accent","note":"Sinh nhật · 05/12","noteIcon":"Cake","href":"hr-profile"}]}]},{"block":"row","widths":"2:1","children":[{"block":"hr-approvals","title":"Chờ bạn phê duyệt","description":"3 yêu cầu · cũ nhất 2 ngày","icon":"ClipboardCheck","range":"Hôm nay","approve":"Duyệt","reject":"Từ chối","items":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","type":"Nghỉ phép năm","typeHue":"blue","range":"01/12 – 03/12","days":"3 ngày","reason":"Về quê dự đám cưới em gái.","sent":"Gửi 2 ngày trước","state":"pending","href":"hr-leave"},{"name":"Lê Thu Trang","initials":"TT","hue":"green","type":"Làm thêm giờ","typeHue":"amber","range":"28/11","days":"4 giờ","reason":"Chốt báo giá cho khách hàng lớn.","sent":"Gửi hôm qua","state":"pending","href":"hr-leave"},{"name":"Phạm Quốc Bảo","initials":"QB","hue":"amber","type":"Xin đi muộn","typeHue":"violet","range":"30/11","days":"1 giờ","sent":"Gửi 2 giờ trước","state":"pending","href":"hr-leave"}]},{"block":"pj-split","title":"Loại hợp đồng","description":"Tháng 11 · toàn công ty","icon":"FileText","total":"248 người","segments":[{"label":"Không thời hạn","value":154,"display":"154 · 62%","hue":"green"},{"label":"Có thời hạn","value":69,"display":"69 · 28%","hue":"blue"},{"label":"Thử việc","value":17,"display":"17 · 7%","hue":"amber"},{"label":"Cộng tác viên","value":8,"display":"8 · 3%","hue":"violet"}]}]},{"block":"row","widths":"2:1","children":[{"block":"hr-calendar","title":"Ai vắng mặt","description":"Phòng Kỹ thuật và Kinh doanh · 2 tuần tới","icon":"CalendarDays","range":"2 tuần","days":[{"label":"T2","date":"23"},{"label":"T3","date":"24"},{"label":"T4","date":"25"},{"label":"T5","date":"26"},{"label":"T6","date":"27"},{"label":"T7","date":"28","weekend":true},{"label":"CN","date":"29","weekend":true},{"label":"T2","date":"30"},{"label":"T3","date":"1"},{"label":"T4","date":"2"},{"label":"T5","date":"3"},{"label":"T6","date":"4"},{"label":"T7","date":"5","weekend":true},{"label":"CN","date":"6","weekend":true}],"today":4,"legend":[{"label":"Nghỉ phép","kind":"leave"},{"label":"Nghỉ ốm","kind":"sick"},{"label":"Làm từ xa","kind":"wfh"}],"rows":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","cells":["","","","","","","","","leave","leave","leave","","",""]},{"name":"Lê Thu Trang","initials":"TT","hue":"green","cells":["","","","","","","","","","","","","",""]},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","cells":["sick","sick","sick","","","","","","","","","","",""]},{"name":"Bùi Thanh Tùng","initials":"TT","hue":"blue","cells":["","wfh","wfh","","","","","wfh","wfh","","","","",""]},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","cells":["","","","","","","","","","","","leave","leave","leave"]},{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","cells":["","","","","leave","","","","","","","","",""]}]},{"block":"hr-people","variant":"list","title":"Sắp hết thử việc","link":"Xem tất cả 5","icon":"Hourglass","items":[{"name":"Phạm Quốc Bảo","initials":"QB","hue":"amber","role":"Chuyên viên Marketing","dept":"Marketing","statusTone":"warning","note":"Đánh giá · 01/12","noteIcon":"CalendarClock","href":"hr-profile"},{"name":"Lý Bảo Ngọc","initials":"BN","hue":"violet","role":"Chuyên viên tuyển dụng","dept":"Nhân sự","statusTone":"accent","note":"Đánh giá · 15/12","noteIcon":"CalendarClock","href":"hr-profile"},{"name":"Đỗ Văn Hiếu","initials":"VH","hue":"blue","role":"Kỹ sư kiểm thử","dept":"Kỹ thuật","statusTone":"accent","note":"Đánh giá · 02/01","noteIcon":"CalendarClock","href":"hr-profile"}]}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden" selected>Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial" selected>Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

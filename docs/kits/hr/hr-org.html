@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sơ đồ tổ chức · Nhân Hòa</title>
+<title>Con người / Sơ đồ tổ chức · Nhân Hòa</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -299,47 +299,53 @@
     <nav aria-label="breadcrumb" data-slot="breadcrumb">
       <ol data-slot="breadcrumb-list" class="flex flex-wrap items-center gap-1.5 text-sm break-words text-muted-foreground sm:gap-2.5">
         <li data-slot="breadcrumb-item" class="inline-flex items-center gap-1.5">
-          <span data-slot="breadcrumb-page" role="link" aria-disabled="true" aria-current="page" class="font-normal text-foreground">Sơ đồ tổ chức
-          </span>
+          <a data-slot="breadcrumb-link" class="transition-colors hover:text-foreground">Con người
+          </a>
         </li>
-      </ol>
-    </nav>
-  </h1>
-  <div class="page-blocks">
-    <div data-block="blocks.0" style="display: contents;">
-      <header class="screen-heading" data-effect="true">
-        <div>
-          <h1 data-bind="$.blocks.0.title">Sơ đồ tổ chức
-          </h1>
-          <p data-bind="$.blocks.0.description">Công ty Nhân Hòa · 248 nhân sự · cập nhật 20/11/2026
-          </p>
-        </div>
-        <div data-fx="team-network" data-fx-config="{}" class="fx-backdrop heading-fx" aria-hidden="true">
-          <div class="fx-host">
-          </div>
-        </div>
-        <div class="flex flex-wrap gap-2" data-each="$.blocks.0.actions">
-          <button data-slot="button" data-variant="outline" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-item="">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-printer" aria-hidden="true" data-icon-from="icon">
-              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2">
-            </path>
-            <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6">
+        <li data-slot="breadcrumb-separator" role="presentation" aria-hidden="true" class="[&amp;&gt;svg]:size-3.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+            <path d="m9 18 6-6-6-6">
           </path>
-          <rect x="6" y="14" width="12" height="8" rx="1">
-        </rect>
-      </svg>
-      <span data-bind="label">In sơ đồ
-      </span>
-    </button>
-    <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-item="">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pencil" aria-hidden="true" data-icon-from="icon">
-        <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z">
-      </path>
-      <path d="m15 5 4 4">
+        </svg>
+      </li>
+      <li data-slot="breadcrumb-item" class="inline-flex items-center gap-1.5">
+        <span data-slot="breadcrumb-page" role="link" aria-disabled="true" aria-current="page" class="font-normal text-foreground">Sơ đồ tổ chức
+        </span>
+      </li>
+    </ol>
+  </nav>
+</h1>
+<div class="page-blocks">
+  <div data-block="blocks.0" style="display: contents;">
+    <header class="screen-heading">
+      <div>
+        <h1 data-bind="$.blocks.0.title">Sơ đồ tổ chức
+        </h1>
+        <p data-bind="$.blocks.0.description">Công ty Nhân Hòa · 248 nhân sự · cập nhật 20/11/2026
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-2" data-each="$.blocks.0.actions">
+        <button data-slot="button" data-variant="outline" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-item="">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-printer" aria-hidden="true" data-icon-from="icon">
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2">
+          </path>
+          <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6">
+        </path>
+        <rect x="6" y="14" width="12" height="8" rx="1">
+      </rect>
+    </svg>
+    <span data-bind="label">In sơ đồ
+    </span>
+  </button>
+  <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-item="">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pencil" aria-hidden="true" data-icon-from="icon">
+      <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z">
     </path>
-  </svg>
-  <span data-bind="label">Chỉnh sửa cơ cấu
-  </span>
+    <path d="m15 5 4 4">
+  </path>
+</svg>
+<span data-bind="label">Chỉnh sửa cơ cấu
+</span>
 </button>
 </div>
 </header>
@@ -631,6 +637,130 @@
 </div>
 </section>
 </div>
+<div data-block="blocks.2" style="display: contents;">
+  <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground record-list gap-0 py-0 shadow-none">
+    <div class="panel-head px-3 pt-3">
+      <div class="panel-title">
+        <span class="hue-chip " data-hue="green">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building" aria-hidden="true">
+            <path d="M12 10h.01">
+          </path>
+          <path d="M12 14h.01">
+        </path>
+        <path d="M12 6h.01">
+      </path>
+      <path d="M16 10h.01">
+    </path>
+    <path d="M16 14h.01">
+  </path>
+  <path d="M16 6h.01">
+</path>
+<path d="M8 10h.01">
+</path>
+<path d="M8 14h.01">
+</path>
+<path d="M8 6h.01">
+</path>
+<path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3">
+</path>
+<rect x="4" y="2" width="16" height="20" rx="2">
+</rect>
+</svg>
+</span>
+<div>
+  <h3 data-bind="$.blocks.2.title">Khối và phòng ban
+  </h3>
+</div>
+</div>
+</div>
+<div data-slot="table-container" class="relative w-full overflow-x-auto">
+  <table data-slot="table" class="w-full caption-bottom text-sm record-table">
+    <thead data-slot="table-header" class="[&amp;_tr]:border-b">
+      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-each="$.blocks.2.columns">
+        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Khối
+        </th>
+        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Phụ trách
+        </th>
+        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Nhân sự
+        </th>
+        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Vị trí mở
+        </th>
+        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Văn phòng
+        </th>
+        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Trạng thái
+        </th>
+      </tr>
+    </thead>
+    <tbody data-slot="table-body" class="[&amp;_tr:last-child]:border-0" data-each="$.blocks.2.rows">
+      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Công nghệ
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Lê Thanh Sơn
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">94
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">5
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="4">Hà Nội · Đà Nẵng
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="warning" data-bind="5" data-tone-from="$.blocks.2.statusTones">Đang tuyển
+          </span>
+        </td>
+      </tr>
+      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Kinh doanh
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Võ Thị Mai
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">100
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">2
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="4">Hà Nội · TP. Hồ Chí Minh
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="warning" data-bind="5" data-tone-from="$.blocks.2.statusTones">Đang tuyển
+          </span>
+        </td>
+      </tr>
+      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Tài chính
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Đặng Quốc Huy
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">28
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">1
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="4">Hà Nội
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="warning" data-bind="5" data-tone-from="$.blocks.2.statusTones">Đang tuyển
+          </span>
+        </td>
+      </tr>
+      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Nhân sự
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Trần Ngọc Diệp
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">26
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">1
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="4">Hà Nội
+        </td>
+        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="warning" data-bind="5" data-tone-from="$.blocks.2.statusTones">Đang tuyển
+          </span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+</div>
+</div>
 </div>
 </div>
 </main>
@@ -881,10 +1011,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Nhân Hòa","blocks":[{"block":"heading","title":"Sơ đồ tổ chức","description":"Công ty Nhân Hòa · 248 nhân sự · cập nhật 20/11/2026","actions":[{"label":"In sơ đồ","icon":"Printer","variant":"outline"},{"label":"Chỉnh sửa cơ cấu","icon":"Pencil"}],"effect":{"kind":"team-network"}},{"block":"hr-orgchart","title":"Cơ cấu điều hành","root":{"name":"Phạm Hoàng Nam","role":"Tổng giám đốc","initials":"HN","hue":"violet","count":"248","href":"hr-profile","reports":[{"name":"Lê Thanh Sơn","role":"Giám đốc Công nghệ","initials":"TS","hue":"blue","count":"94","href":"hr-profile","reports":[{"name":"Trần Minh Khoa","role":"Trưởng nhóm Backend","initials":"MK","hue":"blue","count":"28","href":"hr-profile"},{"name":"Hoàng Mai Phương","role":"Trưởng nhóm Sản phẩm","initials":"MP","hue":"violet","count":"14","href":"hr-profile"},{"name":"Bùi Thanh Tùng","role":"Trưởng nhóm DevOps","initials":"TT","hue":"blue","count":"9","href":"hr-profile"}]},{"name":"Võ Thị Mai","role":"Giám đốc Kinh doanh","initials":"TM","hue":"green","count":"100","href":"hr-profile","reports":[{"name":"Lê Thu Trang","role":"Trưởng nhóm Doanh nghiệp","initials":"TT","hue":"green","count":"34","href":"hr-profile"},{"name":"Ngô Đức Long","role":"Trưởng nhóm Bán lẻ","initials":"ĐL","hue":"green","count":"41","href":"hr-profile"},{"name":"Phạm Thị Yến","role":"Trưởng nhóm Marketing","initials":"TY","hue":"amber","count":"24","href":"hr-profile"}]},{"name":"Đặng Quốc Huy","role":"Giám đốc Tài chính","initials":"QH","hue":"red","count":"28","href":"hr-profile","reports":[{"name":"Võ Ngọc Anh","role":"Kế toán trưởng","initials":"NA","hue":"red","count":"11","href":"hr-profile"},{"name":"Nguyễn Thế Vinh","role":"Trưởng phòng Kiểm soát","initials":"TV","hue":"red","count":"6","href":"hr-profile"}]},{"name":"Trần Ngọc Diệp","role":"Giám đốc Nhân sự","initials":"ND","hue":"violet","count":"26","href":"hr-profile","reports":[{"name":"Đặng Gia Hân","role":"Trưởng nhóm Nhân sự","initials":"GH","hue":"violet","count":"7","href":"hr-profile"},{"name":"Lý Bảo Ngọc","role":"Trưởng nhóm Tuyển dụng","initials":"BN","hue":"violet","count":"5","href":"hr-profile"}]}]},"legend":"Số trong ô là tổng nhân sự của khối"}]}</script>
+<script type="application/json" id="kit-data">{"app":"Nhân Hòa","blocks":[{"block":"heading","title":"Sơ đồ tổ chức","description":"Công ty Nhân Hòa · 248 nhân sự · cập nhật 20/11/2026","actions":[{"label":"In sơ đồ","icon":"Printer","variant":"outline"},{"label":"Chỉnh sửa cơ cấu","icon":"Pencil"}]},{"block":"hr-orgchart","title":"Cơ cấu điều hành","root":{"name":"Phạm Hoàng Nam","role":"Tổng giám đốc","initials":"HN","hue":"violet","count":"248","href":"hr-profile","reports":[{"name":"Lê Thanh Sơn","role":"Giám đốc Công nghệ","initials":"TS","hue":"blue","count":"94","href":"hr-profile","reports":[{"name":"Trần Minh Khoa","role":"Trưởng nhóm Backend","initials":"MK","hue":"blue","count":"28","href":"hr-profile"},{"name":"Hoàng Mai Phương","role":"Trưởng nhóm Sản phẩm","initials":"MP","hue":"violet","count":"14","href":"hr-profile"},{"name":"Bùi Thanh Tùng","role":"Trưởng nhóm DevOps","initials":"TT","hue":"blue","count":"9","href":"hr-profile"}]},{"name":"Võ Thị Mai","role":"Giám đốc Kinh doanh","initials":"TM","hue":"green","count":"100","href":"hr-profile","reports":[{"name":"Lê Thu Trang","role":"Trưởng nhóm Doanh nghiệp","initials":"TT","hue":"green","count":"34","href":"hr-profile"},{"name":"Ngô Đức Long","role":"Trưởng nhóm Bán lẻ","initials":"ĐL","hue":"green","count":"41","href":"hr-profile"},{"name":"Phạm Thị Yến","role":"Trưởng nhóm Marketing","initials":"TY","hue":"amber","count":"24","href":"hr-profile"}]},{"name":"Đặng Quốc Huy","role":"Giám đốc Tài chính","initials":"QH","hue":"red","count":"28","href":"hr-profile","reports":[{"name":"Võ Ngọc Anh","role":"Kế toán trưởng","initials":"NA","hue":"red","count":"11","href":"hr-profile"},{"name":"Nguyễn Thế Vinh","role":"Trưởng phòng Kiểm soát","initials":"TV","hue":"red","count":"6","href":"hr-profile"}]},{"name":"Trần Ngọc Diệp","role":"Giám đốc Nhân sự","initials":"ND","hue":"violet","count":"26","href":"hr-profile","reports":[{"name":"Đặng Gia Hân","role":"Trưởng nhóm Nhân sự","initials":"GH","hue":"violet","count":"7","href":"hr-profile"},{"name":"Lý Bảo Ngọc","role":"Trưởng nhóm Tuyển dụng","initials":"BN","hue":"violet","count":"5","href":"hr-profile"}]}]},"legend":"Số trong ô là tổng nhân sự của khối"},{"block":"table","icon":"Building","hue":"green","title":"Khối và phòng ban","columns":["Khối","Phụ trách","Nhân sự","Vị trí mở","Văn phòng","Trạng thái"],"rows":[["Công nghệ","Lê Thanh Sơn","94","5","Hà Nội · Đà Nẵng","Đang tuyển"],["Kinh doanh","Võ Thị Mai","100","2","Hà Nội · TP. Hồ Chí Minh","Đang tuyển"],["Tài chính","Đặng Quốc Huy","28","1","Hà Nội","Đang tuyển"],["Nhân sự","Trần Ngọc Diệp","26","1","Hà Nội","Đang tuyển"]],"statusColumn":5,"statusTones":{"Đủ biên chế":"success","Đang tuyển":"warning","Tái cơ cấu":"accent"}}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden" selected>Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial" selected>Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

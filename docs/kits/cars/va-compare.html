@@ -206,6 +206,25 @@
     </div>
   </section>
 </div>
+<div data-block="blocks.2" style="display: contents;">
+  <section class="st-cta" data-photo="yes">
+    <img class="pic-img st-cta-bg" data-photo="va-life/charging-street.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/charging-street.webp" data-bind="$.blocks.2.image">
+    <div>
+      <p class="st-eyebrow" data-bind="$.blocks.2.eyebrow">Showroom Hải Châu
+      </p>
+      <h2 data-bind="$.blocks.2.title">Lái thử để cảm nhận khác biệt
+      </h2>
+      <p data-bind="$.blocks.2.text">Bảng thông số chỉ kể một nửa. Hãy lái lần lượt hai mẫu trong cùng một buổi.
+      </p>
+      <div class="st-actions" data-each="$.blocks.2.actions">
+        <a class="st-btn" data-primary="true" href="va-visit.html" data-bind="label" data-item="">Đặt lịch lái thử
+        </a>
+        <a class="st-btn" data-primary="false" href="va-compare.html" data-bind="label" data-item="">So sánh dòng xe
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
 </div>
 </div>
 </main>
@@ -230,17 +249,33 @@
 </p>
 </div>
 <div>
-  <h4>Địa điểm
+  <h4>Dòng xe
   </h4>
-  <span>Hải Châu, Đà Nẵng
+  <span>Quartz GT · Fastback
+  </span>
+  <span>Tidal X · SUV
+  </span>
+  <span>Lumen S · Sedan
   </span>
 </div>
 <div>
-  <h4>Giờ tiếp khách
+  <h4>Showroom
   </h4>
+  <span>Hải Châu, Đà Nẵng
+  </span>
   <span>Thứ Hai – Chủ Nhật
   </span>
   <span>09:00 – 18:00
+  </span>
+</div>
+<div>
+  <h4>Liên hệ
+  </h4>
+  <span>Hotline 0236 3 888 120
+  </span>
+  <span>Lái thử &amp; tư vấn
+  </span>
+  <span>Lịch hẹn của tôi
   </span>
 </div>
 </div>
@@ -492,7 +527,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-compare","title":"So sánh dòng xe","description":"Thông số và mức giá mẫu của từng phiên bản.","rows":[{"label":"Kiểu thân xe","values":["Fastback","SUV","Sedan"]},{"label":"Giá tham khảo","values":["1,49 tỷ ₫","1,28 tỷ ₫","1,19 tỷ ₫"]},{"label":"Tầm hoạt động","values":["520 km","480 km","560 km"]},{"label":"0–100 km/h","values":["4,2 giây","6,8 giây","6,2 giây"]},{"label":"Công suất","values":["340 kW","210 kW","235 kW"]},{"label":"Dung lượng pin","values":["82 kWh","74 kWh","77 kWh"]},{"label":"Sạc nhanh DC","values":["Tối đa 200 kW","Tối đa 150 kW","Tối đa 175 kW"]}],"items":[{"label":"Quartz GT","href":"va-quartz"},{"label":"Tidal X","href":"va-tidal"},{"label":"Lumen S","href":"va-lumen"}]},{"kind":"ui-bars","config":{"values":[520,480,560],"labels":["Quartz GT","Tidal X","Lumen S"],"unit":" km","highlight":2},"block":"fx-panel","title":"Tầm hoạt động mỗi lần sạc","description":"Lumen S đi xa nhất nhờ dáng mui thoải và bộ pin 77 kWh.","height":280}]}</script>
+<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-compare","title":"So sánh dòng xe","description":"Thông số và mức giá mẫu của từng phiên bản.","rows":[{"label":"Kiểu thân xe","values":["Fastback","SUV","Sedan"]},{"label":"Giá tham khảo","values":["1,49 tỷ ₫","1,28 tỷ ₫","1,19 tỷ ₫"]},{"label":"Tầm hoạt động","values":["520 km","480 km","560 km"]},{"label":"0–100 km/h","values":["4,2 giây","6,8 giây","6,2 giây"]},{"label":"Công suất","values":["340 kW","210 kW","235 kW"]},{"label":"Dung lượng pin","values":["82 kWh","74 kWh","77 kWh"]},{"label":"Sạc nhanh DC","values":["Tối đa 200 kW","Tối đa 150 kW","Tối đa 175 kW"]}],"items":[{"label":"Quartz GT","href":"va-quartz"},{"label":"Tidal X","href":"va-tidal"},{"label":"Lumen S","href":"va-lumen"}]},{"kind":"ui-bars","config":{"values":[520,480,560],"labels":["Quartz GT","Tidal X","Lumen S"],"unit":" km","highlight":2},"block":"fx-panel","title":"Tầm hoạt động mỗi lần sạc","description":"Lumen S đi xa nhất nhờ dáng mui thoải và bộ pin 77 kWh.","height":280},{"block":"cta-band","image":"va-life/charging-street.webp","eyebrow":"Showroom Hải Châu","title":"Lái thử để cảm nhận khác biệt","text":"Bảng thông số chỉ kể một nửa. Hãy lái lần lượt hai mẫu trong cùng một buổi.","actions":[{"label":"Đặt lịch lái thử","href":"va-visit","primary":true},{"label":"So sánh dòng xe","href":"va-compare"}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

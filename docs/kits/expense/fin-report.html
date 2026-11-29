@@ -282,211 +282,213 @@
           <section data-slot="card" class="fin-panel ">
             <div class="panel-head px-4">
               <div class="panel-title">
-                <span class="hue-chip" data-hue="amber">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true">
-                    <path d="M8 2v3">
+                <div>
+                  <h3 data-bind="$.blocks.0.children.0.title">Nhịp chi tiêu theo ngày
+                  </h3>
+                </div>
+              </div>
+              <span class="range-select" data-bind="$.blocks.0.children.0.range">Tháng 11
+              </span>
+            </div>
+            <div class="fin-heat px-4">
+              <div class="fin-heat-days" data-each="$.blocks.0.children.0.days">
+                <span data-bind="." data-item="">T2
+                </span>
+                <span data-bind="." data-item="">T3
+                </span>
+                <span data-bind="." data-item="">T4
+                </span>
+                <span data-bind="." data-item="">T5
+                </span>
+                <span data-bind="." data-item="">T6
+                </span>
+                <span data-bind="." data-item="">T7
+                </span>
+                <span data-bind="." data-item="">CN
+                </span>
+              </div>
+              <div class="fin-heat-grid">
+                <i data-l="1">
+                </i>
+                <i data-l="0">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="3">
+                </i>
+                <i data-l="4">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="0">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="3">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="0">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="4">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="3">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="0">
+                </i>
+                <i data-l="3">
+                </i>
+                <i data-l="4">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="0">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="0">
+                </i>
+                <i data-l="0">
+                </i>
+                <i data-l="0">
+                </i>
+              </div>
+              <p class="fin-heat-legend">
+                <small data-bind="$.blocks.0.children.0.legend.low">Ít
+                </small>
+                <i data-l="0">
+                </i>
+                <i data-l="1">
+                </i>
+                <i data-l="2">
+                </i>
+                <i data-l="3">
+                </i>
+                <i data-l="4">
+                </i>
+                <small data-bind="$.blocks.0.children.0.legend.high">Nhiều
+                </small>
+              </p>
+              <p class="fin-heat-summary" data-bind="$.blocks.0.children.0.summary">Ngày chi nhiều nhất: 20/11 (8,5 tr tiền thuê nhà). Cuối tuần chi nhiều gấp 1,6 lần ngày thường.
+              </p>
+            </div>
+          </section>
+        </div>
+        <div data-block="blocks.0.children.1" style="display: contents;">
+          <section data-slot="card" class="fin-panel ">
+            <div class="panel-head px-4">
+              <div class="panel-title">
+                <div>
+                  <h3 data-bind="$.blocks.0.children.1.title">Chi tiêu theo nhóm
+                  </h3>
+                </div>
+              </div>
+              <span class="range-select" data-bind="$.blocks.0.children.1.range">Tháng 11 · 22 tr
+              </span>
+            </div>
+            <ol class="fin-rank px-4" data-each="$.blocks.0.children.1.items">
+              <li data-hue="blue" data-item="" data-hue-from="hue">
+                <span class="hue-chip small">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house lucide-home" aria-hidden="true" data-icon-from="icon">
+                    <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8">
                   </path>
-                  <path d="M16 2v3">
+                  <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
                 </path>
-                <rect x="3" y="3" width="18" height="18" rx="2">
-              </rect>
-              <path d="M3 9h18">
+              </svg>
+            </span>
+            <div>
+              <p>
+                <b data-bind="label">Nhà ở
+                </b>
+                <span data-bind="amount">9,74 tr · 44%
+                </span>
+              </p>
+              <div class="fin-bar">
+                <i style="width: 44%;">
+                </i>
+              </div>
+            </div>
+          </li>
+          <li data-hue="amber" data-item="" data-hue-from="hue">
+            <span class="hue-chip small">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-utensils lucide-fork-knife" aria-hidden="true" data-icon-from="icon">
+                <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2">
+              </path>
+              <path d="M7 2v20">
             </path>
-            <path d="M8 13h.01">
+            <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7">
           </path>
-          <path d="M12 13h.01">
-        </path>
-        <path d="M16 13h.01">
+        </svg>
+      </span>
+      <div>
+        <p>
+          <b data-bind="label">Ăn uống
+          </b>
+          <span data-bind="amount">6,2 tr · 28%
+          </span>
+        </p>
+        <div class="fin-bar">
+          <i style="width: 28%;">
+          </i>
+        </div>
+      </div>
+    </li>
+    <li data-hue="red" data-item="" data-hue-from="hue">
+      <span class="hue-chip small">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-film" aria-hidden="true" data-icon-from="icon">
+          <rect width="18" height="18" x="3" y="3" rx="2">
+        </rect>
+        <path d="M7 3v18">
       </path>
-      <path d="M8 17h.01">
+      <path d="M3 7.5h4">
     </path>
-    <path d="M12 17h.01">
+    <path d="M3 12h18">
   </path>
-  <path d="M16 17h.01">
+  <path d="M3 16.5h4">
 </path>
-</svg>
-</span>
-<div>
-  <h3 data-bind="$.blocks.0.children.0.title">Nhịp chi tiêu theo ngày
-  </h3>
-</div>
-</div>
-<span class="range-select" data-bind="$.blocks.0.children.0.range">Tháng 11
-</span>
-</div>
-<div class="fin-heat px-4">
-  <div class="fin-heat-days" data-each="$.blocks.0.children.0.days">
-    <span data-bind="." data-item="">T2
-    </span>
-    <span data-bind="." data-item="">T3
-    </span>
-    <span data-bind="." data-item="">T4
-    </span>
-    <span data-bind="." data-item="">T5
-    </span>
-    <span data-bind="." data-item="">T6
-    </span>
-    <span data-bind="." data-item="">T7
-    </span>
-    <span data-bind="." data-item="">CN
-    </span>
-  </div>
-  <div class="fin-heat-grid">
-    <i data-l="1">
-    </i>
-    <i data-l="0">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="3">
-    </i>
-    <i data-l="4">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="0">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="3">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="0">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="4">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="3">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="0">
-    </i>
-    <i data-l="3">
-    </i>
-    <i data-l="4">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="0">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="0">
-    </i>
-    <i data-l="0">
-    </i>
-    <i data-l="0">
-    </i>
-  </div>
-  <p class="fin-heat-legend">
-    <small data-bind="$.blocks.0.children.0.legend.low">Ít
-    </small>
-    <i data-l="0">
-    </i>
-    <i data-l="1">
-    </i>
-    <i data-l="2">
-    </i>
-    <i data-l="3">
-    </i>
-    <i data-l="4">
-    </i>
-    <small data-bind="$.blocks.0.children.0.legend.high">Nhiều
-    </small>
-  </p>
-  <p class="fin-heat-summary" data-bind="$.blocks.0.children.0.summary">Ngày chi nhiều nhất: 20/11 (8,5 tr tiền thuê nhà). Cuối tuần chi nhiều gấp 1,6 lần ngày thường.
-  </p>
-</div>
-</section>
-</div>
-<div data-block="blocks.0.children.1" style="display: contents;">
-  <section data-slot="card" class="fin-panel ">
-    <div class="panel-head px-4">
-      <div class="panel-title">
-        <span class="hue-chip" data-hue="red">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-pie lucide-pie-chart" aria-hidden="true">
-            <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z">
-          </path>
-          <path d="M21.21 15.89A10 10 0 1 1 8 2.83">
-        </path>
-      </svg>
-    </span>
-    <div>
-      <h3 data-bind="$.blocks.0.children.1.title">Chi nhiều nhất tháng này
-      </h3>
-    </div>
-  </div>
-  <span class="range-select" data-bind="$.blocks.0.children.1.range">Tháng 11
-  </span>
-</div>
-<ol class="fin-rank px-4" data-each="$.blocks.0.children.1.items">
-  <li data-hue="blue" data-item="" data-hue-from="hue">
-    <span class="hue-chip small">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house lucide-home" aria-hidden="true" data-icon-from="icon">
-        <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8">
-      </path>
-      <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
-    </path>
-  </svg>
-</span>
-<div>
-  <p>
-    <b data-bind="label">Nhà ở
-    </b>
-    <span data-bind="amount">9,7 tr
-    </span>
-  </p>
-  <div class="fin-bar">
-    <i style="width: 88%;">
-    </i>
-  </div>
-</div>
-</li>
-<li data-hue="amber" data-item="" data-hue-from="hue">
-  <span class="hue-chip small">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-utensils lucide-fork-knife" aria-hidden="true" data-icon-from="icon">
-      <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2">
-    </path>
-    <path d="M7 2v20">
-  </path>
-  <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7">
+<path d="M17 3v18">
+</path>
+<path d="M17 7.5h4">
+</path>
+<path d="M17 16.5h4">
 </path>
 </svg>
 </span>
 <div>
   <p>
-    <b data-bind="label">Ăn uống
+    <b data-bind="label">Giải trí
     </b>
-    <span data-bind="amount">6,2 tr
+    <span data-bind="amount">2,65 tr · 12%
     </span>
   </p>
   <div class="fin-bar">
-    <i style="width: 62%;">
+    <i style="width: 12%;">
     </i>
   </div>
 </div>
@@ -508,67 +510,35 @@
   <p>
     <b data-bind="label">Di chuyển
     </b>
-    <span data-bind="amount">2,1 tr
+    <span data-bind="amount">2,1 tr · 10%
     </span>
   </p>
   <div class="fin-bar">
-    <i style="width: 30%;">
+    <i style="width: 10%;">
     </i>
   </div>
 </div>
 </li>
-<li data-hue="red" data-item="" data-hue-from="hue">
+<li data-hue="blue" data-item="" data-hue-from="hue">
   <span class="hue-chip small">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-film" aria-hidden="true" data-icon-from="icon">
-      <rect width="18" height="18" x="3" y="3" rx="2">
-    </rect>
-    <path d="M7 3v18">
-  </path>
-  <path d="M3 7.5h4">
-</path>
-<path d="M3 12h18">
-</path>
-<path d="M3 16.5h4">
-</path>
-<path d="M17 3v18">
-</path>
-<path d="M17 7.5h4">
-</path>
-<path d="M17 16.5h4">
-</path>
-</svg>
-</span>
-<div>
-  <p>
-    <b data-bind="label">Giải trí
-    </b>
-    <span data-bind="amount">2,65 tr
-    </span>
-  </p>
-  <div class="fin-bar">
-    <i style="width: 34%;">
-    </i>
-  </div>
-</div>
-</li>
-<li data-hue="green" data-item="" data-hue-from="hue">
-  <span class="hue-chip small">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart-pulse" aria-hidden="true" data-icon-from="icon">
-      <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap" aria-hidden="true" data-icon-from="icon">
+      <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z">
     </path>
-    <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27">
+    <path d="M22 10v6">
   </path>
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5">
+</path>
 </svg>
 </span>
 <div>
   <p>
-    <b data-bind="label">Sức khỏe
+    <b data-bind="label">Học tập
     </b>
-    <span data-bind="amount">0,5 tr
+    <span data-bind="amount">0,8 tr · 4%
     </span>
   </p>
   <div class="fin-bar">
-    <i style="width: 12%;">
+    <i style="width: 4%;">
     </i>
   </div>
 </div>
@@ -581,50 +551,34 @@
 <div data-block="blocks.1" style="display: contents;">
   <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
     <div data-block="blocks.1.children.0" style="display: contents;">
-      <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-3 py-4 shadow-none" data-hue="blue">
-        <span class="watermark" data-hue="blue">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-pie lucide-pie-chart" aria-hidden="true">
-            <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z">
-          </path>
-          <path d="M21.21 15.89A10 10 0 1 1 8 2.83">
-        </path>
-      </svg>
-    </span>
-    <div class="panel-head px-4">
-      <div class="panel-title">
-        <span class="hue-chip " data-hue="blue">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-pie lucide-pie-chart" aria-hidden="true">
-            <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z">
-          </path>
-          <path d="M21.21 15.89A10 10 0 1 1 8 2.83">
-        </path>
-      </svg>
-    </span>
-    <div>
-      <h3 data-bind="$.blocks.1.children.0.title">So sánh 6 tháng
-      </h3>
-    </div>
-  </div>
-  <div class="panel-tools">
-    <ul class="legend-dots" data-each="$.blocks.1.children.0.legend">
-      <li data-hue="green" data-item="" data-hue-from="hue">
-        <i>
-        </i>
-        <span data-bind="label">Thu
-        </span>
-      </li>
-      <li data-hue="red" data-item="" data-hue-from="hue">
-        <i>
-        </i>
-        <span data-bind="label">Chi
-        </span>
-      </li>
-    </ul>
-  </div>
-</div>
-<div data-slot="card-content" class="px-4">
-  <div data-slot="chart" data-chart="chart-_r_8_" class="flex aspect-video justify-center text-xs [&amp;_.recharts-cartesian-axis-tick_text]:fill-muted-foreground [&amp;_.recharts-cartesian-grid_line[stroke='#ccc']]:stroke-border/50 [&amp;_.recharts-curve.recharts-tooltip-cursor]:stroke-border [&amp;_.recharts-dot[stroke='#fff']]:stroke-transparent [&amp;_.recharts-layer]:outline-hidden [&amp;_.recharts-polar-grid_[stroke='#ccc']]:stroke-border [&amp;_.recharts-radial-bar-background-sector]:fill-muted [&amp;_.recharts-rectangle.recharts-tooltip-cursor]:fill-muted [&amp;_.recharts-reference-line_[stroke='#ccc']]:stroke-border [&amp;_.recharts-sector]:outline-hidden [&amp;_.recharts-sector[stroke='#fff']]:stroke-transparent [&amp;_.recharts-surface]:outline-hidden block-chart" data-chart-data="$.blocks.1.children.0.data" style="height: auto;">
-    <style>
+      <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-3 py-4 shadow-none">
+        <div class="panel-head px-4">
+          <div class="panel-title">
+            <div>
+              <h3 data-bind="$.blocks.1.children.0.title">Thu và chi 6 tháng (triệu ₫)
+              </h3>
+            </div>
+          </div>
+          <div class="panel-tools">
+            <ul class="legend-dots" data-each="$.blocks.1.children.0.legend">
+              <li data-hue="green" data-item="" data-hue-from="hue">
+                <i>
+                </i>
+                <span data-bind="label">Thu
+                </span>
+              </li>
+              <li data-hue="red" data-item="" data-hue-from="hue">
+                <i>
+                </i>
+                <span data-bind="label">Chi
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div data-slot="card-content" class="px-4">
+          <div data-slot="chart" data-chart="chart-_r_8_" class="flex aspect-video justify-center text-xs [&amp;_.recharts-cartesian-axis-tick_text]:fill-muted-foreground [&amp;_.recharts-cartesian-grid_line[stroke='#ccc']]:stroke-border/50 [&amp;_.recharts-curve.recharts-tooltip-cursor]:stroke-border [&amp;_.recharts-dot[stroke='#fff']]:stroke-transparent [&amp;_.recharts-layer]:outline-hidden [&amp;_.recharts-polar-grid_[stroke='#ccc']]:stroke-border [&amp;_.recharts-radial-bar-background-sector]:fill-muted [&amp;_.recharts-rectangle.recharts-tooltip-cursor]:fill-muted [&amp;_.recharts-reference-line_[stroke='#ccc']]:stroke-border [&amp;_.recharts-sector]:outline-hidden [&amp;_.recharts-sector[stroke='#fff']]:stroke-transparent [&amp;_.recharts-surface]:outline-hidden block-chart" data-chart-data="$.blocks.1.children.0.data" style="height: auto;">
+            <style>
  [data-chart=chart-_r_8_] {
   --color-thu: var(--series-green, var(--green));
   --color-chi: var(--series-red, var(--red));
@@ -635,92 +589,92 @@
   --color-thu: var(--series-green, var(--green));
   --color-chi: var(--series-red, var(--red));
 }
-    </style>
-    <div class="recharts-responsive-container" style="width:100%;height:auto;min-width:0">
-      <div style="width:100%;height:auto;overflow:visible">
-        <div width="851" height="224" class="recharts-wrapper" style="position:relative;width:100%;height:auto">
-          <div xmlns="http://www.w3.org/1999/xhtml" tabindex="-1" class="recharts-tooltip-wrapper" style="visibility: hidden; pointer-events: none; position: absolute; top: 0px; left: 0px;">
-          </div>
-          <svg role="application" tabindex="0" class="recharts-surface" viewBox="0 0 851 224" style="width:100%;height:auto;display:block">
-            <title>
-            </title>
-            <desc>
-            </desc>
-            <g tabindex="-1" class="recharts-zIndex-layer_-100">
-              <g class="recharts-cartesian-grid">
-                <g class="recharts-cartesian-grid-horizontal">
-                  <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="194" x2="846" y2="194">
+            </style>
+            <div class="recharts-responsive-container" style="width:100%;height:auto;min-width:0">
+              <div style="width:100%;height:auto;overflow:visible">
+                <div width="851" height="224" class="recharts-wrapper" style="position:relative;width:100%;height:auto">
+                  <div xmlns="http://www.w3.org/1999/xhtml" tabindex="-1" class="recharts-tooltip-wrapper" style="visibility: hidden; pointer-events: none; position: absolute; top: 0px; left: 0px;">
+                  </div>
+                  <svg role="application" tabindex="0" class="recharts-surface" viewBox="0 0 851 224" style="width:100%;height:auto;display:block">
+                    <title>
+                    </title>
+                    <desc>
+                    </desc>
+                    <g tabindex="-1" class="recharts-zIndex-layer_-100">
+                      <g class="recharts-cartesian-grid">
+                        <g class="recharts-cartesian-grid-horizontal">
+                          <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="194" x2="846" y2="194">
+                        </line>
+                        <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="145.5" x2="846" y2="145.5">
+                      </line>
+                      <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="97" x2="846" y2="97">
+                    </line>
+                    <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="48.5" x2="846" y2="48.5">
+                  </line>
+                  <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="0" x2="846" y2="0">
                 </line>
-                <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="145.5" x2="846" y2="145.5">
-              </line>
-              <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="97" x2="846" y2="97">
-            </line>
-            <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="48.5" x2="846" y2="48.5">
-          </line>
-          <line stroke="#ccc" fill="none" x="40" y="0" width="806" height="194" x1="40" y1="0" x2="846" y2="0">
-        </line>
-      </g>
-    </g>
-  </g>
-  <g tabindex="-1" class="recharts-zIndex-layer_-50">
-  </g>
-  <defs>
-    <clipPath id="recharts1-clip">
-      <rect x="40" y="0" height="194" width="806">
-    </rect>
-  </clipPath>
-</defs>
-<g tabindex="-1" class="recharts-zIndex-layer_100">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_200">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_300">
-  <g class="recharts-layer recharts-bar" id="recharts-bar-_r_9_">
-    <g class="recharts-layer recharts-bar-rectangles">
-      <g class="recharts-layer">
+              </g>
+            </g>
+          </g>
+          <g tabindex="-1" class="recharts-zIndex-layer_-50">
+          </g>
+          <defs>
+            <clipPath id="recharts1-clip">
+              <rect x="40" y="0" height="194" width="806">
+            </rect>
+          </clipPath>
+        </defs>
+        <g tabindex="-1" class="recharts-zIndex-layer_100">
+        </g>
+        <g tabindex="-1" class="recharts-zIndex-layer_200">
+        </g>
+        <g tabindex="-1" class="recharts-zIndex-layer_300">
+          <g class="recharts-layer recharts-bar" id="recharts-bar-_r_9_">
+            <g class="recharts-layer recharts-bar-rectangles">
+              <g class="recharts-layer">
+                <g class="recharts-layer recharts-bar-rectangle">
+                  <g class="recharts-layer recharts-inactive-bar">
+                    <path fill="var(--color-thu)" name="undefined" x="53.4333" y="64.6667" width="51" height="129.3333" class="recharts-rectangle" d="M53.4333,68.6667A 4,4,0,0,1,57.4333,64.6667L 100.4333,64.6667A 4,4,0,0,1,
+        104.4333,68.6667L 104.4333,194L 53.4333,194Z">
+                  </path>
+                </g>
+              </g>
+              <g class="recharts-layer recharts-bar-rectangle">
+                <g class="recharts-layer recharts-inactive-bar">
+                  <path fill="var(--color-thu)" name="undefined" x="187.7667" y="53.8889" width="51" height="140.1111" class="recharts-rectangle" d="M187.7667,57.8889A 4,4,0,0,1,191.7667,53.8889L 234.7667,53.8889A 4,4,0,0,1,
+        238.7667,57.8889L 238.7667,194L 187.7667,194Z">
+                </path>
+              </g>
+            </g>
+            <g class="recharts-layer recharts-bar-rectangle">
+              <g class="recharts-layer recharts-inactive-bar">
+                <path fill="var(--color-thu)" name="undefined" x="322.1" y="59.2778" width="51" height="134.7222" class="recharts-rectangle" d="M322.1,63.2778A 4,4,0,0,1,326.1,59.2778L 369.1,59.2778A 4,4,0,0,1,
+        373.1,63.2778L 373.1,194L 322.1,194Z">
+              </path>
+            </g>
+          </g>
+          <g class="recharts-layer recharts-bar-rectangle">
+            <g class="recharts-layer recharts-inactive-bar">
+              <path fill="var(--color-thu)" name="undefined" x="456.4333" y="43.1111" width="51" height="150.8889" class="recharts-rectangle" d="M456.4333,47.1111A 4,4,0,0,1,460.4333,43.1111L 503.4333,43.1111A 4,4,0,0,1,
+        507.4333,47.1111L 507.4333,194L 456.4333,194Z">
+            </path>
+          </g>
+        </g>
         <g class="recharts-layer recharts-bar-rectangle">
           <g class="recharts-layer recharts-inactive-bar">
-            <path fill="var(--color-thu)" name="undefined" x="53.4333" y="64.6667" width="51" height="129.3333" class="recharts-rectangle" d="M53.4333,68.6667A 4,4,0,0,1,57.4333,64.6667L 100.4333,64.6667A 4,4,0,0,1,
-        104.4333,68.6667L 104.4333,194L 53.4333,194Z">
+            <path fill="var(--color-thu)" name="undefined" x="590.7667" y="48.5" width="51" height="145.5" class="recharts-rectangle" d="M590.7667,52.5A 4,4,0,0,1,594.7667,48.5L 637.7667,48.5A 4,4,0,0,1,
+        641.7667,52.5L 641.7667,194L 590.7667,194Z">
           </path>
         </g>
       </g>
       <g class="recharts-layer recharts-bar-rectangle">
         <g class="recharts-layer recharts-inactive-bar">
-          <path fill="var(--color-thu)" name="undefined" x="187.7667" y="53.8889" width="51" height="140.1111" class="recharts-rectangle" d="M187.7667,57.8889A 4,4,0,0,1,191.7667,53.8889L 234.7667,53.8889A 4,4,0,0,1,
-        238.7667,57.8889L 238.7667,194L 187.7667,194Z">
+          <path fill="var(--color-thu)" name="undefined" x="725.1" y="1.0778" width="51" height="192.9222" class="recharts-rectangle" d="M725.1,5.0778A 4,4,0,0,1,729.1,1.0778L 772.1,1.0778A 4,4,0,0,1,
+        776.1,5.0778L 776.1,194L 725.1,194Z">
         </path>
       </g>
     </g>
-    <g class="recharts-layer recharts-bar-rectangle">
-      <g class="recharts-layer recharts-inactive-bar">
-        <path fill="var(--color-thu)" name="undefined" x="322.1" y="59.2778" width="51" height="134.7222" class="recharts-rectangle" d="M322.1,63.2778A 4,4,0,0,1,326.1,59.2778L 369.1,59.2778A 4,4,0,0,1,
-        373.1,63.2778L 373.1,194L 322.1,194Z">
-      </path>
-    </g>
   </g>
-  <g class="recharts-layer recharts-bar-rectangle">
-    <g class="recharts-layer recharts-inactive-bar">
-      <path fill="var(--color-thu)" name="undefined" x="456.4333" y="43.1111" width="51" height="150.8889" class="recharts-rectangle" d="M456.4333,47.1111A 4,4,0,0,1,460.4333,43.1111L 503.4333,43.1111A 4,4,0,0,1,
-        507.4333,47.1111L 507.4333,194L 456.4333,194Z">
-    </path>
-  </g>
-</g>
-<g class="recharts-layer recharts-bar-rectangle">
-  <g class="recharts-layer recharts-inactive-bar">
-    <path fill="var(--color-thu)" name="undefined" x="590.7667" y="48.5" width="51" height="145.5" class="recharts-rectangle" d="M590.7667,52.5A 4,4,0,0,1,594.7667,48.5L 637.7667,48.5A 4,4,0,0,1,
-        641.7667,52.5L 641.7667,194L 590.7667,194Z">
-  </path>
-</g>
-</g>
-<g class="recharts-layer recharts-bar-rectangle">
-  <g class="recharts-layer recharts-inactive-bar">
-    <path fill="var(--color-thu)" name="undefined" x="725.1" y="0" width="51" height="194" class="recharts-rectangle" d="M725.1,4A 4,4,0,0,1,729.1,0L 772.1,0A 4,4,0,0,1,
-        776.1,4L 776.1,194L 725.1,194Z">
-  </path>
-</g>
-</g>
-</g>
 </g>
 </g>
 <g class="recharts-layer recharts-bar" id="recharts-bar-_r_a_">
@@ -763,8 +717,8 @@
 </g>
 <g class="recharts-layer recharts-bar-rectangle">
   <g class="recharts-layer recharts-inactive-bar">
-    <path fill="var(--color-chi)" name="undefined" x="780.1" y="64.6667" width="51" height="129.3333" class="recharts-rectangle" d="M780.1,68.6667A 4,4,0,0,1,784.1,64.6667L 827.1,64.6667A 4,4,0,0,1,
-        831.1,68.6667L 831.1,194L 780.1,194Z">
+    <path fill="var(--color-chi)" name="undefined" x="780.1" y="75.4444" width="51" height="118.5556" class="recharts-rectangle" d="M780.1,79.4444A 4,4,0,0,1,784.1,75.4444L 827.1,75.4444A 4,4,0,0,1,
+        831.1,79.4444L 831.1,194L 780.1,194Z">
   </path>
 </g>
 </g>
@@ -903,10 +857,10 @@
     <header>
       <h3 data-bind="$.blocks.1.children.1.title">Để dành mỗi tháng
       </h3>
-      <p data-bind="$.blocks.1.children.1.description">Thu trừ chi, triệu đồng
+      <p data-bind="$.blocks.1.children.1.description">Thu trừ chi, triệu đồng · T11: 35,8 − 22 = 13,8 tr
       </p>
     </header>
-    <div data-fx="ui-bars" data-fx-config="{&quot;values&quot;:[6,5,2,6,2,12],&quot;labels&quot;:[&quot;T6&quot;,&quot;T7&quot;,&quot;T8&quot;,&quot;T9&quot;,&quot;T10&quot;,&quot;T11&quot;],&quot;unit&quot;:&quot; tr&quot;,&quot;highlight&quot;:5}" class="fx-panel-scene" aria-hidden="true" style="height: 240px;">
+    <div data-fx="ui-bars" data-fx-config="{&quot;values&quot;:[6,5,2,6,2,14],&quot;labels&quot;:[&quot;T6&quot;,&quot;T7&quot;,&quot;T8&quot;,&quot;T9&quot;,&quot;T10&quot;,&quot;T11&quot;],&quot;unit&quot;:&quot; tr&quot;,&quot;highlight&quot;:5}" class="fx-panel-scene" aria-hidden="true" style="height: 240px;">
       <div class="fx-host">
       </div>
     </div>
@@ -918,81 +872,105 @@
   <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground record-list gap-0 py-0 shadow-none">
     <div class="panel-head px-3 pt-3">
       <div class="panel-title">
-        <span class="hue-chip " data-hue="red">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-receipt" aria-hidden="true">
-            <path d="M12 17V7">
-          </path>
-          <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8">
-        </path>
-        <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z">
-      </path>
-    </svg>
-  </span>
-  <div>
-    <h3 data-bind="$.blocks.2.title">Khoản chi lớn nhất
-    </h3>
+        <div>
+          <h3 data-bind="$.blocks.2.title">Khoản chi lớn nhất
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div data-slot="table-container" class="relative w-full overflow-x-auto">
+      <table data-slot="table" class="w-full caption-bottom text-sm record-table">
+        <thead data-slot="table-header" class="[&amp;_tr]:border-b">
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-each="$.blocks.2.columns">
+            <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Mô tả
+            </th>
+            <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Nhóm
+            </th>
+            <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Ngày
+            </th>
+            <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Nguồn tiền
+            </th>
+            <th data-slot="table-head" class="h-10 px-2 align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right" scope="col" data-bind="." data-item="">Số tiền
+            </th>
+          </tr>
+        </thead>
+        <tbody data-slot="table-body" class="[&amp;_tr:last-child]:border-0" data-each="$.blocks.2.rows">
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Thuê nhà tháng 11
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Nhà ở
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">20/11/2026
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Chuyển khoản
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="4">-8.500.000₫
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Tiền điện tháng 11
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Nhà ở
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">25/11/2026
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Chuyển khoản
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="4">-1.240.000₫
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Vé hòa nhạc cuối tuần (2 vé)
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Giải trí
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">14/11/2026
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Thẻ Visa
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="4">-1.200.000₫
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Bảo dưỡng xe máy
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Di chuyển
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">08/11/2026
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Tiền mặt
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="4">-650.000₫
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Khóa học Excel online
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Học tập
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">03/11/2026
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Ví MoMo
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="4">-499.000₫
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Đi chợ cuối tuần
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Ăn uống
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">22/11/2026
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Thẻ Visa
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="4">-486.000₫
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </div>
-</div>
-</div>
-<div data-slot="table-container" class="relative w-full overflow-x-auto">
-  <table data-slot="table" class="w-full caption-bottom text-sm record-table">
-    <thead data-slot="table-header" class="[&amp;_tr]:border-b">
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-each="$.blocks.2.columns">
-        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Mô tả
-        </th>
-        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Nhóm
-        </th>
-        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Ngày
-        </th>
-        <th data-slot="table-head" class="h-10 px-2 align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right" scope="col" data-bind="." data-item="">Số tiền
-        </th>
-      </tr>
-    </thead>
-    <tbody data-slot="table-body" class="[&amp;_tr:last-child]:border-0" data-each="$.blocks.2.rows">
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Thuê nhà tháng 11
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Nhà ở
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">20/11/2026
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="3">-8.500.000₫
-        </td>
-      </tr>
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Vé máy bay Đà Lạt
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Du lịch
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">12/11/2026
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="3">-3.240.000₫
-        </td>
-      </tr>
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Học phí con
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Học tập
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">10/11/2026
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="3">-3.200.000₫
-        </td>
-      </tr>
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Tiền điện tháng 11
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Nhà ở
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="2">25/11/2026
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="3">-1.240.000₫
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-</div>
 </div>
 </div>
 </div>
@@ -1244,7 +1222,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Túi Tiền","blocks":[{"block":"row","widths":"1:1","children":[{"block":"heatmap","title":"Nhịp chi tiêu theo ngày","icon":"CalendarDays","hue":"amber","range":"Tháng 11","days":["T2","T3","T4","T5","T6","T7","CN"],"weeks":[[1,0,2,1,3,4,2],[1,1,0,2,1,3,2],[0,2,1,4,2,3,1],[2,1,1,0,3,4,2],[1,2,0,1,0,0,0]],"summary":"Ngày chi nhiều nhất: 20/11 (8,5 tr tiền thuê nhà). Cuối tuần chi nhiều gấp 1,6 lần ngày thường.","legend":{"low":"Ít","high":"Nhiều"}},{"block":"rank-bars","title":"Chi nhiều nhất tháng này","icon":"ChartPie","hue":"red","range":"Tháng 11","items":[{"label":"Nhà ở","icon":"House","amount":"9,7 tr","share":88,"hue":"blue"},{"label":"Ăn uống","icon":"Utensils","amount":"6,2 tr","share":62,"hue":"amber"},{"label":"Di chuyển","icon":"Car","amount":"2,1 tr","share":30,"hue":"violet"},{"label":"Giải trí","icon":"Film","amount":"2,65 tr","share":34,"hue":"red"},{"label":"Sức khỏe","icon":"HeartPulse","amount":"0,5 tr","share":12,"hue":"green"}]}]},{"block":"row","widths":"2:1","children":[{"block":"chart","title":"So sánh 6 tháng","icon":"ChartPie","hue":"blue","legend":[{"label":"Thu","hue":"green"},{"label":"Chi","hue":"red"}],"kind":"bar","series":[{"key":"thu","label":"Thu","hue":"green"},{"key":"chi","label":"Chi","hue":"red"}],"data":[{"thang":"T6","thu":24,"chi":18},{"thang":"T7","thu":26,"chi":21},{"thang":"T8","thu":25,"chi":23},{"thang":"T9","thu":28,"chi":22},{"thang":"T10","thu":27,"chi":25},{"thang":"T11","thu":36,"chi":24}]},{"kind":"ui-bars","config":{"values":[6,5,2,6,2,12],"labels":["T6","T7","T8","T9","T10","T11"],"unit":" tr","highlight":5},"block":"fx-panel","title":"Để dành mỗi tháng","description":"Thu trừ chi, triệu đồng","height":240}]},{"block":"table","icon":"Receipt","hue":"red","title":"Khoản chi lớn nhất","columns":["Mô tả","Nhóm","Ngày","Số tiền"],"rows":[["Thuê nhà tháng 11","Nhà ở","20/11/2026","-8.500.000₫"],["Vé máy bay Đà Lạt","Du lịch","12/11/2026","-3.240.000₫"],["Học phí con","Học tập","10/11/2026","-3.200.000₫"],["Tiền điện tháng 11","Nhà ở","25/11/2026","-1.240.000₫"]],"amountColumn":3}]}</script>
+<script type="application/json" id="kit-data">{"app":"Túi Tiền","blocks":[{"block":"row","widths":"1:1","children":[{"block":"heatmap","title":"Nhịp chi tiêu theo ngày","range":"Tháng 11","days":["T2","T3","T4","T5","T6","T7","CN"],"weeks":[[1,0,2,1,3,4,2],[1,1,0,2,1,3,2],[0,2,1,4,2,3,1],[2,1,1,0,3,4,2],[1,2,0,1,0,0,0]],"summary":"Ngày chi nhiều nhất: 20/11 (8,5 tr tiền thuê nhà). Cuối tuần chi nhiều gấp 1,6 lần ngày thường.","legend":{"low":"Ít","high":"Nhiều"}},{"block":"rank-bars","title":"Chi tiêu theo nhóm","range":"Tháng 11 · 22 tr","items":[{"label":"Nhà ở","icon":"House","amount":"9,74 tr · 44%","share":44,"hue":"blue"},{"label":"Ăn uống","icon":"Utensils","amount":"6,2 tr · 28%","share":28,"hue":"amber"},{"label":"Giải trí","icon":"Film","amount":"2,65 tr · 12%","share":12,"hue":"red"},{"label":"Di chuyển","icon":"Car","amount":"2,1 tr · 10%","share":10,"hue":"violet"},{"label":"Học tập","icon":"GraduationCap","amount":"0,8 tr · 4%","share":4,"hue":"blue"}]}]},{"block":"row","widths":"2:1","children":[{"block":"chart","title":"Thu và chi 6 tháng (triệu ₫)","legend":[{"label":"Thu","hue":"green"},{"label":"Chi","hue":"red"}],"kind":"bar","series":[{"key":"thu","label":"Thu","hue":"green"},{"key":"chi","label":"Chi","hue":"red"}],"data":[{"thang":"T6","thu":24,"chi":18},{"thang":"T7","thu":26,"chi":21},{"thang":"T8","thu":25,"chi":23},{"thang":"T9","thu":28,"chi":22},{"thang":"T10","thu":27,"chi":25},{"thang":"T11","thu":35.8,"chi":22}]},{"kind":"ui-bars","config":{"values":[6,5,2,6,2,14],"labels":["T6","T7","T8","T9","T10","T11"],"unit":" tr","highlight":5},"block":"fx-panel","title":"Để dành mỗi tháng","description":"Thu trừ chi, triệu đồng · T11: 35,8 − 22 = 13,8 tr","height":240}]},{"block":"table","title":"Khoản chi lớn nhất","columns":["Mô tả","Nhóm","Ngày","Nguồn tiền","Số tiền"],"rows":[["Thuê nhà tháng 11","Nhà ở","20/11/2026","Chuyển khoản","-8.500.000₫"],["Tiền điện tháng 11","Nhà ở","25/11/2026","Chuyển khoản","-1.240.000₫"],["Vé hòa nhạc cuối tuần (2 vé)","Giải trí","14/11/2026","Thẻ Visa","-1.200.000₫"],["Bảo dưỡng xe máy","Di chuyển","08/11/2026","Tiền mặt","-650.000₫"],["Khóa học Excel online","Học tập","03/11/2026","Ví MoMo","-499.000₫"],["Đi chợ cuối tuần","Ăn uống","22/11/2026","Thẻ Visa","-486.000₫"]],"amountColumn":4}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft" selected>Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

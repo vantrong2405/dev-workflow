@@ -279,39 +279,55 @@
     <div data-block="blocks.0" style="display: contents;">
       <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
         <div data-block="blocks.0.children.0" style="display: contents;">
-          <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-4 py-4 shadow-none" data-hue="blue">
+          <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-4 py-4 shadow-none">
             <div class="panel-head px-4">
               <div class="panel-title">
-                <span class="hue-chip " data-hue="blue">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true">
-                    <path d="M5 12h14">
+                <div>
+                  <h3 data-bind="$.blocks.0.children.0.title">Ghi một giao dịch
+                  </h3>
+                  <p data-bind="$.blocks.0.children.0.description">Mất chưa đầy 10 giây
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div data-slot="card-content" class="field-grid px-4" data-each="$.blocks.0.children.0.fields" style="--cols: 2;">
+              <div class="field-item" data-invalid="true" data-item="" style="grid-column: 1 / -1;">
+                <label data-bind="label">Số tiền
+                </label>
+                <div class="fake-input">
+                </div>
+                <small class="error-text" data-bind="error">Nhập số tiền lớn hơn 0.
+                </small>
+              </div>
+              <div class="field-item" data-invalid="false" data-item="">
+                <label data-bind="label">Loại
+                </label>
+                <div class="fake-input">
+                  <span data-bind="value">Chi tiêu
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6">
                   </path>
-                  <path d="M12 5v14">
+                </svg>
+              </div>
+            </div>
+            <div class="field-item" data-invalid="false" data-item="">
+              <label data-bind="label">Nhóm
+              </label>
+              <div class="fake-input">
+                <span data-bind="value">Ăn uống
+                </span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6">
                 </path>
               </svg>
-            </span>
-            <div>
-              <h3 data-bind="$.blocks.0.children.0.title">Ghi một giao dịch
-              </h3>
-              <p data-bind="$.blocks.0.children.0.description">Mất chưa đầy 10 giây
-              </p>
             </div>
-          </div>
-        </div>
-        <div data-slot="card-content" class="field-grid px-4" data-each="$.blocks.0.children.0.fields" style="--cols: 2;">
-          <div class="field-item" data-invalid="true" data-item="" style="grid-column: 1 / -1;">
-            <label data-bind="label">Số tiền
-            </label>
-            <div class="fake-input">
-            </div>
-            <small class="error-text" data-bind="error">Nhập số tiền lớn hơn 0.
-            </small>
           </div>
           <div class="field-item" data-invalid="false" data-item="">
-            <label data-bind="label">Loại
+            <label data-bind="label">Ví
             </label>
             <div class="fake-input">
-              <span data-bind="value">Chi tiêu
+              <span data-bind="value">Techcombank
               </span>
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
                 <path d="m6 9 6 6 6-6">
@@ -320,101 +336,65 @@
           </div>
         </div>
         <div class="field-item" data-invalid="false" data-item="">
-          <label data-bind="label">Nhóm
+          <label data-bind="label">Ngày
           </label>
-          <div class="fake-input">
-            <span data-bind="value">Ăn uống
-            </span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
-              <path d="m6 9 6 6 6-6">
-            </path>
-          </svg>
+          <div class="fake-input" data-bind="value">Hôm nay, 27/11
+          </div>
         </div>
-      </div>
-      <div class="field-item" data-invalid="false" data-item="">
-        <label data-bind="label">Ví
-        </label>
-        <div class="fake-input">
-          <span data-bind="value">Techcombank
+        <div class="field-item" data-invalid="false" data-item="" style="grid-column: 1 / -1;">
+          <label data-bind="label">Ghi chú
+          </label>
+          <div class="fake-input tall">
+            <em data-bind="placeholder">Ví dụ: ăn trưa với đồng nghiệp
+            </em>
+          </div>
+        </div>
+        <div class="field-item" data-invalid="false" data-item="" style="grid-column: 1 / -1;">
+          <label class="facet-option">
+            <span class="check" data-checked="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5">
+              </path>
+            </svg>
           </span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
-            <path d="m6 9 6 6 6-6">
-          </path>
-        </svg>
+          <span data-bind="label">Lặp lại mỗi tháng
+          </span>
+        </label>
       </div>
     </div>
-    <div class="field-item" data-invalid="false" data-item="">
-      <label data-bind="label">Ngày
-      </label>
-      <div class="fake-input" data-bind="value">Hôm nay, 27/11
+    <div class="px-4">
+      <div class="flex flex-wrap gap-2" data-each="$.blocks.0.children.0.actions">
+        <button data-slot="button" data-variant="outline" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="label" data-item="">Hủy
+        </button>
+        <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="label" data-item="">Lưu giao dịch
+        </button>
       </div>
     </div>
-    <div class="field-item" data-invalid="false" data-item="" style="grid-column: 1 / -1;">
-      <label data-bind="label">Ghi chú
-      </label>
-      <div class="fake-input tall">
-        <em data-bind="placeholder">Ví dụ: ăn trưa với đồng nghiệp
-        </em>
-      </div>
-    </div>
-    <div class="field-item" data-invalid="false" data-item="" style="grid-column: 1 / -1;">
-      <label class="facet-option">
-        <span class="check" data-checked="true">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
-            <path d="M20 6 9 17l-5-5">
-          </path>
-        </svg>
-      </span>
-      <span data-bind="label">Lặp lại mỗi tháng
-      </span>
-    </label>
   </div>
-</div>
-<div class="px-4">
-  <div class="flex flex-wrap gap-2" data-each="$.blocks.0.children.0.actions">
-    <button data-slot="button" data-variant="outline" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="label" data-item="">Hủy
-    </button>
-    <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="label" data-item="">Lưu giao dịch
-    </button>
-  </div>
-</div>
-</div>
 </div>
 <div data-block="blocks.0.children.1" style="display: contents;">
   <section data-slot="card" class="fin-panel ">
     <div class="panel-head px-4">
       <div class="panel-title">
-        <span class="hue-chip" data-hue="amber">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles lucide-stars" aria-hidden="true">
-            <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z">
+        <div>
+          <h3 data-bind="$.blocks.0.children.1.title">Hay ghi trong tháng
+          </h3>
+        </div>
+      </div>
+    </div>
+    <ol class="fin-rank px-4" data-each="$.blocks.0.children.1.items">
+      <li data-hue="amber" data-item="" data-hue-from="hue">
+        <span class="hue-chip small">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-coffee" aria-hidden="true" data-icon-from="icon">
+            <path d="M10 2v2">
           </path>
-          <path d="M20 2v4">
+          <path d="M14 2v2">
         </path>
-        <path d="M22 4h-4">
+        <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1">
       </path>
-      <circle cx="4" cy="20" r="2">
-    </circle>
-  </svg>
-</span>
-<div>
-  <h3 data-bind="$.blocks.0.children.1.title">Hay ghi gần đây
-  </h3>
-</div>
-</div>
-</div>
-<ol class="fin-rank px-4" data-each="$.blocks.0.children.1.items">
-  <li data-hue="amber" data-item="" data-hue-from="hue">
-    <span class="hue-chip small">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-coffee" aria-hidden="true" data-icon-from="icon">
-        <path d="M10 2v2">
-      </path>
-      <path d="M14 2v2">
+      <path d="M6 2v2">
     </path>
-    <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1">
-  </path>
-  <path d="M6 2v2">
-</path>
-</svg>
+  </svg>
 </span>
 <div>
   <p>
@@ -734,7 +714,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Túi Tiền","blocks":[{"block":"row","widths":"2:1","children":[{"block":"fields","icon":"Plus","hue":"blue","title":"Ghi một giao dịch","description":"Mất chưa đầy 10 giây","columns":2,"fields":[{"label":"Số tiền","kind":"input","value":"","placeholder":"0₫","error":"Nhập số tiền lớn hơn 0.","span":2},{"label":"Loại","kind":"select","value":"Chi tiêu"},{"label":"Nhóm","kind":"select","value":"Ăn uống"},{"label":"Ví","kind":"select","value":"Techcombank"},{"label":"Ngày","kind":"input","value":"Hôm nay, 27/11"},{"label":"Ghi chú","kind":"textarea","placeholder":"Ví dụ: ăn trưa với đồng nghiệp","span":2},{"label":"Lặp lại mỗi tháng","kind":"check","span":2}],"actions":[{"label":"Hủy","variant":"outline"},{"label":"Lưu giao dịch","variant":"primary"}]},{"block":"rank-bars","title":"Hay ghi gần đây","icon":"Sparkles","hue":"amber","items":[{"label":"Cà phê","icon":"Coffee","amount":"18 lần","share":80,"hue":"amber"},{"label":"Gửi xe","icon":"Car","amount":"12 lần","share":56,"hue":"violet"},{"label":"Siêu thị","icon":"ShoppingBag","amount":"6 lần","share":30,"hue":"green"}]}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Túi Tiền","blocks":[{"block":"row","widths":"2:1","children":[{"block":"fields","title":"Ghi một giao dịch","description":"Mất chưa đầy 10 giây","columns":2,"fields":[{"label":"Số tiền","kind":"input","value":"","placeholder":"0₫","error":"Nhập số tiền lớn hơn 0.","span":2},{"label":"Loại","kind":"select","value":"Chi tiêu"},{"label":"Nhóm","kind":"select","value":"Ăn uống"},{"label":"Ví","kind":"select","value":"Techcombank"},{"label":"Ngày","kind":"input","value":"Hôm nay, 27/11"},{"label":"Ghi chú","kind":"textarea","placeholder":"Ví dụ: ăn trưa với đồng nghiệp","span":2},{"label":"Lặp lại mỗi tháng","kind":"check","span":2}],"actions":[{"label":"Hủy","variant":"outline"},{"label":"Lưu giao dịch","variant":"primary"}]},{"block":"rank-bars","title":"Hay ghi trong tháng","items":[{"label":"Cà phê","icon":"Coffee","amount":"18 lần","share":80,"hue":"amber"},{"label":"Gửi xe","icon":"Car","amount":"12 lần","share":56,"hue":"violet"},{"label":"Siêu thị","icon":"ShoppingBag","amount":"6 lần","share":30,"hue":"green"}]}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft" selected>Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

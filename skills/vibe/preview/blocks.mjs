@@ -10,6 +10,7 @@ import { consumerBlocks } from './consumer.mjs';
 import { workBlocks } from './work.mjs';
 import { projectBlocks } from './project.mjs';
 import { fxBackdropSchema, fxBlocks } from './fx.mjs';
+import { siteBlocks } from './site.mjs';
 import { pressBlocks } from './press.mjs';
 import { careBlocks } from './care.mjs';
 import { listingBlocks } from './listing.mjs';
@@ -148,7 +149,7 @@ const kv = z.strictObject({ block: z.literal('kv'), ...panel, title: text.option
 const empty = z.strictObject({ block: z.literal('empty'), icon: icon.optional(), title: text, description: text, action: text.optional(), effect: fxBackdropSchema.optional() });
 const banner = z.strictObject({ block: z.literal('banner'), tone: tone, icon: icon.optional(), title: text, description: text.optional(), action: text.optional(), effect: fxBackdropSchema.optional() });
 
-const leaf = [heading, hero, chips, tabs, stats, chart, table, products, facets, productDetail, cart, summary, steps, fields, progressList, activity, kv, empty, banner, ...marketBlocks, ...financeBlocks, ...travelBlocks, ...consumerBlocks, ...workBlocks, ...projectBlocks, ...fxBlocks, ...pressBlocks, ...careBlocks, ...listingBlocks, ...musicBlocks, ...mediaBlocks, ...lingoBlocks];
+const leaf = [heading, hero, chips, tabs, stats, chart, table, products, facets, productDetail, cart, summary, steps, fields, progressList, activity, kv, empty, banner, ...marketBlocks, ...financeBlocks, ...travelBlocks, ...consumerBlocks, ...workBlocks, ...projectBlocks, ...fxBlocks, ...siteBlocks, ...pressBlocks, ...careBlocks, ...listingBlocks, ...musicBlocks, ...mediaBlocks, ...lingoBlocks];
 const row = z.strictObject({
   block: z.literal('row'),
   widths: z.enum(['1:1', '2:1', '1:2', '3:1', '1:3', '1:4', '1:5', '1:1:1', '2:1:1']),

@@ -114,7 +114,27 @@ function Week({ title, description, days, action }) {
   );
 }
 
+function Steps({ title, description, action, items }) {
+  return (
+    <section className="li-section">
+      <header className="li-section-head"><div><h2>{title}</h2>{description && <p>{description}</p>}</div>{action && <LingoLink {...action} />}</header>
+      <ol className="li-steps">{items.map(({ title: label, text, screen }, index) => (
+        <li key={label}>
+          <div className="li-phone" aria-hidden="true">
+            <header><b>{screen.title}</b>{screen.sub && <small>{screen.sub}</small>}</header>
+            <ul>{screen.rows.map(row => <li key={row.text} data-side={row.side} data-state={row.state}><span lang="en">{row.text}</span>{row.sub && <small>{row.sub}</small>}</li>)}</ul>
+            {screen.button && <span className="li-phone-button">{screen.button}</span>}
+          </div>
+          <span className="li-step-n">{String(index + 1).padStart(2, '0')}</span>
+          <h3>{label}</h3><p>{text}</p>
+        </li>
+      ))}</ol>
+    </section>
+  );
+}
+
 export const lingoRenderers = {
+  'li-steps': Steps,
   'li-path': Path,
   'li-dialogue': Dialogue,
   'li-flashcards': Flashcards,

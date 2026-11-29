@@ -15,10 +15,7 @@
           "label": "Mời thành viên",
           "icon": "UserPlus"
         }
-      ],
-      "effect": {
-        "kind": "team-network"
-      }
+      ]
     },
     {
       "block": "stats",

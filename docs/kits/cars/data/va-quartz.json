@@ -10,6 +10,20 @@
       "price": "1,49 tỷ ₫",
       "description": "Một chiếc fastback gầm thấp với mui kính và trọng tâm gần mặt đường. Cabin bốn chỗ dùng vải dệt kỹ thuật và các nút vật lý cho điều hòa.",
       "image": "va-cars/coupe.webp",
+      "gallery": [
+        {
+          "image": "va-life/interior-moody.webp",
+          "caption": "Khoang lái với nút vật lý cho điều hòa"
+        },
+        {
+          "image": "va-life/seat-red.webp",
+          "caption": "Ghế trước ôm lưng"
+        },
+        {
+          "image": "va-life/charging-street.webp",
+          "caption": "Cổng sạc DC tối đa 200 kW"
+        }
+      ],
       "facts": [
         {
           "label": "Tầm hoạt động",
@@ -79,6 +93,43 @@
         "label": "Đăng ký lái thử",
         "href": "va-visit"
       }
+    },
+    {
+      "block": "split",
+      "image": "va-life/charging-indoor.webp",
+      "eyebrow": "Sạc",
+      "title": "Sạc nhanh nhất trong ba mẫu",
+      "text": "Ở trạm DC, Quartz GT nhận tới 200 kW. Bộ pin 82 kWh cho tầm hoạt động 520 km, đủ cho Đà Nẵng – Hội An – Huế trong một ngày.",
+      "bullets": [
+        "Hai mô-tơ, dẫn động AWD",
+        "0–100 km/h trong 4,2 giây",
+        "Công suất 340 kW"
+      ],
+      "actions": [
+        {
+          "label": "So sánh với Tidal X và Lumen S",
+          "href": "va-compare"
+        }
+      ],
+      "reverse": true
+    },
+    {
+      "block": "cta-band",
+      "image": "va-cars/coupe.webp",
+      "eyebrow": "Showroom Hải Châu",
+      "title": "Lái thử Quartz GT cuối tuần này",
+      "text": "Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.",
+      "actions": [
+        {
+          "label": "Đặt lịch lái thử",
+          "href": "va-visit",
+          "primary": true
+        },
+        {
+          "label": "So sánh dòng xe",
+          "href": "va-compare"
+        }
+      ]
     }
   ]
 }

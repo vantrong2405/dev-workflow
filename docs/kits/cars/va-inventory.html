@@ -294,26 +294,96 @@
 </section>
 </div>
 <div data-block="blocks.1" style="display: contents;">
-  <div class="banner" data-tone="accent" data-effect="true">
-    <div data-fx="ui-waves" data-fx-config="{}" class="fx-backdrop banner-fx" aria-hidden="true">
-      <div class="fx-host">
+  <section class="st-split" data-reverse="false">
+    <div class="st-split-media" data-count="1">
+      <img class="pic-img " data-photo="va-life/showroom-couple.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/showroom-couple.webp" data-bind="$.blocks.1.image">
+    </div>
+    <div class="st-split-copy">
+      <p class="st-kicker" data-bind="$.blocks.1.eyebrow">Mua xe tại Vạch Đỏ
+      </p>
+      <h2 data-bind="$.blocks.1.title">Từ lái thử đến nhận xe trong bốn tuần
+      </h2>
+      <p data-bind="$.blocks.1.text">Sau buổi lái thử, tư vấn viên gửi bảng giá lăn bánh, lịch giao xe theo màu bạn chọn và hướng dẫn lắp bộ sạc tại nhà.
+      </p>
+      <ul data-each="$.blocks.1.bullets">
+        <li data-bind="." data-item="">Tuần 1: lái thử và nhận bảng giá lăn bánh
+        </li>
+        <li data-bind="." data-item="">Tuần 2: chọn màu, ký hợp đồng mua bán
+        </li>
+        <li data-bind="." data-item="">Tuần 3–4: đăng ký, đăng kiểm và giao xe tại showroom
+        </li>
+      </ul>
+      <div class="st-actions">
+        <a class="st-btn" data-primary="true" href="va-visit.html" data-bind="$.blocks.1.actions.0.label">Đặt lịch lái thử
+        </a>
       </div>
     </div>
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gauge" aria-hidden="true">
-      <path d="m12 14 4-4">
-    </path>
-    <path d="M3.34 19a10 10 0 1 1 17.32 0">
-  </path>
-</svg>
-<div>
-  <b data-bind="$.blocks.1.title">Chưa chắc chọn dòng nào?
-  </b>
-  <p data-bind="$.blocks.1.description">Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.
+  </section>
+</div>
+<div data-block="blocks.2" style="display: contents;">
+  <section class="st-faq">
+    <div>
+      <h2 data-bind="$.blocks.2.title">Về giá và màu xe
+      </h2>
+    </div>
+    <div class="st-faq-list" data-each="$.blocks.2.items">
+      <details open="" data-item="">
+        <summary>
+          <span data-bind="q">Giá trên trang có phải giá lăn bánh?
+          </span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+            <path d="m6 9 6 6 6-6">
+          </path>
+        </svg>
+      </summary>
+      <p data-bind="a">Chưa. Đây là giá tham khảo của xe, chưa gồm lệ phí trước bạ, biển số và bảo hiểm.
+      </p>
+    </details>
+    <details data-item="">
+      <summary>
+        <span data-bind="q">Mỗi dòng có những màu nào?
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+          <path d="m6 9 6 6 6-6">
+        </path>
+      </svg>
+    </summary>
+    <p data-bind="a">Xe trưng bày là Quartz GT đỏ núi lửa, Tidal X xanh băng và Lumen S bạc champagne. Bảng màu đầy đủ có tại showroom.
+    </p>
+  </details>
+  <details data-item="">
+    <summary>
+      <span data-bind="q">Tôi có thể lái thử hai mẫu trong một buổi không?
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+        <path d="m6 9 6 6 6-6">
+      </path>
+    </svg>
+  </summary>
+  <p data-bind="a">Có. Ghi chú khi đặt lịch, tư vấn viên sẽ xếp khung giờ dài hơn để bạn lái lần lượt từng mẫu.
   </p>
+</details>
 </div>
-<button data-slot="button" data-variant="outline" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5" data-bind="$.blocks.1.action">So sánh dòng xe
-</button>
+</section>
 </div>
+<div data-block="blocks.3" style="display: contents;">
+  <section class="st-cta" data-photo="yes">
+    <img class="pic-img st-cta-bg" data-photo="va-life/charging-street.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/charging-street.webp" data-bind="$.blocks.3.image">
+    <div>
+      <p class="st-eyebrow" data-bind="$.blocks.3.eyebrow">Showroom Hải Châu
+      </p>
+      <h2 data-bind="$.blocks.3.title">Chưa chắc chọn dòng nào?
+      </h2>
+      <p data-bind="$.blocks.3.text">Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.
+      </p>
+      <div class="st-actions" data-each="$.blocks.3.actions">
+        <a class="st-btn" data-primary="true" href="va-visit.html" data-bind="label" data-item="">Đặt lịch lái thử
+        </a>
+        <a class="st-btn" data-primary="false" href="va-compare.html" data-bind="label" data-item="">So sánh dòng xe
+        </a>
+      </div>
+    </div>
+  </section>
 </div>
 </div>
 </div>
@@ -339,17 +409,33 @@
 </p>
 </div>
 <div>
-  <h4>Địa điểm
+  <h4>Dòng xe
   </h4>
-  <span>Hải Châu, Đà Nẵng
+  <span>Quartz GT · Fastback
+  </span>
+  <span>Tidal X · SUV
+  </span>
+  <span>Lumen S · Sedan
   </span>
 </div>
 <div>
-  <h4>Giờ tiếp khách
+  <h4>Showroom
   </h4>
+  <span>Hải Châu, Đà Nẵng
+  </span>
   <span>Thứ Hai – Chủ Nhật
   </span>
   <span>09:00 – 18:00
+  </span>
+</div>
+<div>
+  <h4>Liên hệ
+  </h4>
+  <span>Hotline 0236 3 888 120
+  </span>
+  <span>Lái thử &amp; tư vấn
+  </span>
+  <span>Lịch hẹn của tôi
   </span>
 </div>
 </div>
@@ -601,10 +687,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-inventory","style":"vehicle","title":"Khám phá dòng xe","description":"Từ fastback bốn chỗ đến SUV gia đình. Chọn mẫu xe để xem cấu hình, khả năng sạc và lịch lái thử.","lead":true,"action":{"label":"So sánh dòng xe","href":"va-compare"},"items":[{"title":"Quartz GT","subtitle":"Fastback điện · Đỏ núi lửa","tag":"Fastback","image":"va-cars/coupe.webp","price":"1,49 tỷ ₫","facts":[{"label":"Tầm hoạt động","value":"520 km","icon":"Route"},{"label":"0–100 km/h","value":"4,2 giây","icon":"Gauge"},{"label":"Công suất","value":"340 kW","icon":"Zap"}],"href":"va-quartz"},{"title":"Tidal X","subtitle":"SUV điện · Xanh băng","tag":"SUV","image":"va-cars/suv.webp","price":"1,28 tỷ ₫","facts":[{"label":"Tầm hoạt động","value":"480 km","icon":"Route"},{"label":"0–100 km/h","value":"6,8 giây","icon":"Gauge"},{"label":"Công suất","value":"210 kW","icon":"Zap"}],"href":"va-tidal"},{"title":"Lumen S","subtitle":"Sedan điện · Bạc champagne","tag":"Sedan","image":"va-cars/sedan.webp","price":"1,19 tỷ ₫","facts":[{"label":"Tầm hoạt động","value":"560 km","icon":"Route"},{"label":"0–100 km/h","value":"6,2 giây","icon":"Gauge"},{"label":"Công suất","value":"235 kW","icon":"Zap"}],"href":"va-lumen"}]},{"block":"banner","tone":"accent","icon":"Gauge","title":"Chưa chắc chọn dòng nào?","description":"Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.","action":"So sánh dòng xe","effect":{"kind":"ui-waves"}}]}</script>
+<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-inventory","style":"vehicle","title":"Khám phá dòng xe","description":"Từ fastback bốn chỗ đến SUV gia đình. Chọn mẫu xe để xem cấu hình, khả năng sạc và lịch lái thử.","lead":true,"action":{"label":"So sánh dòng xe","href":"va-compare"},"items":[{"title":"Quartz GT","subtitle":"Fastback điện · Đỏ núi lửa","tag":"Fastback","image":"va-cars/coupe.webp","price":"1,49 tỷ ₫","facts":[{"label":"Tầm hoạt động","value":"520 km","icon":"Route"},{"label":"0–100 km/h","value":"4,2 giây","icon":"Gauge"},{"label":"Công suất","value":"340 kW","icon":"Zap"}],"href":"va-quartz"},{"title":"Tidal X","subtitle":"SUV điện · Xanh băng","tag":"SUV","image":"va-cars/suv.webp","price":"1,28 tỷ ₫","facts":[{"label":"Tầm hoạt động","value":"480 km","icon":"Route"},{"label":"0–100 km/h","value":"6,8 giây","icon":"Gauge"},{"label":"Công suất","value":"210 kW","icon":"Zap"}],"href":"va-tidal"},{"title":"Lumen S","subtitle":"Sedan điện · Bạc champagne","tag":"Sedan","image":"va-cars/sedan.webp","price":"1,19 tỷ ₫","facts":[{"label":"Tầm hoạt động","value":"560 km","icon":"Route"},{"label":"0–100 km/h","value":"6,2 giây","icon":"Gauge"},{"label":"Công suất","value":"235 kW","icon":"Zap"}],"href":"va-lumen"}]},{"block":"split","image":"va-life/showroom-couple.webp","eyebrow":"Mua xe tại Vạch Đỏ","title":"Từ lái thử đến nhận xe trong bốn tuần","text":"Sau buổi lái thử, tư vấn viên gửi bảng giá lăn bánh, lịch giao xe theo màu bạn chọn và hướng dẫn lắp bộ sạc tại nhà.","bullets":["Tuần 1: lái thử và nhận bảng giá lăn bánh","Tuần 2: chọn màu, ký hợp đồng mua bán","Tuần 3–4: đăng ký, đăng kiểm và giao xe tại showroom"],"actions":[{"label":"Đặt lịch lái thử","href":"va-visit","primary":true}]},{"block":"faq","title":"Về giá và màu xe","items":[{"q":"Giá trên trang có phải giá lăn bánh?","a":"Chưa. Đây là giá tham khảo của xe, chưa gồm lệ phí trước bạ, biển số và bảo hiểm."},{"q":"Mỗi dòng có những màu nào?","a":"Xe trưng bày là Quartz GT đỏ núi lửa, Tidal X xanh băng và Lumen S bạc champagne. Bảng màu đầy đủ có tại showroom."},{"q":"Tôi có thể lái thử hai mẫu trong một buổi không?","a":"Có. Ghi chú khi đặt lịch, tư vấn viên sẽ xếp khung giờ dài hơn để bạn lái lần lượt từng mẫu."}]},{"block":"cta-band","image":"va-life/charging-street.webp","eyebrow":"Showroom Hải Châu","title":"Chưa chắc chọn dòng nào?","text":"Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.","actions":[{"label":"Đặt lịch lái thử","href":"va-visit","primary":true},{"label":"So sánh dòng xe","href":"va-compare"}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

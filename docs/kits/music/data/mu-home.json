@@ -2,14 +2,11 @@
   "app": "Sóng Âm",
   "blocks": [
     {
-      "kind": "vinyl-deck",
-      "config": {
-        "label": "SÓNG ÂM"
-      },
-      "block": "fx-stage",
-      "eyebrow": "Tuyển tập tháng 11",
+      "block": "photo-hero",
+      "image": "music-art/balcony-listen.webp",
+      "eyebrow": "Tuyển tập tháng 12",
       "title": "Thành phố chậm lại.",
-      "description": "Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ.",
+      "description": "Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ, 4 bài, 12 phút 41 giây.",
       "actions": [
         {
           "label": "Mở tuyển tập",
@@ -21,9 +18,22 @@
           "href": "mu-discover"
         }
       ],
-      "height": 480,
-      "tone": "dark",
-      "image": "ho-chi-minh/skyline-03.webp"
+      "stats": [
+        {
+          "value": "3.200+",
+          "label": "nghệ sĩ độc lập"
+        },
+        {
+          "value": "48.000",
+          "label": "bản thu"
+        },
+        {
+          "value": "Thứ Sáu",
+          "label": "phát hành mới"
+        }
+      ],
+      "align": "left",
+      "height": 620
     },
     {
       "block": "mu-collection",
@@ -36,7 +46,7 @@
         {
           "title": "Sài Gòn sau 10 giờ",
           "detail": "4 bài · Nhạc cho đường về muộn",
-          "image": "ho-chi-minh/skyline-03.webp",
+          "image": "music-art/headphones-night.webp",
           "genre": "Lo-fi",
           "href": "mu-playlist"
         },
@@ -50,14 +60,220 @@
         {
           "title": "Đèn qua hiên",
           "detail": "Guitar và tiếng phố nhỏ",
-          "image": "hoi-an/lanterns-02.webp",
+          "image": "music-art/guitar-hat.webp",
           "genre": "Acoustic"
         },
         {
           "title": "Gió đổi chiều",
           "detail": "Không lời cho giờ tập trung",
-          "image": "ha-long/bay-04.webp",
+          "image": "music-art/piano-keys.webp",
           "genre": "Chillhop"
+        },
+        {
+          "title": "Sân khấu nhỏ",
+          "detail": "Thu trực tiếp tại các phiên live thứ Sáu",
+          "image": "music-art/stage-smoke.webp",
+          "genre": "Live",
+          "href": "mu-discover"
+        },
+        {
+          "title": "Giọng hát phòng thu",
+          "detail": "Vocal mộc, ít nhạc cụ",
+          "image": "music-art/studio-singer.webp",
+          "genre": "Indie pop",
+          "href": "mu-discover"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "mu-tracks",
+          "title": "Nghe nhiều trong tuần",
+          "items": [
+            {
+              "title": "Qua ô cửa sổ",
+              "artist": "Lam Vũ",
+              "duration": "02:48",
+              "image": "da-lat/mist-01.webp",
+              "href": "mu-player"
+            },
+            {
+              "title": "Đèn vàng cuối phố",
+              "artist": "Mộc Linh",
+              "duration": "03:12",
+              "image": "music-art/headphones-night.webp",
+              "href": "mu-playlist"
+            },
+            {
+              "title": "Tách trà thứ hai",
+              "artist": "Hạ Mộc",
+              "duration": "02:36",
+              "image": "music-art/guitar-hat.webp",
+              "href": "mu-playlist"
+            },
+            {
+              "title": "Khoảng lặng",
+              "artist": "Vũ An",
+              "duration": "04:05",
+              "image": "music-art/studio-man.webp",
+              "href": "mu-playlist"
+            },
+            {
+              "title": "Bên sườn đồi",
+              "artist": "Lam Vũ",
+              "duration": "03:28",
+              "image": "da-lat/mist-01.webp",
+              "href": "mu-album"
+            }
+          ]
+        },
+        {
+          "block": "kv",
+          "title": "Bảng tuần 48 · 23 đến 29/11",
+          "items": [
+            {
+              "label": "Bài nghe nhiều nhất",
+              "value": "Qua ô cửa sổ"
+            },
+            {
+              "label": "Lượt nghe",
+              "value": "18.400"
+            },
+            {
+              "label": "Nghệ sĩ mới vào bảng",
+              "value": "Vũ An"
+            },
+            {
+              "label": "Thể loại tăng nhanh",
+              "value": "Piano không lời"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "photo-cards",
+      "eyebrow": "Nghệ sĩ độc lập",
+      "title": "Những giọng nghe nhiều tuần này",
+      "link": {
+        "label": "Khám phá thêm",
+        "href": "mu-discover"
+      },
+      "columns": 4,
+      "variant": "tall",
+      "items": [
+        {
+          "image": "music-art/guitar-dark.webp",
+          "title": "Lam Vũ",
+          "text": "EP Chạm vào sương, 18.400 lượt nghe tháng này.",
+          "meta": "Ambient · Đà Lạt",
+          "href": "mu-album"
+        },
+        {
+          "image": "music-art/studio-singer.webp",
+          "title": "Mộc Linh",
+          "text": "Đèn vàng cuối phố đang dẫn đầu danh sách Lo-fi.",
+          "meta": "Indie pop · Hà Nội",
+          "href": "mu-playlist"
+        },
+        {
+          "image": "music-art/singer-woman-stage.webp",
+          "title": "Hạ Mộc",
+          "text": "Hai đêm live ở Sài Gòn ngày 11 và 12/12.",
+          "meta": "Acoustic · Huế",
+          "href": "mu-discover"
+        },
+        {
+          "image": "music-art/studio-man.webp",
+          "title": "Vũ An",
+          "text": "Album mới Khoảng lặng phát hành 04/12.",
+          "meta": "Piano không lời · TP.HCM",
+          "href": "mu-discover"
+        }
+      ]
+    },
+    {
+      "block": "split",
+      "image": "music-art/stage-smoke.webp",
+      "images": [
+        "music-art/crowd-watch.webp"
+      ],
+      "eyebrow": "Sóng Âm Live",
+      "title": "Mỗi thứ Sáu, một sân khấu nhỏ",
+      "text": "Mỗi tuần một nghệ sĩ chơi trực tiếp trước khoảng 120 khán giả. Bản thu live lên ứng dụng vào sáng thứ Hai, kèm ghi chú của người hòa âm.",
+      "bullets": [
+        "04/12 · Vũ An · piano và dây",
+        "11/12 · Hạ Mộc · acoustic",
+        "18/12 · Lam Vũ · ambient với Mộc Linh"
+      ],
+      "actions": [
+        {
+          "label": "Xem lịch diễn",
+          "href": "mu-discover",
+          "primary": true
+        }
+      ],
+      "stat": {
+        "value": "120",
+        "label": "chỗ mỗi đêm"
+      }
+    },
+    {
+      "block": "testimonials",
+      "title": "Người nghe kể",
+      "items": [
+        {
+          "quote": "Tôi mở Sài Gòn sau 10 giờ mỗi lần chạy xe về từ chỗ làm. Mười hai phút, đúng bằng quãng đường từ quận 3 về Bình Thạnh.",
+          "name": "Phạm Thảo",
+          "role": "Nhân viên thiết kế, TP.HCM",
+          "image": "portrait-woman/portrait-woman-03.webp",
+          "rating": 5
+        },
+        {
+          "quote": "Tìm được Lam Vũ nhờ tuyển tập Chạm vào sương. Giờ tôi nghe EP đó khi viết code buổi sáng.",
+          "name": "Trần Quân",
+          "role": "Lập trình viên, Đà Nẵng",
+          "image": "portrait-man/portrait-man-04.webp",
+          "rating": 5
+        },
+        {
+          "quote": "Thích nhất là ghi chú dưới mỗi bản live, đọc xong nghe lại thấy khác hẳn.",
+          "name": "Lê Minh Hằng",
+          "role": "Giáo viên, Hà Nội",
+          "image": "portrait-woman/portrait-woman-05.webp",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "block": "logo-strip",
+      "title": "Phát hành cùng các hãng đĩa độc lập",
+      "items": [
+        "Gác Xép Records",
+        "Nhà Thu Âm Sương",
+        "Đĩa Than Mộc",
+        "Hẻm Nhỏ Music",
+        "Phòng 302"
+      ]
+    },
+    {
+      "block": "cta-band",
+      "image": "music-art/crowd-wide.webp",
+      "eyebrow": "Nghe thử miễn phí",
+      "title": "Lưu một tuyển tập, mở lại khi cần chậm lại",
+      "text": "Thư viện của bạn đang trống. Bắt đầu với một nhịp bạn thích.",
+      "actions": [
+        {
+          "label": "Khám phá âm nhạc",
+          "href": "mu-discover",
+          "primary": true
+        },
+        {
+          "label": "Thư viện",
+          "href": "mu-library"
         }
       ]
     }

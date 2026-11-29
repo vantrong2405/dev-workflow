@@ -12,9 +12,6 @@
           "delta": "+4,2% so với tháng trước",
           "deltaTone": "up",
           "note": "Cập nhật 08:15 hôm nay",
-          "effect": {
-            "kind": "savings-coins"
-          },
           "spark": [
             96,
             98,
@@ -65,45 +62,43 @@
         },
         {
           "block": "rank-bars",
-          "title": "Chi nhiều nhất tháng này",
-          "icon": "ChartPie",
-          "hue": "red",
-          "range": "Tháng 11",
+          "title": "Chi tiêu theo nhóm",
+          "range": "Tháng 11 · 22 tr",
           "items": [
             {
               "label": "Nhà ở",
               "icon": "House",
-              "amount": "9,7 tr",
-              "share": 88,
+              "amount": "9,74 tr · 44%",
+              "share": 44,
               "hue": "blue"
             },
             {
               "label": "Ăn uống",
               "icon": "Utensils",
-              "amount": "6,2 tr",
-              "share": 62,
+              "amount": "6,2 tr · 28%",
+              "share": 28,
               "hue": "amber"
-            },
-            {
-              "label": "Di chuyển",
-              "icon": "Car",
-              "amount": "2,1 tr",
-              "share": 30,
-              "hue": "violet"
             },
             {
               "label": "Giải trí",
               "icon": "Film",
-              "amount": "2,65 tr",
-              "share": 34,
+              "amount": "2,65 tr · 12%",
+              "share": 12,
               "hue": "red"
             },
             {
-              "label": "Sức khỏe",
-              "icon": "HeartPulse",
-              "amount": "0,5 tr",
-              "share": 12,
-              "hue": "green"
+              "label": "Di chuyển",
+              "icon": "Car",
+              "amount": "2,1 tr · 10%",
+              "share": 10,
+              "hue": "violet"
+            },
+            {
+              "label": "Học tập",
+              "icon": "GraduationCap",
+              "amount": "0,8 tr · 4%",
+              "share": 4,
+              "hue": "blue"
             }
           ]
         }
@@ -115,9 +110,7 @@
       "children": [
         {
           "block": "chart",
-          "title": "Thu và chi theo tuần",
-          "icon": "ChartPie",
-          "hue": "blue",
+          "title": "Thu và chi theo tuần (triệu ₫)",
           "range": "Tháng 11",
           "legend": [
             {
@@ -145,44 +138,53 @@
           ],
           "data": [
             {
-              "tuan": "Tuần 1",
+              "tuan": "1–8/11",
+              "thu": 0.6,
+              "chi": 3.9
+            },
+            {
+              "tuan": "9–15/11",
+              "thu": 2,
+              "chi": 4.6
+            },
+            {
+              "tuan": "16–22/11",
+              "thu": 2.2,
+              "chi": 10.3
+            },
+            {
+              "tuan": "23–29/11",
               "thu": 31,
-              "chi": 6.2
+              "chi": 2.8
             },
             {
-              "tuan": "Tuần 2",
-              "thu": 1.5,
-              "chi": 8.4
-            },
-            {
-              "tuan": "Tuần 3",
-              "thu": 2.8,
-              "chi": 7.1
-            },
-            {
-              "tuan": "Tuần 4",
-              "thu": 3.4,
-              "chi": 5.9
-            },
-            {
-              "tuan": "Tuần 5",
-              "thu": 0.9,
-              "chi": 3.7
+              "tuan": "30/11",
+              "thu": 0,
+              "chi": 0.4
             }
           ]
         },
         {
           "block": "jars",
-          "title": "Hũ ngân sách",
-          "columns": 2,
+          "title": "Hũ ngân sách tháng 11",
+          "layout": "list",
           "items": [
+            {
+              "label": "Nhà ở",
+              "icon": "House",
+              "spent": 9740000,
+              "limit": 10000000,
+              "display": "9,74 / 10 tr",
+              "hint": "Đã đóng tiền nhà",
+              "hue": "blue"
+            },
             {
               "label": "Ăn uống",
               "icon": "Utensils",
               "spent": 6200000,
               "limit": 7000000,
               "display": "6,2 / 7 tr",
-              "hint": "Còn 800k",
+              "hint": "Còn 800k, 3 ngày",
               "hue": "amber"
             },
             {
@@ -203,6 +205,14 @@
               "hue": "red"
             },
             {
+              "label": "Sức khỏe",
+              "icon": "HeartPulse",
+              "spent": 500000,
+              "limit": 1500000,
+              "display": "0,5 / 1,5 tr",
+              "hue": "green"
+            },
+            {
               "label": "Học tập",
               "icon": "GraduationCap",
               "spent": 800000,
@@ -221,8 +231,6 @@
         {
           "block": "day-groups",
           "title": "Giao dịch gần đây",
-          "icon": "Receipt",
-          "hue": "blue",
           "range": "3 ngày",
           "groups": [
             {
@@ -302,8 +310,6 @@
         {
           "block": "goals",
           "title": "Mục tiêu tiết kiệm",
-          "icon": "Target",
-          "hue": "green",
           "range": "Năm 2026",
           "items": [
             {
@@ -312,7 +318,7 @@
               "saved": 42000000,
               "target": 60000000,
               "display": "42 / 60 tr",
-              "due": "Dự kiến hoàn thành 03/2027",
+              "due": "Dự kiến đủ 60 tr vào 05/2027",
               "note": "Cần gửi thêm 3 tr mỗi tháng",
               "hue": "green"
             },

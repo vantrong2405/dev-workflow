@@ -6,10 +6,7 @@
       "icon": "ShoppingBag",
       "title": "Giỏ hàng đang trống",
       "description": "Bạn chưa chọn món nào. Khám phá quán ngon gần bạn và đặt một bữa thật ngon.",
-      "action": "Khám phá quán ngon",
-      "effect": {
-        "kind": "ui-empty-box"
-      }
+      "action": "Khám phá quán ngon"
     },
     {
       "block": "fd-restaurants",

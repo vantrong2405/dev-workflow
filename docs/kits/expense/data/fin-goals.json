@@ -8,8 +8,6 @@
         {
           "block": "goals",
           "title": "Mục tiêu tiết kiệm",
-          "icon": "Target",
-          "hue": "green",
           "range": "Năm 2026",
           "items": [
             {
@@ -18,7 +16,7 @@
               "saved": 42000000,
               "target": 60000000,
               "display": "42 / 60 tr",
-              "due": "Dự kiến hoàn thành 03/2027",
+              "due": "Dự kiến đủ 60 tr vào 05/2027",
               "note": "Cần gửi thêm 3 tr mỗi tháng",
               "hue": "green"
             },
@@ -55,10 +53,8 @@
         },
         {
           "block": "chart",
-          "title": "Dự báo quỹ khẩn cấp",
-          "icon": "TrendingUp",
-          "hue": "green",
-          "range": "6 tháng",
+          "title": "Dự báo quỹ khẩn cấp (triệu ₫)",
+          "range": "Gửi 3 tr/tháng",
           "kind": "area",
           "series": [
             {
@@ -91,21 +87,79 @@
             {
               "thang": "T4",
               "da": 57
+            },
+            {
+              "thang": "T5",
+              "da": 60
             }
           ]
         }
       ]
     },
     {
+      "block": "table",
+      "title": "Lịch gửi tiền tự động",
+      "primary": {
+        "label": "Thêm lịch gửi",
+        "icon": "Plus"
+      },
+      "columns": [
+        "Mục tiêu",
+        "Mức gửi",
+        "Ngày gửi",
+        "Từ ví",
+        "Lần gửi kế tiếp",
+        "Trạng thái"
+      ],
+      "rows": [
+        [
+          "Quỹ khẩn cấp",
+          "3.000.000₫",
+          "Ngày 27 hằng tháng",
+          "Techcombank",
+          "27/12/2026",
+          "Đang chạy"
+        ],
+        [
+          "Du lịch Đà Lạt",
+          "1.500.000₫",
+          "Ngày 5 hằng tháng",
+          "Techcombank",
+          "05/12/2026",
+          "Đang chạy"
+        ],
+        [
+          "Mua laptop",
+          "1.000.000₫",
+          "Ngày 15 hằng tháng",
+          "Ví MoMo",
+          "15/12/2026",
+          "Đang chạy"
+        ],
+        [
+          "Học IELTS",
+          "1.000.000₫",
+          "Ngày 10 hằng tháng",
+          "Ví MoMo",
+          "10/12/2026",
+          "Tạm dừng"
+        ]
+      ],
+      "statusColumn": 5,
+      "statusTones": {
+        "Đang chạy": "success",
+        "Tạm dừng": "neutral",
+        "Thiếu số dư": "warning"
+      },
+      "amountColumn": 1
+    },
+    {
       "block": "banner",
       "tone": "success",
-      "icon": "Sparkles",
-      "title": "Bạn đang đi đúng hướng",
-      "description": "Giữ mức gửi 3 triệu mỗi tháng, quỹ khẩn cấp đạt 60 triệu vào tháng 3/2027.",
-      "action": "Đặt nhắc gửi tiền",
-      "effect": {
-        "kind": "savings-coins"
-      }
+      "icon": "CalendarClock",
+      "title": "Đúng tiến độ: quỹ khẩn cấp đủ 60 triệu vào 05/2027",
+      "description": "Giữ mức gửi 3 triệu vào ngày 27 hằng tháng là đạt 60 triệu, gần 3 tháng chi tiêu như tháng 11 (22 tr).",
+      "action": "Đặt nhắc gửi tiền"
     }
   ]
 }

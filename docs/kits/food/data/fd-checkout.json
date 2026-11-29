@@ -145,12 +145,9 @@
     {
       "block": "banner",
       "tone": "accent",
-      "icon": "ShieldCheck",
-      "title": "Thanh toán được bảo vệ",
-      "description": "Tiền chỉ chuyển cho quán khi đơn giao thành công. Đơn bị hủy được hoàn về ví MeoPay.",
-      "effect": {
-        "kind": "ui-lock"
-      }
+      "icon": "Info",
+      "title": "Kiểm tra lại trước khi đặt món",
+      "description": "Kiểm tra địa chỉ giao, món đã chọn và tổng tiền trước khi đặt món."
     }
   ]
 }

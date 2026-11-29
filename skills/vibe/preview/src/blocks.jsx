@@ -14,6 +14,7 @@ import { consumerRenderers } from './consumer.jsx';
 import { workRenderers } from './work.jsx';
 import { projectRenderers } from './project.jsx';
 import { FxBackdrop, fxRenderers } from './fx.jsx';
+import { siteRenderers } from './site.jsx';
 import { pressRenderers } from './press.jsx';
 import { careRenderers } from './care.jsx';
 import { listingRenderers } from './listing.jsx';
@@ -484,6 +485,7 @@ const renderers = {
   ...workRenderers,
   ...projectRenderers,
   ...fxRenderers,
+  ...siteRenderers,
   ...pressRenderers,
   ...careRenderers,
   ...listingRenderers,

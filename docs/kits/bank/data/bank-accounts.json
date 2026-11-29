@@ -4,9 +4,9 @@
     {
       "block": "bank-accounts",
       "title": "Tài khoản của bạn",
-      "description": "Số dư minh họa",
+      "description": "Cập nhật lúc 09:41, 27/11/2026",
       "action": {
-        "label": "Chuyển tiền mẫu",
+        "label": "Chuyển tiền",
         "href": "bank-transfer"
       },
       "items": [
@@ -41,8 +41,12 @@
               "value": "Thẻ ghi nợ nội địa"
             },
             {
-              "label": "Trạng thái mẫu",
+              "label": "Trạng thái",
               "value": "Đang hoạt động"
+            },
+            {
+              "label": "Hạn mức chi tiêu ngày",
+              "value": "50.000.000₫"
             }
           ]
         },
@@ -55,6 +59,83 @@
           "title": "Thẻ ghi nợ Hải Đăng",
           "description": "Thẻ nội địa gắn với tài khoản •••• 0864.",
           "height": 170
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "table",
+          "title": "Giao dịch gần đây",
+          "columns": [
+            "Ngày",
+            "Nội dung",
+            "Số tiền",
+            "Trạng thái"
+          ],
+          "rows": [
+            [
+              "27/11/2026",
+              "Chia tiền bữa tối",
+              "−850.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "25/11/2026",
+              "Lương tháng 11",
+              "+18.500.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "24/11/2026",
+              "Cà phê Cây Me",
+              "−72.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "22/11/2026",
+              "Cước Internet tháng 11",
+              "−255.000₫",
+              "Hoàn tất"
+            ]
+          ],
+          "statusColumn": 3,
+          "statusTones": {
+            "Hoàn tất": "success"
+          },
+          "amountColumn": 2
+        },
+        {
+          "block": "kv",
+          "title": "Tiết kiệm 6 tháng •••• 6123",
+          "items": [
+            {
+              "label": "Tiền gốc",
+              "value": "60.000.000₫"
+            },
+            {
+              "label": "Lãi suất",
+              "value": "5,20%/năm"
+            },
+            {
+              "label": "Ngày gửi",
+              "value": "15/08/2026"
+            },
+            {
+              "label": "Đáo hạn",
+              "value": "15/02/2027"
+            },
+            {
+              "label": "Lãi dự kiến",
+              "value": "1.560.000₫"
+            },
+            {
+              "label": "Khi đáo hạn",
+              "value": "Tự động gia hạn gốc"
+            }
+          ]
         }
       ]
     }

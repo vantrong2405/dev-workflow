@@ -100,8 +100,9 @@ async function exportKit(inputPath, outputPath, previewPath, { browser, url, bui
       page.on('pageerror', error => { pageError ??= error; });
       const background = config.screens.find(item => item.id === screen.background);
       await page.addInitScript(input => { window.vibePreview = input; }, { locale: config.locale, palette, workspace: config.workspace, screen, background, font, radius: meta.radius, mode });
-      await page.goto(url, { waitUntil: 'load' });
-      await page.locator(`[data-vibe-ready="${screen.id}"]`).waitFor().catch(error => {
+      // Cold Vite transforms can take over 30s when several WebGL kits are built together.
+      await page.goto(url, { waitUntil: 'load', timeout: 120000 });
+      await page.locator(`[data-vibe-ready="${screen.id}"]`).waitFor({ timeout: 120000 }).catch(error => {
         throw new Error(`Screen ${screen.id}: ${(pageError ?? error).message}`, { cause: pageError ?? error });
       });
       if (await page.locator('.recharts-wrapper').count()) await page.locator('.recharts-surface').first().waitFor({ timeout: 10000 });
@@ -125,7 +126,7 @@ async function exportKit(inputPath, outputPath, previewPath, { browser, url, bui
           }));
           return lazy;
         });
-        await page.screenshot({ path: join(previewPath, `${screen.id}.png`), fullPage: !overlay, animations: 'disabled', caret: 'hide' });
+        await page.screenshot({ path: join(previewPath, `${screen.id}.png`), fullPage: !overlay, animations: 'disabled', caret: 'hide', timeout: 120000 });
         await page.evaluate(indices => indices.forEach(index => { document.images[index].loading = 'lazy'; }), lazy);
         await page.setViewportSize(config.viewport);
       }

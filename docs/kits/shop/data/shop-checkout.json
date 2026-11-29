@@ -127,6 +127,13 @@
           "cta": "Xác nhận đặt hàng"
         }
       ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "Info",
+      "title": "Kiểm tra lại trước khi đặt hàng",
+      "description": "Kiểm tra lại địa chỉ, phương thức thanh toán và mã giảm giá trước khi đặt hàng."
     }
   ]
 }

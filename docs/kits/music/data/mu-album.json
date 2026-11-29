@@ -44,32 +44,28 @@
           ]
         },
         {
-          "kind": "ui-donut",
-          "config": {
-            "values": [
-              168,
-              208,
-              226
-            ],
-            "center": "10:02",
-            "caption": "3 bài"
-          },
-          "block": "fx-panel",
-          "title": "Thời lượng EP",
-          "description": "Mỗi bài chiếm bao nhiêu trong 10 phút 02 giây.",
-          "height": 240,
-          "legend": [
+          "block": "kv",
+          "title": "Thông tin phát hành",
+          "items": [
             {
-              "label": "Qua ô cửa sổ",
-              "value": "02:48"
+              "label": "Phát hành",
+              "value": "14/11/2026"
             },
             {
-              "label": "Bên sườn đồi",
-              "value": "03:28"
+              "label": "Thu âm",
+              "value": "Nhà Thu Âm Sương, Đà Lạt"
             },
             {
-              "label": "Nắng tới muộn",
-              "value": "03:46"
+              "label": "Sản xuất",
+              "value": "Lam Vũ, Mộc Linh"
+            },
+            {
+              "label": "Thời lượng",
+              "value": "10 phút 02 giây"
+            },
+            {
+              "label": "Hãng đĩa",
+              "value": "Gác Xép Records"
             }
           ]
         }

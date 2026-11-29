@@ -81,15 +81,51 @@
                 "primary": true
               },
               {
-                "label": "Khám phá hội viên",
+                "label": "Xem gói hội viên",
                 "href": "gym-passes"
               }
             ],
             "height": 535
           },
           {
+            "block": "photo-cards",
+            "eyebrow": "Ba nhóm lớp",
+            "title": "Chọn lớp theo mục tiêu",
+            "description": "Mỗi lớp tối đa 12 người, có HLV chỉnh động tác từng lượt.",
+            "columns": 3,
+            "variant": "overlay",
+            "items": [
+              {
+                "image": "gym-class/coach-02.webp",
+                "meta": "STRENGTH · 45 phút",
+                "title": "Sức mạnh nền tảng",
+                "text": "Squat, deadlift, kettlebell. Tăng tải theo tuần.",
+                "href": "gym-strength"
+              },
+              {
+                "image": "gym-coach/c9.webp",
+                "meta": "CONDITIONING · 35 phút",
+                "title": "Cardio theo nhịp",
+                "text": "Máy chèo, xe đạp và bước bục theo trạm.",
+                "href": "gym-cardio"
+              },
+              {
+                "image": "gym-class/mobility-02.webp",
+                "meta": "MOBILITY · 50 phút",
+                "title": "Giãn cơ và phục hồi",
+                "text": "Hông, lưng, vai. Phù hợp mọi cấp độ.",
+                "href": "gym-mobility"
+              }
+            ]
+          },
+          {
             "block": "fitness-schedule",
-            "title": "Lịch lớp · Thứ Hai, 07/12",
+            "title": "Lịch lớp hôm nay · Thứ Hai, 07/12",
+            "description": "Giữ chỗ trước tối đa 7 ngày. Hủy miễn phí trước giờ học 2 tiếng.",
+            "action": {
+              "label": "Xem cả tuần",
+              "href": "gym-schedule"
+            },
             "items": [
               {
                 "time": "06:30",
@@ -97,7 +133,9 @@
                 "title": "Sức mạnh nền tảng",
                 "discipline": "STRENGTH",
                 "coach": "HLV Gia Hân",
+                "room": "Khu tạ",
                 "availability": "Còn 4 chỗ",
+                "image": "gym-coach/c10.webp",
                 "href": "gym-strength"
               },
               {
@@ -106,7 +144,9 @@
                 "title": "Cardio theo nhịp",
                 "discipline": "CONDITIONING",
                 "coach": "HLV Minh Quân",
+                "room": "Studio 2",
                 "availability": "Còn 6 chỗ",
+                "image": "gym-coach/c2.webp",
                 "href": "gym-cardio"
               },
               {
@@ -115,10 +155,187 @@
                 "title": "Giãn cơ và phục hồi",
                 "discipline": "MOBILITY",
                 "coach": "HLV Bảo Linh",
+                "room": "Studio 3",
                 "availability": "Còn 3 chỗ",
+                "image": "gym-coach/c5.webp",
                 "href": "gym-mobility"
               }
             ]
+          },
+          {
+            "block": "fitness-coaches",
+            "title": "Huấn luyện viên",
+            "description": "Bốn HLV toàn thời gian, mỗi người phụ trách một nhóm lớp.",
+            "items": [
+              {
+                "name": "HLV Gia Hân",
+                "role": "Sức mạnh",
+                "image": "gym-coach/c10.webp",
+                "bio": "Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần.",
+                "classes": "Sức mạnh nền tảng · T2, T4, T6 · 06:30"
+              },
+              {
+                "name": "HLV Minh Quân",
+                "role": "Conditioning",
+                "image": "gym-coach/c2.webp",
+                "bio": "Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt.",
+                "classes": "Cardio theo nhịp · T2 – T6 · 12:15"
+              },
+              {
+                "name": "HLV Bảo Linh",
+                "role": "Mobility",
+                "image": "gym-coach/c5.webp",
+                "bio": "Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều.",
+                "classes": "Giãn cơ và phục hồi · T2, T5 · 18:30"
+              },
+              {
+                "name": "HLV Đức Anh",
+                "role": "Huấn luyện cá nhân",
+                "image": "gym-coach/c1.webp",
+                "bio": "Kèm 1-1 theo mục tiêu, đo tiến độ mỗi 4 tuần. Phụ trách hội viên Studio Plus.",
+                "classes": "Theo lịch hẹn · T2 – T7"
+              }
+            ]
+          },
+          {
+            "block": "fitness-passes",
+            "title": "Gói hội viên",
+            "items": [
+              {
+                "name": "Tập tự do",
+                "price": "490.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "Dùng khu tạ và cardio",
+                  "Tủ khóa trong ngày"
+                ],
+                "action": {
+                  "label": "Xem gói Tập tự do",
+                  "href": "gym-pass-basic"
+                }
+              },
+              {
+                "name": "Studio",
+                "price": "790.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "Dùng khu tạ và cardio",
+                  "Tham gia các lớp nhóm",
+                  "Một buổi định hướng với HLV"
+                ],
+                "featured": true,
+                "action": {
+                  "label": "Xem gói Studio",
+                  "href": "gym-pass-studio"
+                }
+              },
+              {
+                "name": "Studio Plus",
+                "price": "1.290.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "Toàn bộ quyền lợi Studio",
+                  "Hai buổi huấn luyện cá nhân"
+                ],
+                "action": {
+                  "label": "Xem gói Studio Plus",
+                  "href": "gym-pass-plus"
+                }
+              }
+            ],
+            "description": "Không phí gia nhập. Đổi gói hoặc tạm dừng tối đa 30 ngày mỗi năm.",
+            "action": {
+              "label": "So sánh các gói",
+              "href": "gym-passes"
+            }
+          },
+          {
+            "block": "fitness-gallery",
+            "title": "Bên trong studio",
+            "description": "Ba tầng, 600 m², mở cửa từ 05:30 mỗi sáng.",
+            "items": [
+              {
+                "image": "gym-class/studio-02.webp",
+                "caption": "Khu tạ tự do · tầng trệt"
+              },
+              {
+                "image": "gym-class/strength-01.webp",
+                "caption": "Ghế đẩy và giàn squat"
+              },
+              {
+                "image": "gym-class/studio-01.webp",
+                "caption": "Khu cardio · tầng 1"
+              },
+              {
+                "image": "gym-class/studio-03.webp",
+                "caption": "Sàn cao su chống ồn"
+              },
+              {
+                "image": "gym-class/mobility-04.webp",
+                "caption": "Studio 3 · tầng 2"
+              },
+              {
+                "image": "gym-class/coach-01.webp",
+                "caption": "Buổi kèm 1-1"
+              }
+            ]
+          },
+          {
+            "block": "testimonials",
+            "title": "Hội viên nói gì",
+            "description": "Ba hội viên tập ở Lực từ năm ngoái.",
+            "items": [
+              {
+                "quote": "Mình bắt đầu với thanh đòn rỗng 20 kg. Sau bốn tháng lớp Sức mạnh nền tảng, deadlift được 70 kg mà lưng không còn đau như trước.",
+                "name": "Thu Trang",
+                "role": "Hội viên Studio · từ 03/2025",
+                "image": "face/woman-06.webp"
+              },
+              {
+                "quote": "Lớp 12:15 vừa đúng giờ nghỉ trưa. 35 phút, tắm xong vẫn kịp về văn phòng trước 13:30.",
+                "name": "Hoàng Nam",
+                "role": "Hội viên Studio · từ 08/2025",
+                "image": "face/man-02.webp"
+              },
+              {
+                "quote": "Ngồi máy tính cả ngày nên mình chọn lớp giãn cơ tối thứ Hai và thứ Năm. Chị Linh chỉnh tư thế rất kỹ.",
+                "name": "Ngọc Ánh",
+                "role": "Hội viên Tập tự do · từ 01/2026",
+                "image": "face/woman-08.webp"
+              }
+            ]
+          },
+          {
+            "block": "fitness-visit",
+            "title": "Ghé Lực Studio",
+            "description": "Cách Hồ Con Rùa 5 phút đi bộ. Buổi tập thử đầu tiên miễn phí.",
+            "map": "gym-map/luc-studio.webp",
+            "address": "142 Nguyễn Đình Chiểu, phường Xuân Hòa, TP. Hồ Chí Minh",
+            "hours": [
+              {
+                "day": "Thứ Hai – Thứ Sáu",
+                "time": "05:30 – 22:00"
+              },
+              {
+                "day": "Thứ Bảy",
+                "time": "06:30 – 20:00"
+              },
+              {
+                "day": "Chủ nhật",
+                "time": "07:00 – 18:00"
+              }
+            ],
+            "contacts": [
+              {
+                "label": "Hotline",
+                "value": "028 3930 1424"
+              },
+              {
+                "label": "Gửi xe",
+                "value": "Xe máy miễn phí, tầng hầm B1"
+              }
+            ],
+            "note": "Mang giày sạch và khăn riêng. Tủ khóa dùng trong ngày, không cần mang ổ khóa."
           }
         ]
       }
@@ -138,16 +355,49 @@
         "blocks": [
           {
             "block": "fitness-schedule",
-            "title": "Lịch lớp · Thứ Hai, 07/12",
+            "title": "Lịch lớp tuần này",
+            "description": "Thứ Hai, 07/12 · 7 lớp. Lớp hết chỗ mở danh sách chờ tại quầy lễ tân.",
+            "days": [
+              "T2 · 07/12",
+              "T3 · 08/12",
+              "T4 · 09/12",
+              "T5 · 10/12",
+              "T6 · 11/12",
+              "T7 · 12/12",
+              "CN · 13/12"
+            ],
+            "active": 0,
             "items": [
+              {
+                "time": "05:45",
+                "duration": "40 phút",
+                "title": "Kettlebell buổi sớm",
+                "discipline": "STRENGTH",
+                "coach": "HLV Gia Hân",
+                "room": "Khu tạ",
+                "availability": "Hết chỗ",
+                "image": "gym-coach/c10.webp"
+              },
               {
                 "time": "06:30",
                 "duration": "45 phút",
                 "title": "Sức mạnh nền tảng",
                 "discipline": "STRENGTH",
                 "coach": "HLV Gia Hân",
+                "room": "Khu tạ",
                 "availability": "Còn 4 chỗ",
+                "image": "gym-coach/c10.webp",
                 "href": "gym-strength"
+              },
+              {
+                "time": "09:00",
+                "duration": "50 phút",
+                "title": "Giãn cơ buổi sáng",
+                "discipline": "MOBILITY",
+                "coach": "HLV Bảo Linh",
+                "room": "Studio 3",
+                "availability": "Hết chỗ",
+                "image": "gym-coach/c5.webp"
               },
               {
                 "time": "12:15",
@@ -155,8 +405,20 @@
                 "title": "Cardio theo nhịp",
                 "discipline": "CONDITIONING",
                 "coach": "HLV Minh Quân",
+                "room": "Studio 2",
                 "availability": "Còn 6 chỗ",
+                "image": "gym-coach/c2.webp",
                 "href": "gym-cardio"
+              },
+              {
+                "time": "17:15",
+                "duration": "45 phút",
+                "title": "Sức mạnh thân trên",
+                "discipline": "STRENGTH",
+                "coach": "HLV Đức Anh",
+                "room": "Khu tạ",
+                "availability": "Hết chỗ",
+                "image": "gym-coach/c1.webp"
               },
               {
                 "time": "18:30",
@@ -164,8 +426,47 @@
                 "title": "Giãn cơ và phục hồi",
                 "discipline": "MOBILITY",
                 "coach": "HLV Bảo Linh",
+                "room": "Studio 3",
                 "availability": "Còn 3 chỗ",
+                "image": "gym-coach/c5.webp",
                 "href": "gym-mobility"
+              },
+              {
+                "time": "19:45",
+                "duration": "35 phút",
+                "title": "Đạp xe cường độ cao",
+                "discipline": "CONDITIONING",
+                "coach": "HLV Minh Quân",
+                "room": "Studio 2",
+                "availability": "Hết chỗ",
+                "image": "gym-coach/c2.webp"
+              }
+            ]
+          },
+          {
+            "block": "fitness-coaches",
+            "title": "Người đứng lớp",
+            "items": [
+              {
+                "name": "HLV Gia Hân",
+                "role": "Sức mạnh",
+                "image": "gym-coach/c10.webp",
+                "bio": "Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần.",
+                "classes": "Sức mạnh nền tảng · T2, T4, T6 · 06:30"
+              },
+              {
+                "name": "HLV Minh Quân",
+                "role": "Conditioning",
+                "image": "gym-coach/c2.webp",
+                "bio": "Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt.",
+                "classes": "Cardio theo nhịp · T2 – T6 · 12:15"
+              },
+              {
+                "name": "HLV Bảo Linh",
+                "role": "Mobility",
+                "image": "gym-coach/c5.webp",
+                "bio": "Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều.",
+                "classes": "Giãn cơ và phục hồi · T2, T5 · 18:30"
               }
             ]
           }
@@ -186,14 +487,12 @@
         "app": "Lực Studio",
         "blocks": [
           {
-            "block": "heading",
+            "block": "fitness-class",
+            "image": "gym-class/coach-02.webp",
+            "discipline": "STRENGTH",
             "title": "Sức mạnh nền tảng",
-            "description": "Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn."
-          },
-          {
-            "block": "kv",
-            "title": "Chi tiết buổi tập",
-            "items": [
+            "description": "Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn. Bốn bài chính mỗi buổi, HLV chỉnh động tác và gợi ý mức tạ cho từng người.",
+            "facts": [
               {
                 "label": "Giờ tập",
                 "value": "07/12 · 06:30 · 45 phút"
@@ -209,18 +508,31 @@
               {
                 "label": "Cấp độ",
                 "value": "Từ cơ bản"
+              },
+              {
+                "label": "Chỗ trống",
+                "value": "4 / 12"
+              },
+              {
+                "label": "Mang theo",
+                "value": "Giày đế bằng, khăn"
               }
-            ]
-          },
-          {
-            "block": "care-notice",
-            "title": "Giữ chỗ buổi tập",
-            "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
-            "icon": "CalendarDays",
-            "action": {
-              "label": "Xem xác nhận",
+            ],
+            "coach": {
+              "name": "HLV Gia Hân",
+              "role": "Sức mạnh",
+              "image": "gym-coach/c10.webp",
+              "bio": "Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần."
+            },
+            "primary": {
+              "label": "Giữ chỗ buổi này",
               "href": "gym-strength-confirmed"
-            }
+            },
+            "secondary": {
+              "label": "Lịch cả tuần",
+              "href": "gym-schedule"
+            },
+            "note": "Lần đầu tập tạ? Báo HLV khi vào lớp để được hướng dẫn mức tạ khởi điểm."
           }
         ]
       }
@@ -246,14 +558,53 @@
             "height": 260
           },
           {
-            "block": "care-notice",
-            "title": "Xác nhận giữ chỗ",
-            "description": "Lịch mẫu: Sức mạnh nền tảng, 06:30 ngày 07/12 tại Studio chính · Khu tạ. Đây là bản xem trước.",
-            "icon": "CircleCheck",
-            "action": {
+            "block": "fitness-class",
+            "image": "gym-class/coach-02.webp",
+            "discipline": "STRENGTH",
+            "title": "Sức mạnh nền tảng",
+            "status": "Đã giữ chỗ · Mã LS-0630",
+            "description": "Lịch mẫu. Đây là bản xem trước, chưa giữ chỗ thật.",
+            "facts": [
+              {
+                "label": "Giờ tập",
+                "value": "07/12 · 06:30 · 45 phút"
+              },
+              {
+                "label": "Địa điểm",
+                "value": "Studio chính · Khu tạ"
+              },
+              {
+                "label": "Huấn luyện viên",
+                "value": "HLV Gia Hân"
+              },
+              {
+                "label": "Cấp độ",
+                "value": "Từ cơ bản"
+              },
+              {
+                "label": "Chỗ trống",
+                "value": "4 / 12"
+              },
+              {
+                "label": "Mang theo",
+                "value": "Giày đế bằng, khăn"
+              }
+            ],
+            "coach": {
+              "name": "HLV Gia Hân",
+              "role": "Sức mạnh",
+              "image": "gym-coach/c10.webp",
+              "bio": "Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần."
+            },
+            "primary": {
               "label": "Quay lại lịch lớp",
               "href": "gym-schedule"
-            }
+            },
+            "secondary": {
+              "label": "Lịch của tôi",
+              "href": "gym-empty"
+            },
+            "note": "Đến sớm 10 phút để khởi động. Hủy miễn phí trước giờ học 2 tiếng."
           }
         ]
       }
@@ -272,14 +623,12 @@
         "app": "Lực Studio",
         "blocks": [
           {
-            "block": "heading",
+            "block": "fitness-class",
+            "image": "gym-coach/c9.webp",
+            "discipline": "CONDITIONING",
             "title": "Cardio theo nhịp",
-            "description": "Lớp cardio theo trạm với các khoảng nghỉ ngắn giữa lượt."
-          },
-          {
-            "block": "kv",
-            "title": "Chi tiết buổi tập",
-            "items": [
+            "description": "Lớp cardio theo trạm với các khoảng nghỉ ngắn giữa lượt. Năm trạm, mỗi trạm 4 phút, nhịp tim giữ ở mức nói chuyện được.",
+            "facts": [
               {
                 "label": "Giờ tập",
                 "value": "07/12 · 12:15 · 35 phút"
@@ -295,18 +644,31 @@
               {
                 "label": "Cấp độ",
                 "value": "Từ cơ bản"
+              },
+              {
+                "label": "Chỗ trống",
+                "value": "6 / 16"
+              },
+              {
+                "label": "Mang theo",
+                "value": "Bình nước, khăn"
               }
-            ]
-          },
-          {
-            "block": "care-notice",
-            "title": "Giữ chỗ buổi tập",
-            "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
-            "icon": "CalendarDays",
-            "action": {
-              "label": "Xem xác nhận",
+            ],
+            "coach": {
+              "name": "HLV Minh Quân",
+              "role": "Conditioning",
+              "image": "gym-coach/c2.webp",
+              "bio": "Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt."
+            },
+            "primary": {
+              "label": "Giữ chỗ buổi này",
               "href": "gym-cardio-confirmed"
-            }
+            },
+            "secondary": {
+              "label": "Lịch cả tuần",
+              "href": "gym-schedule"
+            },
+            "note": "Không cần kinh nghiệm. Mỗi trạm có mức dễ và mức khó."
           }
         ]
       }
@@ -332,14 +694,53 @@
             "height": 260
           },
           {
-            "block": "care-notice",
-            "title": "Xác nhận giữ chỗ",
-            "description": "Lịch mẫu: Cardio theo nhịp, 12:15 ngày 07/12 tại Studio 2 · Tầng 1. Đây là bản xem trước.",
-            "icon": "CircleCheck",
-            "action": {
+            "block": "fitness-class",
+            "image": "gym-coach/c9.webp",
+            "discipline": "CONDITIONING",
+            "title": "Cardio theo nhịp",
+            "status": "Đã giữ chỗ · Mã LS-1215",
+            "description": "Lịch mẫu. Đây là bản xem trước, chưa giữ chỗ thật.",
+            "facts": [
+              {
+                "label": "Giờ tập",
+                "value": "07/12 · 12:15 · 35 phút"
+              },
+              {
+                "label": "Địa điểm",
+                "value": "Studio 2 · Tầng 1"
+              },
+              {
+                "label": "Huấn luyện viên",
+                "value": "HLV Minh Quân"
+              },
+              {
+                "label": "Cấp độ",
+                "value": "Từ cơ bản"
+              },
+              {
+                "label": "Chỗ trống",
+                "value": "6 / 16"
+              },
+              {
+                "label": "Mang theo",
+                "value": "Bình nước, khăn"
+              }
+            ],
+            "coach": {
+              "name": "HLV Minh Quân",
+              "role": "Conditioning",
+              "image": "gym-coach/c2.webp",
+              "bio": "Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt."
+            },
+            "primary": {
               "label": "Quay lại lịch lớp",
               "href": "gym-schedule"
-            }
+            },
+            "secondary": {
+              "label": "Lịch của tôi",
+              "href": "gym-empty"
+            },
+            "note": "Đến sớm 10 phút để khởi động. Hủy miễn phí trước giờ học 2 tiếng."
           }
         ]
       }
@@ -358,14 +759,12 @@
         "app": "Lực Studio",
         "blocks": [
           {
-            "block": "heading",
+            "block": "fitness-class",
+            "image": "gym-class/mobility-02.webp",
+            "discipline": "MOBILITY",
             "title": "Giãn cơ và phục hồi",
-            "description": "Buổi tập tốc độ nhẹ, tập trung vào chuyển động hông, lưng và vai."
-          },
-          {
-            "block": "kv",
-            "title": "Chi tiết buổi tập",
-            "items": [
+            "description": "Buổi tập tốc độ nhẹ, tập trung vào chuyển động hông, lưng và vai. Kết thúc bằng 8 phút thở và thả lỏng.",
+            "facts": [
               {
                 "label": "Giờ tập",
                 "value": "07/12 · 18:30 · 50 phút"
@@ -381,18 +780,31 @@
               {
                 "label": "Cấp độ",
                 "value": "Mọi cấp độ"
+              },
+              {
+                "label": "Chỗ trống",
+                "value": "3 / 20"
+              },
+              {
+                "label": "Mang theo",
+                "value": "Quần áo co giãn"
               }
-            ]
-          },
-          {
-            "block": "care-notice",
-            "title": "Giữ chỗ buổi tập",
-            "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
-            "icon": "CalendarDays",
-            "action": {
-              "label": "Xem xác nhận",
+            ],
+            "coach": {
+              "name": "HLV Bảo Linh",
+              "role": "Mobility",
+              "image": "gym-coach/c5.webp",
+              "bio": "Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều."
+            },
+            "primary": {
+              "label": "Giữ chỗ buổi này",
               "href": "gym-mobility-confirmed"
-            }
+            },
+            "secondary": {
+              "label": "Lịch cả tuần",
+              "href": "gym-schedule"
+            },
+            "note": "Studio 3 có sẵn thảm, gạch yoga và dây kháng lực."
           }
         ]
       }
@@ -418,14 +830,53 @@
             "height": 260
           },
           {
-            "block": "care-notice",
-            "title": "Xác nhận giữ chỗ",
-            "description": "Lịch mẫu: Giãn cơ và phục hồi, 18:30 ngày 07/12 tại Studio 3 · Tầng 2. Đây là bản xem trước.",
-            "icon": "CircleCheck",
-            "action": {
+            "block": "fitness-class",
+            "image": "gym-class/mobility-02.webp",
+            "discipline": "MOBILITY",
+            "title": "Giãn cơ và phục hồi",
+            "status": "Đã giữ chỗ · Mã LS-1830",
+            "description": "Lịch mẫu. Đây là bản xem trước, chưa giữ chỗ thật.",
+            "facts": [
+              {
+                "label": "Giờ tập",
+                "value": "07/12 · 18:30 · 50 phút"
+              },
+              {
+                "label": "Địa điểm",
+                "value": "Studio 3 · Tầng 2"
+              },
+              {
+                "label": "Huấn luyện viên",
+                "value": "HLV Bảo Linh"
+              },
+              {
+                "label": "Cấp độ",
+                "value": "Mọi cấp độ"
+              },
+              {
+                "label": "Chỗ trống",
+                "value": "3 / 20"
+              },
+              {
+                "label": "Mang theo",
+                "value": "Quần áo co giãn"
+              }
+            ],
+            "coach": {
+              "name": "HLV Bảo Linh",
+              "role": "Mobility",
+              "image": "gym-coach/c5.webp",
+              "bio": "Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều."
+            },
+            "primary": {
               "label": "Quay lại lịch lớp",
               "href": "gym-schedule"
-            }
+            },
+            "secondary": {
+              "label": "Lịch của tôi",
+              "href": "gym-empty"
+            },
+            "note": "Đến sớm 10 phút để khởi động. Hủy miễn phí trước giờ học 2 tiếng."
           }
         ]
       }
@@ -488,17 +939,93 @@
                   "href": "gym-pass-plus"
                 }
               }
+            ],
+            "description": "Thanh toán theo tháng, không phí gia nhập. Kiểm tra gói, ngày bắt đầu và tổng tiền trước khi thanh toán."
+          },
+          {
+            "block": "table",
+            "title": "So sánh quyền lợi",
+            "columns": [
+              "Quyền lợi",
+              "Tập tự do",
+              "Studio",
+              "Studio Plus"
+            ],
+            "rows": [
+              [
+                "Khu tạ và cardio",
+                "Có",
+                "Có",
+                "Có"
+              ],
+              [
+                "Tủ khóa trong ngày",
+                "Có",
+                "Có",
+                "Có"
+              ],
+              [
+                "Lớp nhóm theo lịch",
+                "—",
+                "Không giới hạn",
+                "Không giới hạn"
+              ],
+              [
+                "Buổi định hướng với HLV",
+                "—",
+                "1 buổi",
+                "1 buổi"
+              ],
+              [
+                "Huấn luyện cá nhân",
+                "—",
+                "—",
+                "2 buổi / tháng"
+              ],
+              [
+                "Giá mỗi tháng",
+                "490.000₫",
+                "790.000₫",
+                "1.290.000₫"
+              ]
             ]
           },
           {
-            "block": "banner",
-            "tone": "accent",
-            "icon": "ShieldCheck",
-            "title": "Thanh toán an toàn",
-            "description": "Kiểm tra gói hội viên, ngày bắt đầu và tổng tiền trước khi thanh toán.",
-            "effect": {
-              "kind": "ui-lock"
-            }
+            "block": "testimonials",
+            "title": "Vì sao hội viên chọn gói Studio",
+            "description": "Ba hội viên tập ở Lực từ năm ngoái.",
+            "items": [
+              {
+                "quote": "Mình bắt đầu với thanh đòn rỗng 20 kg. Sau bốn tháng lớp Sức mạnh nền tảng, deadlift được 70 kg mà lưng không còn đau như trước.",
+                "name": "Thu Trang",
+                "role": "Hội viên Studio · từ 03/2025",
+                "image": "face/woman-06.webp"
+              },
+              {
+                "quote": "Lớp 12:15 vừa đúng giờ nghỉ trưa. 35 phút, tắm xong vẫn kịp về văn phòng trước 13:30.",
+                "name": "Hoàng Nam",
+                "role": "Hội viên Studio · từ 08/2025",
+                "image": "face/man-02.webp"
+              }
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Thanh toán và gia hạn",
+            "items": [
+              {
+                "q": "Thanh toán bằng cách nào?",
+                "a": "Thẻ nội địa, thẻ quốc tế, ví điện tử hoặc tiền mặt tại quầy. Hóa đơn gửi qua email."
+              },
+              {
+                "q": "Gói có tự gia hạn không?",
+                "a": "Không. Lực nhắc bạn qua tin nhắn 5 ngày trước khi gói hết hạn."
+              },
+              {
+                "q": "Tạm dừng gói khi đi công tác?",
+                "a": "Được tạm dừng tối đa 30 ngày mỗi năm, báo trước ít nhất 1 ngày."
+              }
+            ]
           }
         ]
       }
@@ -517,33 +1044,46 @@
         "app": "Lực Studio",
         "blocks": [
           {
-            "block": "heading",
-            "title": "Tập tự do",
-            "description": "490.000₫ / tháng"
-          },
-          {
-            "block": "kv",
-            "title": "Quyền lợi",
-            "items": [
+            "block": "split",
+            "image": "gym-class/studio-01.webp",
+            "eyebrow": "Gói hội viên",
+            "title": "Tập tự do · 490.000₫ / tháng",
+            "text": "Dùng khu tạ và khu cardio trong giờ mở cửa. Phù hợp nếu bạn đã có giáo án riêng.",
+            "bullets": [
+              "Dùng khu tạ và cardio",
+              "Tủ khóa trong ngày",
+              "Không phí gia nhập",
+              "Tạm dừng tối đa 30 ngày mỗi năm"
+            ],
+            "actions": [
               {
-                "label": "Dùng khu tạ và cardio",
-                "value": "Bao gồm"
+                "label": "Xem lịch lớp",
+                "href": "gym-schedule",
+                "primary": true
               },
               {
-                "label": "Tủ khóa trong ngày",
-                "value": "Bao gồm"
+                "label": "So sánh các gói",
+                "href": "gym-passes"
               }
             ]
           },
           {
-            "block": "care-notice",
-            "title": "Xem lớp trước khi chọn gói",
-            "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
-            "icon": "CalendarDays",
-            "action": {
-              "label": "Xem lịch lớp",
-              "href": "gym-schedule"
-            }
+            "block": "faq",
+            "title": "Câu hỏi thường gặp",
+            "items": [
+              {
+                "q": "Gói bắt đầu tính từ ngày nào?",
+                "a": "Từ ngày bạn chọn khi đăng ký, trong vòng 14 ngày kể từ lúc thanh toán."
+              },
+              {
+                "q": "Có được tập thử trước không?",
+                "a": "Có. Buổi tập thử đầu tiên miễn phí, đặt tại quầy lễ tân hoặc gọi 028 3930 1424."
+              },
+              {
+                "q": "Đổi gói giữa tháng thế nào?",
+                "a": "Phần chênh lệch được tính theo số ngày còn lại của tháng."
+              }
+            ]
           }
         ]
       }
@@ -562,37 +1102,47 @@
         "app": "Lực Studio",
         "blocks": [
           {
-            "block": "heading",
-            "title": "Studio",
-            "description": "790.000₫ / tháng"
-          },
-          {
-            "block": "kv",
-            "title": "Quyền lợi",
-            "items": [
+            "block": "split",
+            "image": "gym-class/mobility-04.webp",
+            "eyebrow": "Gói hội viên",
+            "title": "Studio · 790.000₫ / tháng",
+            "text": "Tập tự do cộng toàn bộ lớp nhóm trong lịch tuần. Gói được chọn nhiều nhất.",
+            "bullets": [
+              "Dùng khu tạ và cardio",
+              "Tham gia các lớp nhóm",
+              "Một buổi định hướng với HLV",
+              "Không phí gia nhập",
+              "Tạm dừng tối đa 30 ngày mỗi năm"
+            ],
+            "actions": [
               {
-                "label": "Dùng khu tạ và cardio",
-                "value": "Bao gồm"
+                "label": "Xem lịch lớp",
+                "href": "gym-schedule",
+                "primary": true
               },
               {
-                "label": "Tham gia các lớp nhóm",
-                "value": "Bao gồm"
-              },
-              {
-                "label": "Một buổi định hướng với HLV",
-                "value": "Bao gồm"
+                "label": "So sánh các gói",
+                "href": "gym-passes"
               }
             ]
           },
           {
-            "block": "care-notice",
-            "title": "Xem lớp trước khi chọn gói",
-            "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
-            "icon": "CalendarDays",
-            "action": {
-              "label": "Xem lịch lớp",
-              "href": "gym-schedule"
-            }
+            "block": "faq",
+            "title": "Câu hỏi thường gặp",
+            "items": [
+              {
+                "q": "Gói bắt đầu tính từ ngày nào?",
+                "a": "Từ ngày bạn chọn khi đăng ký, trong vòng 14 ngày kể từ lúc thanh toán."
+              },
+              {
+                "q": "Có được tập thử trước không?",
+                "a": "Có. Buổi tập thử đầu tiên miễn phí, đặt tại quầy lễ tân hoặc gọi 028 3930 1424."
+              },
+              {
+                "q": "Đổi gói giữa tháng thế nào?",
+                "a": "Phần chênh lệch được tính theo số ngày còn lại của tháng."
+              }
+            ]
           }
         ]
       }
@@ -611,36 +1161,49 @@
         "app": "Lực Studio",
         "blocks": [
           {
-            "block": "heading",
-            "title": "Studio Plus",
-            "description": "1.290.000₫ / tháng",
-            "effect": {
-              "kind": "ui-orbit"
-            }
-          },
-          {
-            "block": "kv",
-            "title": "Quyền lợi",
-            "items": [
+            "block": "split",
+            "image": "gym-class/coach-01.webp",
+            "eyebrow": "Gói hội viên",
+            "title": "Studio Plus · 1.290.000₫ / tháng",
+            "text": "Mọi quyền lợi gói Studio, thêm hai buổi kèm 1-1 mỗi tháng với HLV Đức Anh.",
+            "bullets": [
+              "Toàn bộ quyền lợi Studio",
+              "Hai buổi huấn luyện cá nhân",
+              "Không phí gia nhập",
+              "Tạm dừng tối đa 30 ngày mỗi năm"
+            ],
+            "actions": [
               {
-                "label": "Toàn bộ quyền lợi Studio",
-                "value": "Bao gồm"
+                "label": "Xem lịch lớp",
+                "href": "gym-schedule",
+                "primary": true
               },
               {
-                "label": "Hai buổi huấn luyện cá nhân",
-                "value": "Bao gồm"
+                "label": "So sánh các gói",
+                "href": "gym-passes"
               }
+            ],
+            "images": [
+              "gym-coach/c1.webp"
             ]
           },
           {
-            "block": "care-notice",
-            "title": "Xem lớp trước khi chọn gói",
-            "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
-            "icon": "CalendarDays",
-            "action": {
-              "label": "Xem lịch lớp",
-              "href": "gym-schedule"
-            }
+            "block": "faq",
+            "title": "Câu hỏi thường gặp",
+            "items": [
+              {
+                "q": "Gói bắt đầu tính từ ngày nào?",
+                "a": "Từ ngày bạn chọn khi đăng ký, trong vòng 14 ngày kể từ lúc thanh toán."
+              },
+              {
+                "q": "Có được tập thử trước không?",
+                "a": "Có. Buổi tập thử đầu tiên miễn phí, đặt tại quầy lễ tân hoặc gọi 028 3930 1424."
+              },
+              {
+                "q": "Đổi gói giữa tháng thế nào?",
+                "a": "Phần chênh lệch được tính theo số ngày còn lại của tháng."
+              }
+            ]
           }
         ]
       }
@@ -667,6 +1230,82 @@
               "label": "Tìm lớp tập",
               "href": "gym-schedule"
             }
+          },
+          {
+            "block": "fitness-schedule",
+            "title": "Còn chỗ hôm nay",
+            "description": "Thứ Hai, 07/12",
+            "action": {
+              "label": "Xem cả tuần",
+              "href": "gym-schedule"
+            },
+            "items": [
+              {
+                "time": "06:30",
+                "duration": "45 phút",
+                "title": "Sức mạnh nền tảng",
+                "discipline": "STRENGTH",
+                "coach": "HLV Gia Hân",
+                "room": "Khu tạ",
+                "availability": "Còn 4 chỗ",
+                "image": "gym-coach/c10.webp",
+                "href": "gym-strength"
+              },
+              {
+                "time": "12:15",
+                "duration": "35 phút",
+                "title": "Cardio theo nhịp",
+                "discipline": "CONDITIONING",
+                "coach": "HLV Minh Quân",
+                "room": "Studio 2",
+                "availability": "Còn 6 chỗ",
+                "image": "gym-coach/c2.webp",
+                "href": "gym-cardio"
+              },
+              {
+                "time": "18:30",
+                "duration": "50 phút",
+                "title": "Giãn cơ và phục hồi",
+                "discipline": "MOBILITY",
+                "coach": "HLV Bảo Linh",
+                "room": "Studio 3",
+                "availability": "Còn 3 chỗ",
+                "image": "gym-coach/c5.webp",
+                "href": "gym-mobility"
+              }
+            ]
+          },
+          {
+            "block": "fitness-visit",
+            "title": "Ghé Lực Studio",
+            "description": "Cách Hồ Con Rùa 5 phút đi bộ. Buổi tập thử đầu tiên miễn phí.",
+            "map": "gym-map/luc-studio.webp",
+            "address": "142 Nguyễn Đình Chiểu, phường Xuân Hòa, TP. Hồ Chí Minh",
+            "hours": [
+              {
+                "day": "Thứ Hai – Thứ Sáu",
+                "time": "05:30 – 22:00"
+              },
+              {
+                "day": "Thứ Bảy",
+                "time": "06:30 – 20:00"
+              },
+              {
+                "day": "Chủ nhật",
+                "time": "07:00 – 18:00"
+              }
+            ],
+            "contacts": [
+              {
+                "label": "Hotline",
+                "value": "028 3930 1424"
+              },
+              {
+                "label": "Gửi xe",
+                "value": "Xe máy miễn phí, tầng hầm B1"
+              }
+            ],
+            "note": "Mang giày sạch và khăn riêng. Tủ khóa dùng trong ngày, không cần mang ổ khóa."
           }
         ]
       }

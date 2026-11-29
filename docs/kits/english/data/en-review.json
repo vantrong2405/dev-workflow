@@ -38,11 +38,26 @@
           }
         },
         {
-          "kind": "ui-success",
-          "block": "fx-panel",
-          "title": "Sắp xong bài 1",
-          "description": "Chọn đúng câu này là bạn hoàn thành tình huống gọi món đầu tiên.",
-          "height": 240
+          "block": "kv",
+          "title": "Bài 1 · Gọi món ở quán cà phê",
+          "items": [
+            {
+              "label": "Câu hỏi",
+              "value": "5 / 5"
+            },
+            {
+              "label": "Đã trả lời đúng",
+              "value": "4 câu"
+            },
+            {
+              "label": "Thời gian học",
+              "value": "7 phút"
+            },
+            {
+              "label": "Bài tiếp theo",
+              "value": "Hỏi đường trong thành phố"
+            }
+          ]
         }
       ]
     }

@@ -56,10 +56,25 @@ export const RankBars = ({ title, icon, hue, range, items }) => (
   </Panel>
 );
 
-export const Jars = ({ title, columns = 2, items }) => (
+export const Jars = ({ title, columns = 2, layout = 'rings', items }) => (
   <Panel>
     {title && <Head title={title} />}
-    <div className="fin-jars px-4" style={{ '--cols': columns }}>
+    {layout === 'list' ? (
+      <ul className="fin-budget">
+        {items.map(item => {
+          const ratio = item.spent / item.limit;
+          return (
+            <li key={item.label} data-hue={item.hue} data-state={ratioTone(ratio)}>
+              <span className="hue-chip small"><Icon name={item.icon} /></span>
+              <div className="fin-budget-name"><b>{item.label}</b>{item.hint && <small>{item.hint}</small>}</div>
+              <div className="fin-bar"><i style={{ width: `${Math.min(100, ratio * 100)}%` }} /></div>
+              <span className="fin-budget-amount">{item.display}</span>
+              <em className="fin-budget-pct">{Math.round(ratio * 100)}%</em>
+            </li>
+          );
+        })}
+      </ul>
+    ) : <div className="fin-jars px-4" style={{ '--cols': columns }}>
       {items.map(item => {
         const ratio = item.spent / item.limit;
         return (
@@ -71,7 +86,7 @@ export const Jars = ({ title, columns = 2, items }) => (
           </div>
         );
       })}
-    </div>
+    </div>}
   </Panel>
 );
 

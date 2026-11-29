@@ -9,7 +9,10 @@
       "filters": [
         "Khoa học viễn tưởng",
         "Tâm lý",
-        "Tài liệu"
+        "Tài liệu",
+        "Hình sự",
+        "Kinh dị",
+        "Tình cảm"
       ],
       "pageTitle": true,
       "items": [
@@ -49,6 +52,87 @@
           "image": "ha-long/bay-04.webp",
           "href": "bc-binh-minh",
           "rating": "P"
+        },
+        {
+          "id": "anh-den-cho-lon",
+          "title": "Ánh đèn Chợ Lớn",
+          "meta": "Hình sự · 112 phút · 2026",
+          "category": "Hình sự",
+          "image": "streaming-stills/neon-alley.webp",
+          "href": "bc-kham-pha",
+          "rating": "T16"
+        },
+        {
+          "id": "ngon-hai-dang-cuoi-mua",
+          "title": "Ngọn hải đăng cuối mùa",
+          "meta": "Chính kịch · 104 phút · 2026",
+          "category": "Chính kịch",
+          "image": "streaming-stills/lighthouse-storm.webp",
+          "href": "bc-kham-pha",
+          "rating": "T13"
+        },
+        {
+          "id": "cat-khong-tra-loi",
+          "title": "Cát không trả lời",
+          "meta": "Phiêu lưu · 118 phút · 2025",
+          "category": "Phiêu lưu",
+          "image": "streaming-stills/desert-walk.webp",
+          "href": "bc-kham-pha",
+          "rating": "T13"
+        },
+        {
+          "id": "rung-khong-ten",
+          "title": "Rừng không tên",
+          "meta": "Kinh dị · 91 phút · 2026",
+          "category": "Kinh dị",
+          "image": "streaming-stills/fog-path.webp",
+          "href": "bc-kham-pha",
+          "rating": "T18"
+        },
+        {
+          "id": "chuyen-tau-thang-chap",
+          "title": "Chuyến tàu tháng Chạp",
+          "meta": "Tình cảm · 99 phút · 2026",
+          "category": "Tình cảm",
+          "image": "streaming-stills/train-window.webp",
+          "href": "bc-kham-pha",
+          "rating": "T13"
+        },
+        {
+          "id": "can-phong-so-chin",
+          "title": "Căn phòng số 9",
+          "meta": "Giật gân · 6 tập · 2026",
+          "category": "Giật gân",
+          "image": "streaming-stills/man-window-light.webp",
+          "href": "bc-kham-pha",
+          "rating": "T16"
+        }
+      ]
+    },
+    {
+      "block": "photo-cards",
+      "eyebrow": "Tuyển tập",
+      "title": "Bộ sưu tập do ban biên tập chọn",
+      "columns": 3,
+      "variant": "overlay",
+      "items": [
+        {
+          "image": "streaming-stills/neon-street.webp",
+          "title": "Thành phố không ngủ",
+          "meta": "12 phim · cập nhật 05/12",
+          "href": "bc-kham-pha"
+        },
+        {
+          "image": "streaming-stills/window-light.webp",
+          "title": "Chân dung phụ nữ",
+          "meta": "9 phim",
+          "href": "bc-kham-pha"
+        },
+        {
+          "image": "da-lat/mist-01.webp",
+          "title": "Tài liệu Việt Nam",
+          "meta": "16 phim",
+          "href": "bc-kham-pha"
         }
       ]
     }

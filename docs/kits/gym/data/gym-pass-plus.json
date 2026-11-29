@@ -2,36 +2,49 @@
   "app": "Lực Studio",
   "blocks": [
     {
-      "block": "heading",
-      "title": "Studio Plus",
-      "description": "1.290.000₫ / tháng",
-      "effect": {
-        "kind": "ui-orbit"
-      }
-    },
-    {
-      "block": "kv",
-      "title": "Quyền lợi",
-      "items": [
+      "block": "split",
+      "image": "gym-class/coach-01.webp",
+      "images": [
+        "gym-coach/c1.webp"
+      ],
+      "eyebrow": "Gói hội viên",
+      "title": "Studio Plus · 1.290.000₫ / tháng",
+      "text": "Mọi quyền lợi gói Studio, thêm hai buổi kèm 1-1 mỗi tháng với HLV Đức Anh.",
+      "bullets": [
+        "Toàn bộ quyền lợi Studio",
+        "Hai buổi huấn luyện cá nhân",
+        "Không phí gia nhập",
+        "Tạm dừng tối đa 30 ngày mỗi năm"
+      ],
+      "actions": [
         {
-          "label": "Toàn bộ quyền lợi Studio",
-          "value": "Bao gồm"
+          "label": "Xem lịch lớp",
+          "href": "gym-schedule",
+          "primary": true
         },
         {
-          "label": "Hai buổi huấn luyện cá nhân",
-          "value": "Bao gồm"
+          "label": "So sánh các gói",
+          "href": "gym-passes"
         }
       ]
     },
     {
-      "block": "care-notice",
-      "title": "Xem lớp trước khi chọn gói",
-      "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
-      "icon": "CalendarDays",
-      "action": {
-        "label": "Xem lịch lớp",
-        "href": "gym-schedule"
-      }
+      "block": "faq",
+      "title": "Câu hỏi thường gặp",
+      "items": [
+        {
+          "q": "Gói bắt đầu tính từ ngày nào?",
+          "a": "Từ ngày bạn chọn khi đăng ký, trong vòng 14 ngày kể từ lúc thanh toán."
+        },
+        {
+          "q": "Có được tập thử trước không?",
+          "a": "Có. Buổi tập thử đầu tiên miễn phí, đặt tại quầy lễ tân hoặc gọi 028 3930 1424."
+        },
+        {
+          "q": "Đổi gói giữa tháng thế nào?",
+          "a": "Phần chênh lệch được tính theo số ngày còn lại của tháng."
+        }
+      ]
     }
   ]
 }

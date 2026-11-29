@@ -10,10 +10,7 @@
           "value": "6.129.000.000₫",
           "badge": "13 deal đang mở",
           "icon": "Briefcase",
-          "hue": "violet",
-          "effect": {
-            "kind": "pipeline-flow"
-          }
+          "hue": "violet"
         },
         {
           "label": "Thắng tháng này",

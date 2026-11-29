@@ -14,8 +14,24 @@
               "desk": "Đô thị",
               "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
               "time": "27/11/2026 · 6 phút đọc",
-              "image": "ho-chi-minh/skyline-02.webp",
+              "image": "news-photos/saigon-riverside.webp",
               "href": "news-river"
+            },
+            {
+              "title": "Sau cơn mưa chiều, phố nào ngập trước?",
+              "desk": "Đô thị",
+              "summary": "Ghi nhận ở 12 điểm trũng quen thuộc sau trận mưa 70 mm chiều 24/11 và những đoạn đường thoát nước nhanh hơn năm ngoái.",
+              "time": "25/11/2026 · 5 phút đọc",
+              "image": "news-photos/hanoi-after-rain.webp",
+              "href": "news-urban"
+            },
+            {
+              "title": "Buýt đường sông thêm hai bến mới từ tháng 12",
+              "desk": "Đô thị",
+              "summary": "Tuyến Bạch Đằng đến Linh Đông mở thêm bến Thanh Đa và Bình An, giá vé giữ nguyên 15.000₫ mỗi lượt.",
+              "time": "24/11/2026 · 3 phút đọc",
+              "image": "news-photos/water-bus.webp",
+              "href": "news-urban"
             },
             {
               "title": "Đà Nẵng qua những nhịp cầu",
@@ -28,36 +44,26 @@
           ]
         },
         {
-          "kind": "ui-donut",
-          "config": {
-            "values": [
-              2,
-              1,
-              1
-            ]
-          },
-          "block": "fx-panel",
-          "title": "Ấn bản cuối tuần",
-          "description": "Bốn bài viết, chia theo chuyên mục.",
-          "height": 230,
-          "legend": [
+          "block": "press-list",
+          "title": "Đọc nhiều ở Đô thị",
+          "items": [
             {
-              "label": "Đô thị",
-              "value": "2"
+              "title": "Sau cơn mưa chiều, phố nào ngập trước?",
+              "desk": "Đô thị",
+              "summary": "Ghi nhận ở 12 điểm trũng quen thuộc sau trận mưa 70 mm chiều 24/11 và những đoạn đường thoát nước nhanh hơn năm ngoái.",
+              "time": "25/11/2026 · 5 phút đọc",
+              "image": "news-photos/hanoi-after-rain.webp",
+              "href": "news-urban"
             },
             {
-              "label": "Văn hóa",
-              "value": "1"
-            },
-            {
-              "label": "Đời sống",
-              "value": "1"
+              "title": "Thành phố gần hơn từ lối đi ven sông",
+              "desk": "Đô thị",
+              "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
+              "time": "27/11/2026 · 6 phút đọc",
+              "image": "news-photos/saigon-riverside.webp",
+              "href": "news-river"
             }
-          ],
-          "action": {
-            "label": "Xem ấn bản",
-            "href": "news-home"
-          }
+          ]
         }
       ]
     }

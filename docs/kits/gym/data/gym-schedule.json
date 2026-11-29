@@ -3,8 +3,19 @@
   "blocks": [
     {
       "block": "fitness-schedule",
-      "title": "Lịch lớp · Thứ Hai, 07/12",
+      "title": "Lịch lớp tuần này",
+      "description": "Thứ Hai, 07/12 · 7 lớp. Lớp hết chỗ mở danh sách chờ tại quầy lễ tân.",
       "items": [
+        {
+          "time": "05:45",
+          "duration": "40 phút",
+          "title": "Kettlebell buổi sớm",
+          "discipline": "STRENGTH",
+          "coach": "HLV Gia Hân",
+          "availability": "Hết chỗ",
+          "image": "gym-coach/c10.webp",
+          "room": "Khu tạ"
+        },
         {
           "time": "06:30",
           "duration": "45 phút",
@@ -12,7 +23,19 @@
           "discipline": "STRENGTH",
           "coach": "HLV Gia Hân",
           "availability": "Còn 4 chỗ",
-          "href": "gym-strength"
+          "image": "gym-coach/c10.webp",
+          "href": "gym-strength",
+          "room": "Khu tạ"
+        },
+        {
+          "time": "09:00",
+          "duration": "50 phút",
+          "title": "Giãn cơ buổi sáng",
+          "discipline": "MOBILITY",
+          "coach": "HLV Bảo Linh",
+          "availability": "Hết chỗ",
+          "image": "gym-coach/c5.webp",
+          "room": "Studio 3"
         },
         {
           "time": "12:15",
@@ -21,7 +44,19 @@
           "discipline": "CONDITIONING",
           "coach": "HLV Minh Quân",
           "availability": "Còn 6 chỗ",
-          "href": "gym-cardio"
+          "image": "gym-coach/c2.webp",
+          "href": "gym-cardio",
+          "room": "Studio 2"
+        },
+        {
+          "time": "17:15",
+          "duration": "45 phút",
+          "title": "Sức mạnh thân trên",
+          "discipline": "STRENGTH",
+          "coach": "HLV Đức Anh",
+          "availability": "Hết chỗ",
+          "image": "gym-coach/c1.webp",
+          "room": "Khu tạ"
         },
         {
           "time": "18:30",
@@ -30,7 +65,56 @@
           "discipline": "MOBILITY",
           "coach": "HLV Bảo Linh",
           "availability": "Còn 3 chỗ",
-          "href": "gym-mobility"
+          "image": "gym-coach/c5.webp",
+          "href": "gym-mobility",
+          "room": "Studio 3"
+        },
+        {
+          "time": "19:45",
+          "duration": "35 phút",
+          "title": "Đạp xe cường độ cao",
+          "discipline": "CONDITIONING",
+          "coach": "HLV Minh Quân",
+          "availability": "Hết chỗ",
+          "image": "gym-coach/c2.webp",
+          "room": "Studio 2"
+        }
+      ],
+      "days": [
+        "T2 · 07/12",
+        "T3 · 08/12",
+        "T4 · 09/12",
+        "T5 · 10/12",
+        "T6 · 11/12",
+        "T7 · 12/12",
+        "CN · 13/12"
+      ],
+      "active": 0
+    },
+    {
+      "block": "fitness-coaches",
+      "title": "Người đứng lớp",
+      "items": [
+        {
+          "name": "HLV Gia Hân",
+          "role": "Sức mạnh",
+          "image": "gym-coach/c10.webp",
+          "bio": "Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần.",
+          "classes": "Sức mạnh nền tảng · T2, T4, T6 · 06:30"
+        },
+        {
+          "name": "HLV Minh Quân",
+          "role": "Conditioning",
+          "image": "gym-coach/c2.webp",
+          "bio": "Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt.",
+          "classes": "Cardio theo nhịp · T2 – T6 · 12:15"
+        },
+        {
+          "name": "HLV Bảo Linh",
+          "role": "Mobility",
+          "image": "gym-coach/c5.webp",
+          "bio": "Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều.",
+          "classes": "Giãn cơ và phục hồi · T2, T5 · 18:30"
         }
       ]
     }

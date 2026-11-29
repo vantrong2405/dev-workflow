@@ -16,10 +16,7 @@
           "icon": "Trophy",
           "variant": "primary"
         }
-      ],
-      "effect": {
-        "kind": "pipeline-flow"
-      }
+      ]
     },
     {
       "block": "cr-stage-bar",

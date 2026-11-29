@@ -8,8 +8,8 @@
       "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
       "time": "27/11/2026 · 6 phút đọc",
       "author": "Ban biên tập Mạch Phố",
-      "image": "ho-chi-minh/skyline-02.webp",
-      "caption": "Ảnh minh họa cho bài viết mẫu.",
+      "image": "news-photos/saigon-riverside.webp",
+      "caption": "Lối đi bộ ven sông Sài Gòn nhìn về trung tâm, chiều 25/11.",
       "paragraphs": [
         "Khi trời còn dịu, người đi bộ thường chọn mép sông để tránh đường xe đông. Một đoạn đường ngắn có thể phục vụ nhiều người cùng lúc nếu đủ rộng để hai nhóm đi ngược chiều và có chỗ nghỉ ngoài luồng di chuyển.",
         "Trong thiết kế bờ sông, sự kết nối với các ngõ và điểm dừng xe buýt quan trọng không kém cảnh quan. Bậc cao hoặc lối rẽ khó tìm có thể buộc người dùng xe lăn, xe đẩy trẻ em hoặc xe đạp đi vòng.",
@@ -21,14 +21,17 @@
       }
     },
     {
-      "block": "banner",
-      "tone": "accent",
-      "icon": "Newspaper",
+      "block": "cta-band",
+      "eyebrow": "Bản tin",
       "title": "Nhận ấn bản cuối tuần",
-      "description": "Những câu chuyện về đô thị, văn hóa và đời sống, gửi vào sáng thứ Sáu.",
-      "effect": {
-        "kind": "ui-waves"
-      }
+      "text": "Những câu chuyện về đô thị, văn hóa và đời sống, gửi vào sáng thứ Sáu.",
+      "actions": [
+        {
+          "label": "Đăng ký nhận bản tin",
+          "href": "news-home",
+          "primary": true
+        }
+      ]
     }
   ]
 }

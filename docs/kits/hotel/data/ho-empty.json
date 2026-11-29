@@ -43,10 +43,7 @@
       "icon": "Hotel",
       "title": "Không còn phòng trống ở Côn Đảo",
       "description": "Ngày 31/12 - 02/01 là dịp cao điểm, các chỗ nghỉ đã kín. Hãy thử đổi ngày hoặc xem những nơi gần đó.",
-      "action": "Đổi ngày",
-      "effect": {
-        "kind": "resort-miniature"
-      }
+      "action": "Đổi ngày"
     },
     {
       "block": "chips",

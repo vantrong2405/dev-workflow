@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nghỉ phép · Nhân Hòa</title>
+<title>Vận hành / Nghỉ phép · Nhân Hòa</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -295,46 +295,56 @@
 </div>
 </header>
 <div class="workspace-main">
-  <h1 class="crumb-title">
+  <h1 class="crumb-title" data-dup="yes">
     <nav aria-label="breadcrumb" data-slot="breadcrumb">
       <ol data-slot="breadcrumb-list" class="flex flex-wrap items-center gap-1.5 text-sm break-words text-muted-foreground sm:gap-2.5">
         <li data-slot="breadcrumb-item" class="inline-flex items-center gap-1.5">
-          <span data-slot="breadcrumb-page" role="link" aria-disabled="true" aria-current="page" class="font-normal text-foreground">Nghỉ phép
-          </span>
+          <a data-slot="breadcrumb-link" class="transition-colors hover:text-foreground">Vận hành
+          </a>
         </li>
-      </ol>
-    </nav>
-  </h1>
-  <div class="page-blocks">
-    <div data-block="blocks.0" style="display: contents;">
-      <header class="screen-heading">
-        <div>
-          <h1 data-bind="$.blocks.0.title">Đơn nghỉ phép
-          </h1>
-          <p data-bind="$.blocks.0.description">Phòng Kỹ thuật và Kinh doanh · 14 đơn trong tháng
-          </p>
-        </div>
-        <div class="flex flex-wrap gap-2" data-each="$.blocks.0.actions">
-          <button data-slot="button" data-variant="outline" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-item="">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open" aria-hidden="true" data-icon-from="icon">
-              <path d="M12 5v16">
-            </path>
-            <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z">
+        <li data-slot="breadcrumb-separator" role="presentation" aria-hidden="true" class="[&amp;&gt;svg]:size-3.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+            <path d="m9 18 6-6-6-6">
           </path>
         </svg>
-        <span data-bind="label">Chính sách phép
+      </li>
+      <li data-slot="breadcrumb-item" class="inline-flex items-center gap-1.5">
+        <span data-slot="breadcrumb-page" role="link" aria-disabled="true" aria-current="page" class="font-normal text-foreground">Nghỉ phép
         </span>
-      </button>
-      <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-item="">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-icon-from="icon">
-          <path d="M5 12h14">
+      </li>
+    </ol>
+  </nav>
+</h1>
+<div class="page-blocks">
+  <div data-block="blocks.0" style="display: contents;">
+    <header class="screen-heading">
+      <div>
+        <h1 data-bind="$.blocks.0.title">Nghỉ phép
+        </h1>
+        <p data-bind="$.blocks.0.description">Đơn nghỉ phép · Phòng Kỹ thuật và Kinh doanh · 14 đơn trong tháng
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-2" data-each="$.blocks.0.actions">
+        <button data-slot="button" data-variant="outline" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-item="">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open" aria-hidden="true" data-icon-from="icon">
+            <path d="M12 5v16">
+          </path>
+          <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z">
         </path>
-        <path d="M12 5v14">
+      </svg>
+      <span data-bind="label">Chính sách phép
+      </span>
+    </button>
+    <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-item="">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-icon-from="icon">
+        <path d="M5 12h14">
       </path>
-    </svg>
-    <span data-bind="label">Tạo đơn thay
-    </span>
-  </button>
+      <path d="M12 5v14">
+    </path>
+  </svg>
+  <span data-bind="label">Tạo đơn thay
+  </span>
+</button>
 </div>
 </header>
 </div>
@@ -597,81 +607,53 @@
         </div>
       </div>
     </div>
-    <div class="hr-balances" data-each="$.blocks.2.children.1.items" style="--cols: 2;">
+    <div class="hr-balances" data-cols="2" data-each="$.blocks.2.children.1.items" style="--cols: 2;">
       <div class="hr-bal" data-hue="blue" data-item="" data-hue-from="hue">
-        <div class="hr-ring" style="--p: 42.857142857142854;">
-          <span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-umbrella" aria-hidden="true" data-icon-from="icon">
-              <path d="M12 13v7a2 2 0 0 0 4 0">
-            </path>
-            <path d="M12 2v2">
-          </path>
-          <path d="M20.992 13a1 1 0 0 0 .97-1.274 10.284 10.284 0 0 0-19.923 0A1 1 0 0 0 3 13z">
-        </path>
-      </svg>
-    </span>
-  </div>
-  <b data-bind="label">Phép năm
-  </b>
-  <span class="hr-bal-n" data-bind="display">Còn 6 / 14 ngày
-  </span>
-  <small data-bind="hint">Hết hạn 31/03/2027
-  </small>
-</div>
-<div class="hr-bal" data-hue="red" data-item="" data-hue-from="hue">
-  <div class="hr-ring" style="--p: 90;">
-    <span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-thermometer" aria-hidden="true" data-icon-from="icon">
-        <path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z">
-      </path>
-    </svg>
-  </span>
-</div>
-<b data-bind="label">Nghỉ ốm
-</b>
-<span class="hr-bal-n" data-bind="display">Còn 9 / 10 ngày
-</span>
-</div>
-<div class="hr-bal" data-hue="amber" data-item="" data-hue-from="hue">
-  <div class="hr-ring" style="--p: 60;">
-    <span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-repeat" aria-hidden="true" data-icon-from="icon">
-        <path d="m17 2 4 4-4 4">
-      </path>
-      <path d="M3 11v-1a4 4 0 0 1 4-4h14">
-    </path>
-    <path d="m7 22-4-4 4-4">
-  </path>
-  <path d="M21 13v1a4 4 0 0 1-4 4H3">
-</path>
-</svg>
-</span>
-</div>
-<b data-bind="label">Nghỉ bù
-</b>
-<span class="hr-bal-n" data-bind="display">Còn 3 / 5 ngày
-</span>
-<small data-bind="hint">Từ 2 lần OT
-</small>
-</div>
-<div class="hr-bal" data-hue="green" data-item="" data-hue-from="hue">
-  <div class="hr-ring" style="--p: 100;">
-    <span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallet" aria-hidden="true" data-icon-from="icon">
-        <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
-      </path>
-      <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4">
-    </path>
-  </svg>
-</span>
-</div>
-<b data-bind="label">Không lương
-</b>
-<span class="hr-bal-n" data-bind="display">Còn 30 / 30 ngày
-</span>
-</div>
-</div>
-</section>
+        <b data-bind="label">Phép năm
+        </b>
+        <span class="hr-bal-n" data-bind="display">Còn 6 / 14 ngày
+        </span>
+        <span class="hr-bal-bar" role="img" aria-label="8 / 14">
+          <i style="width: 57.1429%;">
+          </i>
+        </span>
+        <small data-bind="hint">Hết hạn 31/03/2027
+        </small>
+      </div>
+      <div class="hr-bal" data-hue="red" data-item="" data-hue-from="hue">
+        <b data-bind="label">Nghỉ ốm
+        </b>
+        <span class="hr-bal-n" data-bind="display">Còn 9 / 10 ngày
+        </span>
+        <span class="hr-bal-bar" role="img" aria-label="1 / 10">
+          <i style="width: 10%;">
+          </i>
+        </span>
+      </div>
+      <div class="hr-bal" data-hue="amber" data-item="" data-hue-from="hue">
+        <b data-bind="label">Nghỉ bù
+        </b>
+        <span class="hr-bal-n" data-bind="display">Còn 3 / 5 ngày
+        </span>
+        <span class="hr-bal-bar" role="img" aria-label="2 / 5">
+          <i style="width: 40%;">
+          </i>
+        </span>
+        <small data-bind="hint">Từ 2 lần OT
+        </small>
+      </div>
+      <div class="hr-bal" data-hue="green" data-item="" data-hue-from="hue">
+        <b data-bind="label">Không lương
+        </b>
+        <span class="hr-bal-n" data-bind="display">Còn 30 / 30 ngày
+        </span>
+        <span class="hr-bal-bar" role="img" aria-label="0 / 30">
+          <i style="width: 0%;">
+          </i>
+        </span>
+      </div>
+    </div>
+  </section>
 </div>
 </div>
 </div>
@@ -1329,7 +1311,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Nhân Hòa","blocks":[{"block":"heading","title":"Đơn nghỉ phép","description":"Phòng Kỹ thuật và Kinh doanh · 14 đơn trong tháng","actions":[{"label":"Chính sách phép","icon":"BookOpen","variant":"outline"},{"label":"Tạo đơn thay","icon":"Plus"}]},{"block":"chips","items":["Chờ duyệt 3","Đã duyệt 9","Từ chối 2","Tất cả 14"],"active":0},{"block":"row","widths":"2:1","children":[{"block":"hr-approvals","title":"Hàng chờ phê duyệt","description":"Sắp xếp theo ngày gửi","icon":"ClipboardCheck","range":"Tháng 11","approve":"Duyệt","reject":"Từ chối","items":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","type":"Nghỉ phép năm","typeHue":"blue","range":"01/12 – 03/12","days":"3 ngày","reason":"Về quê dự đám cưới em gái.","sent":"Gửi 2 ngày trước","state":"pending","warn":"Trùng với 1 người cùng nhóm Backend"},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","type":"Nghỉ phép năm","typeHue":"blue","range":"04/12 – 06/12","days":"3 ngày","reason":"Du lịch gia đình cuối tuần dài.","sent":"Gửi hôm qua","state":"pending"},{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","type":"Nghỉ nửa ngày","typeHue":"amber","range":"27/11 · chiều","days":"0,5 ngày","reason":"Đưa con đi tiêm phòng.","sent":"Gửi 3 giờ trước","state":"pending"},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","type":"Nghỉ ốm","typeHue":"red","range":"23/11 – 25/11","days":"3 ngày","reason":"Có giấy xác nhận của bệnh viện.","sent":"Gửi 22/11","state":"approved","stateLabel":"Đã duyệt"},{"name":"Ngô Đức Long","initials":"ĐL","hue":"green","type":"Nghỉ phép năm","typeHue":"blue","range":"27/11 – 30/11","days":"2 ngày","reason":"Trùng đợt chốt doanh số cuối tháng.","sent":"Gửi 20/11","state":"rejected","stateLabel":"Đã từ chối"}]},{"block":"hr-balances","title":"Số dư phép của Trần Minh Khoa","columns":2,"items":[{"label":"Phép năm","icon":"Umbrella","used":8,"total":14,"display":"Còn 6 / 14 ngày","hint":"Hết hạn 31/03/2027","hue":"blue"},{"label":"Nghỉ ốm","icon":"Thermometer","used":1,"total":10,"display":"Còn 9 / 10 ngày","hue":"red"},{"label":"Nghỉ bù","icon":"Repeat","used":2,"total":5,"display":"Còn 3 / 5 ngày","hint":"Từ 2 lần OT","hue":"amber"},{"label":"Không lương","icon":"Wallet","used":0,"total":30,"display":"Còn 30 / 30 ngày","hue":"green"}]}]},{"block":"hr-calendar","title":"Lịch nghỉ của nhóm","description":"23/11 – 06/12/2026","icon":"CalendarDays","range":"2 tuần","days":[{"label":"T2","date":"23"},{"label":"T3","date":"24"},{"label":"T4","date":"25"},{"label":"T5","date":"26"},{"label":"T6","date":"27"},{"label":"T7","date":"28","weekend":true},{"label":"CN","date":"29","weekend":true},{"label":"T2","date":"30"},{"label":"T3","date":"1"},{"label":"T4","date":"2"},{"label":"T5","date":"3"},{"label":"T6","date":"4"},{"label":"T7","date":"5","weekend":true},{"label":"CN","date":"6","weekend":true}],"today":4,"legend":[{"label":"Nghỉ phép","kind":"leave"},{"label":"Nghỉ ốm","kind":"sick"},{"label":"Làm từ xa","kind":"wfh"}],"rows":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","cells":["","","","","","","","","leave","leave","leave","","",""]},{"name":"Lê Thu Trang","initials":"TT","hue":"green","cells":["","","","","","","","","","","","","",""]},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","cells":["sick","sick","sick","","","","","","","","","","",""]},{"name":"Bùi Thanh Tùng","initials":"TT","hue":"blue","cells":["","wfh","wfh","","","","","wfh","wfh","","","","",""]},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","cells":["","","","","","","","","","","","leave","leave","leave"]},{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","cells":["","","","","leave","","","","","","","","",""]}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Nhân Hòa","blocks":[{"block":"heading","title":"Nghỉ phép","description":"Đơn nghỉ phép · Phòng Kỹ thuật và Kinh doanh · 14 đơn trong tháng","actions":[{"label":"Chính sách phép","icon":"BookOpen","variant":"outline"},{"label":"Tạo đơn thay","icon":"Plus"}]},{"block":"chips","items":["Chờ duyệt 3","Đã duyệt 9","Từ chối 2","Tất cả 14"],"active":0},{"block":"row","widths":"2:1","children":[{"block":"hr-approvals","title":"Hàng chờ phê duyệt","description":"Sắp xếp theo ngày gửi","icon":"ClipboardCheck","range":"Tháng 11","approve":"Duyệt","reject":"Từ chối","items":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","type":"Nghỉ phép năm","typeHue":"blue","range":"01/12 – 03/12","days":"3 ngày","reason":"Về quê dự đám cưới em gái.","sent":"Gửi 2 ngày trước","state":"pending","warn":"Trùng với 1 người cùng nhóm Backend"},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","type":"Nghỉ phép năm","typeHue":"blue","range":"04/12 – 06/12","days":"3 ngày","reason":"Du lịch gia đình cuối tuần dài.","sent":"Gửi hôm qua","state":"pending"},{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","type":"Nghỉ nửa ngày","typeHue":"amber","range":"27/11 · chiều","days":"0,5 ngày","reason":"Đưa con đi tiêm phòng.","sent":"Gửi 3 giờ trước","state":"pending"},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","type":"Nghỉ ốm","typeHue":"red","range":"23/11 – 25/11","days":"3 ngày","reason":"Có giấy xác nhận của bệnh viện.","sent":"Gửi 22/11","state":"approved","stateLabel":"Đã duyệt"},{"name":"Ngô Đức Long","initials":"ĐL","hue":"green","type":"Nghỉ phép năm","typeHue":"blue","range":"27/11 – 30/11","days":"2 ngày","reason":"Trùng đợt chốt doanh số cuối tháng.","sent":"Gửi 20/11","state":"rejected","stateLabel":"Đã từ chối"}]},{"block":"hr-balances","title":"Số dư phép của Trần Minh Khoa","columns":2,"items":[{"label":"Phép năm","icon":"Umbrella","used":8,"total":14,"display":"Còn 6 / 14 ngày","hint":"Hết hạn 31/03/2027","hue":"blue"},{"label":"Nghỉ ốm","icon":"Thermometer","used":1,"total":10,"display":"Còn 9 / 10 ngày","hue":"red"},{"label":"Nghỉ bù","icon":"Repeat","used":2,"total":5,"display":"Còn 3 / 5 ngày","hint":"Từ 2 lần OT","hue":"amber"},{"label":"Không lương","icon":"Wallet","used":0,"total":30,"display":"Còn 30 / 30 ngày","hue":"green"}]}]},{"block":"hr-calendar","title":"Lịch nghỉ của nhóm","description":"23/11 – 06/12/2026","icon":"CalendarDays","range":"2 tuần","days":[{"label":"T2","date":"23"},{"label":"T3","date":"24"},{"label":"T4","date":"25"},{"label":"T5","date":"26"},{"label":"T6","date":"27"},{"label":"T7","date":"28","weekend":true},{"label":"CN","date":"29","weekend":true},{"label":"T2","date":"30"},{"label":"T3","date":"1"},{"label":"T4","date":"2"},{"label":"T5","date":"3"},{"label":"T6","date":"4"},{"label":"T7","date":"5","weekend":true},{"label":"CN","date":"6","weekend":true}],"today":4,"legend":[{"label":"Nghỉ phép","kind":"leave"},{"label":"Nghỉ ốm","kind":"sick"},{"label":"Làm từ xa","kind":"wfh"}],"rows":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","cells":["","","","","","","","","leave","leave","leave","","",""]},{"name":"Lê Thu Trang","initials":"TT","hue":"green","cells":["","","","","","","","","","","","","",""]},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","cells":["sick","sick","sick","","","","","","","","","","",""]},{"name":"Bùi Thanh Tùng","initials":"TT","hue":"blue","cells":["","wfh","wfh","","","","","wfh","wfh","","","","",""]},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","cells":["","","","","","","","","","","","leave","leave","leave"]},{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","cells":["","","","","leave","","","","","","","","",""]}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden" selected>Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial" selected>Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

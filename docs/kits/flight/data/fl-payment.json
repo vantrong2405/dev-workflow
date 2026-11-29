@@ -147,12 +147,9 @@
     {
       "block": "banner",
       "tone": "accent",
-      "icon": "ShieldCheck",
-      "title": "Thông tin thẻ được mã hóa",
-      "description": "Giao dịch được xác thực 3-D Secure với ngân hàng phát hành. Cánh Én không lưu số thẻ của bạn.",
-      "effect": {
-        "kind": "ui-lock"
-      }
+      "icon": "Info",
+      "title": "Kiểm tra lại trước khi thanh toán",
+      "description": "Kiểm tra lại thông tin hành khách, hành lý và tổng tiền trước khi thanh toán."
     }
   ]
 }

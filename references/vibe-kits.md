@@ -79,6 +79,21 @@ A block pack has three files, registered in `blocks.mjs`, `src/blocks.jsx` and `
 renderers in `src/<pack>.jsx` and styles in `src/<pack>.css`. The newer packs are `lingo`, `music`, `media`, `listing`, `care` and `press`.
 Add `kits/<name>.json` and run `node build-docs.mjs <name>` to refresh the kit files, screen previews and Visualize catalog.
 
+### Website sections and art direction
+Marketing screens are built from website sections in `site.mjs` (`src/site.jsx`, `src/site.css`):
+`photo-hero` (full-bleed photo, optional search bar `fields` and a framed `inset` photo), `photo-cards` (`card`, `overlay`, `tall`),
+`split` (photo + text + bullets + stat badge), `testimonials` (portraits, stars), `logo-strip` (typographic partner names),
+`stats-band`, `faq`, `cta-band`.
+
+Rules that keep a kit from looking machine-made:
+- Each kit has its own hero style and rhythm; do not reuse one template (dark card + object + three icon cards) across kits.
+- Use photos wherever a picture is expected. Never use an icon in a tinted square as the picture of a card;
+  line icons are only small UI affordances (buttons, fields, meta rows).
+- Use 3D only when it is the product or the data (a card, a car, a house model, seats, a route globe, a chart in a report):
+  at most one 3D hero and one or two other 3D spots per kit.
+- A home screen has the sections real sites in that industry have; app and admin screens stay dense and functional.
+- Write concrete copy with real numbers, names and times. Do not invent legal, security or certification claims.
+
 ### 3D scenes
 
 Use `fx-stage` for a landing-page hero or the optional `effect` property on a block that supports a smaller backdrop.

@@ -35,36 +35,53 @@
       "playable": true
     },
     {
-      "block": "me-shelf",
-      "title": "Xem thêm",
-      "items": [
+      "block": "row",
+      "widths": "2:1",
+      "children": [
         {
-          "id": "song-duoi-deo-suong",
-          "title": "Sống dưới đèo sương",
-          "meta": "Tài liệu · 64 phút · 2025",
-          "category": "Tài liệu",
-          "image": "da-lat/mist-01.webp",
-          "href": "bc-deo-suong",
-          "rating": "P",
-          "saved": true
+          "block": "me-shelf",
+          "title": "Xem thêm",
+          "items": [
+            {
+              "id": "song-duoi-deo-suong",
+              "title": "Sống dưới đèo sương",
+              "meta": "Tài liệu · 64 phút · 2025",
+              "category": "Tài liệu",
+              "image": "da-lat/mist-01.webp",
+              "href": "bc-deo-suong",
+              "rating": "P",
+              "saved": true
+            },
+            {
+              "id": "be-song-thang-ba",
+              "title": "Bờ sông tháng ba",
+              "meta": "Tâm lý · 88 phút · 2026",
+              "category": "Tâm lý",
+              "image": "hoi-an/river-01.webp",
+              "href": "bc-bo-song",
+              "rating": "T13"
+            },
+            {
+              "id": "phia-sau-binh-minh",
+              "title": "Phía sau bình minh",
+              "meta": "Tài liệu · 54 phút · 2025",
+              "category": "Tài liệu",
+              "image": "ha-long/bay-04.webp",
+              "href": "bc-binh-minh",
+              "rating": "P"
+            }
+          ]
         },
         {
-          "id": "be-song-thang-ba",
-          "title": "Bờ sông tháng ba",
-          "meta": "Tâm lý · 88 phút · 2026",
-          "category": "Tâm lý",
-          "image": "hoi-an/river-01.webp",
-          "href": "bc-bo-song",
-          "rating": "T13"
-        },
-        {
-          "id": "phia-sau-binh-minh",
-          "title": "Phía sau bình minh",
-          "meta": "Tài liệu · 54 phút · 2025",
-          "category": "Tài liệu",
-          "image": "ha-long/bay-04.webp",
-          "href": "bc-binh-minh",
-          "rating": "P"
+          "kind": "streaming-reel",
+          "block": "fx-panel",
+          "title": "Trailer mẫu · 12 giây",
+          "description": "Một đêm ở đài phát thanh ven biển, trước khi tín hiệu lạ xuất hiện.",
+          "height": 280,
+          "action": {
+            "label": "Phát trailer mẫu",
+            "href": "bc-trailer"
+          }
         }
       ]
     }

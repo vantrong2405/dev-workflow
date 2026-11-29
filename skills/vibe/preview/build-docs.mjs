@@ -71,16 +71,18 @@ try {
   // Keep the repository small: previews are resized to 1100px wide and stored as WebP (Pillow; without it PNGs stay).
   const resize = spawnSync('python3', ['-c', `
 import glob, os, sys
+from itertools import chain
 try:
     from PIL import Image
 except ImportError:
     sys.exit(0)
-for f in glob.glob(sys.argv[1] + '/**/*.png', recursive=True):
+groups = [glob.iglob(os.path.join(folder, '**', '*.png'), recursive=True) for folder in sys.argv[1:]]
+for f in chain.from_iterable(groups):
     im = Image.open(f).convert('RGB'); w, h = im.size
     if w > 1100: im = im.resize((1100, int(h * 1100 / w)), Image.LANCZOS)
     im.save(f[:-4] + '.webp', 'WEBP', quality=82, method=6)
     os.remove(f)
-`, join(docs, 'vibe-previews')], { encoding: 'utf8' });
+`, ...(requested.length ? kits.map(kit => join(docs, 'vibe-previews/kits', kit)) : [join(docs, 'vibe-previews')])], { encoding: 'utf8' });
   if (resize.status !== 0) console.warn('image resize skipped:', resize.stderr);
 
   log('pages');

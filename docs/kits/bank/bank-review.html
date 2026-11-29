@@ -98,7 +98,7 @@
               <div data-item="">
                 <dt data-bind="label">Tài khoản nhận
                 </dt>
-                <dd data-bind="value">•••• 4206 · Ngân hàng mẫu
+                <dd data-bind="value">•••• 4206 · Hải Đăng
                 </dd>
               </div>
               <div data-item="">
@@ -175,6 +175,64 @@
 </div>
 </div>
 </main>
+<footer class="mk-footer">
+  <div class="mk-wrap">
+    <div class="mk-footer-brand">
+      <span class="logo logo-md " data-mark="columns">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2 2 9v3h28V9z">
+        </path>
+        <rect class="l2" x="4.500" y="14" width="4.500" height="11">
+      </rect>
+      <rect class="l2" x="13.750" y="14" width="4.500" height="11">
+    </rect>
+    <rect class="l2" x="23" y="14" width="4.500" height="11">
+  </rect>
+  <rect x="2" y="27" width="28" height="3.500" rx="1">
+</rect>
+</svg>
+<b class="logo-word">Hải Đăng
+</b>
+</span>
+<p>Ngân hàng số Hải Đăng. Tổng đài 1900 6868, hoạt động 24/7.
+</p>
+</div>
+<div>
+  <h4>Cá nhân
+  </h4>
+  <span>Tài khoản thanh toán
+  </span>
+  <span>Thẻ ghi nợ
+  </span>
+  <span>Tiết kiệm online
+  </span>
+  <span>Chuyển tiền
+  </span>
+</div>
+<div>
+  <h4>Hộ kinh doanh
+  </h4>
+  <span>Nhận tiền bằng QR
+  </span>
+  <span>Loa báo tiền
+  </span>
+  <span>Đối soát cuối ngày
+  </span>
+</div>
+<div>
+  <h4>Hỗ trợ
+  </h4>
+  <span>Biểu phí
+  </span>
+  <span>Lãi suất
+  </span>
+  <span>Điểm giao dịch
+  </span>
+  <span>Câu hỏi thường gặp
+  </span>
+</div>
+</div>
+</footer>
 </div>
 </div>
 </div>
@@ -422,7 +480,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Hải Đăng","blocks":[{"block":"steps","items":["Thông tin","Kiểm tra","Biên nhận"],"current":1},{"block":"row","widths":"2:1","children":[{"block":"bank-review","title":"Kiểm tra giao dịch","description":"Đối chiếu người nhận, số tiền và nội dung.","amount":"850.000₫","recipient":"NGUYỄN MINH AN","items":[{"label":"Tài khoản nguồn","value":"Thanh toán · •••• 0864"},{"label":"Tài khoản nhận","value":"•••• 4206 · Ngân hàng mẫu"},{"label":"Nội dung","value":"Chia tiền bữa tối"},{"label":"Phí","value":"0₫"}],"action":{"label":"Xem biên nhận mẫu","href":"bank-receipt"},"back":{"label":"Quay lại thông tin","href":"bank-transfer"}},{"kind":"ui-lock","block":"fx-panel","title":"Giao dịch được bảo vệ","description":"Mã OTP chỉ gửi tới thiết bị đã đăng ký.","height":220,"legend":[{"label":"Xác thực","value":"Smart OTP"},{"label":"Mã hóa","value":"TLS 1.3"}]}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Hải Đăng","blocks":[{"block":"steps","items":["Thông tin","Kiểm tra","Biên nhận"],"current":1},{"block":"row","widths":"2:1","children":[{"block":"bank-review","title":"Kiểm tra giao dịch","description":"Đối chiếu người nhận, số tiền và nội dung.","amount":"850.000₫","recipient":"NGUYỄN MINH AN","items":[{"label":"Tài khoản nguồn","value":"Thanh toán · •••• 0864"},{"label":"Tài khoản nhận","value":"•••• 4206 · Hải Đăng"},{"label":"Nội dung","value":"Chia tiền bữa tối"},{"label":"Phí","value":"0₫"}],"action":{"label":"Xem biên nhận mẫu","href":"bank-receipt"},"back":{"label":"Quay lại thông tin","href":"bank-transfer"}},{"kind":"ui-lock","block":"fx-panel","title":"Giao dịch được bảo vệ","description":"Mã OTP chỉ gửi tới thiết bị đã đăng ký.","height":220,"legend":[{"label":"Xác thực","value":"Smart OTP"},{"label":"Mã hóa","value":"TLS 1.3"}]}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

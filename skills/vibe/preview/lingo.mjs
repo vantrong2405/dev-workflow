@@ -3,7 +3,19 @@ import { z } from 'zod';
 const text = z.string().trim().min(1);
 const link = z.strictObject({ label: text, href: text });
 
+// One in-app screen drawn in CSS for li-steps: a title, then chat bubbles (side) or plain rows, an optional answer chip.
+const screen = z.strictObject({
+  title: text, sub: text.optional(),
+  rows: z.array(z.strictObject({ text, sub: text.optional(), side: z.enum(['left', 'right']).optional(), state: z.enum(['correct', 'wrong']).optional() })).min(1).max(5),
+  button: text.optional(),
+});
+
 export const lingoBlocks = [
+  // Numbered "how a lesson works": one phone screen per step, built from the lesson's own data.
+  z.strictObject({
+    block: z.literal('li-steps'), title: text, description: text.optional(), action: link.optional(),
+    items: z.array(z.strictObject({ title: text, text, screen })).min(2).max(4),
+  }),
   z.strictObject({
     block: z.literal('li-path'),
     title: text,

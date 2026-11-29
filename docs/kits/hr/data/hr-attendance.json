@@ -3,8 +3,8 @@
   "blocks": [
     {
       "block": "heading",
-      "title": "Bảng chấm công",
-      "description": "Tuần 23/11 – 29/11/2026 · Phòng Kỹ thuật, Kinh doanh, Marketing",
+      "title": "Chấm công",
+      "description": "Bảng chấm công · Tuần 23/11 – 29/11/2026 · Phòng Kỹ thuật, Kinh doanh, Marketing",
       "actions": [
         {
           "label": "Xuất bảng công",

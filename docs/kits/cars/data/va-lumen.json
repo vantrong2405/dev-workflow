@@ -10,6 +10,20 @@
       "price": "1,19 tỷ ₫",
       "description": "Sedan thân dài với kính cách âm và khoảng để chân rộng phía sau. Dáng mui thoải giúp đi xa hơn với bộ pin dung lượng 77 kWh.",
       "image": "va-cars/sedan.webp",
+      "gallery": [
+        {
+          "image": "va-life/seats-redblack.webp",
+          "caption": "Khoảng để chân hàng sau"
+        },
+        {
+          "image": "va-life/cabin-sunroof.webp",
+          "caption": "Kính cách âm hai lớp"
+        },
+        {
+          "image": "va-life/charging-street.webp",
+          "caption": "Sạc DC tối đa 175 kW"
+        }
+      ],
       "facts": [
         {
           "label": "Tầm hoạt động",
@@ -50,6 +64,43 @@
         "label": "Dòng xe",
         "href": "va-inventory"
       }
+    },
+    {
+      "block": "split",
+      "image": "va-life/interior-moody.webp",
+      "eyebrow": "Đi xa",
+      "title": "Đi xa nhất trong ba mẫu",
+      "text": "Dáng mui thoải và bộ pin 77 kWh cho Lumen S tầm hoạt động 560 km. Cabin yên tĩnh nhờ kính cách âm, hàng ghế sau rộng cho người lớn.",
+      "bullets": [
+        "0–100 km/h trong 6,2 giây",
+        "Công suất 235 kW, dẫn động cầu sau",
+        "Sạc DC tối đa 175 kW"
+      ],
+      "actions": [
+        {
+          "label": "So sánh dòng xe",
+          "href": "va-compare"
+        }
+      ],
+      "reverse": true
+    },
+    {
+      "block": "cta-band",
+      "image": "va-cars/sedan.webp",
+      "eyebrow": "Showroom Hải Châu",
+      "title": "Lái thử Lumen S cuối tuần này",
+      "text": "Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.",
+      "actions": [
+        {
+          "label": "Đặt lịch lái thử",
+          "href": "va-visit",
+          "primary": true
+        },
+        {
+          "label": "So sánh dòng xe",
+          "href": "va-compare"
+        }
+      ]
     }
   ]
 }

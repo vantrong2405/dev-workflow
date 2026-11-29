@@ -182,6 +182,42 @@ function Venue({ title, address, description, image, amenities, action }) {
   </section>;
 }
 
+function CinemaFilms({ title, description, checkout, soldOut, items }) {
+  return <section className="cn-films">
+    <header className="me-section-head"><div><h2>{title}</h2>{description && <p>{description}</p>}</div></header>
+    <div className="cn-film-list">
+      {items.map(film => <article key={film.title} className="cn-film">
+        <div className="cn-film-poster"><Img image={film.image} alt={film.title} />{film.tag && <span>{film.tag}</span>}</div>
+        <div className="cn-film-copy">
+          <h3>{film.title}</h3>
+          <p className="cn-film-meta">{film.meta}</p>
+          <p className="cn-film-synopsis">{film.synopsis}</p>
+          {film.credit && <p className="cn-film-credit">{film.credit}</p>}
+          <p className="cn-film-day">{film.day}</p>
+          <ul className="cn-film-times">{film.shows.map(show => <li key={show.id}>
+            <a className="me-time" data-sold-out={show.soldOut || undefined} href={page(show.soldOut ? soldOut : checkout) + '?show=' + show.id}>
+              <b>{show.time}</b><span>{show.soldOut ? 'Hết vé' : 'Chọn ghế'}</span>
+            </a>
+          </li>)}</ul>
+        </div>
+      </article>)}
+    </div>
+  </section>;
+}
+
+function CinemaPrices({ title, description, groups, note }) {
+  return <section className="cn-prices">
+    <header className="me-section-head"><div><h2>{title}</h2>{description && <p>{description}</p>}</div></header>
+    <div className="cn-price-groups">
+      {groups.map(group => <div key={group.title}>
+        <h3>{group.title}</h3>
+        <dl>{group.rows.map(row => <div key={row.label}><dt>{row.label}{row.note && <small>{row.note}</small>}</dt><dd>{row.price}</dd></div>)}</dl>
+      </div>)}
+    </div>
+    {note && <p className="cn-price-note">{note}</p>}
+  </section>;
+}
+
 export const mediaRenderers = {
   'me-shelf': FilmShelf,
   'me-detail': FilmDetail,
@@ -190,4 +226,6 @@ export const mediaRenderers = {
   'me-seats': SeatMap,
   'me-ticket': TicketPreview,
   'me-venue': Venue,
+  'cn-films': CinemaFilms,
+  'cn-prices': CinemaPrices,
 };

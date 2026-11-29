@@ -22,7 +22,7 @@
         {
           "title": "Sài Gòn sau 10 giờ",
           "detail": "4 bài · Nhạc cho đường về muộn",
-          "image": "ho-chi-minh/skyline-03.webp",
+          "image": "music-art/headphones-night.webp",
           "genre": "Lo-fi",
           "href": "mu-playlist"
         },
@@ -36,13 +36,13 @@
         {
           "title": "Đèn qua hiên",
           "detail": "Guitar và tiếng phố nhỏ",
-          "image": "hoi-an/lanterns-02.webp",
+          "image": "music-art/guitar-hat.webp",
           "genre": "Acoustic"
         },
         {
           "title": "Gió đổi chiều",
           "detail": "Không lời cho giờ tập trung",
-          "image": "ha-long/bay-04.webp",
+          "image": "music-art/piano-keys.webp",
           "genre": "Chillhop"
         }
       ]

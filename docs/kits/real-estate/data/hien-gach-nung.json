@@ -10,6 +10,20 @@
       "price": "6,9 tỷ ₫",
       "description": "Mặt tiền gạch thông gió lấy sáng cho cầu thang. Tầng trệt dành cho sinh hoạt chung, các phòng ngủ tách khỏi phố bằng những khoảng ban công trồng cây.",
       "image": "hien-homes/townhouse.webp",
+      "gallery": [
+        {
+          "image": "hien-life/apartment-studio.webp",
+          "caption": "Tường gạch trần ở tầng trệt"
+        },
+        {
+          "image": "hien-life/kitchen-balcony.webp",
+          "caption": "Bếp nhìn ra ban công"
+        },
+        {
+          "image": "hien-life/bathroom-rustic.webp",
+          "caption": "Phòng tắm tầng hai"
+        }
+      ],
       "facts": [
         {
           "label": "Diện tích",
@@ -50,6 +64,44 @@
         "label": "Nhà đang mở bán",
         "href": "hien-inventory"
       }
+    },
+    {
+      "block": "split",
+      "image": "hien-homes/townhouse.webp",
+      "eyebrow": "Hòa Cường, Hải Châu",
+      "title": "Mặt tiền 5 m trên con đường có trường tiểu học",
+      "text": "Nhà ba tầng ở khu dân cư lâu năm. Trường tiểu học, chợ Hòa Cường và công viên nằm trong bán kính đi bộ.",
+      "bullets": [
+        "105 m², 3 phòng ngủ, hướng Nam",
+        "Mặt tiền gạch thông gió lấy sáng cầu thang",
+        "Ban công trồng cây ở mỗi phòng ngủ"
+      ],
+      "actions": [
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit",
+          "primary": true
+        }
+      ],
+      "reverse": true
+    },
+    {
+      "block": "cta-band",
+      "image": "hien-homes/townhouse.webp",
+      "eyebrow": "Xem nhà cuối tuần",
+      "title": "Xem Nhà phố Gạch Nung cuối tuần này",
+      "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
+      "actions": [
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit",
+          "primary": true
+        },
+        {
+          "label": "Nhà đang mở bán",
+          "href": "hien-inventory"
+        }
+      ]
     }
   ]
 }

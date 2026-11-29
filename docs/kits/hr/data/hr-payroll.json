@@ -15,10 +15,7 @@
           "label": "Duyệt bảng lương",
           "icon": "Check"
         }
-      ],
-      "effect": {
-        "kind": "ui-lock"
-      }
+      ]
     },
     {
       "block": "steps",
@@ -162,6 +159,87 @@
           ],
           "note": "Sau khi duyệt, phiếu lương được gửi qua email nhân viên vào 09:00 ngày 05/12.",
           "cta": "Duyệt và chuyển kế toán"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "pj-split",
+          "title": "Quỹ lương gộp theo phòng ban",
+          "description": "Tháng 11/2026 · 248 người",
+          "icon": "Building",
+          "total": "4,92 tỷ ₫",
+          "segments": [
+            {
+              "label": "Kỹ thuật · 86 người",
+              "value": 2050,
+              "display": "2,05 tỷ ₫",
+              "hue": "green"
+            },
+            {
+              "label": "Kinh doanh · 58 người",
+              "value": 1120,
+              "display": "1,12 tỷ ₫",
+              "hue": "blue"
+            },
+            {
+              "label": "Vận hành · 42 người",
+              "value": 740,
+              "display": "0,74 tỷ ₫",
+              "hue": "amber"
+            },
+            {
+              "label": "Khối khác · 62 người",
+              "value": 1010,
+              "display": "1,01 tỷ ₫",
+              "hue": "violet"
+            }
+          ]
+        },
+        {
+          "block": "hr-people",
+          "variant": "list",
+          "title": "3 phiếu cần kiểm tra",
+          "link": "Mở từng phiếu",
+          "icon": "Flag",
+          "items": [
+            {
+              "name": "Phạm Quốc Bảo",
+              "initials": "QB",
+              "hue": "amber",
+              "role": "Chuyên viên Marketing",
+              "dept": "Marketing",
+              "statusTone": "warning",
+              "note": "Thiếu mã số thuế",
+              "noteIcon": "Flag",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Ngô Đức Long",
+              "initials": "ĐL",
+              "hue": "green",
+              "role": "Nhân viên Kinh doanh",
+              "dept": "Kinh doanh",
+              "statusTone": "warning",
+              "note": "OT +6 giờ",
+              "noteIcon": "Zap",
+              "href": "hr-profile"
+            },
+            {
+              "name": "Đỗ Văn Hiếu",
+              "initials": "VH",
+              "hue": "blue",
+              "role": "Kỹ sư kiểm thử",
+              "dept": "Kỹ thuật",
+              "statusTone": "warning",
+              "note": "OT +2 giờ",
+              "noteIcon": "Zap",
+              "href": "hr-profile"
+            }
+          ]
         }
       ]
     }

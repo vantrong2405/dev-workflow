@@ -98,6 +98,24 @@
       "title": "Tầm hoạt động mỗi lần sạc",
       "description": "Lumen S đi xa nhất nhờ dáng mui thoải và bộ pin 77 kWh.",
       "height": 280
+    },
+    {
+      "block": "cta-band",
+      "image": "va-life/charging-street.webp",
+      "eyebrow": "Showroom Hải Châu",
+      "title": "Lái thử để cảm nhận khác biệt",
+      "text": "Bảng thông số chỉ kể một nửa. Hãy lái lần lượt hai mẫu trong cùng một buổi.",
+      "actions": [
+        {
+          "label": "Đặt lịch lái thử",
+          "href": "va-visit",
+          "primary": true
+        },
+        {
+          "label": "So sánh dòng xe",
+          "href": "va-compare"
+        }
+      ]
     }
   ]
 }

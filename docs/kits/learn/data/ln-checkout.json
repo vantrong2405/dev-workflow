@@ -119,7 +119,7 @@
           "tone": "success",
           "icon": "ShieldCheck",
           "title": "Thanh toán an toàn",
-          "description": "Thông tin thẻ được mã hóa và không lưu trên hệ thống Học Hay.",
+          "description": "Kiểm tra khóa học, mã giảm giá và tổng tiền trước khi thanh toán.",
           "effect": {
             "kind": "ui-lock"
           }

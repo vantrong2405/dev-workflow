@@ -4,7 +4,7 @@
     {
       "block": "heading",
       "title": "Danh bạ nhân sự",
-      "description": "Xem dạng lưới, lọc theo phòng ban",
+      "description": "248 người · 3 văn phòng · xem dạng lưới",
       "actions": [
         {
           "label": "Xuất danh sách",
@@ -137,6 +137,34 @@
           "since": "03/01/2023",
           "status": "Đang làm",
           "statusTone": "success",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Lý Bảo Ngọc",
+          "initials": "BN",
+          "hue": "violet",
+          "role": "Chuyên viên tuyển dụng",
+          "dept": "Nhân sự",
+          "code": "NV-0207",
+          "email": "ngoc.lb@nhanhoa.vn",
+          "place": "Hà Nội",
+          "since": "15/10/2026",
+          "status": "Thử việc",
+          "statusTone": "warning",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Đỗ Văn Hiếu",
+          "initials": "VH",
+          "hue": "blue",
+          "role": "Kỹ sư kiểm thử",
+          "dept": "Kỹ thuật",
+          "code": "NV-0210",
+          "email": "hieu.dv@nhanhoa.vn",
+          "place": "Đà Nẵng",
+          "since": "02/11/2026",
+          "status": "Thử việc",
+          "statusTone": "warning",
           "href": "hr-profile"
         }
       ]
