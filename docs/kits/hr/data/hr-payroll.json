@@ -1,0 +1,169 @@
+{
+  "app": "Nhân Hòa",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Kỳ lương tháng 11/2026",
+      "description": "01/11 – 30/11 · chi trả dự kiến 05/12/2026",
+      "actions": [
+        {
+          "label": "Xem trước phiếu lương",
+          "icon": "Eye",
+          "variant": "outline"
+        },
+        {
+          "label": "Duyệt bảng lương",
+          "icon": "Check"
+        }
+      ],
+      "effect": {
+        "kind": "ui-lock"
+      }
+    },
+    {
+      "block": "steps",
+      "items": [
+        "Chốt công",
+        "Tính lương",
+        "Duyệt",
+        "Chi trả"
+      ],
+      "current": 2
+    },
+    {
+      "block": "banner",
+      "tone": "warning",
+      "icon": "Flag",
+      "title": "3 phiếu lương cần kiểm tra trước khi duyệt",
+      "description": "Có chênh lệch giờ tăng ca so với tuần trước và 1 nhân viên thiếu mã số thuế.",
+      "action": "Xem chi tiết"
+    },
+    {
+      "block": "row",
+      "widths": "3:1",
+      "children": [
+        {
+          "block": "table",
+          "icon": "Receipt",
+          "hue": "green",
+          "title": "Phiếu lương",
+          "search": "Tìm nhân viên",
+          "filters": [
+            "Phòng ban"
+          ],
+          "columns": [
+            "Nhân viên",
+            "Phòng ban",
+            "Lương gộp",
+            "Khấu trừ",
+            "Thực lĩnh",
+            "Trạng thái"
+          ],
+          "rows": [
+            [
+              "Trần Minh Khoa",
+              "Kỹ thuật",
+              "42.000.000₫",
+              "6.380.000₫",
+              "35.620.000₫",
+              "Sẵn sàng"
+            ],
+            [
+              "Lê Thu Trang",
+              "Kinh doanh",
+              "38.500.000₫",
+              "5.570.000₫",
+              "32.930.000₫",
+              "Sẵn sàng"
+            ],
+            [
+              "Phạm Quốc Bảo",
+              "Marketing",
+              "18.000.000₫",
+              "1.440.000₫",
+              "16.560.000₫",
+              "Cần kiểm tra"
+            ],
+            [
+              "Võ Ngọc Anh",
+              "Tài chính",
+              "26.000.000₫",
+              "3.250.000₫",
+              "22.750.000₫",
+              "Sẵn sàng"
+            ],
+            [
+              "Đặng Gia Hân",
+              "Nhân sự",
+              "24.500.000₫",
+              "3.020.000₫",
+              "21.480.000₫",
+              "Đã duyệt"
+            ],
+            [
+              "Bùi Thanh Tùng",
+              "Kỹ thuật",
+              "36.000.000₫",
+              "5.210.000₫",
+              "30.790.000₫",
+              "Sẵn sàng"
+            ],
+            [
+              "Ngô Đức Long",
+              "Kinh doanh",
+              "22.000.000₫",
+              "2.480.000₫",
+              "19.520.000₫",
+              "Cần kiểm tra"
+            ],
+            [
+              "Đỗ Văn Hiếu",
+              "Kỹ thuật",
+              "15.000.000₫",
+              "1.050.000₫",
+              "13.950.000₫",
+              "Cần kiểm tra"
+            ]
+          ],
+          "statusColumn": 5,
+          "statusTones": {
+            "Sẵn sàng": "success",
+            "Cần kiểm tra": "warning",
+            "Đã duyệt": "accent"
+          },
+          "amountColumn": 4
+        },
+        {
+          "block": "summary",
+          "title": "Tổng hợp kỳ lương",
+          "rows": [
+            {
+              "label": "Tổng lương gộp",
+              "value": "4.920.000.000₫"
+            },
+            {
+              "label": "Thưởng và phụ cấp",
+              "value": "+312.000.000₫",
+              "tone": "success"
+            },
+            {
+              "label": "Bảo hiểm (phần NLĐ)",
+              "value": "-518.000.000₫"
+            },
+            {
+              "label": "Thuế TNCN",
+              "value": "-224.000.000₫"
+            },
+            {
+              "label": "Thực chi cho 248 người",
+              "value": "4.490.000.000₫",
+              "strong": true
+            }
+          ],
+          "note": "Sau khi duyệt, phiếu lương được gửi qua email nhân viên vào 09:00 ngày 05/12.",
+          "cta": "Duyệt và chuyển kế toán"
+        }
+      ]
+    }
+  ]
+}

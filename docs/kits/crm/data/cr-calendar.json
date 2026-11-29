@@ -1,0 +1,238 @@
+{
+  "app": "Khách Quý",
+  "blocks": [
+    {
+      "block": "cr-week",
+      "title": "Tuần 48 · 23 - 29/11/2026",
+      "icon": "CalendarDays",
+      "hue": "blue",
+      "range": "Tuần này",
+      "legend": [
+        {
+          "label": "Cuộc gọi",
+          "tone": "accent"
+        },
+        {
+          "label": "Họp, demo",
+          "tone": "success"
+        },
+        {
+          "label": "Hạn chót",
+          "tone": "error"
+        },
+        {
+          "label": "Nhắc việc",
+          "tone": "warning"
+        }
+      ],
+      "days": [
+        {
+          "label": "T2",
+          "date": "23",
+          "events": [
+            {
+              "time": "09:00",
+              "title": "Họp pipeline đầu tuần",
+              "who": "Cả nhóm",
+              "icon": "Users",
+              "tone": "success"
+            },
+            {
+              "time": "15:30",
+              "title": "Gọi Hồ Ngọc Diệp",
+              "who": "Lê Hoàng Nam",
+              "icon": "Phone"
+            }
+          ]
+        },
+        {
+          "label": "T3",
+          "date": "24",
+          "events": [
+            {
+              "time": "10:00",
+              "title": "Demo phân hệ kho",
+              "who": "Võ Đức Anh",
+              "icon": "Presentation",
+              "tone": "success"
+            },
+            {
+              "time": "17:00",
+              "title": "Gửi báo giá Lạc Hồng",
+              "who": "Trần Minh Châu",
+              "icon": "FileText",
+              "tone": "warning"
+            }
+          ]
+        },
+        {
+          "label": "T4",
+          "date": "25",
+          "events": [
+            {
+              "time": "09:30",
+              "title": "Ký hợp đồng Bắc Việt",
+              "who": "Trần Minh Châu",
+              "icon": "FileCheck",
+              "tone": "success"
+            },
+            {
+              "time": "15:00",
+              "title": "Họp kiến trúc tích hợp",
+              "who": "Lê Hoàng Nam",
+              "icon": "Video",
+              "tone": "success"
+            }
+          ]
+        },
+        {
+          "label": "T5",
+          "date": "26",
+          "events": [
+            {
+              "time": "11:00",
+              "title": "Gọi Lý Quang Minh",
+              "who": "Lê Hoàng Nam",
+              "icon": "Phone"
+            }
+          ]
+        },
+        {
+          "label": "T6",
+          "date": "27",
+          "today": true,
+          "events": [
+            {
+              "time": "09:40",
+              "title": "Gọi chốt điều khoản An Khang",
+              "who": "Lê Hoàng Nam",
+              "icon": "Phone"
+            },
+            {
+              "time": "11:30",
+              "title": "Gửi lại báo giá Lạc Hồng",
+              "who": "Trần Minh Châu",
+              "icon": "Mail",
+              "tone": "warning"
+            },
+            {
+              "time": "14:00",
+              "title": "Demo cho Nam Việt",
+              "who": "Võ Đức Anh",
+              "icon": "Presentation",
+              "tone": "success"
+            },
+            {
+              "time": "17:30",
+              "title": "Hạn nộp báo cáo tuần",
+              "who": "Cả nhóm",
+              "icon": "Flag",
+              "tone": "error"
+            }
+          ]
+        },
+        {
+          "label": "T7",
+          "date": "28",
+          "events": []
+        },
+        {
+          "label": "CN",
+          "date": "29",
+          "events": [
+            {
+              "time": "20:00",
+              "title": "Rà soát dự báo tuần mới",
+              "who": "Lê Hoàng Nam",
+              "icon": "ChartPie",
+              "tone": "warning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "cr-tasks",
+          "title": "Việc hôm nay",
+          "icon": "ListTodo",
+          "hue": "amber",
+          "items": [
+            {
+              "title": "Gọi chốt điều khoản thanh toán",
+              "meta": "Bất động sản An Khang",
+              "who": "Lê Hoàng Nam",
+              "due": "09:40",
+              "dueTone": "warning",
+              "tag": "Gọi"
+            },
+            {
+              "title": "Gửi lại báo giá bản điều chỉnh",
+              "meta": "Trường Lạc Hồng",
+              "who": "Trần Minh Châu",
+              "due": "11:30",
+              "dueTone": "warning",
+              "tag": "Email"
+            },
+            {
+              "title": "Demo phân hệ kho",
+              "meta": "Dược phẩm Nam Việt",
+              "who": "Võ Đức Anh",
+              "due": "14:00",
+              "tag": "Demo"
+            },
+            {
+              "title": "Cập nhật hợp đồng Bắc Việt",
+              "meta": "Đã chốt hôm qua",
+              "who": "Nguyễn Bảo Ngọc",
+              "due": "Xong",
+              "dueTone": "success",
+              "done": true
+            }
+          ]
+        },
+        {
+          "block": "cr-tasks",
+          "title": "Quá hạn và sắp tới",
+          "icon": "Flag",
+          "hue": "red",
+          "items": [
+            {
+              "title": "Nhắc khách trả lời đề xuất",
+              "meta": "Logistics Gia Hưng",
+              "who": "Lê Hoàng Nam",
+              "due": "Quá hạn 2 ngày",
+              "dueTone": "error",
+              "tag": "Email"
+            },
+            {
+              "title": "Gọi lại Phòng khám Tâm Đức",
+              "meta": "Chưa có hoạt động 19 ngày",
+              "who": "Võ Đức Anh",
+              "due": "Ngày mai",
+              "dueTone": "warning",
+              "tag": "Gọi"
+            },
+            {
+              "title": "Chuẩn bị demo cho ban giám đốc",
+              "meta": "Bất động sản An Khang",
+              "who": "Lê Hoàng Nam",
+              "due": "03/12",
+              "tag": "Demo"
+            },
+            {
+              "title": "Gửi hợp đồng dự thảo",
+              "meta": "Công nghệ Sao Mai",
+              "who": "Trần Minh Châu",
+              "due": "04/12",
+              "tag": "Hợp đồng"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

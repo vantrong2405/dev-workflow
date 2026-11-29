@@ -1,0 +1,429 @@
+{
+  "app": "Chợ Xinh",
+  "blocks": [
+    {
+      "block": "carousel",
+      "slides": [
+        {
+          "eyebrow": "Mega Sale 11.11",
+          "title": "Giảm đến 50% toàn sàn",
+          "description": "Mã giảm 100k cho đơn từ 0Đ. Giao nhanh mọi đơn.",
+          "cta": "Mua ngay",
+          "image": "banner-sale/banner-sale-02.webp",
+          "tone": "accent",
+          "href": "shop-flash",
+          "effect": {
+            "kind": "parcel-stack"
+          }
+        },
+        {
+          "title": "Sale 12.12",
+          "image": "banner-sale/banner-sale-03.webp",
+          "tone": "chart"
+        },
+        {
+          "title": "Hàng mới",
+          "image": "banner-sale/banner-sale-04.webp",
+          "tone": "success"
+        }
+      ],
+      "side": [
+        {
+          "title": "Tặng mã 100K",
+          "subtitle": "Cho khách hàng mới",
+          "image": "banner-sale/banner-sale-01.webp",
+          "tone": "warning",
+          "href": "shop-vouchers"
+        },
+        {
+          "title": "Giao nhanh 2h",
+          "subtitle": "Không giới hạn đơn",
+          "image": "banner-delivery/banner-delivery-02.webp",
+          "tone": "success"
+        }
+      ]
+    },
+    {
+      "block": "category-grid",
+      "title": "Danh mục",
+      "items": [
+        {
+          "label": "Thời Trang Nam",
+          "image": "polo/polo-06.webp",
+          "tone": "accent",
+          "href": "shop-category"
+        },
+        {
+          "label": "Điện Thoại & Phụ Kiện",
+          "image": "smartphone/smartphone-01.webp",
+          "tone": "chart",
+          "href": "shop-category"
+        },
+        {
+          "label": "Thiết Bị Điện Tử",
+          "image": "earbuds-speaker/earbuds-speaker-01.webp",
+          "tone": "success",
+          "href": "shop-category"
+        },
+        {
+          "label": "Máy Tính & Laptop",
+          "image": "laptop/laptop-03.webp",
+          "tone": "warning",
+          "href": "shop-category"
+        },
+        {
+          "label": "Máy Ảnh & Quay Phim",
+          "image": "camera/camera-03.webp",
+          "tone": "accent",
+          "href": "shop-category"
+        },
+        {
+          "label": "Đồng Hồ",
+          "image": "watch/watch-02.webp",
+          "tone": "chart",
+          "href": "shop-category"
+        },
+        {
+          "label": "Giày Dép Nam",
+          "image": "sneakers/sneakers-06.webp",
+          "tone": "success",
+          "href": "shop-category"
+        },
+        {
+          "label": "Thiết Bị Gia Dụng",
+          "image": "cookware/cookware-02.webp",
+          "tone": "warning",
+          "href": "shop-category"
+        },
+        {
+          "label": "Thể Thao & Du Lịch",
+          "image": "sport/sport-03.webp",
+          "tone": "accent",
+          "href": "shop-category"
+        },
+        {
+          "label": "Ô Tô & Xe Máy",
+          "image": "courier/courier-01.webp",
+          "tone": "chart",
+          "href": "shop-category"
+        },
+        {
+          "label": "Thời Trang Nữ",
+          "image": "dress/dress-02.webp",
+          "tone": "success",
+          "href": "shop-category"
+        },
+        {
+          "label": "Mẹ & Bé",
+          "image": "baby/baby-01.webp",
+          "tone": "warning",
+          "href": "shop-category"
+        },
+        {
+          "label": "Nhà Cửa & Đời Sống",
+          "image": "furniture/furniture-01.webp",
+          "tone": "accent",
+          "href": "shop-category"
+        },
+        {
+          "label": "Sắc Đẹp",
+          "image": "skincare/skincare-02.webp",
+          "tone": "chart",
+          "href": "shop-category"
+        },
+        {
+          "label": "Sức Khỏe",
+          "image": "sport/sport-04.webp",
+          "tone": "success",
+          "href": "shop-category"
+        },
+        {
+          "label": "Giày Dép Nữ",
+          "image": "shoes-women/shoes-women-02.webp",
+          "tone": "warning",
+          "href": "shop-category"
+        },
+        {
+          "label": "Túi Ví Nữ",
+          "image": "handbag/handbag-01.webp",
+          "tone": "accent",
+          "href": "shop-category"
+        },
+        {
+          "label": "Phụ Kiện & Trang Sức",
+          "image": "ring-jewelry/ring-jewelry-01.webp",
+          "tone": "chart",
+          "href": "shop-category"
+        },
+        {
+          "label": "Bách Hóa Online",
+          "image": "salad/salad-01.webp",
+          "tone": "success",
+          "href": "shop-category"
+        },
+        {
+          "label": "Nhà Sách Online",
+          "image": "book/book-01.webp",
+          "tone": "warning",
+          "href": "shop-category"
+        }
+      ]
+    },
+    {
+      "block": "flash-sale",
+      "title": "Giờ vàng giá sốc",
+      "endsIn": {
+        "h": "02",
+        "m": "15",
+        "s": "09"
+      },
+      "link": "Xem tất cả",
+      "items": [
+        {
+          "price": "89.000",
+          "oldPrice": "199.000",
+          "discount": "-55%",
+          "sold": 210,
+          "total": 300,
+          "image": "tshirt/tshirt-02.webp",
+          "tone": "accent",
+          "href": "shop-product"
+        },
+        {
+          "price": "259.000",
+          "oldPrice": "790.000",
+          "discount": "-67%",
+          "sold": 295,
+          "total": 300,
+          "image": "headphones/headphones-03.webp",
+          "tone": "success",
+          "href": "shop-product"
+        },
+        {
+          "price": "39.000",
+          "oldPrice": "89.000",
+          "discount": "-56%",
+          "sold": 120,
+          "total": 300,
+          "image": "smartphone/smartphone-04.webp",
+          "tone": "chart",
+          "href": "shop-product"
+        },
+        {
+          "price": "149.000",
+          "oldPrice": "359.000",
+          "discount": "-58%",
+          "sold": 180,
+          "total": 300,
+          "image": "sneakers/sneakers-04.webp",
+          "tone": "warning",
+          "href": "shop-product"
+        },
+        {
+          "price": "119.000",
+          "oldPrice": "299.000",
+          "discount": "-60%",
+          "sold": 270,
+          "total": 300,
+          "image": "backpack/backpack-03.webp",
+          "tone": "neutral",
+          "href": "shop-product"
+        },
+        {
+          "price": "49.000",
+          "oldPrice": "99.000",
+          "discount": "-50%",
+          "sold": 90,
+          "total": 300,
+          "image": "cap/cap-05.webp",
+          "tone": "accent",
+          "href": "shop-product"
+        }
+      ]
+    },
+    {
+      "block": "market-products",
+      "title": "Gợi ý hôm nay",
+      "columns": 6,
+      "items": [
+        {
+          "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+          "price": "189.000",
+          "oldPrice": "249.000",
+          "discount": "-24%",
+          "image": "tshirt/tshirt-01.webp",
+          "tone": "accent",
+          "favorite": true,
+          "sold": "Đã bán 12,4k",
+          "location": "TP. Hồ Chí Minh",
+          "tags": [
+            "Giao nhanh 2h"
+          ],
+          "rating": 4.8,
+          "href": "shop-product"
+        },
+        {
+          "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+          "price": "359.000",
+          "oldPrice": "520.000",
+          "discount": "-31%",
+          "image": "sneakers/sneakers-02.webp",
+          "tone": "chart",
+          "mall": true,
+          "sold": "Đã bán 8,1k",
+          "location": "Hà Nội",
+          "tags": [
+            "Mã -20k"
+          ],
+          "rating": 4.9,
+          "href": "shop-product"
+        },
+        {
+          "name": "Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ",
+          "price": "429.000",
+          "oldPrice": "790.000",
+          "discount": "-46%",
+          "image": "headphones/headphones-02.webp",
+          "tone": "success",
+          "favorite": true,
+          "sold": "Đã bán 25,3k",
+          "location": "TP. Hồ Chí Minh",
+          "tags": [
+            "Giao nhanh 2h",
+            "Hoàn điểm"
+          ],
+          "rating": 4.7,
+          "href": "shop-product"
+        },
+        {
+          "name": "Đồng hồ nam dây da mặt tròn chống nước 3ATM",
+          "price": "289.000",
+          "oldPrice": "450.000",
+          "discount": "-36%",
+          "image": "watch/watch-05.webp",
+          "tone": "warning",
+          "sold": "Đã bán 3,2k",
+          "location": "Đà Nẵng",
+          "rating": 4.6,
+          "href": "shop-product"
+        },
+        {
+          "name": "Balo laptop 15.6 inch chống nước nhiều ngăn có cổng USB",
+          "price": "245.000",
+          "oldPrice": "329.000",
+          "discount": "-26%",
+          "image": "backpack/backpack-02.webp",
+          "tone": "neutral",
+          "mall": true,
+          "sold": "Đã bán 6,7k",
+          "location": "TP. Hồ Chí Minh",
+          "tags": [
+            "Giao nhanh 2h"
+          ],
+          "rating": 4.8,
+          "href": "shop-product"
+        },
+        {
+          "name": "Kính mát gọng tròn chống tia UV400 thời trang",
+          "price": "99.000",
+          "oldPrice": "159.000",
+          "discount": "-38%",
+          "image": "sunglasses/sunglasses-04.webp",
+          "tone": "chart",
+          "sold": "Đã bán 1,9k",
+          "location": "Hà Nội",
+          "rating": 4.5,
+          "href": "shop-product"
+        },
+        {
+          "name": "Bình giữ nhiệt inox 304 500ml nắp bật tiện lợi",
+          "price": "139.000",
+          "oldPrice": "199.000",
+          "discount": "-30%",
+          "image": "bottle-cup/bottle-cup-02.webp",
+          "tone": "warning",
+          "favorite": true,
+          "sold": "Đã bán 15,6k",
+          "location": "TP. Hồ Chí Minh",
+          "tags": [
+            "Mã -10k"
+          ],
+          "rating": 4.9,
+          "href": "shop-product"
+        },
+        {
+          "name": "Đèn bàn LED chống cận 3 chế độ sáng cảm ứng",
+          "price": "175.000",
+          "oldPrice": "260.000",
+          "discount": "-33%",
+          "image": "lamp/lamp-01.webp",
+          "tone": "success",
+          "sold": "Đã bán 4,4k",
+          "location": "Hà Nội",
+          "rating": 4.7,
+          "href": "shop-product"
+        },
+        {
+          "name": "Ốp lưng iPhone 15 Pro Max trong suốt chống sốc",
+          "price": "45.000",
+          "oldPrice": "89.000",
+          "discount": "-49%",
+          "image": "phone-case/phone-case-03.webp",
+          "tone": "chart",
+          "sold": "Đã bán 31,2k",
+          "location": "TP. Hồ Chí Minh",
+          "tags": [
+            "Giao nhanh 2h"
+          ],
+          "rating": 4.8,
+          "href": "shop-product"
+        },
+        {
+          "name": "Nồi chiên không dầu 6L điện tử màn hình cảm ứng",
+          "price": "1.190.000",
+          "oldPrice": "1.990.000",
+          "discount": "-40%",
+          "image": "airfryer/airfryer-01.webp",
+          "tone": "accent",
+          "mall": true,
+          "sold": "Đã bán 9,8k",
+          "location": "Hà Nội",
+          "tags": [
+            "Hoàn điểm"
+          ],
+          "rating": 4.9,
+          "href": "shop-product"
+        },
+        {
+          "name": "Son kem lì mịn môi lâu trôi bộ 12 màu",
+          "price": "79.000",
+          "oldPrice": "149.000",
+          "discount": "-47%",
+          "image": "lipstick/lipstick-03.webp",
+          "tone": "accent",
+          "favorite": true,
+          "sold": "Đã bán 18,9k",
+          "location": "TP. Hồ Chí Minh",
+          "tags": [
+            "Giao nhanh 2h"
+          ],
+          "rating": 4.8,
+          "href": "shop-product"
+        },
+        {
+          "name": "Gấu bông Teddy cao cấp mềm mịn 80cm",
+          "price": "165.000",
+          "oldPrice": "250.000",
+          "discount": "-34%",
+          "image": "toy/toy-01.webp",
+          "tone": "warning",
+          "sold": "Đã bán 7,5k",
+          "location": "Đà Nẵng",
+          "rating": 4.9,
+          "href": "shop-product"
+        }
+      ],
+      "more": "Xem thêm"
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-emerald",
+  "mode": "dark",
+  "font": "Inter",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "workspace": {
+    "style": "market",
+    "shell": "top-nav",
+    "logo": {
+      "mark": "dumbbell"
+    },
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "href": "gym-home"
+      },
+      {
+        "label": "Lịch lớp",
+        "href": "gym-schedule"
+      },
+      {
+        "label": "Hội viên",
+        "href": "gym-passes"
+      },
+      {
+        "label": "Lịch của tôi",
+        "href": "gym-empty"
+      }
+    ],
+    "market": {
+      "home": "gym-home",
+      "menu": [
+        {
+          "label": "Trang chủ",
+          "href": "gym-home"
+        },
+        {
+          "label": "Lịch lớp",
+          "href": "gym-schedule"
+        },
+        {
+          "label": "Hội viên",
+          "href": "gym-passes"
+        },
+        {
+          "label": "Lịch của tôi",
+          "href": "gym-empty"
+        }
+      ],
+      "actions": []
+    }
+  },
+  "screens": [
+    {
+      "id": "gym-home",
+      "label": "Trang chủ",
+      "currentNavigation": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "iron-plates",
+            "title": "Tập theo nhịp của bạn",
+            "description": "Lớp sức mạnh, cardio và phục hồi theo lịch cố định. Chọn buổi phù hợp với mục tiêu và thời gian của bạn.",
+            "actions": [
+              {
+                "label": "Xem lịch lớp",
+                "href": "gym-schedule",
+                "primary": true
+              },
+              {
+                "label": "Khám phá hội viên",
+                "href": "gym-passes"
+              }
+            ],
+            "height": 535
+          },
+          {
+            "block": "fitness-schedule",
+            "title": "Lịch lớp · Thứ Hai, 07/12",
+            "items": [
+              {
+                "time": "06:30",
+                "duration": "45 phút",
+                "title": "Sức mạnh nền tảng",
+                "discipline": "STRENGTH",
+                "coach": "HLV Gia Hân",
+                "availability": "Còn 4 chỗ",
+                "href": "gym-strength"
+              },
+              {
+                "time": "12:15",
+                "duration": "35 phút",
+                "title": "Cardio theo nhịp",
+                "discipline": "CONDITIONING",
+                "coach": "HLV Minh Quân",
+                "availability": "Còn 6 chỗ",
+                "href": "gym-cardio"
+              },
+              {
+                "time": "18:30",
+                "duration": "50 phút",
+                "title": "Giãn cơ và phục hồi",
+                "discipline": "MOBILITY",
+                "coach": "HLV Bảo Linh",
+                "availability": "Còn 3 chỗ",
+                "href": "gym-mobility"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-schedule",
+      "label": "Lịch lớp",
+      "currentNavigation": "Lịch lớp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "fitness-schedule",
+            "title": "Lịch lớp · Thứ Hai, 07/12",
+            "items": [
+              {
+                "time": "06:30",
+                "duration": "45 phút",
+                "title": "Sức mạnh nền tảng",
+                "discipline": "STRENGTH",
+                "coach": "HLV Gia Hân",
+                "availability": "Còn 4 chỗ",
+                "href": "gym-strength"
+              },
+              {
+                "time": "12:15",
+                "duration": "35 phút",
+                "title": "Cardio theo nhịp",
+                "discipline": "CONDITIONING",
+                "coach": "HLV Minh Quân",
+                "availability": "Còn 6 chỗ",
+                "href": "gym-cardio"
+              },
+              {
+                "time": "18:30",
+                "duration": "50 phút",
+                "title": "Giãn cơ và phục hồi",
+                "discipline": "MOBILITY",
+                "coach": "HLV Bảo Linh",
+                "availability": "Còn 3 chỗ",
+                "href": "gym-mobility"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-strength",
+      "label": "Sức mạnh nền tảng",
+      "currentNavigation": "Lịch lớp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Sức mạnh nền tảng",
+            "description": "Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn."
+          },
+          {
+            "block": "kv",
+            "title": "Chi tiết buổi tập",
+            "items": [
+              {
+                "label": "Giờ tập",
+                "value": "07/12 · 06:30 · 45 phút"
+              },
+              {
+                "label": "Địa điểm",
+                "value": "Studio chính · Khu tạ"
+              },
+              {
+                "label": "Huấn luyện viên",
+                "value": "HLV Gia Hân"
+              },
+              {
+                "label": "Cấp độ",
+                "value": "Từ cơ bản"
+              }
+            ]
+          },
+          {
+            "block": "care-notice",
+            "title": "Giữ chỗ buổi tập",
+            "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
+            "icon": "CalendarDays",
+            "action": {
+              "label": "Xem xác nhận",
+              "href": "gym-strength-confirmed"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-strength-confirmed",
+      "label": "Xác nhận · Sức mạnh nền tảng",
+      "currentNavigation": "Lịch lớp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "fx-panel",
+            "kind": "ui-success",
+            "title": "Đã giữ chỗ",
+            "description": "Sức mạnh nền tảng · 07/12",
+            "height": 260
+          },
+          {
+            "block": "care-notice",
+            "title": "Xác nhận giữ chỗ",
+            "description": "Lịch mẫu: Sức mạnh nền tảng, 06:30 ngày 07/12 tại Studio chính · Khu tạ. Đây là bản xem trước.",
+            "icon": "CircleCheck",
+            "action": {
+              "label": "Quay lại lịch lớp",
+              "href": "gym-schedule"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-cardio",
+      "label": "Cardio theo nhịp",
+      "currentNavigation": "Lịch lớp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Cardio theo nhịp",
+            "description": "Lớp cardio theo trạm với các khoảng nghỉ ngắn giữa lượt."
+          },
+          {
+            "block": "kv",
+            "title": "Chi tiết buổi tập",
+            "items": [
+              {
+                "label": "Giờ tập",
+                "value": "07/12 · 12:15 · 35 phút"
+              },
+              {
+                "label": "Địa điểm",
+                "value": "Studio 2 · Tầng 1"
+              },
+              {
+                "label": "Huấn luyện viên",
+                "value": "HLV Minh Quân"
+              },
+              {
+                "label": "Cấp độ",
+                "value": "Từ cơ bản"
+              }
+            ]
+          },
+          {
+            "block": "care-notice",
+            "title": "Giữ chỗ buổi tập",
+            "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
+            "icon": "CalendarDays",
+            "action": {
+              "label": "Xem xác nhận",
+              "href": "gym-cardio-confirmed"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-cardio-confirmed",
+      "label": "Xác nhận · Cardio theo nhịp",
+      "currentNavigation": "Lịch lớp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "fx-panel",
+            "kind": "ui-success",
+            "title": "Đã giữ chỗ",
+            "description": "Cardio theo nhịp · 07/12",
+            "height": 260
+          },
+          {
+            "block": "care-notice",
+            "title": "Xác nhận giữ chỗ",
+            "description": "Lịch mẫu: Cardio theo nhịp, 12:15 ngày 07/12 tại Studio 2 · Tầng 1. Đây là bản xem trước.",
+            "icon": "CircleCheck",
+            "action": {
+              "label": "Quay lại lịch lớp",
+              "href": "gym-schedule"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-mobility",
+      "label": "Giãn cơ và phục hồi",
+      "currentNavigation": "Lịch lớp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Giãn cơ và phục hồi",
+            "description": "Buổi tập tốc độ nhẹ, tập trung vào chuyển động hông, lưng và vai."
+          },
+          {
+            "block": "kv",
+            "title": "Chi tiết buổi tập",
+            "items": [
+              {
+                "label": "Giờ tập",
+                "value": "07/12 · 18:30 · 50 phút"
+              },
+              {
+                "label": "Địa điểm",
+                "value": "Studio 3 · Tầng 2"
+              },
+              {
+                "label": "Huấn luyện viên",
+                "value": "HLV Bảo Linh"
+              },
+              {
+                "label": "Cấp độ",
+                "value": "Mọi cấp độ"
+              }
+            ]
+          },
+          {
+            "block": "care-notice",
+            "title": "Giữ chỗ buổi tập",
+            "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
+            "icon": "CalendarDays",
+            "action": {
+              "label": "Xem xác nhận",
+              "href": "gym-mobility-confirmed"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-mobility-confirmed",
+      "label": "Xác nhận · Giãn cơ và phục hồi",
+      "currentNavigation": "Lịch lớp",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "fx-panel",
+            "kind": "ui-success",
+            "title": "Đã giữ chỗ",
+            "description": "Giãn cơ và phục hồi · 07/12",
+            "height": 260
+          },
+          {
+            "block": "care-notice",
+            "title": "Xác nhận giữ chỗ",
+            "description": "Lịch mẫu: Giãn cơ và phục hồi, 18:30 ngày 07/12 tại Studio 3 · Tầng 2. Đây là bản xem trước.",
+            "icon": "CircleCheck",
+            "action": {
+              "label": "Quay lại lịch lớp",
+              "href": "gym-schedule"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-passes",
+      "label": "Hội viên",
+      "currentNavigation": "Hội viên",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-09"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "fitness-passes",
+            "title": "Gói hội viên theo tháng",
+            "items": [
+              {
+                "name": "Tập tự do",
+                "price": "490.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "Dùng khu tạ và cardio",
+                  "Tủ khóa trong ngày"
+                ],
+                "action": {
+                  "label": "Xem gói Tập tự do",
+                  "href": "gym-pass-basic"
+                }
+              },
+              {
+                "name": "Studio",
+                "price": "790.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "Dùng khu tạ và cardio",
+                  "Tham gia các lớp nhóm",
+                  "Một buổi định hướng với HLV"
+                ],
+                "featured": true,
+                "action": {
+                  "label": "Xem gói Studio",
+                  "href": "gym-pass-studio"
+                }
+              },
+              {
+                "name": "Studio Plus",
+                "price": "1.290.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "Toàn bộ quyền lợi Studio",
+                  "Hai buổi huấn luyện cá nhân"
+                ],
+                "action": {
+                  "label": "Xem gói Studio Plus",
+                  "href": "gym-pass-plus"
+                }
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "ShieldCheck",
+            "title": "Thanh toán an toàn",
+            "description": "Kiểm tra gói hội viên, ngày bắt đầu và tổng tiền trước khi thanh toán.",
+            "effect": {
+              "kind": "ui-lock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-pass-basic",
+      "label": "Tập tự do",
+      "currentNavigation": "Hội viên",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-10"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Tập tự do",
+            "description": "490.000₫ / tháng"
+          },
+          {
+            "block": "kv",
+            "title": "Quyền lợi",
+            "items": [
+              {
+                "label": "Dùng khu tạ và cardio",
+                "value": "Bao gồm"
+              },
+              {
+                "label": "Tủ khóa trong ngày",
+                "value": "Bao gồm"
+              }
+            ]
+          },
+          {
+            "block": "care-notice",
+            "title": "Xem lớp trước khi chọn gói",
+            "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
+            "icon": "CalendarDays",
+            "action": {
+              "label": "Xem lịch lớp",
+              "href": "gym-schedule"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-pass-studio",
+      "label": "Studio",
+      "currentNavigation": "Hội viên",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-11"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Studio",
+            "description": "790.000₫ / tháng"
+          },
+          {
+            "block": "kv",
+            "title": "Quyền lợi",
+            "items": [
+              {
+                "label": "Dùng khu tạ và cardio",
+                "value": "Bao gồm"
+              },
+              {
+                "label": "Tham gia các lớp nhóm",
+                "value": "Bao gồm"
+              },
+              {
+                "label": "Một buổi định hướng với HLV",
+                "value": "Bao gồm"
+              }
+            ]
+          },
+          {
+            "block": "care-notice",
+            "title": "Xem lớp trước khi chọn gói",
+            "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
+            "icon": "CalendarDays",
+            "action": {
+              "label": "Xem lịch lớp",
+              "href": "gym-schedule"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-pass-plus",
+      "label": "Studio Plus",
+      "currentNavigation": "Hội viên",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-12"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Studio Plus",
+            "description": "1.290.000₫ / tháng",
+            "effect": {
+              "kind": "ui-orbit"
+            }
+          },
+          {
+            "block": "kv",
+            "title": "Quyền lợi",
+            "items": [
+              {
+                "label": "Toàn bộ quyền lợi Studio",
+                "value": "Bao gồm"
+              },
+              {
+                "label": "Hai buổi huấn luyện cá nhân",
+                "value": "Bao gồm"
+              }
+            ]
+          },
+          {
+            "block": "care-notice",
+            "title": "Xem lớp trước khi chọn gói",
+            "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
+            "icon": "CalendarDays",
+            "action": {
+              "label": "Xem lịch lớp",
+              "href": "gym-schedule"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym-empty",
+      "label": "Lịch của tôi · trống",
+      "currentNavigation": "Lịch của tôi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-13"
+      ],
+      "data": {
+        "app": "Lực Studio",
+        "blocks": [
+          {
+            "block": "care-notice",
+            "title": "Bạn chưa có buổi tập nào",
+            "description": "Các lớp đã giữ chỗ sẽ xuất hiện ở đây.",
+            "icon": "Dumbbell",
+            "action": {
+              "label": "Tìm lớp tập",
+              "href": "gym-schedule"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

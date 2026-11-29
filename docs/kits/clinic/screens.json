@@ -1,0 +1,99 @@
+{
+  "theme": "fin-teal",
+  "mode": "light",
+  "font": "Be Vietnam Pro",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "clinic-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Trang chủ",
+      "file": "clinic-home.html"
+    },
+    {
+      "id": "clinic-specialties",
+      "label": "Chuyên khoa",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Chuyên khoa",
+      "file": "clinic-specialties.html"
+    },
+    {
+      "id": "clinic-team",
+      "label": "Đội ngũ",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Đội ngũ",
+      "file": "clinic-team.html"
+    },
+    {
+      "id": "clinic-general",
+      "label": "Nội tổng quát",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Chuyên khoa",
+      "file": "clinic-general.html"
+    },
+    {
+      "id": "clinic-confirmed",
+      "label": "Xác nhận lịch khám",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Chuyên khoa",
+      "file": "clinic-confirmed.html"
+    },
+    {
+      "id": "clinic-cardiology",
+      "label": "Tim mạch",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Chuyên khoa",
+      "file": "clinic-cardiology.html"
+    },
+    {
+      "id": "clinic-cardiology-confirmed",
+      "label": "Xác nhận lịch khám",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Chuyên khoa",
+      "file": "clinic-cardiology-confirmed.html"
+    },
+    {
+      "id": "clinic-pediatrics",
+      "label": "Nhi khoa",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Chuyên khoa",
+      "file": "clinic-pediatrics.html"
+    },
+    {
+      "id": "clinic-pediatrics-confirmed",
+      "label": "Xác nhận lịch khám",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Chuyên khoa",
+      "file": "clinic-pediatrics-confirmed.html"
+    },
+    {
+      "id": "clinic-appointments",
+      "label": "Lịch của tôi · trống",
+      "acceptance": [
+        "AC-10"
+      ],
+      "currentNavigation": "Lịch của tôi",
+      "file": "clinic-appointments.html"
+    }
+  ]
+}

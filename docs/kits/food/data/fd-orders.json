@@ -1,0 +1,185 @@
+{
+  "app": "Ăn Là Mê",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "1:4",
+      "children": [
+        {
+          "block": "account-menu",
+          "user": {
+            "name": "minh.an",
+            "sub": "Thành viên Bạc · 1.240 xu",
+            "image": "portrait-woman/portrait-woman-08.webp"
+          },
+          "items": [
+            {
+              "label": "Đơn hàng",
+              "icon": "Receipt",
+              "active": true,
+              "href": "fd-orders"
+            },
+            {
+              "label": "Quán yêu thích",
+              "icon": "Heart",
+              "badge": "12"
+            },
+            {
+              "label": "Địa chỉ đã lưu",
+              "icon": "MapPin"
+            },
+            {
+              "label": "Ví ưu đãi",
+              "icon": "Ticket",
+              "href": "fd-promos"
+            },
+            {
+              "label": "Thanh toán",
+              "icon": "CreditCard"
+            },
+            {
+              "label": "Trợ giúp",
+              "icon": "LifeBuoy"
+            }
+          ]
+        },
+        {
+          "block": "order-cards",
+          "tabs": {
+            "items": [
+              "Tất cả",
+              "Đang giao",
+              "Đã giao",
+              "Đã hủy"
+            ],
+            "active": 0
+          },
+          "search": "Tìm theo tên quán hoặc món ăn",
+          "orders": [
+            {
+              "shop": "Phở Gánh Bà Tư",
+              "status": "Đang giao",
+              "statusTone": "accent",
+              "lines": [
+                {
+                  "name": "Phở bò đặc biệt",
+                  "variant": "Tô vừa, thêm trứng chần",
+                  "price": "79.000",
+                  "qty": 2,
+                  "image": "pho/pho-01.webp",
+                  "tone": "warning",
+                  "href": "fd-dish"
+                },
+                {
+                  "name": "Chả giò tôm thịt",
+                  "variant": "3 cuốn",
+                  "price": "35.000",
+                  "qty": 1,
+                  "image": "goi-cuon/goi-cuon-02.webp",
+                  "tone": "success",
+                  "href": "fd-dish"
+                }
+              ],
+              "total": "226.000₫",
+              "caption": "Tài xế còn cách bạn 1,4 km",
+              "actions": [
+                {
+                  "label": "Theo dõi đơn",
+                  "primary": true,
+                  "href": "fd-tracking"
+                }
+              ]
+            },
+            {
+              "shop": "Cơm Tấm Sườn Cây Me",
+              "status": "Đã giao",
+              "statusTone": "success",
+              "lines": [
+                {
+                  "name": "Cơm tấm sườn nướng",
+                  "variant": "Thêm trứng ốp la",
+                  "price": "59.000",
+                  "qty": 1,
+                  "image": "com-tam/com-tam-03.webp",
+                  "tone": "warning",
+                  "href": "fd-dish"
+                },
+                {
+                  "name": "Canh khổ qua",
+                  "variant": "Phần nhỏ",
+                  "price": "15.000",
+                  "qty": 1,
+                  "image": "pho/pho-05.webp",
+                  "tone": "success",
+                  "href": "fd-dish"
+                }
+              ],
+              "total": "86.000₫",
+              "caption": "Giao lúc 12:14 · 24/11/2026",
+              "actions": [
+                {
+                  "label": "Đặt lại",
+                  "primary": true,
+                  "href": "fd-restaurant"
+                },
+                {
+                  "label": "Đánh giá",
+                  "href": "fd-restaurant"
+                }
+              ]
+            },
+            {
+              "shop": "Trà Sữa Mây Chiều",
+              "status": "Đã giao",
+              "statusTone": "success",
+              "lines": [
+                {
+                  "name": "Trà sữa trân châu đường đen",
+                  "variant": "Size L, 50% đường",
+                  "price": "45.000",
+                  "qty": 2,
+                  "image": "bubble-tea/bubble-tea-07.webp",
+                  "tone": "chart",
+                  "href": "fd-dish"
+                }
+              ],
+              "total": "102.000₫",
+              "caption": "Giao lúc 15:32 · 21/11/2026",
+              "actions": [
+                {
+                  "label": "Đặt lại",
+                  "primary": true,
+                  "href": "fd-restaurant"
+                }
+              ]
+            },
+            {
+              "shop": "Pizza Lửa Củi Ý Nhà",
+              "status": "Đã hủy",
+              "statusTone": "neutral",
+              "lines": [
+                {
+                  "name": "Pizza hải sản size M",
+                  "variant": "Đế mỏng",
+                  "price": "149.000",
+                  "qty": 1,
+                  "image": "pizza/pizza-04.webp",
+                  "tone": "accent",
+                  "href": "fd-dish"
+                }
+              ],
+              "total": "167.000₫",
+              "caption": "Quán hết nguyên liệu · đã hoàn tiền vào ví",
+              "actions": [
+                {
+                  "label": "Đặt lại",
+                  "href": "fd-restaurant"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

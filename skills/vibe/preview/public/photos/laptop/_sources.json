@@ -1,0 +1,50 @@
+[
+ {
+  "file": "laptop/laptop-01.webp",
+  "set": "laptop",
+  "pexels": 8296951,
+  "url": "https://www.pexels.com/photo/8296951/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "laptop/laptop-02.webp",
+  "set": "laptop",
+  "pexels": 3747070,
+  "url": "https://www.pexels.com/photo/3747070/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "laptop/laptop-03.webp",
+  "set": "laptop",
+  "pexels": 5793947,
+  "url": "https://www.pexels.com/photo/5793947/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "laptop/laptop-04.webp",
+  "set": "laptop",
+  "pexels": 3640629,
+  "url": "https://www.pexels.com/photo/3640629/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "laptop/laptop-05.webp",
+  "set": "laptop",
+  "pexels": 1128207,
+  "url": "https://www.pexels.com/photo/1128207/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "laptop/laptop-06.webp",
+  "set": "laptop",
+  "pexels": 18272899,
+  "url": "https://www.pexels.com/photo/18272899/",
+  "w": 640,
+  "h": 725
+ }
+]

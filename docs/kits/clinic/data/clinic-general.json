@@ -1,0 +1,46 @@
+{
+  "app": "An Mạch",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Nội tổng quát",
+      "description": "Lịch khám mẫu với BS. Lê Minh Dung. Chọn một khung giờ để xem bước xác nhận.",
+      "effect": {
+        "kind": "clinic-calendar",
+        "config": {
+          "year": 2026,
+          "month": 12,
+          "day": 7,
+          "time": "08:30"
+        }
+      }
+    },
+    {
+      "block": "steps",
+      "items": [
+        "Chọn chuyên khoa",
+        "Chọn giờ",
+        "Xác nhận"
+      ],
+      "current": 1
+    },
+    {
+      "block": "care-appointments",
+      "title": "Khung giờ có thể chọn",
+      "items": [
+        {
+          "day": "Thứ 2",
+          "date": "07/12",
+          "time": "08:30",
+          "title": "Khám nội tổng quát",
+          "detail": "BS. Lê Minh Dung · Phòng 202",
+          "status": "Còn lịch",
+          "action": {
+            "label": "Chọn giờ này",
+            "href": "clinic-confirmed"
+          }
+        }
+      ]
+    }
+  ]
+}

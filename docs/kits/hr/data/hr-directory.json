@@ -1,0 +1,182 @@
+{
+  "app": "Nhân Hòa",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Danh bạ nhân sự",
+      "description": "248 người · 3 văn phòng",
+      "actions": [
+        {
+          "label": "Xuất danh sách",
+          "icon": "Download",
+          "variant": "outline"
+        }
+      ]
+    },
+    {
+      "block": "hr-people",
+      "variant": "table",
+      "search": "Tìm theo tên, mã nhân viên",
+      "filters": [
+        "Phòng ban",
+        "Trạng thái"
+      ],
+      "columns": [
+        "Nhân viên",
+        "Mã NV",
+        "Phòng ban",
+        "Chức danh",
+        "Nơi làm việc",
+        "Ngày vào",
+        "Trạng thái"
+      ],
+      "toggle": {
+        "table": "Bảng",
+        "grid": "Lưới"
+      },
+      "primary": "Thêm nhân viên",
+      "items": [
+        {
+          "name": "Trần Minh Khoa",
+          "initials": "MK",
+          "hue": "blue",
+          "role": "Kỹ sư phần mềm cấp cao",
+          "dept": "Kỹ thuật",
+          "code": "NV-0142",
+          "email": "khoa.tm@nhanhoa.vn",
+          "place": "Hà Nội",
+          "since": "15/03/2021",
+          "status": "Đang làm",
+          "statusTone": "success",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Lê Thu Trang",
+          "initials": "TT",
+          "hue": "green",
+          "role": "Trưởng nhóm Kinh doanh",
+          "dept": "Kinh doanh",
+          "code": "NV-0087",
+          "email": "trang.lt@nhanhoa.vn",
+          "place": "TP. Hồ Chí Minh",
+          "since": "02/08/2019",
+          "status": "Đang làm",
+          "statusTone": "success",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Phạm Quốc Bảo",
+          "initials": "QB",
+          "hue": "amber",
+          "role": "Chuyên viên Marketing",
+          "dept": "Marketing",
+          "code": "NV-0203",
+          "email": "bao.pq@nhanhoa.vn",
+          "place": "Hà Nội",
+          "since": "01/10/2026",
+          "status": "Thử việc",
+          "statusTone": "warning",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Võ Ngọc Anh",
+          "initials": "NA",
+          "hue": "red",
+          "role": "Kế toán tổng hợp",
+          "dept": "Tài chính",
+          "code": "NV-0066",
+          "email": "anh.vn@nhanhoa.vn",
+          "place": "Hà Nội",
+          "since": "11/01/2018",
+          "status": "Nghỉ phép",
+          "statusTone": "neutral",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Đặng Gia Hân",
+          "initials": "GH",
+          "hue": "violet",
+          "role": "Chuyên viên Nhân sự",
+          "dept": "Nhân sự",
+          "code": "NV-0119",
+          "email": "han.dg@nhanhoa.vn",
+          "place": "Hà Nội",
+          "since": "20/05/2020",
+          "status": "Đang làm",
+          "statusTone": "success",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Bùi Thanh Tùng",
+          "initials": "TT",
+          "hue": "blue",
+          "role": "Kỹ sư DevOps",
+          "dept": "Kỹ thuật",
+          "code": "NV-0178",
+          "email": "tung.bt@nhanhoa.vn",
+          "place": "Đà Nẵng",
+          "since": "09/02/2022",
+          "status": "Làm từ xa",
+          "statusTone": "accent",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Hoàng Mai Phương",
+          "initials": "MP",
+          "hue": "violet",
+          "role": "Thiết kế sản phẩm",
+          "dept": "Sản phẩm",
+          "code": "NV-0155",
+          "email": "phuong.hm@nhanhoa.vn",
+          "place": "Hà Nội",
+          "since": "14/06/2021",
+          "status": "Đang làm",
+          "statusTone": "success",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Ngô Đức Long",
+          "initials": "ĐL",
+          "hue": "green",
+          "role": "Nhân viên Kinh doanh",
+          "dept": "Kinh doanh",
+          "code": "NV-0191",
+          "email": "long.nd@nhanhoa.vn",
+          "place": "TP. Hồ Chí Minh",
+          "since": "03/01/2023",
+          "status": "Đang làm",
+          "statusTone": "success",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Lý Bảo Ngọc",
+          "initials": "BN",
+          "hue": "violet",
+          "role": "Chuyên viên tuyển dụng",
+          "dept": "Nhân sự",
+          "code": "NV-0207",
+          "email": "ngoc.lb@nhanhoa.vn",
+          "place": "Hà Nội",
+          "since": "15/10/2026",
+          "status": "Thử việc",
+          "statusTone": "warning",
+          "href": "hr-profile"
+        },
+        {
+          "name": "Đỗ Văn Hiếu",
+          "initials": "VH",
+          "hue": "blue",
+          "role": "Kỹ sư kiểm thử",
+          "dept": "Kỹ thuật",
+          "code": "NV-0210",
+          "email": "hieu.dv@nhanhoa.vn",
+          "place": "Đà Nẵng",
+          "since": "02/11/2026",
+          "status": "Thử việc",
+          "statusTone": "warning",
+          "href": "hr-profile"
+        }
+      ]
+    }
+  ]
+}

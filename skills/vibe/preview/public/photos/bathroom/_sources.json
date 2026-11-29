@@ -1,0 +1,42 @@
+[
+ {
+  "file": "bathroom/bathroom-01.webp",
+  "set": "bathroom",
+  "pexels": 18246436,
+  "url": "https://www.pexels.com/photo/18246436/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "bathroom/bathroom-02.webp",
+  "set": "bathroom",
+  "pexels": 16113326,
+  "url": "https://www.pexels.com/photo/16113326/",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "file": "bathroom/bathroom-03.webp",
+  "set": "bathroom",
+  "pexels": 7031574,
+  "url": "https://www.pexels.com/photo/7031574/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "bathroom/bathroom-05.webp",
+  "set": "bathroom",
+  "pexels": 7534571,
+  "url": "https://www.pexels.com/photo/7534571/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "bathroom/bathroom-06.webp",
+  "set": "bathroom",
+  "pexels": 7045761,
+  "url": "https://www.pexels.com/photo/7045761/",
+  "w": 1200,
+  "h": 801
+ }
+]

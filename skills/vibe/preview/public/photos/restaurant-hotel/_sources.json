@@ -1,0 +1,42 @@
+[
+ {
+  "file": "restaurant-hotel/restaurant-01.webp",
+  "set": "restaurant-hotel",
+  "pexels": 39472550,
+  "url": "https://www.pexels.com/photo/39472550/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "restaurant-hotel/restaurant-02.webp",
+  "set": "restaurant-hotel",
+  "pexels": 29000057,
+  "url": "https://www.pexels.com/photo/29000057/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "restaurant-hotel/restaurant-03.webp",
+  "set": "restaurant-hotel",
+  "pexels": 3201921,
+  "url": "https://www.pexels.com/photo/3201921/",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "file": "restaurant-hotel/restaurant-06.webp",
+  "set": "restaurant-hotel",
+  "pexels": 29649754,
+  "url": "https://www.pexels.com/photo/29649754/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "restaurant-hotel/restaurant-07.webp",
+  "set": "restaurant-hotel",
+  "pexels": 19689233,
+  "url": "https://www.pexels.com/photo/19689233/",
+  "w": 1200,
+  "h": 799
+ }
+]

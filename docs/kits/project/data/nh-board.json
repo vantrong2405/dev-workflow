@@ -1,0 +1,340 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "pj-toolbar",
+      "title": "Mây v2.0",
+      "code": "NH",
+      "sprint": "Sprint 14",
+      "views": [
+        {
+          "label": "Tổng quan",
+          "icon": "LayoutDashboard",
+          "href": "nh-overview"
+        },
+        {
+          "label": "Bảng",
+          "icon": "SquareKanban",
+          "href": "nh-board",
+          "current": true
+        },
+        {
+          "label": "Backlog",
+          "icon": "ListTodo",
+          "href": "nh-backlog"
+        },
+        {
+          "label": "Lộ trình",
+          "icon": "Route",
+          "href": "nh-roadmap"
+        },
+        {
+          "label": "Báo cáo",
+          "icon": "ChartColumn",
+          "href": "nh-report"
+        }
+      ],
+      "people": [
+        {
+          "initials": "LA",
+          "hue": "violet"
+        },
+        {
+          "initials": "MQ",
+          "hue": "blue"
+        },
+        {
+          "initials": "TH",
+          "hue": "green"
+        },
+        {
+          "initials": "ĐA",
+          "hue": "amber"
+        },
+        {
+          "initials": "BC",
+          "hue": "red"
+        }
+      ],
+      "more": "+2",
+      "filters": [
+        "Nhãn",
+        "Mức ưu tiên"
+      ],
+      "action": {
+        "label": "Tạo công việc",
+        "icon": "Plus"
+      }
+    },
+    {
+      "block": "pj-board",
+      "columns": [
+        {
+          "title": "Backlog",
+          "limit": "6 việc",
+          "add": "Thêm công việc",
+          "cards": [
+            {
+              "key": "NH-163",
+              "title": "Tìm kiếm theo giọng nói",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "Tính năng",
+                  "hue": "violet"
+                }
+              ],
+              "priority": "low",
+              "initials": "BC",
+              "hue": "red",
+              "subtasks": "0/4",
+              "points": "5"
+            },
+            {
+              "key": "NH-161",
+              "title": "Đồng bộ giỏ hàng giữa các thiết bị",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "Backend",
+                  "hue": "green"
+                },
+                {
+                  "text": "Giỏ hàng",
+                  "hue": "blue"
+                }
+              ],
+              "priority": "medium",
+              "initials": "TH",
+              "hue": "green",
+              "subtasks": "0/3",
+              "points": "8"
+            },
+            {
+              "key": "NH-160",
+              "title": "Chế độ tối cho toàn bộ màn hình",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "UI",
+                  "hue": "amber"
+                }
+              ],
+              "priority": "low",
+              "initials": "MQ",
+              "hue": "blue",
+              "due": "12/12",
+              "points": "3"
+            },
+            {
+              "key": "NH-157",
+              "title": "Rút gọn form địa chỉ giao hàng",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "UX",
+                  "hue": "red"
+                }
+              ],
+              "priority": "medium",
+              "initials": "BC",
+              "hue": "red",
+              "subtasks": "0/2",
+              "points": "3"
+            }
+          ]
+        },
+        {
+          "title": "Đang làm",
+          "tone": "accent",
+          "limit": "4 / 5",
+          "add": "Thêm công việc",
+          "cards": [
+            {
+              "key": "NH-142",
+              "title": "Gộp đơn nhiều cửa hàng trong giỏ hàng",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "Giỏ hàng",
+                  "hue": "blue"
+                },
+                {
+                  "text": "Backend",
+                  "hue": "green"
+                }
+              ],
+              "priority": "urgent",
+              "initials": "TH",
+              "hue": "green",
+              "subtasks": "3/5",
+              "due": "29/11",
+              "dueTone": "error",
+              "comments": 4,
+              "points": "8"
+            },
+            {
+              "key": "NH-149",
+              "title": "Thanh toán một chạm bằng vân tay",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "Thanh toán",
+                  "hue": "violet"
+                }
+              ],
+              "priority": "high",
+              "initials": "MQ",
+              "hue": "blue",
+              "subtasks": "1/4",
+              "due": "01/12",
+              "dueTone": "warning",
+              "comments": 2,
+              "points": "5"
+            },
+            {
+              "key": "NH-153",
+              "title": "Thông báo đẩy khi giá giảm",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "Thông báo",
+                  "hue": "amber"
+                }
+              ],
+              "priority": "medium",
+              "initials": "TK",
+              "hue": "blue",
+              "subtasks": "2/3",
+              "due": "03/12",
+              "comments": 1,
+              "points": "5"
+            },
+            {
+              "key": "NH-158",
+              "title": "Crash khi xoay màn hình ở bước voucher",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "Lỗi",
+                  "hue": "red"
+                }
+              ],
+              "priority": "urgent",
+              "initials": "TK",
+              "hue": "blue",
+              "subtasks": "0/1",
+              "due": "28/11",
+              "dueTone": "error",
+              "comments": 6,
+              "points": "2"
+            }
+          ]
+        },
+        {
+          "title": "Review",
+          "tone": "warning",
+          "limit": "2 / 3",
+          "cards": [
+            {
+              "key": "NH-146",
+              "title": "Hiệu ứng trượt thêm vào giỏ",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "UI",
+                  "hue": "amber"
+                }
+              ],
+              "priority": "medium",
+              "initials": "MQ",
+              "hue": "blue",
+              "subtasks": "4/4",
+              "comments": 3,
+              "points": "3"
+            },
+            {
+              "key": "NH-151",
+              "title": "Màn xác nhận thanh toán (thiết kế mới)",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "UX",
+                  "hue": "red"
+                },
+                {
+                  "text": "Thanh toán",
+                  "hue": "violet"
+                }
+              ],
+              "priority": "high",
+              "initials": "BC",
+              "hue": "red",
+              "subtasks": "5/5",
+              "comments": 8,
+              "points": "5"
+            }
+          ]
+        },
+        {
+          "title": "Xong",
+          "tone": "success",
+          "limit": "22 việc",
+          "cards": [
+            {
+              "key": "NH-139",
+              "title": "Màn hình đăng nhập mới",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "UI",
+                  "hue": "amber"
+                }
+              ],
+              "priority": "medium",
+              "initials": "MQ",
+              "hue": "blue",
+              "subtasks": "6/6",
+              "points": "5",
+              "done": true
+            },
+            {
+              "key": "NH-137",
+              "title": "API hồ sơ người dùng",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "Backend",
+                  "hue": "green"
+                }
+              ],
+              "priority": "high",
+              "initials": "TH",
+              "hue": "green",
+              "subtasks": "4/4",
+              "points": "5",
+              "done": true
+            },
+            {
+              "key": "NH-134",
+              "title": "Bộ icon và design tokens",
+              "href": "nh-task",
+              "labels": [
+                {
+                  "text": "UI",
+                  "hue": "amber"
+                }
+              ],
+              "priority": "medium",
+              "initials": "BC",
+              "hue": "red",
+              "subtasks": "3/3",
+              "points": "3",
+              "done": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "app": "Cánh Én",
+  "blocks": [
+    {
+      "block": "fl-search",
+      "eyebrow": "Mở bán vé Tết 2027 · giảm đến 30%",
+      "title": "Bay đâu cũng nhẹ, giá minh bạch từng đồng",
+      "description": "So sánh hàng trăm chuyến bay nội địa, chọn ghế và xuất vé trong vài phút.",
+      "tabs": {
+        "items": [
+          "Một chiều",
+          "Khứ hồi",
+          "Nhiều chặng"
+        ],
+        "active": 0
+      },
+      "fields": [
+        {
+          "label": "Từ",
+          "value": "Hồ Chí Minh",
+          "sub": "SGN · Sân bay Tân Sơn Nhất",
+          "icon": "PlaneTakeoff",
+          "span": 4
+        },
+        {
+          "label": "Đến",
+          "value": "Hà Nội",
+          "sub": "HAN · Sân bay Nội Bài",
+          "icon": "PlaneLanding",
+          "span": 4
+        },
+        {
+          "label": "Ngày đi",
+          "value": "05/12/2026",
+          "sub": "Thứ Bảy",
+          "icon": "CalendarDays",
+          "span": 3
+        },
+        {
+          "label": "Ngày về",
+          "value": "Thêm ngày",
+          "sub": "Tiết kiệm 15%",
+          "icon": "CalendarDays",
+          "span": 3
+        },
+        {
+          "label": "Hành khách",
+          "value": "2 người lớn",
+          "sub": "Phổ thông",
+          "icon": "Users",
+          "span": 3
+        }
+      ],
+      "swap": true,
+      "cta": "Tìm chuyến bay",
+      "href": "fl-results",
+      "chips": [
+        "Bay thẳng",
+        "Hành lý 20kg",
+        "Hoàn vé linh hoạt",
+        "Đã gồm thuế phí"
+      ],
+      "image": "travel-hero/hero-02.webp",
+      "effect": {
+        "kind": "globe",
+        "config": {
+          "offsetX": 0,
+          "scale": 0.84,
+          "pins": [
+            {
+              "lat": 10.82,
+              "lon": 106.66,
+              "label": "SGN"
+            },
+            {
+              "lat": 21.03,
+              "lon": 105.85,
+              "label": "HAN"
+            },
+            {
+              "lat": 16.05,
+              "lon": 108.2,
+              "label": "DAD"
+            },
+            {
+              "lat": 1.35,
+              "lon": 103.8,
+              "label": "SIN"
+            }
+          ],
+          "arcs": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "focus": {
+            "lat": 13,
+            "lon": 109
+          }
+        }
+      }
+    },
+    {
+      "block": "fl-routes",
+      "title": "Đường bay được yêu thích",
+      "link": "Xem tất cả",
+      "items": [
+        {
+          "from": "TP. Hồ Chí Minh",
+          "fromCode": "SGN",
+          "to": "Hà Nội",
+          "toCode": "HAN",
+          "price": "1.290.000₫",
+          "dates": "T7, 05/12",
+          "tag": "Bán chạy",
+          "image": "ha-noi/huc-bridge-01.webp",
+          "tone": "warning",
+          "href": "fl-results"
+        },
+        {
+          "from": "TP. Hồ Chí Minh",
+          "fromCode": "SGN",
+          "to": "Đà Nẵng",
+          "toCode": "DAD",
+          "price": "790.000₫",
+          "dates": "T6, 11/12",
+          "image": "da-nang/golden-bridge-02.webp",
+          "tone": "chart",
+          "href": "fl-results"
+        },
+        {
+          "from": "Hà Nội",
+          "fromCode": "HAN",
+          "to": "Phú Quốc",
+          "toCode": "PQC",
+          "price": "1.590.000₫",
+          "dates": "T2, 14/12",
+          "tag": "Giảm 20%",
+          "image": "phu-quoc/beach-03.webp",
+          "tone": "success",
+          "href": "fl-results"
+        },
+        {
+          "from": "TP. Hồ Chí Minh",
+          "fromCode": "SGN",
+          "to": "Đà Lạt",
+          "toCode": "DLI",
+          "price": "590.000₫",
+          "dates": "T5, 17/12",
+          "image": "da-lat/mist-01.webp",
+          "tone": "success",
+          "href": "fl-results"
+        },
+        {
+          "from": "Hà Nội",
+          "fromCode": "HAN",
+          "to": "TP. Hồ Chí Minh",
+          "toCode": "SGN",
+          "price": "1.190.000₫",
+          "dates": "CN, 13/12",
+          "image": "ho-chi-minh/skyline-01.webp",
+          "tone": "accent",
+          "href": "fl-results"
+        },
+        {
+          "from": "TP. Hồ Chí Minh",
+          "fromCode": "SGN",
+          "to": "Nha Trang",
+          "toCode": "CXR",
+          "price": "690.000₫",
+          "dates": "T4, 16/12",
+          "tag": "Giá tốt",
+          "image": "nha-trang/city-01.webp",
+          "tone": "accent",
+          "href": "fl-results"
+        },
+        {
+          "from": "Hà Nội",
+          "fromCode": "HAN",
+          "to": "Đà Nẵng",
+          "toCode": "DAD",
+          "price": "650.000₫",
+          "dates": "T7, 19/12",
+          "image": "da-nang/dragon-bridge-03.webp",
+          "tone": "warning",
+          "href": "fl-results"
+        },
+        {
+          "from": "TP. Hồ Chí Minh",
+          "fromCode": "SGN",
+          "to": "Phú Quốc",
+          "toCode": "PQC",
+          "price": "890.000₫",
+          "dates": "T6, 18/12",
+          "image": "phu-quoc/sunset-01.webp",
+          "tone": "chart",
+          "href": "fl-results"
+        }
+      ]
+    },
+    {
+      "block": "vouchers",
+      "title": "Mã giảm giá cho chuyến tới",
+      "items": [
+        {
+          "value": "Giảm 100.000₫",
+          "condition": "Đơn từ 2.000.000₫, mọi chuyến nội địa",
+          "expires": "HSD 31/12/2026",
+          "action": "Sao chép",
+          "tag": "CANHEN100"
+        },
+        {
+          "value": "Giảm 8%",
+          "condition": "Chuyến khởi hành trước 07:00",
+          "expires": "HSD 15/01/2027",
+          "action": "Sao chép",
+          "tag": "BAYSOM"
+        },
+        {
+          "value": "Giảm 150.000₫",
+          "condition": "Đặt từ 2 khách, khứ hồi",
+          "expires": "HSD 28/02/2027",
+          "action": "Sao chép",
+          "tag": "BANDOI"
+        }
+      ]
+    },
+    {
+      "block": "fl-perks",
+      "title": "Vì sao chọn Cánh Én",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Giá minh bạch",
+          "text": "Thuế, phí và hành lý hiện rõ trước khi thanh toán. Không có phí ẩn."
+        },
+        {
+          "icon": "Zap",
+          "title": "Xuất vé trong 5 phút",
+          "text": "Vé điện tử gửi qua email và ứng dụng ngay sau khi thanh toán."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Đổi, hoàn linh hoạt",
+          "text": "Đổi giờ bay hoặc hoàn vé chỉ với vài thao tác, hoàn tiền về ví hoặc thẻ."
+        },
+        {
+          "icon": "Headset",
+          "title": "Hỗ trợ 24/7",
+          "text": "Tổng đài và chat luôn sẵn sàng, kể cả khi chuyến bay bị hoãn."
+        }
+      ]
+    }
+  ]
+}

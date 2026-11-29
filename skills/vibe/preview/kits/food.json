@@ -1,0 +1,2166 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "flexoki-orange",
+  "font": "Nunito",
+  "workspace": {
+    "mark": "A",
+    "shell": "top-nav",
+    "style": "market",
+    "search": "Tìm quán ăn, món ăn hoặc loại món",
+    "user": {
+      "name": "minh.an"
+    },
+    "market": {
+      "promo": "Freeship đơn đầu tiên  ·  Nhập EMLAN30 giảm 30k  ·  Giao nhanh 15 phút",
+      "menu": [
+        {
+          "label": "Tất cả quán",
+          "href": "fd-search"
+        },
+        {
+          "label": "Phở & Bún",
+          "href": "fd-search"
+        },
+        {
+          "label": "Cơm",
+          "href": "fd-search"
+        },
+        {
+          "label": "Bánh mì",
+          "href": "fd-search"
+        },
+        {
+          "label": "Trà sữa",
+          "href": "fd-search"
+        },
+        {
+          "label": "Pizza & Burger",
+          "href": "fd-search"
+        },
+        {
+          "label": "Sushi",
+          "href": "fd-search"
+        },
+        {
+          "label": "Món chay",
+          "href": "fd-search"
+        },
+        {
+          "label": "Ăn vặt",
+          "href": "fd-search"
+        }
+      ],
+      "menuHref": "fd-search",
+      "home": "fd-home",
+      "cart": "fd-checkout",
+      "cartBadge": "3",
+      "logoIcon": "ChefHat",
+      "category": {
+        "label": "12 Lê Lợi, Q.1",
+        "icon": "MapPin"
+      },
+      "account": "fd-orders",
+      "actions": [
+        {
+          "icon": "Ticket",
+          "label": "Ưu đãi",
+          "href": "fd-promos"
+        },
+        {
+          "icon": "Receipt",
+          "label": "Đơn hàng",
+          "href": "fd-orders"
+        },
+        {
+          "icon": "ShoppingBag",
+          "label": "Giỏ hàng",
+          "href": "fd-checkout",
+          "badge": "3"
+        },
+        {
+          "icon": "User",
+          "label": "Tài khoản",
+          "href": "fd-orders"
+        }
+      ],
+      "blurb": "Bữa ngon nóng hổi, giao tận cửa.",
+      "footer": [
+        {
+          "title": "Khám phá",
+          "links": [
+            "Quán gần bạn",
+            "Bộ sưu tập",
+            "Ưu đãi",
+            "Món chay"
+          ]
+        },
+        {
+          "title": "Hỗ trợ",
+          "links": [
+            "Trung tâm trợ giúp",
+            "Theo dõi đơn",
+            "Hoàn tiền",
+            "Liên hệ"
+          ]
+        },
+        {
+          "title": "Đối tác",
+          "links": [
+            "Mở quán trên Ăn Là Mê",
+            "Trở thành tài xế",
+            "Điều khoản",
+            "Bảo mật"
+          ]
+        }
+      ]
+    },
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "current": true
+      }
+    ],
+    "logo": {
+      "mark": "bowl"
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "fd-home",
+      "label": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "carousel",
+            "slides": [
+              {
+                "eyebrow": "Bữa trưa văn phòng",
+                "title": "Freeship mọi đơn từ 99k",
+                "description": "Chọn món nóng hổi, giao tận bàn trong 20 phút. Nhập EMLAN30 giảm thêm 30k.",
+                "cta": "Đặt ngay",
+                "tone": "warning",
+                "href": "fd-restaurant",
+                "image": "banner-delivery/banner-delivery-01.webp",
+                "effect": {
+                  "kind": "steam-bowl"
+                }
+              },
+              {
+                "title": "Trà sữa mua 1 tặng 1",
+                "tone": "chart",
+                "image": "bubble-tea/bubble-tea-05.webp"
+              },
+              {
+                "title": "Pizza giảm 30k",
+                "tone": "accent",
+                "image": "pizza/pizza-04.webp"
+              }
+            ],
+            "side": [
+              {
+                "title": "Mã giảm 30.000₫",
+                "subtitle": "Cho đơn đầu tiên",
+                "tone": "accent",
+                "href": "fd-promos",
+                "image": "fried-chicken/fried-chicken-04.webp"
+              },
+              {
+                "title": "Giao nhanh 15 phút",
+                "subtitle": "Quán trong bán kính 1 km",
+                "tone": "success",
+                "href": "fd-search",
+                "image": "banner-delivery/banner-delivery-02.webp"
+              }
+            ]
+          },
+          {
+            "block": "category-grid",
+            "title": "Hôm nay ăn gì?",
+            "items": [
+              {
+                "label": "Phở & Bún",
+                "tone": "warning",
+                "href": "fd-search",
+                "image": "pho/pho-02.webp"
+              },
+              {
+                "label": "Cơm",
+                "tone": "accent",
+                "href": "fd-search",
+                "image": "com-tam/com-tam-03.webp"
+              },
+              {
+                "label": "Bánh mì",
+                "tone": "warning",
+                "href": "fd-search",
+                "image": "banh-mi/banh-mi-04.webp"
+              },
+              {
+                "label": "Trà sữa",
+                "tone": "chart",
+                "href": "fd-search",
+                "image": "bubble-tea/bubble-tea-04.webp"
+              },
+              {
+                "label": "Pizza",
+                "tone": "accent",
+                "href": "fd-search",
+                "image": "pizza/pizza-03.webp"
+              },
+              {
+                "label": "Burger & Gà rán",
+                "tone": "warning",
+                "href": "fd-search",
+                "image": "burger/burger-04.webp"
+              },
+              {
+                "label": "Sushi",
+                "tone": "success",
+                "href": "fd-search",
+                "image": "sushi/sushi-02.webp"
+              },
+              {
+                "label": "Món chay",
+                "tone": "success",
+                "href": "fd-search",
+                "image": "salad/salad-05.webp"
+              },
+              {
+                "label": "Ăn vặt",
+                "tone": "accent",
+                "href": "fd-search",
+                "image": "goi-cuon/goi-cuon-03.webp"
+              },
+              {
+                "label": "Chè & Kem",
+                "tone": "chart",
+                "href": "fd-search",
+                "image": "che/che-02.webp"
+              }
+            ]
+          },
+          {
+            "block": "vouchers",
+            "title": "Ưu đãi hôm nay",
+            "items": [
+              {
+                "value": "Giảm 30.000₫",
+                "condition": "Đơn từ 129.000₫, mọi quán",
+                "expires": "HSD 30/11/2026",
+                "action": "Lưu mã",
+                "tag": "GIẢM GIÁ"
+              },
+              {
+                "value": "Freeship 0₫",
+                "condition": "Đơn từ 79.000₫, quãng đường tới 5 km",
+                "expires": "HSD 05/12/2026",
+                "action": "Lưu mã",
+                "tag": "FREESHIP"
+              },
+              {
+                "value": "Giảm 15%",
+                "condition": "Tối đa 40.000₫, thanh toán bằng ví",
+                "expires": "HSD 15/12/2026",
+                "action": "Lưu mã",
+                "tag": "VÍ ĐIỆN TỬ"
+              }
+            ]
+          },
+          {
+            "block": "fd-restaurants",
+            "title": "Quán ngon gần bạn",
+            "link": "Xem tất cả",
+            "columns": 4,
+            "items": [
+              {
+                "name": "Phở Gánh Bà Tư",
+                "cuisine": "Phở bò · Phở gà",
+                "tone": "warning",
+                "rating": 4.8,
+                "reviews": "(2,3k)",
+                "eta": "15 phút",
+                "distance": "0,8 km",
+                "fee": "Miễn phí",
+                "href": "fd-restaurant",
+                "promo": "Giảm 20k đơn từ 99k",
+                "tags": [
+                  "Giao nhanh"
+                ],
+                "image": "pho/pho-01.webp"
+              },
+              {
+                "name": "Bún Chả Hàng Than",
+                "cuisine": "Bún chả · Nem rán",
+                "tone": "accent",
+                "rating": 4.7,
+                "reviews": "(1,8k)",
+                "eta": "20 phút",
+                "distance": "1,2 km",
+                "fee": "12.000₫",
+                "href": "fd-restaurant",
+                "promo": "Freeship",
+                "image": "bun-cha/bun-cha-01.webp"
+              },
+              {
+                "name": "Cơm Tấm Sườn Cây Me",
+                "cuisine": "Cơm tấm · Cơm gà",
+                "tone": "warning",
+                "rating": 4.6,
+                "reviews": "(3,1k)",
+                "eta": "18 phút",
+                "distance": "1,0 km",
+                "fee": "8.000₫",
+                "href": "fd-restaurant",
+                "promo": "Giảm 15%",
+                "tags": [
+                  "Bán chạy"
+                ],
+                "image": "com-tam/com-tam-02.webp"
+              },
+              {
+                "name": "Bánh Mì Lò Củi Hẻm 21",
+                "cuisine": "Bánh mì · Xôi",
+                "tone": "warning",
+                "rating": 4.9,
+                "reviews": "(5,2k)",
+                "eta": "10 phút",
+                "distance": "0,5 km",
+                "fee": "Miễn phí",
+                "href": "fd-restaurant",
+                "tags": [
+                  "Giòn nóng"
+                ],
+                "image": "banh-mi/banh-mi-04.webp"
+              },
+              {
+                "name": "Trà Sữa Mây Chiều",
+                "cuisine": "Trà sữa · Trà trái cây",
+                "tone": "chart",
+                "rating": 4.5,
+                "reviews": "(4,7k)",
+                "eta": "12 phút",
+                "distance": "0,9 km",
+                "fee": "10.000₫",
+                "href": "fd-restaurant",
+                "promo": "Mua 1 tặng 1",
+                "image": "bubble-tea/bubble-tea-02.webp"
+              },
+              {
+                "name": "Pizza Lửa Củi Ý Nhà",
+                "cuisine": "Pizza · Mì Ý",
+                "tone": "accent",
+                "rating": 4.6,
+                "reviews": "(980)",
+                "eta": "28 phút",
+                "distance": "2,4 km",
+                "fee": "18.000₫",
+                "href": "fd-restaurant",
+                "promo": "Giảm 30k",
+                "image": "pizza/pizza-01.webp"
+              },
+              {
+                "name": "Sushi Kaze",
+                "cuisine": "Sushi · Sashimi",
+                "tone": "success",
+                "rating": 4.8,
+                "reviews": "(1,2k)",
+                "eta": "30 phút",
+                "distance": "3,1 km",
+                "fee": "22.000₫",
+                "href": "fd-restaurant",
+                "tags": [
+                  "Cao cấp"
+                ],
+                "image": "sushi/sushi-05.webp"
+              },
+              {
+                "name": "Bún Bò Huế Cô Hoa",
+                "cuisine": "Bún bò · Bánh bèo",
+                "tone": "accent",
+                "rating": 4.7,
+                "reviews": "(2,0k)",
+                "eta": "22 phút",
+                "distance": "1,6 km",
+                "fee": "12.000₫",
+                "href": "fd-restaurant",
+                "promo": "Freeship",
+                "image": "noodles/noodles-03.webp"
+              }
+            ]
+          },
+          {
+            "block": "fd-collections",
+            "title": "Bộ sưu tập thèm ăn",
+            "items": [
+              {
+                "title": "Bữa sáng no nê",
+                "subtitle": "24 quán",
+                "tone": "warning",
+                "href": "fd-search",
+                "images": [
+                  "banh-mi/banh-mi-04.webp",
+                  "coffee/coffee-01.webp",
+                  "banh-mi/banh-mi-03.webp"
+                ]
+              },
+              {
+                "title": "Cơm trưa dưới 60k",
+                "subtitle": "48 quán",
+                "tone": "accent",
+                "href": "fd-search",
+                "images": [
+                  "com-tam/com-tam-02.webp",
+                  "com-tam/com-tam-03.webp",
+                  "com-tam/com-tam-04.webp"
+                ]
+              },
+              {
+                "title": "Đêm muộn vẫn mở",
+                "subtitle": "17 quán",
+                "tone": "chart",
+                "href": "fd-search",
+                "images": [
+                  "lau/lau-03.webp",
+                  "goi-cuon/goi-cuon-02.webp",
+                  "pho/pho-02.webp"
+                ]
+              },
+              {
+                "title": "Ăn chay thanh đạm",
+                "subtitle": "12 quán",
+                "tone": "success",
+                "href": "fd-search",
+                "images": [
+                  "salad/salad-03.webp",
+                  "salad/salad-02.webp",
+                  "salad/salad-04.webp"
+                ]
+              }
+            ]
+          },
+          {
+            "block": "fd-popular",
+            "title": "Món được đặt nhiều tuần này",
+            "link": "Xem thêm",
+            "items": [
+              {
+                "name": "Phở bò đặc biệt",
+                "restaurant": "Phở Gánh Bà Tư",
+                "price": "79.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 1,2k",
+                "rating": 4.9,
+                "href": "fd-dish",
+                "image": "pho/pho-01.webp"
+              },
+              {
+                "name": "Bún chả nướng than",
+                "restaurant": "Bún Chả Hàng Than",
+                "price": "65.000₫",
+                "tone": "accent",
+                "sold": "Đã bán 980",
+                "rating": 4.8,
+                "href": "fd-dish",
+                "oldPrice": "75.000₫",
+                "image": "bun-cha/bun-cha-01.webp"
+              },
+              {
+                "name": "Cơm tấm sườn nướng",
+                "restaurant": "Cơm Tấm Sườn Cây Me",
+                "price": "59.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 2,1k",
+                "rating": 4.7,
+                "href": "fd-dish",
+                "image": "com-tam/com-tam-03.webp"
+              },
+              {
+                "name": "Bánh mì thịt nướng",
+                "restaurant": "Bánh Mì Lò Củi Hẻm 21",
+                "price": "25.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 5,4k",
+                "rating": 4.9,
+                "href": "fd-dish",
+                "image": "banh-mi/banh-mi-01.webp"
+              },
+              {
+                "name": "Trà sữa trân châu đường đen",
+                "restaurant": "Trà Sữa Mây Chiều",
+                "price": "45.000₫",
+                "tone": "chart",
+                "sold": "Đã bán 3,3k",
+                "rating": 4.6,
+                "href": "fd-dish",
+                "oldPrice": "55.000₫",
+                "image": "bubble-tea/bubble-tea-07.webp"
+              },
+              {
+                "name": "Pizza hải sản size M",
+                "restaurant": "Pizza Lửa Củi Ý Nhà",
+                "price": "149.000₫",
+                "tone": "accent",
+                "sold": "Đã bán 410",
+                "rating": 4.7,
+                "href": "fd-dish",
+                "oldPrice": "179.000₫",
+                "image": "pizza/pizza-04.webp"
+              },
+              {
+                "name": "Set sushi 12 miếng",
+                "restaurant": "Sushi Kaze",
+                "price": "189.000₫",
+                "tone": "success",
+                "sold": "Đã bán 620",
+                "rating": 4.8,
+                "href": "fd-dish",
+                "image": "sushi/sushi-01.webp"
+              },
+              {
+                "name": "Bún bò Huế giò heo",
+                "restaurant": "Bún Bò Huế Cô Hoa",
+                "price": "69.000₫",
+                "tone": "accent",
+                "sold": "Đã bán 1,5k",
+                "rating": 4.8,
+                "href": "fd-dish",
+                "image": "noodles/noodles-02.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fd-restaurant",
+      "label": "Trang quán",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Ăn Là Mê",
+              "Phở & Bún",
+              "Phở Gánh Bà Tư"
+            ]
+          },
+          {
+            "block": "fd-restaurant-head",
+            "name": "Phở Gánh Bà Tư",
+            "tone": "warning",
+            "cuisine": "Phở bò · Phở gà · Món ăn kèm",
+            "address": "45 Nguyễn Thượng Hiền, Q.3, TP.HCM",
+            "open": "Mở cửa 06:00 - 22:00",
+            "status": "Đang mở cửa",
+            "rating": 4.8,
+            "reviews": "(2,3k đánh giá)",
+            "eta": "15 - 25 phút",
+            "fee": "Miễn phí",
+            "minimum": "40.000₫",
+            "perks": [
+              "Giảm 20k đơn từ 99k",
+              "Freeship đơn từ 79k",
+              "Tặng quẩy khi đặt 2 tô"
+            ],
+            "actions": [
+              {
+                "label": "Yêu thích",
+                "icon": "Heart"
+              },
+              {
+                "label": "Đặt nhóm",
+                "icon": "Users",
+                "primary": true
+              }
+            ],
+            "image": "restaurant/restaurant-05.webp"
+          },
+          {
+            "block": "fd-popular",
+            "title": "Món nổi bật",
+            "items": [
+              {
+                "name": "Phở bò đặc biệt",
+                "restaurant": "Phở Gánh Bà Tư",
+                "price": "79.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 1,2k",
+                "rating": 4.9,
+                "href": "fd-dish",
+                "image": "pho/pho-01.webp"
+              },
+              {
+                "name": "Phở tái nạm",
+                "restaurant": "Phở Gánh Bà Tư",
+                "price": "59.000₫",
+                "tone": "accent",
+                "sold": "Đã bán 860",
+                "rating": 4.8,
+                "href": "fd-dish",
+                "image": "pho/pho-03.webp"
+              },
+              {
+                "name": "Phở sốt vang",
+                "restaurant": "Phở Gánh Bà Tư",
+                "price": "75.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 540",
+                "rating": 4.7,
+                "href": "fd-dish",
+                "image": "pho/pho-02.webp"
+              },
+              {
+                "name": "Chả giò tôm thịt",
+                "restaurant": "Phở Gánh Bà Tư",
+                "price": "35.000₫",
+                "tone": "success",
+                "sold": "Đã bán 720",
+                "rating": 4.8,
+                "href": "fd-dish",
+                "oldPrice": "39.000₫",
+                "image": "goi-cuon/goi-cuon-02.webp"
+              },
+              {
+                "name": "Phở gà ta",
+                "restaurant": "Phở Gánh Bà Tư",
+                "price": "55.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 610",
+                "rating": 4.7,
+                "href": "fd-dish",
+                "image": "noodles/noodles-01.webp"
+              },
+              {
+                "name": "Trà táo đá",
+                "restaurant": "Phở Gánh Bà Tư",
+                "price": "18.000₫",
+                "tone": "success",
+                "sold": "Đã bán 1,1k",
+                "rating": 4.6,
+                "href": "fd-dish",
+                "image": "bubble-tea/fruit-tea-01.webp"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "3:1",
+            "children": [
+              {
+                "block": "fd-menu",
+                "categories": [
+                  "Món nổi bật",
+                  "Phở bò",
+                  "Phở gà",
+                  "Ăn kèm",
+                  "Đồ uống"
+                ],
+                "active": 0,
+                "sections": [
+                  {
+                    "title": "Món nổi bật",
+                    "note": "Được gọi nhiều nhất tại quán",
+                    "dishes": [
+                      {
+                        "name": "Phở bò đặc biệt",
+                        "price": "79.000₫",
+                        "tone": "warning",
+                        "href": "fd-dish",
+                        "description": "Tái, nạm, gầu, gân và bò viên, nước dùng hầm xương 12 tiếng",
+                        "tag": "Bán chạy",
+                        "qty": 2,
+                        "image": "pho/pho-01.webp"
+                      },
+                      {
+                        "name": "Phở tái nạm",
+                        "price": "59.000₫",
+                        "tone": "accent",
+                        "href": "fd-dish",
+                        "description": "Thịt tái mềm, nạm giòn, hành lá và rau thơm",
+                        "image": "pho/pho-03.webp"
+                      },
+                      {
+                        "name": "Phở sốt vang",
+                        "price": "75.000₫",
+                        "tone": "warning",
+                        "href": "fd-dish",
+                        "description": "Bò sốt vang đậm vị ăn cùng bánh phở",
+                        "tag": "Mới",
+                        "image": "pho/pho-02.webp"
+                      },
+                      {
+                        "name": "Chả giò tôm thịt",
+                        "price": "35.000₫",
+                        "tone": "success",
+                        "href": "fd-dish",
+                        "description": "3 cuốn giòn, kèm nước chấm chua ngọt",
+                        "oldPrice": "39.000₫",
+                        "image": "goi-cuon/goi-cuon-02.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Phở bò",
+                    "dishes": [
+                      {
+                        "name": "Phở bò chín",
+                        "price": "55.000₫",
+                        "tone": "warning",
+                        "href": "fd-dish",
+                        "description": "Nạm, gầu chín mềm, nước trong",
+                        "image": "pho/pho-05.webp"
+                      },
+                      {
+                        "name": "Phở bò viên",
+                        "price": "55.000₫",
+                        "tone": "accent",
+                        "href": "fd-dish",
+                        "description": "Bò viên dai giòn tự làm",
+                        "image": "noodles/noodles-02.webp"
+                      },
+                      {
+                        "name": "Phở tô lớn thêm bánh",
+                        "price": "99.000₫",
+                        "tone": "warning",
+                        "href": "fd-dish",
+                        "description": "Tô lớn 450g bánh phở, thịt gấp đôi",
+                        "oldPrice": "109.000₫",
+                        "image": "pho/pho-03.webp"
+                      },
+                      {
+                        "name": "Phở không hành",
+                        "price": "55.000₫",
+                        "tone": "neutral",
+                        "href": "fd-dish",
+                        "description": "Dành cho người không ăn hành, ít béo",
+                        "image": "pho/pho-01.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Phở gà",
+                    "dishes": [
+                      {
+                        "name": "Phở gà ta",
+                        "price": "55.000₫",
+                        "tone": "warning",
+                        "href": "fd-dish",
+                        "description": "Gà ta xé, hành lá, lá chanh",
+                        "image": "noodles/noodles-01.webp"
+                      },
+                      {
+                        "name": "Phở gà trộn",
+                        "price": "49.000₫",
+                        "tone": "accent",
+                        "href": "fd-dish",
+                        "description": "Phở trộn sa tế, trứng cút, gà xé",
+                        "image": "noodles/noodles-04.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Ăn kèm & Đồ uống",
+                    "dishes": [
+                      {
+                        "name": "Bánh mì chấm phở (1 ổ)",
+                        "price": "8.000₫",
+                        "tone": "warning",
+                        "href": "fd-dish",
+                        "description": "Bánh mì nướng giòn nóng",
+                        "image": "banh-mi/banh-mi-03.webp"
+                      },
+                      {
+                        "name": "Trứng chần",
+                        "price": "7.000₫",
+                        "tone": "neutral",
+                        "href": "fd-dish",
+                        "description": "Trứng gà ta chần lòng đào",
+                        "image": "com-tam/com-tam-01.webp"
+                      },
+                      {
+                        "name": "Trà táo đá",
+                        "price": "18.000₫",
+                        "tone": "success",
+                        "href": "fd-dish",
+                        "description": "Chanh tươi ủ muối, ít đường",
+                        "image": "bubble-tea/fruit-tea-01.webp"
+                      },
+                      {
+                        "name": "Trà đá",
+                        "price": "5.000₫",
+                        "tone": "chart",
+                        "href": "fd-dish",
+                        "description": "Miễn phí khi dùng tại quán",
+                        "image": "bubble-tea/fruit-tea-03.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "block": "fd-cart",
+                "title": "Giỏ hàng của bạn",
+                "restaurant": "Phở Gánh Bà Tư · 3 món",
+                "compact": true,
+                "add": "Thêm món khác",
+                "addHref": "fd-restaurant",
+                "lines": [
+                  {
+                    "name": "Phở bò đặc biệt",
+                    "note": "Tô vừa, thêm trứng chần",
+                    "qty": 2,
+                    "price": "172.000₫",
+                    "tone": "warning",
+                    "image": "pho/pho-01.webp"
+                  },
+                  {
+                    "name": "Chả giò tôm thịt",
+                    "qty": 1,
+                    "price": "35.000₫",
+                    "tone": "success",
+                    "image": "goi-cuon/goi-cuon-02.webp"
+                  },
+                  {
+                    "name": "Trà táo đá",
+                    "qty": 1,
+                    "price": "18.000₫",
+                    "tone": "success",
+                    "image": "bubble-tea/fruit-tea-01.webp"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "Tạm tính",
+                    "value": "225.000₫"
+                  },
+                  {
+                    "label": "Phí giao hàng",
+                    "value": "Miễn phí",
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Tổng cộng",
+                    "value": "225.000₫",
+                    "strong": true
+                  }
+                ],
+                "cta": "Đặt món · 225.000₫",
+                "ctaHref": "fd-checkout"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fd-dish",
+      "label": "Tùy chọn món",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Ăn Là Mê",
+              "Phở Gánh Bà Tư",
+              "Phở bò đặc biệt"
+            ]
+          },
+          {
+            "block": "fd-dish",
+            "name": "Phở bò đặc biệt",
+            "description": "Tái, nạm, gầu, gân và bò viên trên nền nước dùng hầm xương 12 tiếng, ăn kèm hành lá, rau thơm và chanh ớt.",
+            "price": "79.000₫",
+            "tone": "warning",
+            "rating": 4.9,
+            "sold": "Đã bán 1,2k",
+            "tags": [
+              "Bán chạy",
+              "Không bột ngọt"
+            ],
+            "groups": [
+              {
+                "title": "Chọn kích cỡ",
+                "hint": "Chọn 1 loại",
+                "kind": "radio",
+                "required": true,
+                "options": [
+                  {
+                    "label": "Tô nhỏ (350g)"
+                  },
+                  {
+                    "label": "Tô vừa (450g)",
+                    "price": "+10.000₫",
+                    "selected": true
+                  },
+                  {
+                    "label": "Tô lớn (600g)",
+                    "price": "+20.000₫"
+                  }
+                ]
+              },
+              {
+                "title": "Thêm topping",
+                "hint": "Chọn tối đa 3 món",
+                "kind": "check",
+                "options": [
+                  {
+                    "label": "Thêm thịt tái",
+                    "price": "+20.000₫"
+                  },
+                  {
+                    "label": "Trứng chần lòng đào",
+                    "price": "+7.000₫",
+                    "selected": true
+                  },
+                  {
+                    "label": "Quẩy giòn",
+                    "price": "+8.000₫",
+                    "selected": true
+                  },
+                  {
+                    "label": "Hành tây ngâm giấm",
+                    "price": "Miễn phí"
+                  }
+                ]
+              },
+              {
+                "title": "Độ cay",
+                "hint": "Chọn 1 mức",
+                "kind": "radio",
+                "options": [
+                  {
+                    "label": "Không cay"
+                  },
+                  {
+                    "label": "Ít cay",
+                    "selected": true
+                  },
+                  {
+                    "label": "Cay vừa"
+                  },
+                  {
+                    "label": "Cay nhiều"
+                  }
+                ]
+              }
+            ],
+            "notes": "Ví dụ: không hành, nước dùng riêng...",
+            "qty": 2,
+            "cta": "Thêm vào giỏ · 188.000₫",
+            "ctaHref": "fd-restaurant",
+            "close": "Quay lại quán",
+            "closeHref": "fd-restaurant",
+            "image": "pho/pho-01.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fd-checkout",
+      "label": "Giỏ hàng & thanh toán",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Giỏ hàng",
+              "Thanh toán",
+              "Theo dõi đơn"
+            ],
+            "current": 1
+          },
+          {
+            "block": "row",
+            "widths": "1:1:1",
+            "children": [
+              {
+                "block": "address",
+                "title": "Giao đến",
+                "name": "Nguyễn Minh An",
+                "phone": "0903 123 456",
+                "address": "12 Lê Lợi, P. Bến Nghé, Q.1, TP.HCM · Tòa Sunrise, tầng 7",
+                "tag": "Văn phòng",
+                "change": "Đổi"
+              },
+              {
+                "block": "payment",
+                "title": "Thời gian giao",
+                "items": [
+                  {
+                    "label": "Giao ngay",
+                    "hint": "Dự kiến 15 - 25 phút",
+                    "selected": true,
+                    "icon": "Zap"
+                  },
+                  {
+                    "label": "Hẹn giờ",
+                    "hint": "Chọn khung giờ hôm nay",
+                    "icon": "Clock"
+                  },
+                  {
+                    "label": "Nhận tại quán",
+                    "hint": "Không mất phí giao",
+                    "icon": "Store"
+                  }
+                ]
+              },
+              {
+                "block": "payment",
+                "title": "Phương thức thanh toán",
+                "items": [
+                  {
+                    "label": "Ví MeoPay",
+                    "hint": "Số dư 540.000₫",
+                    "selected": true,
+                    "icon": "Wallet"
+                  },
+                  {
+                    "label": "Thẻ •••• 4821",
+                    "hint": "Visa, hết hạn 09/28",
+                    "icon": "CreditCard"
+                  },
+                  {
+                    "label": "Tiền mặt",
+                    "hint": "Trả khi nhận hàng",
+                    "icon": "Banknote"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "fd-cart",
+                "title": "Món đã chọn",
+                "restaurant": "Phở Gánh Bà Tư · 45 Nguyễn Thượng Hiền, Q.3",
+                "add": "Thêm món",
+                "addHref": "fd-restaurant",
+                "lines": [
+                  {
+                    "name": "Phở bò đặc biệt",
+                    "note": "Tô vừa · Trứng chần, quẩy · Ít cay",
+                    "qty": 2,
+                    "price": "188.000₫",
+                    "tone": "warning",
+                    "href": "fd-dish",
+                    "image": "pho/pho-01.webp"
+                  },
+                  {
+                    "name": "Chả giò tôm thịt",
+                    "note": "3 cuốn · Thêm nước chấm",
+                    "qty": 1,
+                    "price": "35.000₫",
+                    "tone": "success",
+                    "image": "goi-cuon/goi-cuon-02.webp"
+                  },
+                  {
+                    "name": "Trà táo đá",
+                    "note": "Ít đường, ít đá",
+                    "qty": 1,
+                    "price": "18.000₫",
+                    "tone": "success",
+                    "image": "bubble-tea/fruit-tea-01.webp"
+                  }
+                ]
+              },
+              {
+                "block": "fd-cart",
+                "title": "Tóm tắt đơn hàng",
+                "lines": [],
+                "coupon": "Mã EMLAN30: giảm 30.000₫",
+                "rows": [
+                  {
+                    "label": "Tạm tính (4 món)",
+                    "value": "241.000₫"
+                  },
+                  {
+                    "label": "Phí giao hàng",
+                    "value": "12.000₫"
+                  },
+                  {
+                    "label": "Phí dịch vụ",
+                    "value": "3.000₫"
+                  },
+                  {
+                    "label": "Giảm giá EMLAN30",
+                    "value": "-30.000₫",
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Tổng cộng",
+                    "value": "226.000₫",
+                    "strong": true
+                  }
+                ],
+                "note": "Bằng việc đặt món, bạn đồng ý với điều khoản sử dụng của Ăn Là Mê.",
+                "cta": "Đặt đơn · 226.000₫",
+                "ctaHref": "fd-tracking"
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "accent",
+            "icon": "ShieldCheck",
+            "title": "Thanh toán an toàn",
+            "description": "Kiểm tra địa chỉ giao, món đã chọn và tổng tiền trước khi đặt món.",
+            "effect": {
+              "kind": "ui-lock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fd-tracking",
+      "label": "Theo dõi đơn",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Đơn #AL-20418",
+            "description": "Phở Gánh Bà Tư · đặt lúc 11:42 hôm nay",
+            "actions": [
+              {
+                "label": "Trợ giúp",
+                "icon": "LifeBuoy",
+                "variant": "outline"
+              },
+              {
+                "label": "Hủy đơn",
+                "variant": "ghost"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "fd-tracker",
+                "status": "Tài xế đang trên đường",
+                "eta": "Còn 8 phút",
+                "etaNote": "Dự kiến đến lúc 12:05, cách bạn 1,4 km",
+                "steps": [
+                  {
+                    "label": "Đã nhận đơn",
+                    "icon": "ReceiptText",
+                    "done": true
+                  },
+                  {
+                    "label": "Quán đang nấu",
+                    "icon": "ChefHat",
+                    "done": true
+                  },
+                  {
+                    "label": "Tài xế lấy món",
+                    "icon": "Store",
+                    "done": true
+                  },
+                  {
+                    "label": "Đang giao",
+                    "icon": "Bike",
+                    "current": true
+                  },
+                  {
+                    "label": "Đã đến nơi",
+                    "icon": "MapPin"
+                  }
+                ],
+                "route": {
+                  "from": "Phở Gánh Bà Tư",
+                  "to": "Nhà bạn",
+                  "distance": "1,4 km còn lại"
+                },
+                "map": "map/ho-chi-minh.webp"
+              },
+              {
+                "block": "tracking",
+                "title": "Tiến trình",
+                "steps": [
+                  {
+                    "title": "Tài xế đang giao",
+                    "time": "12:00",
+                    "note": "Cách bạn 1,4 km",
+                    "current": true
+                  },
+                  {
+                    "title": "Tài xế đã lấy món",
+                    "time": "11:58",
+                    "done": true
+                  },
+                  {
+                    "title": "Quán đã nấu xong",
+                    "time": "11:56",
+                    "done": true
+                  },
+                  {
+                    "title": "Quán xác nhận đơn",
+                    "time": "11:44",
+                    "done": true
+                  },
+                  {
+                    "title": "Đặt đơn thành công",
+                    "time": "11:42",
+                    "done": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1:1",
+            "children": [
+              {
+                "block": "fd-courier",
+                "name": "Trần Quốc Bảo",
+                "vehicle": "Honda Vision xanh",
+                "plate": "59X1 - 482.17",
+                "rating": 4.9,
+                "trips": "1.284 chuyến",
+                "note": "Tài xế đã lấy món lúc 11:58 và đang đi trên đường Lê Lợi.",
+                "actions": [
+                  {
+                    "label": "Gọi",
+                    "icon": "Phone",
+                    "primary": true
+                  },
+                  {
+                    "label": "Nhắn tin",
+                    "icon": "MessageCircle"
+                  }
+                ],
+                "image": "portrait-man/portrait-man-06.webp"
+              },
+              {
+                "block": "fd-cart",
+                "title": "Tóm tắt đơn",
+                "restaurant": "Phở Gánh Bà Tư",
+                "compact": true,
+                "lines": [
+                  {
+                    "name": "Phở bò đặc biệt",
+                    "note": "Tô vừa, thêm trứng chần",
+                    "qty": 2,
+                    "price": "188.000₫",
+                    "tone": "warning",
+                    "image": "pho/pho-01.webp"
+                  },
+                  {
+                    "name": "Chả giò tôm thịt",
+                    "qty": 1,
+                    "price": "35.000₫",
+                    "tone": "success",
+                    "image": "goi-cuon/goi-cuon-02.webp"
+                  },
+                  {
+                    "name": "Trà táo đá",
+                    "qty": 1,
+                    "price": "18.000₫",
+                    "tone": "success",
+                    "image": "bubble-tea/fruit-tea-01.webp"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "Phí giao hàng",
+                    "value": "12.000₫"
+                  },
+                  {
+                    "label": "Giảm giá EMLAN30",
+                    "value": "-30.000₫",
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Tổng cộng",
+                    "value": "226.000₫",
+                    "strong": true
+                  }
+                ]
+              },
+              {
+                "block": "kv",
+                "title": "Thông tin giao hàng",
+                "items": [
+                  {
+                    "label": "Người nhận",
+                    "value": "Nguyễn Minh An"
+                  },
+                  {
+                    "label": "Số điện thoại",
+                    "value": "0903 123 456"
+                  },
+                  {
+                    "label": "Địa chỉ",
+                    "value": "12 Lê Lợi, Q.1, TP.HCM"
+                  },
+                  {
+                    "label": "Thanh toán",
+                    "value": "Ví MeoPay"
+                  },
+                  {
+                    "label": "Ghi chú",
+                    "value": "Gọi khi đến tòa nhà"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fd-orders",
+      "label": "Lịch sử đơn",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:4",
+            "children": [
+              {
+                "block": "account-menu",
+                "user": {
+                  "name": "minh.an",
+                  "sub": "Thành viên Bạc · 1.240 xu",
+                  "image": "portrait-woman/portrait-woman-08.webp"
+                },
+                "items": [
+                  {
+                    "label": "Đơn hàng",
+                    "icon": "Receipt",
+                    "active": true,
+                    "href": "fd-orders"
+                  },
+                  {
+                    "label": "Quán yêu thích",
+                    "icon": "Heart",
+                    "badge": "12"
+                  },
+                  {
+                    "label": "Địa chỉ đã lưu",
+                    "icon": "MapPin"
+                  },
+                  {
+                    "label": "Ví ưu đãi",
+                    "icon": "Ticket",
+                    "href": "fd-promos"
+                  },
+                  {
+                    "label": "Thanh toán",
+                    "icon": "CreditCard"
+                  },
+                  {
+                    "label": "Trợ giúp",
+                    "icon": "LifeBuoy"
+                  }
+                ]
+              },
+              {
+                "block": "order-cards",
+                "tabs": {
+                  "items": [
+                    "Tất cả",
+                    "Đang giao",
+                    "Đã giao",
+                    "Đã hủy"
+                  ],
+                  "active": 0
+                },
+                "search": "Tìm theo tên quán hoặc món ăn",
+                "orders": [
+                  {
+                    "shop": "Phở Gánh Bà Tư",
+                    "status": "Đang giao",
+                    "statusTone": "accent",
+                    "lines": [
+                      {
+                        "name": "Phở bò đặc biệt",
+                        "variant": "Tô vừa, thêm trứng chần",
+                        "price": "79.000",
+                        "qty": 2,
+                        "tone": "warning",
+                        "href": "fd-dish",
+                        "image": "pho/pho-01.webp"
+                      },
+                      {
+                        "name": "Chả giò tôm thịt",
+                        "variant": "3 cuốn",
+                        "price": "35.000",
+                        "qty": 1,
+                        "tone": "success",
+                        "href": "fd-dish",
+                        "image": "goi-cuon/goi-cuon-02.webp"
+                      }
+                    ],
+                    "total": "226.000₫",
+                    "actions": [
+                      {
+                        "label": "Theo dõi đơn",
+                        "primary": true,
+                        "href": "fd-tracking"
+                      }
+                    ],
+                    "caption": "Tài xế còn cách bạn 1,4 km"
+                  },
+                  {
+                    "shop": "Cơm Tấm Sườn Cây Me",
+                    "status": "Đã giao",
+                    "statusTone": "success",
+                    "lines": [
+                      {
+                        "name": "Cơm tấm sườn nướng",
+                        "variant": "Thêm trứng ốp la",
+                        "price": "59.000",
+                        "qty": 1,
+                        "tone": "warning",
+                        "href": "fd-dish",
+                        "image": "com-tam/com-tam-03.webp"
+                      },
+                      {
+                        "name": "Canh khổ qua",
+                        "variant": "Phần nhỏ",
+                        "price": "15.000",
+                        "qty": 1,
+                        "tone": "success",
+                        "href": "fd-dish",
+                        "image": "pho/pho-05.webp"
+                      }
+                    ],
+                    "total": "86.000₫",
+                    "actions": [
+                      {
+                        "label": "Đặt lại",
+                        "primary": true,
+                        "href": "fd-restaurant"
+                      },
+                      {
+                        "label": "Đánh giá",
+                        "href": "fd-restaurant"
+                      }
+                    ],
+                    "caption": "Giao lúc 12:14 · 24/11/2026"
+                  },
+                  {
+                    "shop": "Trà Sữa Mây Chiều",
+                    "status": "Đã giao",
+                    "statusTone": "success",
+                    "lines": [
+                      {
+                        "name": "Trà sữa trân châu đường đen",
+                        "variant": "Size L, 50% đường",
+                        "price": "45.000",
+                        "qty": 2,
+                        "tone": "chart",
+                        "href": "fd-dish",
+                        "image": "bubble-tea/bubble-tea-07.webp"
+                      }
+                    ],
+                    "total": "102.000₫",
+                    "actions": [
+                      {
+                        "label": "Đặt lại",
+                        "primary": true,
+                        "href": "fd-restaurant"
+                      }
+                    ],
+                    "caption": "Giao lúc 15:32 · 21/11/2026"
+                  },
+                  {
+                    "shop": "Pizza Lửa Củi Ý Nhà",
+                    "status": "Đã hủy",
+                    "statusTone": "neutral",
+                    "lines": [
+                      {
+                        "name": "Pizza hải sản size M",
+                        "variant": "Đế mỏng",
+                        "price": "149.000",
+                        "qty": 1,
+                        "tone": "accent",
+                        "href": "fd-dish",
+                        "image": "pizza/pizza-04.webp"
+                      }
+                    ],
+                    "total": "167.000₫",
+                    "actions": [
+                      {
+                        "label": "Đặt lại",
+                        "href": "fd-restaurant"
+                      }
+                    ],
+                    "caption": "Quán hết nguyên liệu · đã hoàn tiền vào ví"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fd-promos",
+      "label": "Ưu đãi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Ưu đãi & mã giảm giá",
+            "description": "Lưu mã trước, dùng khi thanh toán. Mỗi đơn áp dụng một mã giảm giá và một mã freeship."
+          },
+          {
+            "block": "tabs",
+            "items": [
+              "Tất cả",
+              "Freeship",
+              "Giảm giá món",
+              "Thanh toán ví",
+              "Sắp hết hạn"
+            ],
+            "active": 0
+          },
+          {
+            "block": "vouchers",
+            "items": [
+              {
+                "value": "Giảm 30.000₫",
+                "condition": "Đơn từ 129.000₫, mọi quán",
+                "expires": "HSD 30/11/2026",
+                "action": "Lưu mã",
+                "tag": "GIẢM GIÁ"
+              },
+              {
+                "value": "Freeship 0₫",
+                "condition": "Đơn từ 79.000₫, quãng đường tới 5 km",
+                "expires": "HSD 05/12/2026",
+                "action": "Lưu mã",
+                "tag": "FREESHIP"
+              },
+              {
+                "value": "Giảm 15%",
+                "condition": "Tối đa 40.000₫, thanh toán bằng ví",
+                "expires": "HSD 15/12/2026",
+                "action": "Lưu mã",
+                "tag": "VÍ ĐIỆN TỬ"
+              },
+              {
+                "value": "Giảm 20.000₫",
+                "condition": "Đơn đầu tiên của bạn",
+                "expires": "HSD 31/12/2026",
+                "action": "Lưu mã",
+                "tag": "KHÁCH MỚI"
+              },
+              {
+                "value": "Mua 1 tặng 1",
+                "condition": "Trà sữa & cà phê, khung giờ 14:00 - 17:00",
+                "expires": "HSD 30/11/2026",
+                "action": "Lưu mã",
+                "tag": "ĐỒ UỐNG"
+              },
+              {
+                "value": "Hoàn 10% xu",
+                "condition": "Đơn từ 150.000₫, tối đa 25.000 xu",
+                "expires": "HSD 20/12/2026",
+                "action": "Lưu mã",
+                "tag": "HOÀN XU"
+              }
+            ]
+          },
+          {
+            "block": "banner",
+            "tone": "success",
+            "icon": "PiggyBank",
+            "title": "Tháng này bạn đã tiết kiệm 126.000₫",
+            "description": "Dùng thêm 2 mã nữa để nhận huy hiệu Thực khách tiết kiệm.",
+            "effect": {
+              "kind": "savings-coins"
+            }
+          },
+          {
+            "block": "fd-collections",
+            "title": "Khuyến mãi theo bữa",
+            "items": [
+              {
+                "title": "Giảm 50% bữa sáng",
+                "subtitle": "06:00 - 09:00",
+                "tone": "warning",
+                "href": "fd-search",
+                "images": [
+                  "banh-mi/banh-mi-01.webp",
+                  "coffee/coffee-04.webp",
+                  "breakfast/breakfast-03.webp"
+                ]
+              },
+              {
+                "title": "Combo trưa 69k",
+                "subtitle": "11:00 - 13:30",
+                "tone": "accent",
+                "href": "fd-search",
+                "images": [
+                  "com-tam/com-tam-05.webp",
+                  "com-tam/com-tam-01.webp",
+                  "pho/pho-05.webp"
+                ]
+              },
+              {
+                "title": "Trà chiều mua 1 tặng 1",
+                "subtitle": "14:00 - 17:00",
+                "tone": "chart",
+                "href": "fd-search",
+                "images": [
+                  "bubble-tea/bubble-tea-04.webp",
+                  "bubble-tea/bubble-tea-05.webp",
+                  "bubble-tea/fruit-tea-03.webp"
+                ]
+              },
+              {
+                "title": "Đêm muộn giảm 20%",
+                "subtitle": "21:00 - 01:00",
+                "tone": "success",
+                "href": "fd-search",
+                "images": [
+                  "lau/lau-01.webp",
+                  "fried-chicken/fried-chicken-06.webp",
+                  "pho/pho-02.webp"
+                ]
+              }
+            ]
+          },
+          {
+            "block": "fd-restaurants",
+            "title": "Quán đang giảm giá",
+            "link": "Xem tất cả",
+            "columns": 4,
+            "items": [
+              {
+                "name": "Phở Gánh Bà Tư",
+                "cuisine": "Phở bò · Phở gà",
+                "tone": "warning",
+                "rating": 4.8,
+                "reviews": "(2,3k)",
+                "eta": "15 phút",
+                "distance": "0,8 km",
+                "fee": "Miễn phí",
+                "href": "fd-restaurant",
+                "promo": "Giảm 20k đơn từ 99k",
+                "tags": [
+                  "Giao nhanh"
+                ],
+                "image": "pho/pho-01.webp"
+              },
+              {
+                "name": "Pizza Lửa Củi Ý Nhà",
+                "cuisine": "Pizza · Mì Ý",
+                "tone": "accent",
+                "rating": 4.6,
+                "reviews": "(980)",
+                "eta": "28 phút",
+                "distance": "2,4 km",
+                "fee": "18.000₫",
+                "href": "fd-restaurant",
+                "promo": "Giảm 30k",
+                "image": "pizza/pizza-01.webp"
+              },
+              {
+                "name": "Cơm Tấm Sườn Cây Me",
+                "cuisine": "Cơm tấm · Cơm gà",
+                "tone": "warning",
+                "rating": 4.6,
+                "reviews": "(3,1k)",
+                "eta": "18 phút",
+                "distance": "1,0 km",
+                "fee": "8.000₫",
+                "href": "fd-restaurant",
+                "promo": "Giảm 15%",
+                "tags": [
+                  "Bán chạy"
+                ],
+                "image": "com-tam/com-tam-02.webp"
+              },
+              {
+                "name": "Bếp Chay Hoa Sen",
+                "cuisine": "Món chay · Cơm chay",
+                "tone": "success",
+                "rating": 4.9,
+                "reviews": "(640)",
+                "eta": "24 phút",
+                "distance": "1,9 km",
+                "fee": "12.000₫",
+                "href": "fd-restaurant",
+                "promo": "Giảm 10%",
+                "image": "salad/salad-03.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fd-search",
+      "label": "Kết quả tìm kiếm",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "crumbs",
+            "items": [
+              "Ăn Là Mê",
+              "Tìm kiếm",
+              "bún chả"
+            ]
+          },
+          {
+            "block": "heading",
+            "title": "Kết quả cho \"bún chả\"",
+            "description": "24 quán giao đến 12 Lê Lợi, Quận 1",
+            "effect": {
+              "kind": "steam-bowl"
+            }
+          },
+          {
+            "block": "chips",
+            "items": [
+              "Tất cả",
+              "Gần nhất",
+              "Đánh giá cao",
+              "Freeship",
+              "Đang giảm giá",
+              "Đang mở cửa"
+            ],
+            "active": 0
+          },
+          {
+            "block": "row",
+            "widths": "1:3",
+            "children": [
+              {
+                "block": "facets",
+                "groups": [
+                  {
+                    "title": "Loại món",
+                    "options": [
+                      {
+                        "label": "Bún chả",
+                        "count": 24,
+                        "checked": true
+                      },
+                      {
+                        "label": "Nem rán",
+                        "count": 18
+                      },
+                      {
+                        "label": "Bún đậu mắm tôm",
+                        "count": 11
+                      },
+                      {
+                        "label": "Bún thịt nướng",
+                        "count": 9
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Giao trong",
+                    "options": [
+                      {
+                        "label": "Dưới 15 phút",
+                        "count": 6
+                      },
+                      {
+                        "label": "15 - 30 phút",
+                        "count": 14,
+                        "checked": true
+                      },
+                      {
+                        "label": "Trên 30 phút",
+                        "count": 4
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Ưu đãi",
+                    "options": [
+                      {
+                        "label": "Freeship",
+                        "count": 9
+                      },
+                      {
+                        "label": "Giảm giá",
+                        "count": 13
+                      },
+                      {
+                        "label": "Voucher quán",
+                        "count": 7
+                      }
+                    ]
+                  }
+                ],
+                "price": {
+                  "title": "Mức giá",
+                  "min": "₫ TỪ",
+                  "max": "₫ ĐẾN",
+                  "from": 10,
+                  "to": 60
+                }
+              },
+              {
+                "block": "fd-restaurants",
+                "layout": "list",
+                "columns": 2,
+                "items": [
+                  {
+                    "name": "Bún Chả Hàng Than",
+                    "cuisine": "Bún chả · Nem rán",
+                    "tone": "accent",
+                    "rating": 4.7,
+                    "reviews": "(1,8k)",
+                    "eta": "20 phút",
+                    "distance": "1,2 km",
+                    "fee": "12.000₫",
+                    "href": "fd-restaurant",
+                    "promo": "Freeship",
+                    "image": "bun-cha/bun-cha-01.webp"
+                  },
+                  {
+                    "name": "Bún Chả Phố Cổ 1989",
+                    "cuisine": "Bún chả · Bún đậu",
+                    "tone": "warning",
+                    "rating": 4.6,
+                    "reviews": "(1,1k)",
+                    "eta": "24 phút",
+                    "distance": "1,8 km",
+                    "fee": "12.000₫",
+                    "href": "fd-restaurant",
+                    "promo": "Giảm 10k",
+                    "image": "restaurant/restaurant-05.webp"
+                  },
+                  {
+                    "name": "Chả Cá Cô Lan",
+                    "cuisine": "Bún chả cá · Chả cá",
+                    "tone": "chart",
+                    "rating": 4.5,
+                    "reviews": "(720)",
+                    "eta": "19 phút",
+                    "distance": "1,3 km",
+                    "fee": "10.000₫",
+                    "href": "fd-restaurant",
+                    "image": "seafood/seafood-02.webp"
+                  },
+                  {
+                    "name": "Nem Nướng Bếp Nhà",
+                    "cuisine": "Nem nướng · Bún",
+                    "tone": "accent",
+                    "rating": 4.7,
+                    "reviews": "(1,6k)",
+                    "eta": "21 phút",
+                    "distance": "1,5 km",
+                    "fee": "Miễn phí",
+                    "href": "fd-restaurant",
+                    "promo": "Freeship",
+                    "image": "goi-cuon/goi-cuon-01.webp"
+                  },
+                  {
+                    "name": "Bún Thịt Nướng Ba Miền",
+                    "cuisine": "Bún thịt nướng",
+                    "tone": "warning",
+                    "rating": 4.4,
+                    "reviews": "(430)",
+                    "eta": "26 phút",
+                    "distance": "2,2 km",
+                    "fee": "15.000₫",
+                    "href": "fd-restaurant",
+                    "closed": "Mở lúc 10:00",
+                    "image": "noodles/noodles-04.webp"
+                  },
+                  {
+                    "name": "Bún Chả Quán Hẻm",
+                    "cuisine": "Bún chả · Nem",
+                    "tone": "success",
+                    "rating": 4.8,
+                    "reviews": "(2,0k)",
+                    "eta": "17 phút",
+                    "distance": "1,0 km",
+                    "fee": "8.000₫",
+                    "href": "fd-restaurant",
+                    "promo": "Giảm 15%",
+                    "image": "restaurant/restaurant-06.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "fd-popular",
+            "title": "Món bún chả được đặt nhiều",
+            "items": [
+              {
+                "name": "Bún chả nướng than",
+                "restaurant": "Bún Chả Hàng Than",
+                "price": "65.000₫",
+                "tone": "accent",
+                "sold": "Đã bán 980",
+                "rating": 4.8,
+                "href": "fd-dish",
+                "oldPrice": "75.000₫",
+                "image": "bun-cha/bun-cha-01.webp"
+              },
+              {
+                "name": "Bún chả nem rán",
+                "restaurant": "Bún Chả Phố Cổ 1989",
+                "price": "69.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 740",
+                "rating": 4.6,
+                "href": "fd-dish",
+                "image": "goi-cuon/goi-cuon-02.webp"
+              },
+              {
+                "name": "Bún chả suất đầy đủ",
+                "restaurant": "Bún Chả Quán Hẻm",
+                "price": "75.000₫",
+                "tone": "success",
+                "sold": "Đã bán 1,3k",
+                "rating": 4.8,
+                "href": "fd-dish",
+                "oldPrice": "85.000₫",
+                "image": "goi-cuon/goi-cuon-01.webp"
+              },
+              {
+                "name": "Nem rán (5 cái)",
+                "restaurant": "Bún Chả Hàng Than",
+                "price": "40.000₫",
+                "tone": "accent",
+                "sold": "Đã bán 2,2k",
+                "rating": 4.7,
+                "href": "fd-dish",
+                "image": "goi-cuon/goi-cuon-03.webp"
+              },
+              {
+                "name": "Bún đậu mắm tôm",
+                "restaurant": "Bún Chả Phố Cổ 1989",
+                "price": "65.000₫",
+                "tone": "success",
+                "sold": "Đã bán 520",
+                "rating": 4.5,
+                "href": "fd-dish",
+                "image": "noodles/noodles-04.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fd-cart-empty",
+      "label": "Giỏ hàng trống",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-09"
+      ],
+      "data": {
+        "app": "Ăn Là Mê",
+        "blocks": [
+          {
+            "block": "empty",
+            "icon": "ShoppingBag",
+            "title": "Giỏ hàng đang trống",
+            "description": "Bạn chưa chọn món nào. Khám phá quán ngon gần bạn và đặt một bữa thật ngon.",
+            "action": "Khám phá quán ngon",
+            "effect": {
+              "kind": "ui-empty-box"
+            }
+          },
+          {
+            "block": "fd-restaurants",
+            "title": "Gợi ý cho bữa này",
+            "link": "Xem tất cả",
+            "columns": 4,
+            "items": [
+              {
+                "name": "Bánh Mì Lò Củi Hẻm 21",
+                "cuisine": "Bánh mì · Xôi",
+                "tone": "warning",
+                "rating": 4.9,
+                "reviews": "(5,2k)",
+                "eta": "10 phút",
+                "distance": "0,5 km",
+                "fee": "Miễn phí",
+                "href": "fd-restaurant",
+                "tags": [
+                  "Giòn nóng"
+                ],
+                "image": "banh-mi/banh-mi-04.webp"
+              },
+              {
+                "name": "Phở Gánh Bà Tư",
+                "cuisine": "Phở bò · Phở gà",
+                "tone": "warning",
+                "rating": 4.8,
+                "reviews": "(2,3k)",
+                "eta": "15 phút",
+                "distance": "0,8 km",
+                "fee": "Miễn phí",
+                "href": "fd-restaurant",
+                "promo": "Giảm 20k đơn từ 99k",
+                "tags": [
+                  "Giao nhanh"
+                ],
+                "image": "pho/pho-01.webp"
+              },
+              {
+                "name": "Gà Rán Giòn Tan",
+                "cuisine": "Gà rán · Burger",
+                "tone": "warning",
+                "rating": 4.4,
+                "reviews": "(2,6k)",
+                "eta": "25 phút",
+                "distance": "2,0 km",
+                "fee": "15.000₫",
+                "href": "fd-restaurant",
+                "promo": "Combo 99k",
+                "image": "fried-chicken/fried-chicken-03.webp"
+              },
+              {
+                "name": "Cà Phê Muối Hẻm Xanh",
+                "cuisine": "Cà phê · Bánh ngọt",
+                "tone": "neutral",
+                "rating": 4.7,
+                "reviews": "(3,4k)",
+                "eta": "9 phút",
+                "distance": "0,4 km",
+                "fee": "8.000₫",
+                "href": "fd-restaurant",
+                "tags": [
+                  "Yên tĩnh"
+                ],
+                "image": "coffee/coffee-02.webp"
+              }
+            ]
+          },
+          {
+            "block": "fd-popular",
+            "title": "Món bạn từng đặt",
+            "items": [
+              {
+                "name": "Phở bò đặc biệt",
+                "restaurant": "Phở Gánh Bà Tư",
+                "price": "79.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 1,2k",
+                "rating": 4.9,
+                "href": "fd-dish",
+                "image": "pho/pho-01.webp"
+              },
+              {
+                "name": "Bún chả nướng than",
+                "restaurant": "Bún Chả Hàng Than",
+                "price": "65.000₫",
+                "tone": "accent",
+                "sold": "Đã bán 980",
+                "rating": 4.8,
+                "href": "fd-dish",
+                "oldPrice": "75.000₫",
+                "image": "bun-cha/bun-cha-01.webp"
+              },
+              {
+                "name": "Cơm tấm sườn nướng",
+                "restaurant": "Cơm Tấm Sườn Cây Me",
+                "price": "59.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 2,1k",
+                "rating": 4.7,
+                "href": "fd-dish",
+                "image": "com-tam/com-tam-03.webp"
+              },
+              {
+                "name": "Bánh mì thịt nướng",
+                "restaurant": "Bánh Mì Lò Củi Hẻm 21",
+                "price": "25.000₫",
+                "tone": "warning",
+                "sold": "Đã bán 5,4k",
+                "rating": 4.9,
+                "href": "fd-dish",
+                "image": "banh-mi/banh-mi-01.webp"
+              },
+              {
+                "name": "Trà sữa trân châu đường đen",
+                "restaurant": "Trà Sữa Mây Chiều",
+                "price": "45.000₫",
+                "tone": "chart",
+                "sold": "Đã bán 3,3k",
+                "rating": 4.6,
+                "href": "fd-dish",
+                "oldPrice": "55.000₫",
+                "image": "bubble-tea/bubble-tea-07.webp"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

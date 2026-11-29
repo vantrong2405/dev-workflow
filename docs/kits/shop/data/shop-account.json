@@ -1,0 +1,99 @@
+{
+  "app": "Chợ Xinh",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "1:5",
+      "children": [
+        {
+          "block": "account-menu",
+          "user": {
+            "name": "minh.an",
+            "sub": "Sửa hồ sơ",
+            "image": "portrait-man/portrait-man-04.webp"
+          },
+          "items": [
+            {
+              "label": "Tài khoản của tôi",
+              "icon": "User",
+              "active": true,
+              "href": "shop-account"
+            },
+            {
+              "label": "Đơn mua",
+              "icon": "Receipt",
+              "active": false,
+              "href": "shop-orders"
+            },
+            {
+              "label": "Thông báo",
+              "icon": "Bell",
+              "badge": "5"
+            },
+            {
+              "label": "Kho voucher",
+              "icon": "Ticket",
+              "active": false,
+              "href": "shop-vouchers"
+            },
+            {
+              "label": "Điểm thưởng",
+              "icon": "Banknote"
+            }
+          ]
+        },
+        {
+          "block": "fields",
+          "icon": "User",
+          "title": "Hồ sơ của tôi",
+          "description": "Quản lý thông tin hồ sơ để bảo mật tài khoản",
+          "columns": 2,
+          "fields": [
+            {
+              "label": "Tên đăng nhập",
+              "kind": "input",
+              "value": "minh.an"
+            },
+            {
+              "label": "Tên",
+              "kind": "input",
+              "value": "Nguyễn Minh An"
+            },
+            {
+              "label": "Email",
+              "kind": "input",
+              "value": "an***@gmail.com"
+            },
+            {
+              "label": "Số điện thoại",
+              "kind": "input",
+              "value": "********67"
+            },
+            {
+              "label": "Giới tính",
+              "kind": "select",
+              "value": "Nam"
+            },
+            {
+              "label": "Ngày sinh",
+              "kind": "input",
+              "value": "15/08/1996"
+            },
+            {
+              "label": "Địa chỉ giao hàng mặc định",
+              "kind": "textarea",
+              "value": "25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+              "span": 2
+            }
+          ],
+          "actions": [
+            {
+              "label": "Lưu",
+              "variant": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "file": "boutique/boutique-01.webp",
+  "set": "boutique",
+  "pexels": 17619969,
+  "url": "https://www.pexels.com/photo/17619969/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "boutique/boutique-02.webp",
+  "set": "boutique",
+  "pexels": 6010287,
+  "url": "https://www.pexels.com/photo/6010287/",
+  "w": 1200,
+  "h": 1800
+ },
+ {
+  "file": "boutique/boutique-03.webp",
+  "set": "boutique",
+  "pexels": 5029310,
+  "url": "https://www.pexels.com/photo/5029310/",
+  "w": 1200,
+  "h": 808
+ },
+ {
+  "file": "boutique/boutique-04.webp",
+  "set": "boutique",
+  "pexels": 2394446,
+  "url": "https://www.pexels.com/photo/2394446/",
+  "w": 1200,
+  "h": 1526
+ }
+]

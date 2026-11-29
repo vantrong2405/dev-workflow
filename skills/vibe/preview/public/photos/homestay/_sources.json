@@ -1,0 +1,42 @@
+[
+ {
+  "file": "homestay/homestay-01.webp",
+  "set": "homestay",
+  "pexels": 15692775,
+  "url": "https://www.pexels.com/photo/15692775/",
+  "w": 1200,
+  "h": 1800
+ },
+ {
+  "file": "homestay/homestay-02.webp",
+  "set": "homestay",
+  "pexels": 34443387,
+  "url": "https://www.pexels.com/photo/34443387/",
+  "w": 1200,
+  "h": 1600
+ },
+ {
+  "file": "homestay/homestay-03.webp",
+  "set": "homestay",
+  "pexels": 30708776,
+  "url": "https://www.pexels.com/photo/30708776/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "homestay/homestay-04.webp",
+  "set": "homestay",
+  "pexels": 14465274,
+  "url": "https://www.pexels.com/photo/14465274/",
+  "w": 1200,
+  "h": 1800
+ },
+ {
+  "file": "homestay/homestay-05.webp",
+  "set": "homestay",
+  "pexels": 14025907,
+  "url": "https://www.pexels.com/photo/14025907/",
+  "w": 1200,
+  "h": 801
+ }
+]

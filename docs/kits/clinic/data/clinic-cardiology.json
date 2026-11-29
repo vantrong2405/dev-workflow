@@ -1,0 +1,43 @@
+{
+  "app": "An Mạch",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Tim mạch",
+      "description": "Lịch khám mẫu với BS. Nguyễn Trần An. Chọn một khung giờ để xem bước xác nhận.",
+      "effect": {
+        "kind": "heart-signal",
+        "config": {
+          "centered": true
+        }
+      }
+    },
+    {
+      "block": "steps",
+      "items": [
+        "Chọn chuyên khoa",
+        "Chọn giờ",
+        "Xác nhận"
+      ],
+      "current": 1
+    },
+    {
+      "block": "care-appointments",
+      "title": "Khung giờ có thể chọn",
+      "items": [
+        {
+          "day": "Thứ 3",
+          "date": "08/12",
+          "time": "14:00",
+          "title": "Khám tim mạch",
+          "detail": "BS. Nguyễn Trần An · Phòng 301",
+          "status": "Còn lịch",
+          "action": {
+            "label": "Chọn giờ này",
+            "href": "clinic-cardiology-confirmed"
+          }
+        }
+      ]
+    }
+  ]
+}

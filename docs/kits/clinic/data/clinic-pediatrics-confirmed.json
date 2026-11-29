@@ -1,0 +1,57 @@
+{
+  "app": "An Mạch",
+  "blocks": [
+    {
+      "block": "steps",
+      "items": [
+        "Chọn chuyên khoa",
+        "Chọn giờ",
+        "Xác nhận"
+      ],
+      "current": 2
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "care-notice",
+          "title": "Xác nhận lịch khám",
+          "description": "Đây là thông tin minh họa của lịch vừa chọn.",
+          "icon": "CalendarCheck",
+          "action": {
+            "label": "Xem màn lịch của tôi",
+            "href": "clinic-appointments"
+          }
+        },
+        {
+          "kind": "ui-success",
+          "block": "fx-panel",
+          "title": "Đã giữ chỗ",
+          "description": "Thứ 5 · 10/12 · 09:00",
+          "height": 200,
+          "legend": [
+            {
+              "label": "Phòng khám",
+              "value": "Phòng 204"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "care-appointments",
+      "title": "Thông tin lịch khám",
+      "items": [
+        {
+          "day": "Thứ 5",
+          "date": "10/12",
+          "time": "09:00",
+          "title": "Khám nhi khoa",
+          "detail": "BS. Trần Bảo Nhi · Phòng 204",
+          "status": "Lịch mẫu"
+        }
+      ]
+    }
+  ]
+}

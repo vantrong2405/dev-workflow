@@ -1,0 +1,274 @@
+{
+  "app": "Hỗ Trợ Nhanh",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "1:2",
+      "children": [
+        {
+          "block": "hd-tickets",
+          "compact": true,
+          "search": "Tìm trong hộp thư",
+          "tabs": [
+            {
+              "label": "Tất cả",
+              "count": 128
+            },
+            {
+              "label": "Của tôi",
+              "count": 14
+            },
+            {
+              "label": "Chưa gán",
+              "count": 9
+            },
+            {
+              "label": "Quá hạn",
+              "count": 6
+            }
+          ],
+          "active": 0,
+          "rows": [
+            {
+              "id": "#HT-2041",
+              "subject": "Không đăng nhập được sau khi đổi số điện thoại",
+              "who": "Đỗ Mai Anh · Thiên Long Phát",
+              "channel": "Mail",
+              "priority": "Khẩn",
+              "level": "urgent",
+              "sla": {
+                "label": "còn 12 phút",
+                "pct": 88,
+                "state": "warn"
+              },
+              "assignee": "Trần Gia Khánh",
+              "status": "Đang xử lý",
+              "statusTone": "warning",
+              "time": "09:14",
+              "unread": true,
+              "selected": true,
+              "href": "hd-ticket"
+            },
+            {
+              "id": "#HT-2040",
+              "subject": "Hóa đơn tháng 11 bị tính hai lần",
+              "who": "Vũ Hoài Nam · Gốm Việt",
+              "channel": "Phone",
+              "priority": "Cao",
+              "level": "high",
+              "sla": {
+                "label": "quá hạn 25 phút",
+                "pct": 100,
+                "state": "late"
+              },
+              "assignee": "Lê Thu Trang",
+              "status": "Mới",
+              "statusTone": "accent",
+              "time": "08:52",
+              "unread": true
+            },
+            {
+              "id": "#HT-2039",
+              "subject": "Xuất báo cáo Excel bị lỗi font tiếng Việt",
+              "who": "Ngô Bảo Châu · Nội thất An Cư",
+              "channel": "MessageCircle",
+              "priority": "Trung bình",
+              "level": "normal",
+              "sla": {
+                "label": "còn 3 giờ 20 phút",
+                "pct": 35,
+                "state": "ok"
+              },
+              "assignee": "Vũ Hải Yến",
+              "status": "Đang xử lý",
+              "statusTone": "warning",
+              "time": "08:30"
+            },
+            {
+              "id": "#HT-2038",
+              "subject": "Xin tăng giới hạn người dùng lên 50",
+              "who": "Hoàng Gia Huy · Công nghệ Rồng Việt",
+              "channel": "Globe",
+              "priority": "Thấp",
+              "level": "low",
+              "sla": {
+                "label": "còn 1 ngày",
+                "pct": 12,
+                "state": "ok"
+              },
+              "status": "Mới",
+              "statusTone": "accent",
+              "time": "08:05",
+              "unread": true
+            },
+            {
+              "id": "#HT-2037",
+              "subject": "Ứng dụng di động tự thoát khi quét mã vạch",
+              "who": "Trịnh Phương Linh · Nhà thuốc Phương Linh",
+              "channel": "MessageSquare",
+              "priority": "Cao",
+              "level": "high",
+              "sla": {
+                "label": "còn 48 phút",
+                "pct": 74,
+                "state": "warn"
+              },
+              "assignee": "Trần Gia Khánh",
+              "status": "Đang xử lý",
+              "statusTone": "warning",
+              "time": "07:48"
+            },
+            {
+              "id": "#HT-2036",
+              "subject": "Cần hướng dẫn kết nối máy in hóa đơn nhiệt",
+              "who": "Lâm Quốc Việt · Cà phê Gác Nhỏ",
+              "channel": "Phone",
+              "priority": "Trung bình",
+              "level": "normal",
+              "sla": {
+                "label": "còn 5 giờ",
+                "pct": 20,
+                "state": "ok"
+              },
+              "assignee": "Nguyễn An Bình",
+              "status": "Chờ khách",
+              "statusTone": "neutral",
+              "time": "Hôm qua"
+            },
+            {
+              "id": "#HT-2035",
+              "subject": "Yêu cầu xuất dữ liệu theo chuẩn hóa đơn mới",
+              "who": "Mai Thanh Tùng · Vận tải Tân Phát",
+              "channel": "Mail",
+              "priority": "Cao",
+              "level": "high",
+              "sla": {
+                "label": "quá hạn 2 giờ",
+                "pct": 100,
+                "state": "late"
+              },
+              "status": "Mới",
+              "statusTone": "accent",
+              "time": "Hôm qua",
+              "unread": true
+            },
+            {
+              "id": "#HT-2034",
+              "subject": "Đổi email chủ tài khoản",
+              "who": "Phan Ngọc Hân · Studio Mộc",
+              "channel": "Globe",
+              "priority": "Thấp",
+              "level": "low",
+              "sla": {
+                "label": "còn 2 ngày",
+                "pct": 8,
+                "state": "ok"
+              },
+              "assignee": "Lê Thu Trang",
+              "status": "Chờ khách",
+              "statusTone": "neutral",
+              "time": "Hôm qua"
+            }
+          ]
+        },
+        {
+          "block": "hd-thread",
+          "effect": {
+            "kind": "ticket-envelope"
+          },
+          "id": "#HT-2041",
+          "subject": "Không đăng nhập được sau khi đổi số điện thoại",
+          "status": "Đang xử lý",
+          "statusTone": "warning",
+          "meta": [
+            "Email",
+            "Tạo lúc 09:02 hôm nay",
+            "Nhóm: Tài khoản và bảo mật"
+          ],
+          "actions": [
+            {
+              "label": "Gán",
+              "icon": "UserPlus"
+            },
+            {
+              "label": "Hợp nhất",
+              "icon": "Copy"
+            },
+            {
+              "label": "Đóng ticket",
+              "icon": "Check"
+            }
+          ],
+          "messages": [
+            {
+              "kind": "customer",
+              "who": "Đỗ Mai Anh",
+              "role": "Khách hàng",
+              "time": "09:02",
+              "channel": "Email",
+              "paragraphs": [
+                "Chào anh chị, tôi vừa đổi số điện thoại sang số mới nhưng khi đăng nhập hệ thống vẫn gửi mã OTP về số cũ. Tôi cần vào gấp để chốt đơn hàng cuối ngày.",
+                "Nhờ bên mình hỗ trợ giúp tôi sớm nhất có thể. Cảm ơn nhiều."
+              ],
+              "attachments": [
+                {
+                  "name": "man-hinh-dang-nhap.png",
+                  "size": "218 KB"
+                }
+              ]
+            },
+            {
+              "kind": "event",
+              "who": "Hệ thống gán ticket cho Trần Gia Khánh và nâng ưu tiên lên Khẩn",
+              "time": "09:04"
+            },
+            {
+              "kind": "agent",
+              "who": "Trần Gia Khánh",
+              "role": "Nhân viên hỗ trợ",
+              "time": "09:11",
+              "paragraphs": [
+                "Chào chị Mai Anh, em đã nhận được yêu cầu. Em đang xác minh tài khoản và sẽ cập nhật số điện thoại ngay khi xác minh xong ạ.",
+                "Chị cho em xin email đăng ký và 4 số cuối CCCD của chủ tài khoản nhé."
+              ]
+            },
+            {
+              "kind": "customer",
+              "who": "Đỗ Mai Anh",
+              "role": "Khách hàng",
+              "time": "09:14",
+              "paragraphs": [
+                "Email đăng ký là maianh.do@thienlongphat.vn, CCCD đuôi 4821. Chị cần xong trước 10 giờ được không em?"
+              ]
+            },
+            {
+              "kind": "note",
+              "who": "Trần Gia Khánh",
+              "role": "Nhân viên hỗ trợ",
+              "time": "09:16",
+              "paragraphs": [
+                "Đã đối chiếu hồ sơ, thông tin khớp. Tài khoản gói Business nên cần trưởng nhóm duyệt đổi số. Yến xác nhận giúp mình nhé."
+              ]
+            }
+          ],
+          "reply": {
+            "tabs": [
+              "Trả lời khách",
+              "Ghi chú nội bộ"
+            ],
+            "draft": "Chào chị Mai Anh, em là Hải Yến, trưởng nhóm hỗ trợ. Em đã duyệt yêu cầu đổi số điện thoại, chị vui lòng đăng nhập lại và nhận mã OTP về số mới trong 2 phút tới. Nếu cần gì thêm, chị cứ trả lời email này ạ.",
+            "to": "Gửi tới Đỗ Mai Anh · maianh.do@thienlongphat.vn",
+            "canned": [
+              "Xác minh danh tính",
+              "Đã cập nhật thông tin",
+              "Chờ phản hồi 24 giờ",
+              "Cảm ơn và đóng ticket"
+            ],
+            "then": "Sau khi gửi: Chờ khách",
+            "send": "Gửi trả lời"
+          }
+        }
+      ]
+    }
+  ]
+}

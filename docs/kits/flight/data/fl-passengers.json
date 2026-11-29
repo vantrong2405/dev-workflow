@@ -1,0 +1,220 @@
+{
+  "app": "Cánh Én",
+  "blocks": [
+    {
+      "block": "steps",
+      "items": [
+        "Chọn chuyến",
+        "Chọn hạng vé",
+        "Thông tin",
+        "Chọn ghế",
+        "Thanh toán"
+      ],
+      "current": 2
+    },
+    {
+      "block": "fl-itinerary",
+      "compact": true,
+      "price": "3.380.000₫",
+      "priceLabel": "Tạm tính",
+      "legs": [
+        {
+          "airline": "Sao Việt Air",
+          "flight": "SV 215",
+          "date": "T7, 05/12/2026",
+          "depart": {
+            "code": "SGN",
+            "city": "Hồ Chí Minh",
+            "time": "06:00"
+          },
+          "arrive": {
+            "code": "HAN",
+            "city": "Hà Nội",
+            "time": "08:10"
+          },
+          "duration": "2g 10p"
+        }
+      ]
+    },
+    {
+      "block": "fields",
+      "icon": "Mail",
+      "title": "Thông tin liên hệ",
+      "description": "Vé điện tử sẽ gửi đến email và số điện thoại này.",
+      "columns": 2,
+      "fields": [
+        {
+          "label": "Email",
+          "kind": "input",
+          "value": "lananh.nguyen@mail.vn"
+        },
+        {
+          "label": "Số điện thoại",
+          "kind": "input",
+          "value": "0903 456 789"
+        }
+      ]
+    },
+    {
+      "block": "fields",
+      "icon": "User",
+      "title": "Hành khách 1 · Người lớn",
+      "description": "Nhập đúng như trên CCCD hoặc hộ chiếu.",
+      "columns": 2,
+      "fields": [
+        {
+          "label": "Danh xưng",
+          "kind": "select",
+          "value": "Bà",
+          "options": [
+            "Bà",
+            "Ông"
+          ]
+        },
+        {
+          "label": "Họ và tên đệm",
+          "kind": "input",
+          "value": "NGUYEN LAN"
+        },
+        {
+          "label": "Tên",
+          "kind": "input",
+          "value": "ANH"
+        },
+        {
+          "label": "Ngày sinh",
+          "kind": "input",
+          "value": "14/03/1992"
+        },
+        {
+          "label": "Quốc tịch",
+          "kind": "select",
+          "value": "Việt Nam",
+          "options": [
+            "Việt Nam"
+          ]
+        },
+        {
+          "label": "Số CCCD / Hộ chiếu",
+          "kind": "input",
+          "value": "079192001234"
+        }
+      ]
+    },
+    {
+      "block": "fields",
+      "icon": "User",
+      "title": "Hành khách 2 · Người lớn",
+      "columns": 2,
+      "fields": [
+        {
+          "label": "Danh xưng",
+          "kind": "select",
+          "value": "Ông",
+          "options": [
+            "Bà",
+            "Ông"
+          ]
+        },
+        {
+          "label": "Họ và tên đệm",
+          "kind": "input",
+          "value": "TRAN MINH"
+        },
+        {
+          "label": "Tên",
+          "kind": "input",
+          "placeholder": "Nhập tên",
+          "error": "Vui lòng nhập tên hành khách"
+        },
+        {
+          "label": "Ngày sinh",
+          "kind": "input",
+          "value": "02/09/1990"
+        },
+        {
+          "label": "Quốc tịch",
+          "kind": "select",
+          "value": "Việt Nam",
+          "options": [
+            "Việt Nam"
+          ]
+        },
+        {
+          "label": "Số CCCD / Hộ chiếu",
+          "kind": "input",
+          "placeholder": "12 chữ số"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "fl-addons",
+          "title": "Dịch vụ thêm",
+          "description": "Mua trước rẻ hơn tại sân bay đến 40%.",
+          "items": [
+            {
+              "icon": "Luggage",
+              "title": "Thêm 15kg ký gửi",
+              "text": "Cho cả 2 hành khách, chặng SGN - HAN",
+              "price": "180.000₫",
+              "selected": true
+            },
+            {
+              "icon": "Utensils",
+              "title": "Suất ăn nóng",
+              "text": "Cơm gà sốt nấm, nước uống",
+              "price": "95.000₫"
+            },
+            {
+              "icon": "ShieldCheck",
+              "title": "Bảo hiểm chuyến bay",
+              "text": "Hoãn, hủy chuyến và mất hành lý",
+              "price": "120.000₫",
+              "selected": true
+            },
+            {
+              "icon": "Zap",
+              "title": "Ưu tiên làm thủ tục",
+              "text": "Quầy riêng, lên máy bay trước",
+              "price": "150.000₫"
+            }
+          ]
+        },
+        {
+          "block": "summary",
+          "title": "Chi tiết giá",
+          "rows": [
+            {
+              "label": "Vé Linh hoạt x 2",
+              "value": "3.380.000₫"
+            },
+            {
+              "label": "Thuế và phí x 2",
+              "value": "790.000₫"
+            },
+            {
+              "label": "Ký gửi thêm 15kg",
+              "value": "180.000₫"
+            },
+            {
+              "label": "Bảo hiểm chuyến bay",
+              "value": "120.000₫"
+            },
+            {
+              "label": "Tổng cộng",
+              "value": "4.470.000₫",
+              "strong": true
+            }
+          ],
+          "coupon": "Nhập mã giảm giá",
+          "note": "Giá đã gồm thuế, phí sân bay và phí xuất vé.",
+          "cta": "Tiếp tục chọn ghế"
+        }
+      ]
+    }
+  ]
+}

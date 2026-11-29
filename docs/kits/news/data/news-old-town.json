@@ -1,0 +1,24 @@
+{
+  "app": "Mạch Phố",
+  "blocks": [
+    {
+      "block": "press-story",
+      "title": "Một buổi sáng cùng những người giữ phố cũ",
+      "desk": "Văn hóa",
+      "summary": "Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.",
+      "time": "27/11/2026 · 4 phút đọc",
+      "author": "Ban biên tập Mạch Phố",
+      "image": "ha-noi/old-quarter-01.webp",
+      "caption": "Ảnh minh họa cho bài viết mẫu.",
+      "paragraphs": [
+        "Khi các cửa hàng bắt đầu mở, người giao hàng và khách đi bộ cùng chia sẻ khoảng đường nhỏ trước hiên. Nhiều chủ nhà tận dụng bậc cửa như một chỗ ngồi để trò chuyện với hàng xóm.",
+        "Ở phố cũ, việc sửa ngôi nhà thường bắt đầu từ những chi tiết nhỏ như cửa sổ, biển hiệu hoặc mái che. Mỗi thay đổi đều ảnh hưởng tới cách cả dãy phố đón nắng và cách người qua đường nhìn thấy các mặt tiền.",
+        "Đi bộ chậm là một cách để nhận ra những chi tiết đó. Một cánh cửa đã vá, một vệt gạch khác màu hay chiếc ghế gỗ trước cửa đều kể một phần câu chuyện của khu phố."
+      ],
+      "back": {
+        "label": "Về chuyên mục Văn hóa",
+        "href": "news-culture"
+      }
+    }
+  ]
+}

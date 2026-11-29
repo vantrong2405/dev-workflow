@@ -1,0 +1,76 @@
+{
+  "app": "Rạp Hừng",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Suất đã hết vé",
+      "description": "Chọn suất khác trong lịch cuối tuần."
+    },
+    {
+      "block": "empty",
+      "icon": "Ticket",
+      "title": "Không còn ghế trống",
+      "description": "Suất bạn chọn đã kín chỗ. Các suất bên dưới vẫn còn vé.",
+      "effect": {
+        "kind": "cinema-seats",
+        "config": {
+          "soldOut": true,
+          "tag": "Hết vé"
+        }
+      }
+    },
+    {
+      "block": "me-showtimes",
+      "title": "Các suất còn vé",
+      "description": "Chọn suất để xem vị trí ghế còn trống.",
+      "checkout": "rh-ghe",
+      "soldOut": "rh-het-ve",
+      "days": [
+        {
+          "label": "Thứ bảy",
+          "date": "28/11/2026",
+          "shows": [
+            {
+              "id": "sb-1700",
+              "title": "Bờ sông tháng ba",
+              "date": "28/11/2026",
+              "time": "17:00",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            },
+            {
+              "id": "sb-1930",
+              "title": "Tần số cuối cùng",
+              "date": "28/11/2026",
+              "time": "19:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            }
+          ]
+        },
+        {
+          "label": "Chủ nhật",
+          "date": "29/11/2026",
+          "shows": [
+            {
+              "id": "cn-1530",
+              "title": "Sống dưới đèo sương",
+              "date": "29/11/2026",
+              "time": "15:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            },
+            {
+              "id": "cn-1830",
+              "title": "Tần số cuối cùng",
+              "date": "29/11/2026",
+              "time": "18:30",
+              "room": "Phòng Vòm",
+              "format": "2D · Tiếng Việt"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "app": "An Mạch",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Nhi khoa",
+      "description": "Lịch khám mẫu với BS. Trần Bảo Nhi. Chọn một khung giờ để xem bước xác nhận.",
+      "effect": {
+        "kind": "clinic-calendar",
+        "config": {
+          "year": 2026,
+          "month": 12,
+          "day": 10,
+          "time": "09:00"
+        }
+      }
+    },
+    {
+      "block": "steps",
+      "items": [
+        "Chọn chuyên khoa",
+        "Chọn giờ",
+        "Xác nhận"
+      ],
+      "current": 1
+    },
+    {
+      "block": "care-appointments",
+      "title": "Khung giờ có thể chọn",
+      "items": [
+        {
+          "day": "Thứ 5",
+          "date": "10/12",
+          "time": "09:00",
+          "title": "Khám nhi khoa",
+          "detail": "BS. Trần Bảo Nhi · Phòng 204",
+          "status": "Còn lịch",
+          "action": {
+            "label": "Chọn giờ này",
+            "href": "clinic-pediatrics-confirmed"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "app": "Bản Chiếu",
+  "blocks": [
+    {
+      "block": "me-player",
+      "title": "Tần số cuối cùng",
+      "description": "Trailer mẫu · 12 giây",
+      "image": "film-stills/tan-so-cuoi-cung.webp",
+      "clip": "film-stills/tan-so-cuoi-cung.webm",
+      "captions": [
+        {
+          "start": "00:00:01.000",
+          "end": "00:00:06.000",
+          "line": "[Âm trầm nổi lên]"
+        },
+        {
+          "start": "00:00:08.000",
+          "end": "00:00:11.800",
+          "line": "[Âm trầm chìm vào khoảng lặng]"
+        }
+      ],
+      "back": {
+        "label": "Chi tiết phim",
+        "href": "bc-tan-so"
+      },
+      "transcript": "Một người đứng trên mái hiên nhìn về thành phố ven biển. Máy quay chậm rãi tiến về phía đèn đỏ chớp trên tháp phát thanh. Âm trầm liên tục nổi lên rồi chìm dần trong khoảng lặng."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Tập tự do",
+      "description": "490.000₫ / tháng"
+    },
+    {
+      "block": "kv",
+      "title": "Quyền lợi",
+      "items": [
+        {
+          "label": "Dùng khu tạ và cardio",
+          "value": "Bao gồm"
+        },
+        {
+          "label": "Tủ khóa trong ngày",
+          "value": "Bao gồm"
+        }
+      ]
+    },
+    {
+      "block": "care-notice",
+      "title": "Xem lớp trước khi chọn gói",
+      "description": "Tham khảo giờ tập, huấn luyện viên và số chỗ của từng lớp.",
+      "icon": "CalendarDays",
+      "action": {
+        "label": "Xem lịch lớp",
+        "href": "gym-schedule"
+      }
+    }
+  ]
+}

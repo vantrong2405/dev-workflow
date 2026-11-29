@@ -1,0 +1,2534 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "violet-bloom",
+  "font": "Be Vietnam Pro",
+  "workspace": {
+    "mark": "N",
+    "shell": "grouped",
+    "style": "dense",
+    "look": "glass",
+    "sidebar": "expanded",
+    "user": {
+      "name": "Lan Anh",
+      "email": "lananh@nhip.vn"
+    },
+    "header": {
+      "search": "Tìm công việc, mã NH-…, người thực hiện",
+      "quick": {
+        "label": "Tạo việc",
+        "icon": "Plus"
+      },
+      "period": "Sprint 14 · còn 3 ngày",
+      "bell": "4"
+    },
+    "navigation": [
+      {
+        "label": "Tổng quan",
+        "icon": "LayoutDashboard",
+        "group": "Dự án hiện tại",
+        "href": "nh-overview",
+        "current": true
+      },
+      {
+        "label": "Bảng công việc",
+        "icon": "SquareKanban",
+        "group": "Dự án hiện tại",
+        "href": "nh-board",
+        "badge": "38"
+      },
+      {
+        "label": "Backlog & Sprint",
+        "icon": "ListTodo",
+        "group": "Dự án hiện tại",
+        "href": "nh-backlog"
+      },
+      {
+        "label": "Lộ trình",
+        "icon": "Route",
+        "group": "Dự án hiện tại",
+        "href": "nh-roadmap"
+      },
+      {
+        "label": "Báo cáo sprint",
+        "icon": "ChartColumn",
+        "group": "Dự án hiện tại",
+        "href": "nh-report"
+      },
+      {
+        "label": "Tất cả dự án",
+        "icon": "Folder",
+        "group": "Không gian làm việc",
+        "href": "nh-projects"
+      },
+      {
+        "label": "Thành viên",
+        "icon": "Users",
+        "group": "Không gian làm việc",
+        "href": "nh-team"
+      }
+    ],
+    "logo": {
+      "mark": "bars"
+    }
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "screens": [
+    {
+      "id": "nh-overview",
+      "label": "Tổng quan dự án",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Tổng quan",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "pj-toolbar",
+            "title": "Mây v2.0",
+            "code": "NH",
+            "sprint": "Sprint 14",
+            "views": [
+              {
+                "label": "Tổng quan",
+                "icon": "LayoutDashboard",
+                "href": "nh-overview",
+                "current": true
+              },
+              {
+                "label": "Bảng",
+                "icon": "SquareKanban",
+                "href": "nh-board"
+              },
+              {
+                "label": "Backlog",
+                "icon": "ListTodo",
+                "href": "nh-backlog"
+              },
+              {
+                "label": "Lộ trình",
+                "icon": "Route",
+                "href": "nh-roadmap"
+              },
+              {
+                "label": "Báo cáo",
+                "icon": "ChartColumn",
+                "href": "nh-report"
+              }
+            ],
+            "people": [
+              {
+                "initials": "LA",
+                "hue": "violet"
+              },
+              {
+                "initials": "MQ",
+                "hue": "blue"
+              },
+              {
+                "initials": "TH",
+                "hue": "green"
+              },
+              {
+                "initials": "ĐA",
+                "hue": "amber"
+              },
+              {
+                "initials": "BC",
+                "hue": "red"
+              }
+            ],
+            "more": "+2",
+            "action": {
+              "label": "Tạo công việc",
+              "icon": "Plus"
+            }
+          },
+          {
+            "block": "pj-overview",
+            "effect": {
+              "kind": "sprint-path"
+            },
+            "code": "NH",
+            "title": "Ra mắt ứng dụng Mây v2.0",
+            "description": "Làm lại trải nghiệm mua sắm trên di động: giỏ hàng nhanh, thanh toán một chạm và thông báo đẩy cá nhân hóa. Mục tiêu phát hành chính thức trước 15/02/2027.",
+            "status": "Đúng tiến độ",
+            "statusTone": "success",
+            "percent": 64,
+            "ringLabel": "hoàn thành",
+            "meta": [
+              {
+                "label": "Quản lý dự án",
+                "value": "Lan Anh"
+              },
+              {
+                "label": "Sprint hiện tại",
+                "value": "Sprint 14 · còn 3 ngày"
+              },
+              {
+                "label": "Ngày bắt đầu",
+                "value": "05/10/2026"
+              },
+              {
+                "label": "Hạn phát hành",
+                "value": "15/02/2027"
+              },
+              {
+                "label": "Công việc",
+                "value": "92 / 144 xong"
+              }
+            ],
+            "milestones": [
+              {
+                "label": "Khởi động",
+                "date": "05/10",
+                "state": "done"
+              },
+              {
+                "label": "UI kit & demo",
+                "date": "20/11",
+                "state": "done"
+              },
+              {
+                "label": "Alpha nội bộ",
+                "date": "18/12",
+                "state": "current"
+              },
+              {
+                "label": "Beta kín",
+                "date": "25/01",
+                "state": "todo"
+              },
+              {
+                "label": "Phát hành",
+                "date": "15/02",
+                "state": "todo"
+              }
+            ]
+          },
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Việc đang mở",
+                "value": "38",
+                "badge": "+5 tuần này",
+                "icon": "ListTodo",
+                "hue": "violet"
+              },
+              {
+                "label": "Xong trong sprint",
+                "value": "22 / 36",
+                "badge": "61% phạm vi",
+                "icon": "CircleCheck",
+                "hue": "green"
+              },
+              {
+                "label": "Điểm còn lại",
+                "value": "14 điểm",
+                "badge": "Lý tưởng: 9,2",
+                "icon": "Target",
+                "hue": "amber"
+              },
+              {
+                "label": "Rủi ro mở",
+                "value": "3",
+                "badge": "1 mức cao",
+                "icon": "Flag",
+                "hue": "red"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "pj-burndown",
+                "title": "Burndown Sprint 14",
+                "description": "18/11 – 01/12 · 46 điểm cam kết",
+                "icon": "TrendingDown",
+                "unit": "Điểm còn lại theo ngày làm việc",
+                "ideal": [
+                  46,
+                  41.4,
+                  36.8,
+                  32.2,
+                  27.6,
+                  23,
+                  18.4,
+                  13.8,
+                  9.2,
+                  4.6,
+                  0
+                ],
+                "actual": [
+                  46,
+                  44,
+                  40,
+                  36,
+                  31,
+                  27,
+                  23,
+                  18,
+                  14
+                ],
+                "labels": [
+                  "18/11",
+                  "20/11",
+                  "24/11",
+                  "26/11",
+                  "30/11",
+                  "01/12"
+                ],
+                "todayLabel": "Hôm nay · 14",
+                "summary": [
+                  {
+                    "label": "Còn lại",
+                    "value": "14 điểm"
+                  },
+                  {
+                    "label": "So với lý tưởng",
+                    "value": "+4,8 điểm",
+                    "tone": "warning"
+                  },
+                  {
+                    "label": "Dự báo xong",
+                    "value": "02/12",
+                    "tone": "warning"
+                  }
+                ]
+              },
+              {
+                "block": "progress-list",
+                "title": "Tiến độ theo epic",
+                "icon": "Layers",
+                "hue": "violet",
+                "items": [
+                  {
+                    "label": "Giỏ hàng & thanh toán",
+                    "value": 38,
+                    "max": 100,
+                    "display": "38%",
+                    "icon": "ShoppingCart"
+                  },
+                  {
+                    "label": "Thông báo đẩy",
+                    "value": 30,
+                    "max": 100,
+                    "display": "30%",
+                    "icon": "Bell"
+                  },
+                  {
+                    "label": "Tích hợp cổng thanh toán",
+                    "value": 0,
+                    "max": 100,
+                    "display": "Chưa bắt đầu",
+                    "icon": "CreditCard"
+                  },
+                  {
+                    "label": "Kiểm thử hiệu năng & bảo mật",
+                    "value": 0,
+                    "max": 100,
+                    "display": "Chưa bắt đầu",
+                    "icon": "ShieldCheck"
+                  },
+                  {
+                    "label": "Phát hành beta kín",
+                    "value": 0,
+                    "max": 100,
+                    "display": "Chưa bắt đầu",
+                    "icon": "Rocket"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1",
+            "children": [
+              {
+                "block": "pj-workload",
+                "title": "Khối lượng theo thành viên",
+                "description": "Tuần 23 – 29/11",
+                "icon": "Users",
+                "unit": "giờ",
+                "href": "nh-team",
+                "items": [
+                  {
+                    "name": "Minh Quân",
+                    "role": "Frontend",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "load": 46,
+                    "capacity": 40,
+                    "tasks": "7 việc",
+                    "note": "Quá tải +6 giờ"
+                  },
+                  {
+                    "name": "Tuấn Kiệt",
+                    "role": "Mobile",
+                    "initials": "TK",
+                    "hue": "blue",
+                    "load": 38,
+                    "capacity": 40,
+                    "tasks": "6 việc"
+                  },
+                  {
+                    "name": "Thu Hà",
+                    "role": "Backend",
+                    "initials": "TH",
+                    "hue": "green",
+                    "load": 34,
+                    "capacity": 40,
+                    "tasks": "5 việc"
+                  },
+                  {
+                    "name": "Đức Anh",
+                    "role": "QA",
+                    "initials": "ĐA",
+                    "hue": "amber",
+                    "load": 30,
+                    "capacity": 40,
+                    "tasks": "9 việc"
+                  },
+                  {
+                    "name": "Bảo Châu",
+                    "role": "Thiết kế",
+                    "initials": "BC",
+                    "hue": "red",
+                    "load": 18,
+                    "capacity": 32,
+                    "tasks": "3 việc"
+                  }
+                ]
+              },
+              {
+                "block": "activity",
+                "title": "Hoạt động gần đây",
+                "icon": "Activity",
+                "hue": "blue",
+                "link": "Xem tất cả",
+                "items": [
+                  {
+                    "title": "Thu Hà chuyển NH-142 sang Review",
+                    "meta": "Giỏ hàng: gộp đơn nhiều cửa hàng · 10 phút trước",
+                    "icon": "ArrowRight",
+                    "tone": "accent"
+                  },
+                  {
+                    "title": "Bảo Châu tải lên 3 tệp thiết kế",
+                    "meta": "NH-151 Màn thanh toán · 42 phút trước",
+                    "icon": "Paperclip",
+                    "tone": "chart"
+                  },
+                  {
+                    "title": "Đức Anh báo lỗi NH-158",
+                    "meta": "Crash khi xoay màn hình ở bước chọn voucher · 1 giờ trước",
+                    "icon": "Bug",
+                    "tone": "warning"
+                  },
+                  {
+                    "title": "Lan Anh đóng Sprint 13",
+                    "meta": "41 / 46 điểm hoàn thành · hôm qua",
+                    "icon": "Flag",
+                    "tone": "success"
+                  },
+                  {
+                    "title": "Minh Quân hoàn thành NH-139",
+                    "meta": "Hiệu ứng trượt thêm vào giỏ · hôm qua",
+                    "icon": "CircleCheck",
+                    "tone": "success"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nh-board",
+      "label": "Bảng công việc",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Bảng công việc",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "pj-toolbar",
+            "title": "Mây v2.0",
+            "code": "NH",
+            "sprint": "Sprint 14",
+            "views": [
+              {
+                "label": "Tổng quan",
+                "icon": "LayoutDashboard",
+                "href": "nh-overview"
+              },
+              {
+                "label": "Bảng",
+                "icon": "SquareKanban",
+                "href": "nh-board",
+                "current": true
+              },
+              {
+                "label": "Backlog",
+                "icon": "ListTodo",
+                "href": "nh-backlog"
+              },
+              {
+                "label": "Lộ trình",
+                "icon": "Route",
+                "href": "nh-roadmap"
+              },
+              {
+                "label": "Báo cáo",
+                "icon": "ChartColumn",
+                "href": "nh-report"
+              }
+            ],
+            "people": [
+              {
+                "initials": "LA",
+                "hue": "violet"
+              },
+              {
+                "initials": "MQ",
+                "hue": "blue"
+              },
+              {
+                "initials": "TH",
+                "hue": "green"
+              },
+              {
+                "initials": "ĐA",
+                "hue": "amber"
+              },
+              {
+                "initials": "BC",
+                "hue": "red"
+              }
+            ],
+            "more": "+2",
+            "filters": [
+              "Nhãn",
+              "Mức ưu tiên"
+            ],
+            "action": {
+              "label": "Tạo công việc",
+              "icon": "Plus"
+            }
+          },
+          {
+            "block": "pj-board",
+            "columns": [
+              {
+                "title": "Backlog",
+                "limit": "6 việc",
+                "add": "Thêm công việc",
+                "cards": [
+                  {
+                    "key": "NH-163",
+                    "title": "Tìm kiếm theo giọng nói",
+                    "priority": "low",
+                    "initials": "BC",
+                    "hue": "red",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "Tính năng",
+                        "hue": "violet"
+                      }
+                    ],
+                    "subtasks": "0/4",
+                    "points": "5"
+                  },
+                  {
+                    "key": "NH-161",
+                    "title": "Đồng bộ giỏ hàng giữa các thiết bị",
+                    "priority": "medium",
+                    "initials": "TH",
+                    "hue": "green",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "Backend",
+                        "hue": "green"
+                      },
+                      {
+                        "text": "Giỏ hàng",
+                        "hue": "blue"
+                      }
+                    ],
+                    "subtasks": "0/3",
+                    "points": "8"
+                  },
+                  {
+                    "key": "NH-160",
+                    "title": "Chế độ tối cho toàn bộ màn hình",
+                    "priority": "low",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "UI",
+                        "hue": "amber"
+                      }
+                    ],
+                    "due": "12/12",
+                    "points": "3"
+                  },
+                  {
+                    "key": "NH-157",
+                    "title": "Rút gọn form địa chỉ giao hàng",
+                    "priority": "medium",
+                    "initials": "BC",
+                    "hue": "red",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "UX",
+                        "hue": "red"
+                      }
+                    ],
+                    "subtasks": "0/2",
+                    "points": "3"
+                  }
+                ]
+              },
+              {
+                "title": "Đang làm",
+                "tone": "accent",
+                "limit": "4 / 5",
+                "add": "Thêm công việc",
+                "cards": [
+                  {
+                    "key": "NH-142",
+                    "title": "Gộp đơn nhiều cửa hàng trong giỏ hàng",
+                    "priority": "urgent",
+                    "initials": "TH",
+                    "hue": "green",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "Giỏ hàng",
+                        "hue": "blue"
+                      },
+                      {
+                        "text": "Backend",
+                        "hue": "green"
+                      }
+                    ],
+                    "subtasks": "3/5",
+                    "due": "29/11",
+                    "dueTone": "error",
+                    "comments": 4,
+                    "points": "8"
+                  },
+                  {
+                    "key": "NH-149",
+                    "title": "Thanh toán một chạm bằng vân tay",
+                    "priority": "high",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "Thanh toán",
+                        "hue": "violet"
+                      }
+                    ],
+                    "subtasks": "1/4",
+                    "due": "01/12",
+                    "dueTone": "warning",
+                    "comments": 2,
+                    "points": "5"
+                  },
+                  {
+                    "key": "NH-153",
+                    "title": "Thông báo đẩy khi giá giảm",
+                    "priority": "medium",
+                    "initials": "TK",
+                    "hue": "blue",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "Thông báo",
+                        "hue": "amber"
+                      }
+                    ],
+                    "subtasks": "2/3",
+                    "due": "03/12",
+                    "comments": 1,
+                    "points": "5"
+                  },
+                  {
+                    "key": "NH-158",
+                    "title": "Crash khi xoay màn hình ở bước voucher",
+                    "priority": "urgent",
+                    "initials": "TK",
+                    "hue": "blue",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "Lỗi",
+                        "hue": "red"
+                      }
+                    ],
+                    "subtasks": "0/1",
+                    "due": "28/11",
+                    "dueTone": "error",
+                    "comments": 6,
+                    "points": "2"
+                  }
+                ]
+              },
+              {
+                "title": "Review",
+                "tone": "warning",
+                "limit": "2 / 3",
+                "cards": [
+                  {
+                    "key": "NH-146",
+                    "title": "Hiệu ứng trượt thêm vào giỏ",
+                    "priority": "medium",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "UI",
+                        "hue": "amber"
+                      }
+                    ],
+                    "subtasks": "4/4",
+                    "comments": 3,
+                    "points": "3"
+                  },
+                  {
+                    "key": "NH-151",
+                    "title": "Màn xác nhận thanh toán (thiết kế mới)",
+                    "priority": "high",
+                    "initials": "BC",
+                    "hue": "red",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "UX",
+                        "hue": "red"
+                      },
+                      {
+                        "text": "Thanh toán",
+                        "hue": "violet"
+                      }
+                    ],
+                    "subtasks": "5/5",
+                    "comments": 8,
+                    "points": "5"
+                  }
+                ]
+              },
+              {
+                "title": "Xong",
+                "tone": "success",
+                "limit": "22 việc",
+                "cards": [
+                  {
+                    "key": "NH-139",
+                    "title": "Màn hình đăng nhập mới",
+                    "priority": "medium",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "UI",
+                        "hue": "amber"
+                      }
+                    ],
+                    "subtasks": "6/6",
+                    "points": "5",
+                    "done": true
+                  },
+                  {
+                    "key": "NH-137",
+                    "title": "API hồ sơ người dùng",
+                    "priority": "high",
+                    "initials": "TH",
+                    "hue": "green",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "Backend",
+                        "hue": "green"
+                      }
+                    ],
+                    "subtasks": "4/4",
+                    "points": "5",
+                    "done": true
+                  },
+                  {
+                    "key": "NH-134",
+                    "title": "Bộ icon và design tokens",
+                    "priority": "medium",
+                    "initials": "BC",
+                    "hue": "red",
+                    "href": "nh-task",
+                    "labels": [
+                      {
+                        "text": "UI",
+                        "hue": "amber"
+                      }
+                    ],
+                    "subtasks": "3/3",
+                    "points": "3",
+                    "done": true
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nh-backlog",
+      "label": "Backlog và sprint",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Backlog & Sprint",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "pj-toolbar",
+            "title": "Mây v2.0",
+            "code": "NH",
+            "sprint": "Sprint 14",
+            "views": [
+              {
+                "label": "Tổng quan",
+                "icon": "LayoutDashboard",
+                "href": "nh-overview"
+              },
+              {
+                "label": "Bảng",
+                "icon": "SquareKanban",
+                "href": "nh-board"
+              },
+              {
+                "label": "Backlog",
+                "icon": "ListTodo",
+                "href": "nh-backlog",
+                "current": true
+              },
+              {
+                "label": "Lộ trình",
+                "icon": "Route",
+                "href": "nh-roadmap"
+              },
+              {
+                "label": "Báo cáo",
+                "icon": "ChartColumn",
+                "href": "nh-report"
+              }
+            ],
+            "people": [
+              {
+                "initials": "LA",
+                "hue": "violet"
+              },
+              {
+                "initials": "MQ",
+                "hue": "blue"
+              },
+              {
+                "initials": "TH",
+                "hue": "green"
+              },
+              {
+                "initials": "ĐA",
+                "hue": "amber"
+              },
+              {
+                "initials": "BC",
+                "hue": "red"
+              }
+            ],
+            "more": "+2",
+            "filters": [
+              "Epic"
+            ],
+            "action": {
+              "label": "Tạo công việc",
+              "icon": "Plus"
+            }
+          },
+          {
+            "block": "pj-backlog",
+            "search": "Tìm công việc, mã NH-…",
+            "groups": [
+              {
+                "title": "Sprint 14",
+                "dates": "18/11 – 01/12",
+                "tag": "Đang chạy",
+                "tagTone": "accent",
+                "goal": "Mục tiêu: giỏ hàng gộp đơn và thanh toán một chạm chạy được trên beta nội bộ",
+                "points": "46 điểm",
+                "items": [
+                  {
+                    "key": "NH-142",
+                    "title": "Gộp đơn nhiều cửa hàng trong giỏ hàng",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "urgent",
+                    "initials": "TH",
+                    "hue": "green",
+                    "points": "8",
+                    "status": "Đang làm",
+                    "statusTone": "accent",
+                    "labels": [
+                      {
+                        "text": "Giỏ hàng",
+                        "hue": "blue"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "NH-149",
+                    "title": "Thanh toán một chạm bằng vân tay",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "high",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "points": "5",
+                    "status": "Đang làm",
+                    "statusTone": "accent",
+                    "labels": [
+                      {
+                        "text": "Thanh toán",
+                        "hue": "violet"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "NH-151",
+                    "title": "Màn xác nhận thanh toán (thiết kế mới)",
+                    "href": "nh-task",
+                    "type": "task",
+                    "priority": "high",
+                    "initials": "BC",
+                    "hue": "red",
+                    "points": "5",
+                    "status": "Review",
+                    "statusTone": "warning"
+                  },
+                  {
+                    "key": "NH-153",
+                    "title": "Thông báo đẩy khi giá giảm",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "medium",
+                    "initials": "TK",
+                    "hue": "blue",
+                    "points": "5",
+                    "status": "Đang làm",
+                    "statusTone": "accent"
+                  },
+                  {
+                    "key": "NH-158",
+                    "title": "Crash khi xoay màn hình ở bước voucher",
+                    "href": "nh-task",
+                    "type": "bug",
+                    "priority": "urgent",
+                    "initials": "TK",
+                    "hue": "blue",
+                    "points": "2",
+                    "status": "Đang làm",
+                    "statusTone": "accent",
+                    "labels": [
+                      {
+                        "text": "Lỗi",
+                        "hue": "red"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "NH-139",
+                    "title": "Màn hình đăng nhập mới",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "medium",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "points": "5",
+                    "status": "Xong",
+                    "statusTone": "success"
+                  }
+                ]
+              },
+              {
+                "title": "Sprint 15",
+                "dates": "02/12 – 15/12",
+                "tag": "Đã lên kế hoạch",
+                "tagTone": "neutral",
+                "goal": "Mục tiêu: hoàn tất thiết kế kỹ thuật cổng thanh toán và lịch sử đơn hàng",
+                "points": "38 / 44 điểm",
+                "items": [
+                  {
+                    "key": "NH-164",
+                    "title": "Spike: tài liệu và sandbox cổng thanh toán",
+                    "href": "nh-task",
+                    "type": "epic",
+                    "priority": "high",
+                    "initials": "TH",
+                    "hue": "green",
+                    "points": "13",
+                    "status": "Chưa làm",
+                    "statusTone": "neutral"
+                  },
+                  {
+                    "key": "NH-165",
+                    "title": "Lưu thẻ và token hóa thông tin",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "high",
+                    "initials": "TH",
+                    "hue": "green",
+                    "points": "8",
+                    "status": "Chưa làm",
+                    "statusTone": "neutral",
+                    "labels": [
+                      {
+                        "text": "Bảo mật",
+                        "hue": "red"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "NH-166",
+                    "title": "Trang lịch sử đơn hàng trên di động",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "medium",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "points": "8",
+                    "status": "Chưa làm",
+                    "statusTone": "neutral"
+                  },
+                  {
+                    "key": "NH-167",
+                    "title": "Kiểm thử tải 2.000 người dùng đồng thời",
+                    "href": "nh-task",
+                    "type": "task",
+                    "priority": "medium",
+                    "initials": "ĐA",
+                    "hue": "amber",
+                    "points": "5",
+                    "status": "Chưa làm",
+                    "statusTone": "neutral"
+                  },
+                  {
+                    "key": "NH-168",
+                    "title": "Đồng bộ giỏ hàng giữa các thiết bị",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "medium",
+                    "initials": "TH",
+                    "hue": "green",
+                    "points": "8",
+                    "status": "Chưa làm",
+                    "statusTone": "neutral"
+                  }
+                ]
+              },
+              {
+                "title": "Backlog",
+                "goal": "28 việc chưa xếp sprint",
+                "points": "96 điểm",
+                "open": false,
+                "items": [
+                  {
+                    "key": "NH-160",
+                    "title": "Chế độ tối cho toàn bộ màn hình",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "low",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "points": "3",
+                    "status": "Chưa làm",
+                    "statusTone": "neutral"
+                  },
+                  {
+                    "key": "NH-163",
+                    "title": "Tìm kiếm theo giọng nói",
+                    "href": "nh-task",
+                    "type": "story",
+                    "priority": "low",
+                    "initials": "BC",
+                    "hue": "red",
+                    "points": "5",
+                    "status": "Chưa làm",
+                    "statusTone": "neutral"
+                  },
+                  {
+                    "key": "NH-169",
+                    "title": "Rút gọn form địa chỉ giao hàng",
+                    "href": "nh-task",
+                    "type": "task",
+                    "priority": "medium",
+                    "initials": "BC",
+                    "hue": "red",
+                    "points": "3",
+                    "status": "Chưa làm",
+                    "statusTone": "neutral"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nh-task",
+      "label": "Chi tiết công việc",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Bảng công việc",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "pj-toolbar",
+            "title": "Mây v2.0 / Bảng",
+            "code": "NH-142",
+            "views": [
+              {
+                "label": "Tổng quan",
+                "icon": "LayoutDashboard",
+                "href": "nh-overview"
+              },
+              {
+                "label": "Bảng",
+                "icon": "SquareKanban",
+                "href": "nh-board",
+                "current": true
+              },
+              {
+                "label": "Backlog",
+                "icon": "ListTodo",
+                "href": "nh-backlog"
+              },
+              {
+                "label": "Lộ trình",
+                "icon": "Route",
+                "href": "nh-roadmap"
+              },
+              {
+                "label": "Báo cáo",
+                "icon": "ChartColumn",
+                "href": "nh-report"
+              }
+            ],
+            "people": [
+              {
+                "initials": "LA",
+                "hue": "violet"
+              },
+              {
+                "initials": "MQ",
+                "hue": "blue"
+              },
+              {
+                "initials": "TH",
+                "hue": "green"
+              }
+            ],
+            "action": {
+              "label": "Chia sẻ",
+              "icon": "Share2"
+            }
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "pj-task",
+                "code": "NH-142",
+                "type": "story",
+                "title": "Gộp đơn nhiều cửa hàng trong giỏ hàng",
+                "status": "Đang làm",
+                "statusTone": "accent",
+                "paragraphs": [
+                  "Người mua thường thêm sản phẩm từ nhiều cửa hàng khác nhau. Hiện giỏ hàng hiển thị một danh sách phẳng nên khó theo dõi phí vận chuyển và voucher của từng cửa hàng.",
+                  "Cần nhóm sản phẩm theo cửa hàng, cho phép chọn voucher riêng cho mỗi nhóm và tính tổng cuối cùng ngay trên màn hình giỏ hàng."
+                ],
+                "criteriaTitle": "Tiêu chí chấp nhận",
+                "criteria": [
+                  "Sản phẩm được nhóm theo cửa hàng, có tiêu đề nhóm và nút chọn tất cả",
+                  "Phí vận chuyển và voucher tính riêng cho từng nhóm",
+                  "Tổng cộng cập nhật dưới 300 ms khi đổi số lượng",
+                  "Giỏ hàng trống hiển thị màn gợi ý sản phẩm"
+                ],
+                "actions": [
+                  {
+                    "label": "Chuyển sang Review",
+                    "icon": "ArrowRight"
+                  },
+                  {
+                    "label": "Gán cho tôi",
+                    "icon": "UserPlus"
+                  },
+                  {
+                    "label": "Tách việc",
+                    "icon": "GitBranch"
+                  }
+                ]
+              },
+              {
+                "block": "pj-props",
+                "title": "Chi tiết",
+                "items": [
+                  {
+                    "label": "Trạng thái",
+                    "value": "Đang làm",
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Người thực hiện",
+                    "value": "Thu Hà",
+                    "initials": "TH",
+                    "hue": "green"
+                  },
+                  {
+                    "label": "Người báo cáo",
+                    "value": "Lan Anh",
+                    "initials": "LA",
+                    "hue": "violet"
+                  },
+                  {
+                    "label": "Sprint",
+                    "value": "Sprint 14"
+                  },
+                  {
+                    "label": "Epic",
+                    "value": "Giỏ hàng & thanh toán"
+                  },
+                  {
+                    "label": "Nhãn",
+                    "chips": [
+                      {
+                        "text": "Giỏ hàng",
+                        "hue": "blue"
+                      },
+                      {
+                        "text": "Backend",
+                        "hue": "green"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Ưu tiên",
+                    "value": "Khẩn cấp",
+                    "tone": "error"
+                  },
+                  {
+                    "label": "Ước lượng",
+                    "value": "8 điểm · 16 giờ"
+                  },
+                  {
+                    "label": "Bắt đầu",
+                    "value": "20/11/2026"
+                  },
+                  {
+                    "label": "Hạn",
+                    "value": "29/11/2026",
+                    "tone": "error"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "pj-checklist",
+                "title": "Việc con",
+                "add": "Thêm việc con",
+                "items": [
+                  {
+                    "text": "Thiết kế lại cấu trúc dữ liệu giỏ hàng theo cửa hàng",
+                    "done": true,
+                    "assignee": "TH"
+                  },
+                  {
+                    "text": "API tính phí vận chuyển theo cửa hàng",
+                    "done": true,
+                    "assignee": "TH"
+                  },
+                  {
+                    "text": "Component nhóm sản phẩm trên di động",
+                    "done": true,
+                    "assignee": "MQ"
+                  },
+                  {
+                    "text": "Chọn voucher riêng cho từng nhóm",
+                    "done": false,
+                    "assignee": "MQ"
+                  },
+                  {
+                    "text": "Viết test cho trường hợp hết hàng giữa chừng",
+                    "done": false,
+                    "assignee": "ĐA"
+                  }
+                ]
+              },
+              {
+                "block": "pj-attachments",
+                "title": "Tệp đính kèm",
+                "upload": "Kéo tệp vào đây hoặc chọn",
+                "items": [
+                  {
+                    "name": "gio-hang-nhom-cua-hang.fig",
+                    "meta": "Bảo Châu · 4,2 MB",
+                    "tone": "chart",
+                    "icon": "Shapes"
+                  },
+                  {
+                    "name": "api-gio-hang-v2.pdf",
+                    "meta": "Thu Hà · 380 KB",
+                    "tone": "warning",
+                    "icon": "FileText"
+                  },
+                  {
+                    "name": "ghi-man-hinh-luong-mua.mp4",
+                    "meta": "Lan Anh · 12 MB",
+                    "tone": "accent",
+                    "icon": "Film"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "pj-comments",
+                "title": "Bình luận",
+                "placeholder": "Viết bình luận, nhắc @tên để thông báo…",
+                "send": "Gửi",
+                "items": [
+                  {
+                    "author": "Lan Anh",
+                    "initials": "LA",
+                    "hue": "violet",
+                    "role": "Quản lý",
+                    "time": "Hôm qua, 16:40",
+                    "text": "Mình muốn voucher của sàn vẫn áp ở tổng cuối. Thu Hà kiểm tra giúp thứ tự áp dụng với voucher cửa hàng nhé.",
+                    "reactions": [
+                      {
+                        "icon": "ThumbsUp",
+                        "count": "2"
+                      }
+                    ]
+                  },
+                  {
+                    "author": "Thu Hà",
+                    "initials": "TH",
+                    "hue": "green",
+                    "role": "Backend",
+                    "time": "Hôm qua, 17:05",
+                    "text": "Ok, mình áp voucher cửa hàng trước rồi mới tới voucher sàn. API mới đã trả về cả hai mức giảm trong cùng một phản hồi."
+                  },
+                  {
+                    "author": "Minh Quân",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "role": "Frontend",
+                    "time": "Hôm nay, 09:12",
+                    "text": "Component nhóm đã xong, còn phần chọn voucher. Cần thêm trạng thái loading khi API tính lại phí ship.",
+                    "reactions": [
+                      {
+                        "icon": "Rocket",
+                        "count": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "block": "activity",
+                "title": "Hoạt động",
+                "icon": "Activity",
+                "hue": "blue",
+                "items": [
+                  {
+                    "title": "Thu Hà chuyển trạng thái sang Đang làm",
+                    "meta": "20/11 · 09:02",
+                    "icon": "ArrowRight",
+                    "tone": "accent"
+                  },
+                  {
+                    "title": "Lan Anh đổi ưu tiên thành Khẩn cấp",
+                    "meta": "24/11 · 14:30",
+                    "icon": "Flag",
+                    "tone": "warning"
+                  },
+                  {
+                    "title": "Minh Quân đánh dấu xong 1 việc con",
+                    "meta": "26/11 · 18:10",
+                    "icon": "ListChecks",
+                    "tone": "success"
+                  },
+                  {
+                    "title": "Đức Anh thêm bình luận",
+                    "meta": "27/11 · 08:45",
+                    "icon": "MessageSquare",
+                    "tone": "chart"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nh-roadmap",
+      "label": "Lộ trình",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Lộ trình",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "pj-toolbar",
+            "title": "Mây v2.0",
+            "code": "NH",
+            "sprint": "Sprint 14",
+            "views": [
+              {
+                "label": "Tổng quan",
+                "icon": "LayoutDashboard",
+                "href": "nh-overview"
+              },
+              {
+                "label": "Bảng",
+                "icon": "SquareKanban",
+                "href": "nh-board"
+              },
+              {
+                "label": "Backlog",
+                "icon": "ListTodo",
+                "href": "nh-backlog"
+              },
+              {
+                "label": "Lộ trình",
+                "icon": "Route",
+                "href": "nh-roadmap",
+                "current": true
+              },
+              {
+                "label": "Báo cáo",
+                "icon": "ChartColumn",
+                "href": "nh-report"
+              }
+            ],
+            "people": [
+              {
+                "initials": "LA",
+                "hue": "violet"
+              },
+              {
+                "initials": "MQ",
+                "hue": "blue"
+              },
+              {
+                "initials": "TH",
+                "hue": "green"
+              },
+              {
+                "initials": "ĐA",
+                "hue": "amber"
+              },
+              {
+                "initials": "BC",
+                "hue": "red"
+              }
+            ],
+            "more": "+2",
+            "filters": [
+              "Quý 4 / 2026"
+            ],
+            "action": {
+              "label": "Tạo công việc",
+              "icon": "Plus"
+            }
+          },
+          {
+            "block": "pj-gantt",
+            "title": "Lộ trình theo epic",
+            "description": "Mỗi cột là một tuần · đường nét đứt thể hiện phụ thuộc",
+            "today": 7.6,
+            "todayLabel": "Hôm nay 27/11",
+            "months": [
+              {
+                "label": "Tháng 10",
+                "weeks": 4
+              },
+              {
+                "label": "Tháng 11",
+                "weeks": 4
+              },
+              {
+                "label": "Tháng 12",
+                "weeks": 4
+              },
+              {
+                "label": "Tháng 1",
+                "weeks": 4
+              },
+              {
+                "label": "Tháng 2",
+                "weeks": 4
+              }
+            ],
+            "rows": [
+              {
+                "label": "Design system & UI kit",
+                "sub": "Bảo Châu · 6 tuần",
+                "initials": "BC",
+                "hue": "red",
+                "start": 0,
+                "span": 5,
+                "progress": 100,
+                "state": "done",
+                "bar": "Hoàn thành",
+                "href": "nh-board"
+              },
+              {
+                "label": "Đăng nhập & hồ sơ",
+                "sub": "Thu Hà · 5 tuần",
+                "initials": "TH",
+                "hue": "green",
+                "start": 1,
+                "span": 4,
+                "progress": 100,
+                "state": "done",
+                "bar": "Hoàn thành",
+                "href": "nh-board"
+              },
+              {
+                "label": "Giỏ hàng & thanh toán",
+                "sub": "Minh Quân · 14 việc",
+                "initials": "MQ",
+                "hue": "blue",
+                "start": 6,
+                "span": 4,
+                "progress": 45,
+                "state": "active",
+                "bar": "45%",
+                "href": "nh-board"
+              },
+              {
+                "label": "Thông báo đẩy",
+                "sub": "Tuấn Kiệt · chậm 1 tuần",
+                "initials": "TK",
+                "hue": "amber",
+                "start": 5,
+                "span": 5,
+                "progress": 30,
+                "state": "risk",
+                "bar": "30%",
+                "href": "nh-board"
+              },
+              {
+                "label": "Tích hợp cổng thanh toán",
+                "sub": "Thu Hà · 9 việc",
+                "initials": "TH",
+                "hue": "green",
+                "start": 11,
+                "span": 2,
+                "progress": 0,
+                "state": "planned",
+                "bar": "Kế hoạch",
+                "href": "nh-backlog"
+              },
+              {
+                "label": "Kiểm thử hiệu năng & bảo mật",
+                "sub": "Đức Anh · 6 việc",
+                "initials": "ĐA",
+                "hue": "amber",
+                "start": 14,
+                "span": 2,
+                "progress": 0,
+                "state": "planned",
+                "bar": "Kế hoạch",
+                "href": "nh-backlog"
+              },
+              {
+                "label": "Phát hành beta kín",
+                "sub": "Lan Anh",
+                "initials": "LA",
+                "hue": "violet",
+                "start": 17,
+                "span": 3,
+                "progress": 0,
+                "state": "planned",
+                "bar": "Beta kín & phát hành",
+                "href": "nh-backlog"
+              }
+            ],
+            "milestones": [
+              {
+                "label": "Demo nội bộ",
+                "at": 5,
+                "row": 0
+              },
+              {
+                "label": "Alpha 18/12",
+                "at": 10,
+                "row": 2
+              }
+            ],
+            "deps": [
+              {
+                "from": 1,
+                "to": 2
+              },
+              {
+                "from": 2,
+                "to": 4
+              },
+              {
+                "from": 4,
+                "to": 5
+              },
+              {
+                "from": 5,
+                "to": 6
+              }
+            ],
+            "legend": [
+              {
+                "label": "Hoàn thành",
+                "state": "done"
+              },
+              {
+                "label": "Đang làm",
+                "state": "active"
+              },
+              {
+                "label": "Kế hoạch",
+                "state": "planned"
+              },
+              {
+                "label": "Rủi ro",
+                "state": "risk"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1:1",
+            "children": [
+              {
+                "block": "banner",
+                "tone": "warning",
+                "icon": "Flag",
+                "title": "Thông báo đẩy chậm 1 tuần",
+                "description": "Tuấn Kiệt đang hỗ trợ NH-158, cần dời 2 việc sang Sprint 15.",
+                "action": "Xem"
+              },
+              {
+                "block": "banner",
+                "tone": "accent",
+                "icon": "GitBranch",
+                "title": "Phụ thuộc: Giỏ hàng → Cổng thanh toán",
+                "description": "Cổng thanh toán chỉ bắt đầu sau khi giỏ hàng gộp đơn xong (22/12)."
+              },
+              {
+                "block": "banner",
+                "tone": "success",
+                "icon": "CircleCheck",
+                "title": "Đăng nhập & hồ sơ đã hoàn thành",
+                "description": "Hoàn thành sớm 3 ngày so với kế hoạch.",
+                "effect": {
+                  "kind": "ui-success"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nh-report",
+      "label": "Báo cáo sprint",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Báo cáo sprint",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "pj-toolbar",
+            "title": "Mây v2.0",
+            "code": "NH",
+            "sprint": "Sprint 13",
+            "views": [
+              {
+                "label": "Tổng quan",
+                "icon": "LayoutDashboard",
+                "href": "nh-overview"
+              },
+              {
+                "label": "Bảng",
+                "icon": "SquareKanban",
+                "href": "nh-board"
+              },
+              {
+                "label": "Backlog",
+                "icon": "ListTodo",
+                "href": "nh-backlog"
+              },
+              {
+                "label": "Lộ trình",
+                "icon": "Route",
+                "href": "nh-roadmap"
+              },
+              {
+                "label": "Báo cáo",
+                "icon": "ChartColumn",
+                "href": "nh-report",
+                "current": true
+              }
+            ],
+            "people": [
+              {
+                "initials": "LA",
+                "hue": "violet"
+              },
+              {
+                "initials": "MQ",
+                "hue": "blue"
+              },
+              {
+                "initials": "TH",
+                "hue": "green"
+              },
+              {
+                "initials": "ĐA",
+                "hue": "amber"
+              },
+              {
+                "initials": "BC",
+                "hue": "red"
+              }
+            ],
+            "more": "+2"
+          },
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Velocity",
+                "value": "41 điểm",
+                "badge": "+3 so với TB",
+                "icon": "Gauge",
+                "hue": "violet",
+                "effect": {
+                  "kind": "ui-bars",
+                  "config": {
+                    "values": [
+                      34,
+                      37,
+                      36,
+                      40,
+                      38,
+                      41
+                    ],
+                    "labels": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ],
+                    "highlight": 5
+                  }
+                }
+              },
+              {
+                "label": "Hoàn thành cam kết",
+                "value": "89%",
+                "badge": "41 / 46 điểm",
+                "icon": "Target",
+                "hue": "green"
+              },
+              {
+                "label": "Thay đổi phạm vi",
+                "value": "+3 điểm",
+                "badge": "+6 thêm · 3 bỏ",
+                "icon": "ArrowUpDown",
+                "hue": "amber"
+              },
+              {
+                "label": "Chuyển sang sprint sau",
+                "value": "5 điểm",
+                "badge": "2 công việc",
+                "icon": "Repeat",
+                "hue": "red"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "chart",
+                "title": "Velocity 6 sprint gần nhất",
+                "icon": "ChartColumn",
+                "hue": "violet",
+                "kind": "bar",
+                "legend": [
+                  {
+                    "label": "Cam kết",
+                    "hue": "blue"
+                  },
+                  {
+                    "label": "Hoàn thành",
+                    "hue": "violet"
+                  }
+                ],
+                "series": [
+                  {
+                    "key": "camket",
+                    "label": "Cam kết",
+                    "hue": "blue"
+                  },
+                  {
+                    "key": "xong",
+                    "label": "Hoàn thành",
+                    "hue": "violet"
+                  }
+                ],
+                "data": [
+                  {
+                    "sprint": "S8",
+                    "camket": 38,
+                    "xong": 34
+                  },
+                  {
+                    "sprint": "S9",
+                    "camket": 40,
+                    "xong": 37
+                  },
+                  {
+                    "sprint": "S10",
+                    "camket": 42,
+                    "xong": 36
+                  },
+                  {
+                    "sprint": "S11",
+                    "camket": 44,
+                    "xong": 40
+                  },
+                  {
+                    "sprint": "S12",
+                    "camket": 44,
+                    "xong": 38
+                  },
+                  {
+                    "sprint": "S13",
+                    "camket": 46,
+                    "xong": 41
+                  }
+                ]
+              },
+              {
+                "block": "pj-split",
+                "title": "Kết quả sprint 13",
+                "description": "46 điểm cam kết, thêm 6 và bỏ 3 giữa sprint",
+                "icon": "ChartPie",
+                "total": "49 điểm",
+                "segments": [
+                  {
+                    "label": "Hoàn thành",
+                    "value": 41,
+                    "display": "41 điểm",
+                    "hue": "green"
+                  },
+                  {
+                    "label": "Chuyển sang sprint sau",
+                    "value": 5,
+                    "display": "5 điểm",
+                    "hue": "amber"
+                  },
+                  {
+                    "label": "Đã loại bỏ",
+                    "value": 3,
+                    "display": "3 điểm",
+                    "hue": "red"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "1:1",
+            "children": [
+              {
+                "block": "activity",
+                "title": "Thay đổi phạm vi",
+                "icon": "ArrowUpDown",
+                "hue": "amber",
+                "items": [
+                  {
+                    "title": "Thêm NH-150 Sửa lỗi thanh toán thất bại",
+                    "meta": "Ngày 4 · Lan Anh",
+                    "amount": "+3",
+                    "amountTone": "warning",
+                    "icon": "Plus",
+                    "tone": "warning"
+                  },
+                  {
+                    "title": "Thêm NH-152 Banner khuyến mãi Black Friday",
+                    "meta": "Ngày 6 · Lan Anh",
+                    "amount": "+3",
+                    "amountTone": "warning",
+                    "icon": "Plus",
+                    "tone": "warning"
+                  },
+                  {
+                    "title": "Bỏ NH-147 Hiệu ứng xác nhận đơn",
+                    "meta": "Ngày 7 · Bảo Châu",
+                    "amount": "-3",
+                    "amountTone": "success",
+                    "icon": "Minus",
+                    "tone": "success"
+                  }
+                ]
+              },
+              {
+                "block": "table",
+                "title": "Chuyển sang Sprint 14",
+                "icon": "Repeat",
+                "hue": "red",
+                "columns": [
+                  "Công việc",
+                  "Điểm",
+                  "Lý do"
+                ],
+                "amountColumn": 1,
+                "rows": [
+                  [
+                    "NH-142 Gộp đơn nhiều cửa hàng",
+                    "3",
+                    "Chờ API vận chuyển"
+                  ],
+                  [
+                    "NH-149 Thanh toán một chạm",
+                    "2",
+                    "Thiết kế lại bước vân tay"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nh-team",
+      "label": "Nhóm và khối lượng",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Thành viên",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Nhóm Mây v2.0",
+            "description": "6 thành viên · tuần 23 – 29/11/2026",
+            "actions": [
+              {
+                "label": "Xuất báo cáo",
+                "icon": "Download",
+                "variant": "outline"
+              },
+              {
+                "label": "Mời thành viên",
+                "icon": "UserPlus"
+              }
+            ],
+            "effect": {
+              "kind": "team-network"
+            }
+          },
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Thành viên",
+                "value": "6",
+                "badge": "2 làm từ xa",
+                "icon": "Users",
+                "hue": "violet"
+              },
+              {
+                "label": "Năng lực tuần",
+                "value": "232 giờ",
+                "badge": "trừ nghỉ phép",
+                "icon": "Clock",
+                "hue": "blue"
+              },
+              {
+                "label": "Đã phân bổ",
+                "value": "188 giờ",
+                "badge": "81% năng lực",
+                "icon": "Activity",
+                "hue": "green"
+              },
+              {
+                "label": "Đang quá tải",
+                "value": "1",
+                "badge": "Minh Quân +6 giờ",
+                "icon": "Flame",
+                "hue": "red"
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "pj-workload",
+                "title": "Khối lượng và năng lực",
+                "description": "Vùng nhạt là năng lực, thanh đậm là công việc được giao",
+                "icon": "Gauge",
+                "range": "Tuần này",
+                "unit": "giờ",
+                "items": [
+                  {
+                    "name": "Minh Quân",
+                    "role": "Frontend",
+                    "initials": "MQ",
+                    "hue": "blue",
+                    "load": 46,
+                    "capacity": 40,
+                    "tasks": "7 việc",
+                    "note": "Quá tải +6 giờ"
+                  },
+                  {
+                    "name": "Tuấn Kiệt",
+                    "role": "Mobile",
+                    "initials": "TK",
+                    "hue": "blue",
+                    "load": 38,
+                    "capacity": 40,
+                    "tasks": "6 việc",
+                    "note": "Gần đầy"
+                  },
+                  {
+                    "name": "Thu Hà",
+                    "role": "Backend",
+                    "initials": "TH",
+                    "hue": "green",
+                    "load": 34,
+                    "capacity": 40,
+                    "tasks": "5 việc"
+                  },
+                  {
+                    "name": "Đức Anh",
+                    "role": "QA",
+                    "initials": "ĐA",
+                    "hue": "amber",
+                    "load": 30,
+                    "capacity": 40,
+                    "tasks": "9 việc"
+                  },
+                  {
+                    "name": "Lan Anh",
+                    "role": "Quản lý dự án",
+                    "initials": "LA",
+                    "hue": "violet",
+                    "load": 20,
+                    "capacity": 24,
+                    "tasks": "4 việc"
+                  },
+                  {
+                    "name": "Bảo Châu",
+                    "role": "Thiết kế",
+                    "initials": "BC",
+                    "hue": "red",
+                    "load": 18,
+                    "capacity": 32,
+                    "tasks": "3 việc",
+                    "note": "Còn trống 14 giờ"
+                  }
+                ]
+              },
+              {
+                "block": "activity",
+                "title": "Vắng mặt sắp tới",
+                "icon": "CalendarClock",
+                "hue": "amber",
+                "items": [
+                  {
+                    "title": "Thu Hà · nghỉ phép",
+                    "meta": "01/12 – 03/12 · 3 ngày",
+                    "icon": "Umbrella",
+                    "tone": "warning"
+                  },
+                  {
+                    "title": "Đức Anh · làm từ xa",
+                    "meta": "30/11 · cả ngày",
+                    "icon": "Laptop",
+                    "tone": "chart"
+                  },
+                  {
+                    "title": "Bảo Châu · nghỉ nửa ngày",
+                    "meta": "28/11 · buổi chiều",
+                    "icon": "Clock",
+                    "tone": "accent"
+                  },
+                  {
+                    "title": "Cả nhóm · họp tổng kết sprint",
+                    "meta": "01/12 · 14:00",
+                    "icon": "Presentation",
+                    "tone": "success"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "table",
+            "title": "Thành viên",
+            "icon": "Users",
+            "hue": "violet",
+            "search": "Tìm thành viên",
+            "columns": [
+              "Thành viên",
+              "Việc mở",
+              "Trạng thái"
+            ],
+            "statusColumn": 2,
+            "statusTones": {
+              "Sẵn sàng": "success",
+              "Quá tải": "warning",
+              "Nghỉ phép": "neutral"
+            },
+            "rows": [
+              [
+                "Minh Quân · Frontend",
+                "7",
+                "Quá tải"
+              ],
+              [
+                "Tuấn Kiệt · Mobile",
+                "6",
+                "Sẵn sàng"
+              ],
+              [
+                "Thu Hà · Backend",
+                "5",
+                "Sẵn sàng"
+              ],
+              [
+                "Đức Anh · QA",
+                "9",
+                "Sẵn sàng"
+              ],
+              [
+                "Lan Anh · Quản lý",
+                "4",
+                "Sẵn sàng"
+              ],
+              [
+                "Bảo Châu · Thiết kế",
+                "3",
+                "Nghỉ phép"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nh-projects",
+      "label": "Danh sách dự án",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Tất cả dự án",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Dự án",
+            "description": "6 dự án đang hoạt động trong không gian làm việc Nhịp",
+            "actions": [
+              {
+                "label": "Nhập từ CSV",
+                "icon": "Download",
+                "variant": "outline"
+              },
+              {
+                "label": "Dự án mới",
+                "icon": "Plus"
+              }
+            ]
+          },
+          {
+            "block": "chips",
+            "items": [
+              "Tất cả 6",
+              "Đang chạy 4",
+              "Tạm dừng 1",
+              "Hoàn thành 1",
+              "Lưu trữ"
+            ],
+            "active": 0
+          },
+          {
+            "block": "pj-projects",
+            "columns": 3,
+            "items": [
+              {
+                "code": "NH",
+                "name": "Ra mắt ứng dụng Mây v2.0",
+                "description": "Làm lại trải nghiệm mua sắm trên di động với giỏ hàng nhanh và thanh toán một chạm.",
+                "tone": "accent",
+                "href": "nh-overview",
+                "lead": {
+                  "initials": "LA",
+                  "hue": "violet"
+                },
+                "members": [
+                  {
+                    "initials": "MQ",
+                    "hue": "blue"
+                  },
+                  {
+                    "initials": "TH",
+                    "hue": "green"
+                  },
+                  {
+                    "initials": "ĐA",
+                    "hue": "amber"
+                  }
+                ],
+                "extra": "+2",
+                "percent": 64,
+                "tasks": "92 / 144 việc",
+                "due": "15/02/2027",
+                "status": "Đúng tiến độ",
+                "statusTone": "success",
+                "icon": "Smartphone",
+                "image": "course-coding/course-coding-03.webp"
+              },
+              {
+                "code": "CD",
+                "name": "Cổng thông tin đối tác",
+                "description": "Cổng cho nhà bán hàng theo dõi đơn, đối soát và rút tiền.",
+                "tone": "chart",
+                "href": "nh-overview",
+                "lead": {
+                  "initials": "TH",
+                  "hue": "green"
+                },
+                "members": [
+                  {
+                    "initials": "MQ",
+                    "hue": "blue"
+                  },
+                  {
+                    "initials": "BC",
+                    "hue": "red"
+                  }
+                ],
+                "percent": 41,
+                "tasks": "37 / 90 việc",
+                "due": "15/03/2027",
+                "status": "Cần chú ý",
+                "statusTone": "warning",
+                "icon": "Handshake",
+                "image": "team/team-01.webp"
+              },
+              {
+                "code": "MK",
+                "name": "Website marketing mùa lễ hội",
+                "description": "Landing page, banner và chuỗi email cho chiến dịch cuối năm.",
+                "tone": "warning",
+                "href": "nh-overview",
+                "lead": {
+                  "initials": "BC",
+                  "hue": "red"
+                },
+                "members": [
+                  {
+                    "initials": "LA",
+                    "hue": "violet"
+                  },
+                  {
+                    "initials": "TK",
+                    "hue": "blue"
+                  }
+                ],
+                "percent": 88,
+                "tasks": "44 / 50 việc",
+                "due": "10/12/2026",
+                "status": "Đúng tiến độ",
+                "statusTone": "success",
+                "icon": "Megaphone",
+                "image": "course-marketing/course-marketing-03.webp"
+              },
+              {
+                "code": "HK",
+                "name": "Hệ thống quản lý kho",
+                "description": "Quét mã vạch, kiểm kê và đề xuất nhập hàng tự động.",
+                "tone": "success",
+                "href": "nh-overview",
+                "lead": {
+                  "initials": "ĐA",
+                  "hue": "amber"
+                },
+                "members": [
+                  {
+                    "initials": "TH",
+                    "hue": "green"
+                  },
+                  {
+                    "initials": "TK",
+                    "hue": "blue"
+                  },
+                  {
+                    "initials": "MQ",
+                    "hue": "blue"
+                  }
+                ],
+                "percent": 23,
+                "tasks": "21 / 92 việc",
+                "due": "30/04/2027",
+                "status": "Trễ hạn",
+                "statusTone": "error",
+                "icon": "Warehouse",
+                "image": "cover/warehouse-01.webp"
+              },
+              {
+                "code": "CB",
+                "name": "Chatbot chăm sóc khách hàng",
+                "description": "Trả lời tự động 70% câu hỏi thường gặp trên ứng dụng và Zalo.",
+                "tone": "accent",
+                "href": "nh-overview",
+                "lead": {
+                  "initials": "MQ",
+                  "hue": "blue"
+                },
+                "members": [
+                  {
+                    "initials": "LA",
+                    "hue": "violet"
+                  },
+                  {
+                    "initials": "ĐA",
+                    "hue": "amber"
+                  }
+                ],
+                "percent": 57,
+                "tasks": "29 / 51 việc",
+                "due": "28/02/2027",
+                "status": "Đúng tiến độ",
+                "statusTone": "success",
+                "icon": "MessageCircle",
+                "image": "course-data/course-data-04.webp"
+              },
+              {
+                "code": "TD",
+                "name": "Trang tuyển dụng",
+                "description": "Trang việc làm và biểu mẫu ứng tuyển cho bộ phận nhân sự.",
+                "tone": "neutral",
+                "href": "nh-overview",
+                "lead": {
+                  "initials": "LA",
+                  "hue": "violet"
+                },
+                "members": [
+                  {
+                    "initials": "BC",
+                    "hue": "red"
+                  }
+                ],
+                "percent": 100,
+                "tasks": "18 / 18 việc",
+                "due": "Đã xong 12/11",
+                "status": "Hoàn thành",
+                "statusTone": "neutral",
+                "icon": "Users",
+                "image": "team/team-03.webp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nh-empty",
+      "label": "Dự án trống",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Tất cả dự án",
+      "data": {
+        "app": "Nhịp",
+        "blocks": [
+          {
+            "block": "pj-toolbar",
+            "title": "Khảo sát khách hàng Q1",
+            "code": "KS",
+            "sprint": "Chưa có sprint",
+            "views": [
+              {
+                "label": "Tổng quan",
+                "icon": "LayoutDashboard",
+                "href": "nh-overview"
+              },
+              {
+                "label": "Bảng",
+                "icon": "SquareKanban",
+                "href": "nh-board",
+                "current": true
+              },
+              {
+                "label": "Backlog",
+                "icon": "ListTodo",
+                "href": "nh-backlog"
+              },
+              {
+                "label": "Lộ trình",
+                "icon": "Route",
+                "href": "nh-roadmap"
+              },
+              {
+                "label": "Báo cáo",
+                "icon": "ChartColumn",
+                "href": "nh-report"
+              }
+            ],
+            "people": [
+              {
+                "initials": "LA",
+                "hue": "violet"
+              }
+            ],
+            "action": {
+              "label": "Tạo công việc",
+              "icon": "Plus"
+            }
+          },
+          {
+            "block": "empty",
+            "icon": "Rocket",
+            "title": "Dự án này chưa có công việc nào",
+            "description": "Tạo công việc đầu tiên, nhập từ tệp CSV hoặc bắt đầu bằng mẫu sprint 2 tuần. Bảng sẽ tự chia cột Backlog, Đang làm, Review và Xong.",
+            "action": "Tạo công việc đầu tiên",
+            "effect": {
+              "kind": "ui-empty-box"
+            }
+          },
+          {
+            "block": "pj-board",
+            "columns": [
+              {
+                "title": "Backlog",
+                "empty": "Chưa có công việc. Thêm ý tưởng hoặc yêu cầu vào đây.",
+                "add": "Thêm công việc",
+                "cards": []
+              },
+              {
+                "title": "Đang làm",
+                "tone": "accent",
+                "empty": "Kéo công việc vào để bắt đầu.",
+                "cards": []
+              },
+              {
+                "title": "Review",
+                "tone": "warning",
+                "empty": "Công việc chờ duyệt sẽ xuất hiện ở đây.",
+                "cards": []
+              },
+              {
+                "title": "Xong",
+                "tone": "success",
+                "empty": "Chưa có công việc hoàn thành.",
+                "cards": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+.care-section { display: grid; gap: 1rem; padding-block: .8rem; }
+.care-section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: .7rem; }
+.care-section h2, .care-notice h2 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 2rem); letter-spacing: -.035em; }
+.care-section h3, .care-section p, .care-notice p { margin: 0; }
+.care-section-head p, .care-notice p { color: var(--muted); margin-top: .3rem; }
+.care-action { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .55rem .9rem; min-height: 2.65rem; border-radius: .65rem; color: var(--accent-ink); background: var(--accent-soft); font-weight: 700; font-size: .88rem; text-decoration: none; }
+.care-action:hover { color: var(--on-accent); background: var(--accent); }
+.care-action svg, .care-arrow { width: 1rem; height: 1rem; flex: none; }
+.care-grid, .fitness-passes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .85rem; }
+.care-specialty, .care-profile, .care-appointments, .fitness-passes article, .care-notice {
+  background: var(--panel); border: 1px solid var(--rule); border-radius: 1rem;
+}
+.care-specialty, .care-profile { position: relative; display: grid; gap: .5rem; color: inherit; text-decoration: none; }
+.care-specialty:hover, .care-profile:hover { border-color: var(--accent); }
+.care-specialty { padding: 1.25rem; }
+.care-specialty .care-arrow, .care-profile .care-arrow { position: absolute; right: 1.15rem; bottom: 1.15rem; color: var(--accent-ink); }
+.care-specialty p { color: var(--muted); font-size: .88rem; padding-right: 1.35rem; }
+.care-icon { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: .9rem; color: var(--accent-ink); background: var(--accent-soft); }
+.care-icon svg { width: 1.35rem; height: 1.35rem; }
+.care-profile { overflow: hidden; }
+.care-profile img { height: 12rem; object-position: center 36%; }
+.care-profile > div { padding: .75rem 1rem 1rem; }
+.care-profile p { font-size: .76rem; color: var(--accent-ink); font-weight: 700; }
+.care-profile small, .care-time { display: inline-flex; align-items: center; gap: .35rem; color: var(--muted); font-size: .84rem; }
+.care-profile small svg, .care-time svg { width: .9rem; height: .9rem; }
+.care-appointments, .fitness-schedule, .fitness-passes ul { margin: 0; padding: 0; list-style: none; }
+.care-appointments li { display: grid; grid-template-columns: 4.25rem 1fr auto auto auto; gap: .85rem; align-items: center; padding: .8rem 1rem; }
+.care-appointments li + li { border-top: 1px solid var(--rule); }
+.care-appointments li p { font-size: .85rem; color: var(--muted); }
+.care-date { text-align: center; display: grid; place-content: center; min-height: 3.6rem; border-radius: .7rem; background: var(--accent-soft); color: var(--accent-ink); }
+.care-date strong { font-size: 1.1rem; }
+.care-status { color: var(--accent-ink); font-size: .82rem; font-weight: 700; }
+.care-notice { display: grid; justify-items: center; text-align: center; gap: .7rem; padding: clamp(1.25rem, 6vw, 4rem); }
+.care-notice p { max-width: 40rem; }
+.fitness-schedule { border-block: 2px solid var(--ink); }
+.fitness-schedule li + li { border-top: 1px solid var(--rule); }
+.fitness-schedule a { display: grid; grid-template-columns: minmax(4rem, 8rem) 1fr auto auto; align-items: center; gap: 1rem; padding: .9rem; text-decoration: none; color: var(--ink); }
+.fitness-schedule a:hover { background: var(--accent-soft); }
+.fitness-time, .fitness-class { display: grid; gap: .1rem; }
+.fitness-class strong, .fitness-time strong { font-size: clamp(1rem, 2vw, 1.35rem); letter-spacing: -.02em; }
+.fitness-class small, .fitness-open { color: var(--accent-ink); font-weight: 700; font-size: .77rem; }
+.fitness-time small, .fitness-class > span { color: var(--muted); font-size: .83rem; }
+.fitness-schedule svg { width: 1rem; height: 1rem; }
+.fitness-passes article { display: grid; grid-template-rows: auto auto 1fr auto; gap: .9rem; padding: 1.35rem; }
+.fitness-passes article[data-featured] { border-color: var(--accent); background: var(--accent-soft); }
+.fitness-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem; }
+.fitness-price strong { font-size: 1.85rem; letter-spacing: -.05em; }
+.fitness-price span { color: var(--muted); font-size: .82rem; }
+.fitness-passes li { display: flex; align-items: center; gap: .4rem; padding-block: .25rem; font-size: .9rem; }
+.fitness-passes li svg { width: 1rem; height: 1rem; color: var(--accent-ink); flex: none; }
+@media (max-width: 38rem) {
+  .care-appointments li { grid-template-columns: auto 1fr; }
+  .care-appointments li .care-action { grid-column: 2; justify-self: start; }
+  .fitness-schedule a { gap: .65rem; padding-inline: .4rem; }
+  .fitness-open { max-width: 4rem; }
+}

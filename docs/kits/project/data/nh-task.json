@@ -1,0 +1,302 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "pj-toolbar",
+      "title": "Mây v2.0 / Bảng",
+      "code": "NH-142",
+      "views": [
+        {
+          "label": "Tổng quan",
+          "icon": "LayoutDashboard",
+          "href": "nh-overview"
+        },
+        {
+          "label": "Bảng",
+          "icon": "SquareKanban",
+          "href": "nh-board",
+          "current": true
+        },
+        {
+          "label": "Backlog",
+          "icon": "ListTodo",
+          "href": "nh-backlog"
+        },
+        {
+          "label": "Lộ trình",
+          "icon": "Route",
+          "href": "nh-roadmap"
+        },
+        {
+          "label": "Báo cáo",
+          "icon": "ChartColumn",
+          "href": "nh-report"
+        }
+      ],
+      "people": [
+        {
+          "initials": "LA",
+          "hue": "violet"
+        },
+        {
+          "initials": "MQ",
+          "hue": "blue"
+        },
+        {
+          "initials": "TH",
+          "hue": "green"
+        }
+      ],
+      "action": {
+        "label": "Chia sẻ",
+        "icon": "Share2"
+      }
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "pj-task",
+          "code": "NH-142",
+          "type": "story",
+          "title": "Gộp đơn nhiều cửa hàng trong giỏ hàng",
+          "status": "Đang làm",
+          "statusTone": "accent",
+          "paragraphs": [
+            "Người mua thường thêm sản phẩm từ nhiều cửa hàng khác nhau. Hiện giỏ hàng hiển thị một danh sách phẳng nên khó theo dõi phí vận chuyển và voucher của từng cửa hàng.",
+            "Cần nhóm sản phẩm theo cửa hàng, cho phép chọn voucher riêng cho mỗi nhóm và tính tổng cuối cùng ngay trên màn hình giỏ hàng."
+          ],
+          "criteria": [
+            "Sản phẩm được nhóm theo cửa hàng, có tiêu đề nhóm và nút chọn tất cả",
+            "Phí vận chuyển và voucher tính riêng cho từng nhóm",
+            "Tổng cộng cập nhật dưới 300 ms khi đổi số lượng",
+            "Giỏ hàng trống hiển thị màn gợi ý sản phẩm"
+          ],
+          "criteriaTitle": "Tiêu chí chấp nhận",
+          "actions": [
+            {
+              "label": "Chuyển sang Review",
+              "icon": "ArrowRight"
+            },
+            {
+              "label": "Gán cho tôi",
+              "icon": "UserPlus"
+            },
+            {
+              "label": "Tách việc",
+              "icon": "GitBranch"
+            }
+          ]
+        },
+        {
+          "block": "pj-props",
+          "title": "Chi tiết",
+          "items": [
+            {
+              "label": "Trạng thái",
+              "value": "Đang làm",
+              "tone": "accent"
+            },
+            {
+              "label": "Người thực hiện",
+              "value": "Thu Hà",
+              "initials": "TH",
+              "hue": "green"
+            },
+            {
+              "label": "Người báo cáo",
+              "value": "Lan Anh",
+              "initials": "LA",
+              "hue": "violet"
+            },
+            {
+              "label": "Sprint",
+              "value": "Sprint 14"
+            },
+            {
+              "label": "Epic",
+              "value": "Giỏ hàng & thanh toán"
+            },
+            {
+              "label": "Nhãn",
+              "chips": [
+                {
+                  "text": "Giỏ hàng",
+                  "hue": "blue"
+                },
+                {
+                  "text": "Backend",
+                  "hue": "green"
+                }
+              ]
+            },
+            {
+              "label": "Ưu tiên",
+              "value": "Khẩn cấp",
+              "tone": "error"
+            },
+            {
+              "label": "Ước lượng",
+              "value": "8 điểm · 16 giờ"
+            },
+            {
+              "label": "Bắt đầu",
+              "value": "20/11/2026"
+            },
+            {
+              "label": "Hạn",
+              "value": "29/11/2026",
+              "tone": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "pj-checklist",
+          "title": "Việc con",
+          "add": "Thêm việc con",
+          "items": [
+            {
+              "text": "Thiết kế lại cấu trúc dữ liệu giỏ hàng theo cửa hàng",
+              "done": true,
+              "assignee": "TH"
+            },
+            {
+              "text": "API tính phí vận chuyển theo cửa hàng",
+              "done": true,
+              "assignee": "TH"
+            },
+            {
+              "text": "Component nhóm sản phẩm trên di động",
+              "done": true,
+              "assignee": "MQ"
+            },
+            {
+              "text": "Chọn voucher riêng cho từng nhóm",
+              "done": false,
+              "assignee": "MQ"
+            },
+            {
+              "text": "Viết test cho trường hợp hết hàng giữa chừng",
+              "done": false,
+              "assignee": "ĐA"
+            }
+          ]
+        },
+        {
+          "block": "pj-attachments",
+          "title": "Tệp đính kèm",
+          "upload": "Kéo tệp vào đây hoặc chọn",
+          "items": [
+            {
+              "name": "gio-hang-nhom-cua-hang.fig",
+              "meta": "Bảo Châu · 4,2 MB",
+              "icon": "Shapes",
+              "tone": "chart"
+            },
+            {
+              "name": "api-gio-hang-v2.pdf",
+              "meta": "Thu Hà · 380 KB",
+              "icon": "FileText",
+              "tone": "warning"
+            },
+            {
+              "name": "ghi-man-hinh-luong-mua.mp4",
+              "meta": "Lan Anh · 12 MB",
+              "icon": "Film",
+              "tone": "accent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "pj-comments",
+          "title": "Bình luận",
+          "placeholder": "Viết bình luận, nhắc @tên để thông báo…",
+          "send": "Gửi",
+          "items": [
+            {
+              "author": "Lan Anh",
+              "initials": "LA",
+              "hue": "violet",
+              "time": "Hôm qua, 16:40",
+              "text": "Mình muốn voucher của sàn vẫn áp ở tổng cuối. Thu Hà kiểm tra giúp thứ tự áp dụng với voucher cửa hàng nhé.",
+              "role": "Quản lý",
+              "reactions": [
+                {
+                  "icon": "ThumbsUp",
+                  "count": "2"
+                }
+              ]
+            },
+            {
+              "author": "Thu Hà",
+              "initials": "TH",
+              "hue": "green",
+              "time": "Hôm qua, 17:05",
+              "text": "Ok, mình áp voucher cửa hàng trước rồi mới tới voucher sàn. API mới đã trả về cả hai mức giảm trong cùng một phản hồi.",
+              "role": "Backend"
+            },
+            {
+              "author": "Minh Quân",
+              "initials": "MQ",
+              "hue": "blue",
+              "time": "Hôm nay, 09:12",
+              "text": "Component nhóm đã xong, còn phần chọn voucher. Cần thêm trạng thái loading khi API tính lại phí ship.",
+              "role": "Frontend",
+              "reactions": [
+                {
+                  "icon": "Rocket",
+                  "count": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "block": "activity",
+          "icon": "Activity",
+          "hue": "blue",
+          "title": "Hoạt động",
+          "items": [
+            {
+              "title": "Thu Hà chuyển trạng thái sang Đang làm",
+              "meta": "20/11 · 09:02",
+              "icon": "ArrowRight",
+              "tone": "accent"
+            },
+            {
+              "title": "Lan Anh đổi ưu tiên thành Khẩn cấp",
+              "meta": "24/11 · 14:30",
+              "icon": "Flag",
+              "tone": "warning"
+            },
+            {
+              "title": "Minh Quân đánh dấu xong 1 việc con",
+              "meta": "26/11 · 18:10",
+              "icon": "ListChecks",
+              "tone": "success"
+            },
+            {
+              "title": "Đức Anh thêm bình luận",
+              "meta": "27/11 · 08:45",
+              "icon": "MessageSquare",
+              "tone": "chart"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

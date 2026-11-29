@@ -1,0 +1,51 @@
+{
+  "app": "Sóng Âm",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Thư viện",
+      "description": "Nơi bạn có thể quay lại các album và tuyển tập đã lưu."
+    },
+    {
+      "block": "mu-empty",
+      "title": "Chưa có nội dung đã lưu",
+      "description": "Khám phá những tuyển tập theo tâm trạng và các EP mới của nghệ sĩ độc lập.",
+      "action": {
+        "label": "Khám phá âm nhạc",
+        "href": "mu-discover"
+      }
+    },
+    {
+      "block": "mu-collection",
+      "title": "Gợi ý để bắt đầu",
+      "items": [
+        {
+          "title": "Sài Gòn sau 10 giờ",
+          "detail": "4 bài · Nhạc cho đường về muộn",
+          "image": "ho-chi-minh/skyline-03.webp",
+          "genre": "Lo-fi",
+          "href": "mu-playlist"
+        },
+        {
+          "title": "Chạm vào sương",
+          "detail": "Lam Vũ · EP",
+          "image": "da-lat/mist-01.webp",
+          "genre": "Ambient",
+          "href": "mu-album"
+        },
+        {
+          "title": "Đèn qua hiên",
+          "detail": "Guitar và tiếng phố nhỏ",
+          "image": "hoi-an/lanterns-02.webp",
+          "genre": "Acoustic"
+        },
+        {
+          "title": "Gió đổi chiều",
+          "detail": "Không lời cho giờ tập trung",
+          "image": "ha-long/bay-04.webp",
+          "genre": "Chillhop"
+        }
+      ]
+    }
+  ]
+}

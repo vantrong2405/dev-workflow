@@ -1,0 +1,26 @@
+// Database design lives here. Change this file, then run `npm run db:migrate -- --name <what_changed>`.
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum OrderStatus {
+  pending
+  processing
+  delivered
+}
+
+model Order {
+  id        Int         @id @default(autoincrement())
+  name      String
+  recipient String
+  status    OrderStatus @default(pending)
+  createdAt DateTime    @default(now()) @map("created_at")
+  updatedAt DateTime    @updatedAt @map("updated_at")
+
+  @@map("orders")
+}

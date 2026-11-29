@@ -1,0 +1,666 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-teal",
+  "mode": "light",
+  "font": "Be Vietnam Pro",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "workspace": {
+    "style": "market",
+    "shell": "top-nav",
+    "logo": {
+      "mark": "pulse"
+    },
+    "navigation": [
+      {
+        "label": "Trang chủ",
+        "href": "clinic-home"
+      },
+      {
+        "label": "Chuyên khoa",
+        "href": "clinic-specialties"
+      },
+      {
+        "label": "Đội ngũ",
+        "href": "clinic-team"
+      },
+      {
+        "label": "Lịch của tôi",
+        "href": "clinic-appointments"
+      }
+    ],
+    "market": {
+      "home": "clinic-home",
+      "menu": [
+        {
+          "label": "Trang chủ",
+          "href": "clinic-home"
+        },
+        {
+          "label": "Chuyên khoa",
+          "href": "clinic-specialties"
+        },
+        {
+          "label": "Đội ngũ",
+          "href": "clinic-team"
+        },
+        {
+          "label": "Lịch của tôi",
+          "href": "clinic-appointments"
+        }
+      ],
+      "actions": []
+    }
+  },
+  "screens": [
+    {
+      "id": "clinic-home",
+      "label": "Trang chủ",
+      "currentNavigation": "Trang chủ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "heart-signal",
+            "title": "Chăm sóc sức khỏe, gần bạn hơn",
+            "description": "Chọn chuyên khoa, tham khảo lịch bác sĩ và tìm khung giờ khám phù hợp.",
+            "actions": [
+              {
+                "label": "Tìm lịch khám",
+                "href": "clinic-specialties",
+                "primary": true
+              },
+              {
+                "label": "Xem đội ngũ",
+                "href": "clinic-team"
+              }
+            ],
+            "height": 520,
+            "eyebrow": "Phòng khám đa khoa"
+          },
+          {
+            "block": "care-specialties",
+            "title": "Khám theo chuyên khoa",
+            "action": {
+              "label": "Xem đội ngũ",
+              "href": "clinic-team"
+            },
+            "items": [
+              {
+                "title": "Nội tổng quát",
+                "description": "Khám định kỳ và theo dõi sức khỏe người lớn.",
+                "icon": "Stethoscope",
+                "href": "clinic-general"
+              },
+              {
+                "title": "Tim mạch",
+                "description": "Tư vấn sức khỏe tim mạch và theo dõi huyết áp.",
+                "icon": "HeartPulse",
+                "href": "clinic-cardiology"
+              },
+              {
+                "title": "Nhi khoa",
+                "description": "Khám định kỳ và theo dõi phát triển của trẻ.",
+                "icon": "Baby",
+                "href": "clinic-pediatrics"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-specialties",
+      "label": "Chuyên khoa",
+      "currentNavigation": "Chuyên khoa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "care-specialties",
+            "title": "Khám theo chuyên khoa",
+            "action": {
+              "label": "Xem đội ngũ",
+              "href": "clinic-team"
+            },
+            "items": [
+              {
+                "title": "Nội tổng quát",
+                "description": "Khám định kỳ và theo dõi sức khỏe người lớn.",
+                "icon": "Stethoscope",
+                "href": "clinic-general"
+              },
+              {
+                "title": "Tim mạch",
+                "description": "Tư vấn sức khỏe tim mạch và theo dõi huyết áp.",
+                "icon": "HeartPulse",
+                "href": "clinic-cardiology"
+              },
+              {
+                "title": "Nhi khoa",
+                "description": "Khám định kỳ và theo dõi phát triển của trẻ.",
+                "icon": "Baby",
+                "href": "clinic-pediatrics"
+              }
+            ]
+          },
+          {
+            "block": "care-appointments",
+            "title": "Lịch khám gần nhất",
+            "items": [
+              {
+                "day": "Thứ 2",
+                "date": "07/12",
+                "time": "08:30",
+                "title": "Khám nội tổng quát",
+                "detail": "BS. Lê Minh Dung · Phòng 202",
+                "status": "Còn lịch",
+                "action": {
+                  "label": "Chọn giờ này",
+                  "href": "clinic-confirmed"
+                }
+              },
+              {
+                "day": "Thứ 3",
+                "date": "08/12",
+                "time": "14:00",
+                "title": "Khám tim mạch",
+                "detail": "BS. Nguyễn Trần An · Phòng 301",
+                "status": "Còn lịch",
+                "action": {
+                  "label": "Chọn giờ này",
+                  "href": "clinic-cardiology-confirmed"
+                }
+              },
+              {
+                "day": "Thứ 5",
+                "date": "10/12",
+                "time": "09:00",
+                "title": "Khám nhi khoa",
+                "detail": "BS. Trần Bảo Nhi · Phòng 204",
+                "status": "Còn lịch",
+                "action": {
+                  "label": "Chọn giờ này",
+                  "href": "clinic-pediatrics-confirmed"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-team",
+      "label": "Đội ngũ",
+      "currentNavigation": "Đội ngũ",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "care-team",
+            "title": "Đội ngũ bác sĩ",
+            "description": "Hồ sơ và ảnh minh họa dùng trong prototype.",
+            "items": [
+              {
+                "name": "BS. Lê Minh Dung",
+                "specialty": "Nội tổng quát",
+                "schedule": "Thứ 2, 4, 6 · 08:00–11:30",
+                "image": "portrait-woman/portrait-woman-05.webp",
+                "href": "clinic-general"
+              },
+              {
+                "name": "BS. Nguyễn Trần An",
+                "specialty": "Tim mạch",
+                "schedule": "Thứ 3, 5 · 13:30–17:00",
+                "image": "portrait-man/portrait-man-04.webp",
+                "href": "clinic-cardiology"
+              },
+              {
+                "name": "BS. Trần Bảo Nhi",
+                "specialty": "Nhi khoa",
+                "schedule": "Thứ 3, 5, 7 · 08:00–11:30",
+                "image": "portrait-woman/portrait-woman-10.webp",
+                "href": "clinic-pediatrics"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-general",
+      "label": "Nội tổng quát",
+      "currentNavigation": "Chuyên khoa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Nội tổng quát",
+            "description": "Lịch khám mẫu với BS. Lê Minh Dung. Chọn một khung giờ để xem bước xác nhận.",
+            "effect": {
+              "kind": "clinic-calendar",
+              "config": {
+                "year": 2026,
+                "month": 12,
+                "day": 7,
+                "time": "08:30"
+              }
+            }
+          },
+          {
+            "block": "steps",
+            "items": [
+              "Chọn chuyên khoa",
+              "Chọn giờ",
+              "Xác nhận"
+            ],
+            "current": 1
+          },
+          {
+            "block": "care-appointments",
+            "title": "Khung giờ có thể chọn",
+            "items": [
+              {
+                "day": "Thứ 2",
+                "date": "07/12",
+                "time": "08:30",
+                "title": "Khám nội tổng quát",
+                "detail": "BS. Lê Minh Dung · Phòng 202",
+                "status": "Còn lịch",
+                "action": {
+                  "label": "Chọn giờ này",
+                  "href": "clinic-confirmed"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-confirmed",
+      "label": "Xác nhận lịch khám",
+      "currentNavigation": "Chuyên khoa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Chọn chuyên khoa",
+              "Chọn giờ",
+              "Xác nhận"
+            ],
+            "current": 2
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "care-notice",
+                "title": "Xác nhận lịch khám",
+                "description": "Đây là thông tin minh họa của lịch vừa chọn.",
+                "icon": "CalendarCheck",
+                "action": {
+                  "label": "Xem màn lịch của tôi",
+                  "href": "clinic-appointments"
+                }
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-success",
+                "title": "Đã giữ chỗ",
+                "description": "Thứ 2 · 07/12 · 08:30",
+                "height": 200,
+                "legend": [
+                  {
+                    "label": "Phòng khám",
+                    "value": "Phòng 202"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "care-appointments",
+            "title": "Thông tin lịch khám",
+            "items": [
+              {
+                "day": "Thứ 2",
+                "date": "07/12",
+                "time": "08:30",
+                "title": "Khám nội tổng quát",
+                "detail": "BS. Lê Minh Dung · Phòng 202",
+                "status": "Lịch mẫu"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-cardiology",
+      "label": "Tim mạch",
+      "currentNavigation": "Chuyên khoa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Tim mạch",
+            "description": "Lịch khám mẫu với BS. Nguyễn Trần An. Chọn một khung giờ để xem bước xác nhận.",
+            "effect": {
+              "kind": "heart-signal",
+              "config": {
+                "centered": true
+              }
+            }
+          },
+          {
+            "block": "steps",
+            "items": [
+              "Chọn chuyên khoa",
+              "Chọn giờ",
+              "Xác nhận"
+            ],
+            "current": 1
+          },
+          {
+            "block": "care-appointments",
+            "title": "Khung giờ có thể chọn",
+            "items": [
+              {
+                "day": "Thứ 3",
+                "date": "08/12",
+                "time": "14:00",
+                "title": "Khám tim mạch",
+                "detail": "BS. Nguyễn Trần An · Phòng 301",
+                "status": "Còn lịch",
+                "action": {
+                  "label": "Chọn giờ này",
+                  "href": "clinic-cardiology-confirmed"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-cardiology-confirmed",
+      "label": "Xác nhận lịch khám",
+      "currentNavigation": "Chuyên khoa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Chọn chuyên khoa",
+              "Chọn giờ",
+              "Xác nhận"
+            ],
+            "current": 2
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "care-notice",
+                "title": "Xác nhận lịch khám",
+                "description": "Đây là thông tin minh họa của lịch vừa chọn.",
+                "icon": "CalendarCheck",
+                "action": {
+                  "label": "Xem màn lịch của tôi",
+                  "href": "clinic-appointments"
+                }
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-success",
+                "title": "Đã giữ chỗ",
+                "description": "Thứ 3 · 08/12 · 14:00",
+                "height": 200,
+                "legend": [
+                  {
+                    "label": "Phòng khám",
+                    "value": "Phòng 301"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "care-appointments",
+            "title": "Thông tin lịch khám",
+            "items": [
+              {
+                "day": "Thứ 3",
+                "date": "08/12",
+                "time": "14:00",
+                "title": "Khám tim mạch",
+                "detail": "BS. Nguyễn Trần An · Phòng 301",
+                "status": "Lịch mẫu"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-pediatrics",
+      "label": "Nhi khoa",
+      "currentNavigation": "Chuyên khoa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-08"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "heading",
+            "title": "Nhi khoa",
+            "description": "Lịch khám mẫu với BS. Trần Bảo Nhi. Chọn một khung giờ để xem bước xác nhận.",
+            "effect": {
+              "kind": "clinic-calendar",
+              "config": {
+                "year": 2026,
+                "month": 12,
+                "day": 10,
+                "time": "09:00"
+              }
+            }
+          },
+          {
+            "block": "steps",
+            "items": [
+              "Chọn chuyên khoa",
+              "Chọn giờ",
+              "Xác nhận"
+            ],
+            "current": 1
+          },
+          {
+            "block": "care-appointments",
+            "title": "Khung giờ có thể chọn",
+            "items": [
+              {
+                "day": "Thứ 5",
+                "date": "10/12",
+                "time": "09:00",
+                "title": "Khám nhi khoa",
+                "detail": "BS. Trần Bảo Nhi · Phòng 204",
+                "status": "Còn lịch",
+                "action": {
+                  "label": "Chọn giờ này",
+                  "href": "clinic-pediatrics-confirmed"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-pediatrics-confirmed",
+      "label": "Xác nhận lịch khám",
+      "currentNavigation": "Chuyên khoa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-09"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Chọn chuyên khoa",
+              "Chọn giờ",
+              "Xác nhận"
+            ],
+            "current": 2
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "care-notice",
+                "title": "Xác nhận lịch khám",
+                "description": "Đây là thông tin minh họa của lịch vừa chọn.",
+                "icon": "CalendarCheck",
+                "action": {
+                  "label": "Xem màn lịch của tôi",
+                  "href": "clinic-appointments"
+                }
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-success",
+                "title": "Đã giữ chỗ",
+                "description": "Thứ 5 · 10/12 · 09:00",
+                "height": 200,
+                "legend": [
+                  {
+                    "label": "Phòng khám",
+                    "value": "Phòng 204"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "care-appointments",
+            "title": "Thông tin lịch khám",
+            "items": [
+              {
+                "day": "Thứ 5",
+                "date": "10/12",
+                "time": "09:00",
+                "title": "Khám nhi khoa",
+                "detail": "BS. Trần Bảo Nhi · Phòng 204",
+                "status": "Lịch mẫu"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinic-appointments",
+      "label": "Lịch của tôi · trống",
+      "currentNavigation": "Lịch của tôi",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-10"
+      ],
+      "data": {
+        "app": "An Mạch",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:2",
+            "children": [
+              {
+                "block": "fx-panel",
+                "kind": "clinic-calendar",
+                "height": 290,
+                "config": {
+                  "year": 2026,
+                  "month": 12
+                }
+              },
+              {
+                "block": "care-notice",
+                "title": "Bạn chưa có lịch khám",
+                "description": "Lịch khám đã đặt sẽ xuất hiện ở đây.",
+                "icon": "CalendarDays",
+                "action": {
+                  "label": "Tìm lịch khám",
+                  "href": "clinic-specialties"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

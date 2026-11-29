@@ -1,0 +1,112 @@
+{
+  "app": "Mây Stay",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Đặt phòng của tôi",
+      "description": "Xem xác nhận, đổi ngày, hủy phòng hoặc liên hệ chỗ nghỉ.",
+      "actions": [
+        {
+          "label": "Tìm chỗ nghỉ mới",
+          "icon": "Search",
+          "variant": "primary"
+        }
+      ],
+      "effect": {
+        "kind": "ui-orbit"
+      }
+    },
+    {
+      "block": "ho-bookings",
+      "tabs": {
+        "items": [
+          "Sắp tới (3)",
+          "Đã ở (6)",
+          "Đã hủy (1)"
+        ],
+        "active": 0
+      },
+      "items": [
+        {
+          "name": "Đồi Thông Retreat & Spa",
+          "image": "pool/pool-05.webp",
+          "tone": "success",
+          "location": "Phường 3, Đà Lạt",
+          "status": "Đã xác nhận",
+          "statusTone": "success",
+          "booking": "MS48K2",
+          "checkIn": "T7, 05/12/2026",
+          "checkOut": "T2, 07/12/2026",
+          "nights": "2 đêm",
+          "guests": "2 người lớn",
+          "room": "Deluxe Giường Đôi · Gồm bữa sáng",
+          "total": "3.546.000₫",
+          "actions": [
+            {
+              "label": "Xem xác nhận",
+              "primary": true,
+              "href": "ho-confirmed"
+            },
+            {
+              "label": "Đổi ngày"
+            }
+          ],
+          "href": "ho-property"
+        },
+        {
+          "name": "Thung Lũng Hoa Villa",
+          "image": "mountain-lodge/lodge-01.webp",
+          "tone": "accent",
+          "location": "Đường Hồ Tùng Mậu, Đà Lạt",
+          "status": "Chờ thanh toán",
+          "statusTone": "warning",
+          "booking": "MS71P9",
+          "checkIn": "T6, 25/12/2026",
+          "checkOut": "CN, 27/12/2026",
+          "nights": "2 đêm",
+          "guests": "4 người lớn",
+          "room": "Villa 2 phòng ngủ · Hồ bơi riêng",
+          "total": "6.500.000₫",
+          "note": "Giữ phòng đến 20:00 hôm nay. Thanh toán để xác nhận.",
+          "actions": [
+            {
+              "label": "Thanh toán ngay",
+              "primary": true,
+              "href": "ho-checkout"
+            },
+            {
+              "label": "Hủy giữ phòng"
+            }
+          ],
+          "href": "ho-property"
+        },
+        {
+          "name": "Phố Cổ Homestay",
+          "image": "homestay/homestay-04.webp",
+          "tone": "warning",
+          "location": "Cẩm Phô, Hội An",
+          "status": "Đã xác nhận",
+          "statusTone": "success",
+          "booking": "MS30D5",
+          "checkIn": "T2, 11/01/2027",
+          "checkOut": "T5, 14/01/2027",
+          "nights": "3 đêm",
+          "guests": "2 người lớn",
+          "room": "Phòng Gác Mái · Gồm bữa sáng",
+          "total": "2.340.000₫",
+          "actions": [
+            {
+              "label": "Xem xác nhận",
+              "primary": true,
+              "href": "ho-confirmed"
+            },
+            {
+              "label": "Liên hệ chỗ nghỉ"
+            }
+          ],
+          "href": "ho-property"
+        }
+      ]
+    }
+  ]
+}

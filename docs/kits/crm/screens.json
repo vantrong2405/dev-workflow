@@ -1,0 +1,90 @@
+{
+  "theme": "fin-violet",
+  "mode": "light",
+  "font": "Be Vietnam Pro",
+  "shell": "grouped",
+  "style": "dense",
+  "screens": [
+    {
+      "id": "cr-home",
+      "label": "Tổng quan",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Tổng quan",
+      "file": "cr-home.html"
+    },
+    {
+      "id": "cr-pipeline",
+      "label": "Pipeline",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Pipeline",
+      "file": "cr-pipeline.html"
+    },
+    {
+      "id": "cr-contacts",
+      "label": "Liên hệ",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Liên hệ",
+      "file": "cr-contacts.html"
+    },
+    {
+      "id": "cr-contact",
+      "label": "Liên hệ / Phạm Quốc Bảo",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Liên hệ",
+      "file": "cr-contact.html"
+    },
+    {
+      "id": "cr-deal",
+      "label": "Pipeline / Bất động sản An Khang",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Pipeline",
+      "file": "cr-deal.html"
+    },
+    {
+      "id": "cr-leads",
+      "label": "Leads",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Leads",
+      "file": "cr-leads.html"
+    },
+    {
+      "id": "cr-calendar",
+      "label": "Lịch & việc",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Lịch & việc",
+      "file": "cr-calendar.html"
+    },
+    {
+      "id": "cr-reports",
+      "label": "Báo cáo",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Báo cáo",
+      "file": "cr-reports.html"
+    },
+    {
+      "id": "cr-empty",
+      "label": "Pipeline mới",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Pipeline",
+      "file": "cr-empty.html"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "app": "Cánh Én",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Chuyến của tôi",
+      "description": "Quản lý vé, đổi giờ bay, thêm hành lý và tải vé điện tử.",
+      "actions": [
+        {
+          "label": "Đặt chuyến mới",
+          "icon": "Plus",
+          "variant": "primary"
+        }
+      ],
+      "effect": {
+        "kind": "ui-orbit"
+      }
+    },
+    {
+      "block": "fl-trips",
+      "tabs": {
+        "items": [
+          "Sắp tới (3)",
+          "Đã hoàn thành (8)",
+          "Đã hủy (1)"
+        ],
+        "active": 0
+      },
+      "trips": [
+        {
+          "status": "Đã xuất vé",
+          "statusTone": "success",
+          "booking": "CE7K9P",
+          "airline": "Sao Việt Air",
+          "flight": "SV 215",
+          "date": "05",
+          "month": "Thg 12 · T7",
+          "from": {
+            "code": "SGN",
+            "city": "Hồ Chí Minh",
+            "time": "06:00"
+          },
+          "to": {
+            "code": "HAN",
+            "city": "Hà Nội",
+            "time": "08:10"
+          },
+          "duration": "2g 10p",
+          "pax": "2 người lớn · Linh hoạt",
+          "price": "4.610.000₫",
+          "image": "ha-noi/old-quarter-01.webp",
+          "actions": [
+            {
+              "label": "Xem vé điện tử",
+              "primary": true,
+              "href": "fl-confirmed"
+            },
+            {
+              "label": "Đổi chuyến"
+            }
+          ]
+        },
+        {
+          "status": "Chờ thanh toán",
+          "statusTone": "warning",
+          "booking": "CE3M2Q",
+          "airline": "Nam Phong Air",
+          "flight": "NP 135",
+          "date": "12",
+          "month": "Thg 12 · T7",
+          "from": {
+            "code": "HAN",
+            "city": "Hà Nội",
+            "time": "19:20"
+          },
+          "to": {
+            "code": "SGN",
+            "city": "Hồ Chí Minh",
+            "time": "21:35"
+          },
+          "duration": "2g 15p",
+          "pax": "1 người lớn · Tiết kiệm",
+          "price": "1.190.000₫",
+          "note": "Giữ chỗ đến 18:30 hôm nay. Thanh toán để xuất vé.",
+          "image": "ho-chi-minh/skyline-03.webp",
+          "actions": [
+            {
+              "label": "Thanh toán ngay",
+              "primary": true,
+              "href": "fl-payment"
+            },
+            {
+              "label": "Hủy giữ chỗ"
+            }
+          ]
+        },
+        {
+          "status": "Mở làm thủ tục",
+          "statusTone": "accent",
+          "booking": "CE9T5X",
+          "airline": "Hải Âu Air",
+          "flight": "HA 704",
+          "date": "20",
+          "month": "Thg 12 · T7",
+          "from": {
+            "code": "SGN",
+            "city": "Hồ Chí Minh",
+            "time": "14:10"
+          },
+          "to": {
+            "code": "PQC",
+            "city": "Phú Quốc",
+            "time": "15:15"
+          },
+          "duration": "1g 05p",
+          "pax": "3 người lớn, 1 trẻ em",
+          "price": "5.480.000₫",
+          "image": "phu-quoc/sunset-01.webp",
+          "actions": [
+            {
+              "label": "Làm thủ tục",
+              "primary": true,
+              "icon": "ClipboardCheck"
+            },
+            {
+              "label": "Thêm hành lý"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

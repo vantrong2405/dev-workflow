@@ -1,0 +1,55 @@
+{
+  "app": "Hiên Nhà",
+  "blocks": [
+    {
+      "block": "lst-detail",
+      "style": "property",
+      "title": "Nhà phố Gạch Nung",
+      "subtitle": "Hòa Cường, Hải Châu",
+      "tag": "Nhà phố",
+      "price": "6,9 tỷ ₫",
+      "description": "Mặt tiền gạch thông gió lấy sáng cho cầu thang. Tầng trệt dành cho sinh hoạt chung, các phòng ngủ tách khỏi phố bằng những khoảng ban công trồng cây.",
+      "image": "hien-homes/townhouse.webp",
+      "facts": [
+        {
+          "label": "Diện tích",
+          "value": "105 m²",
+          "icon": "Layers"
+        },
+        {
+          "label": "Phòng ngủ",
+          "value": "3",
+          "icon": "BedDouble"
+        },
+        {
+          "label": "Hướng",
+          "value": "Nam",
+          "icon": "Compass"
+        },
+        {
+          "label": "Số tầng",
+          "value": "3",
+          "icon": "Building"
+        },
+        {
+          "label": "Mặt tiền",
+          "value": "5 m",
+          "icon": "Layers"
+        },
+        {
+          "label": "Bàn giao",
+          "value": "Hoàn thiện",
+          "icon": "Key"
+        }
+      ],
+      "primary": {
+        "label": "Đặt lịch xem",
+        "href": "hien-visit"
+      },
+      "back": {
+        "label": "Nhà đang mở bán",
+        "href": "hien-inventory"
+      }
+    }
+  ]
+}

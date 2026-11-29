@@ -10,6 +10,7 @@
 | Visual direction, hierarchy and typography | |
 | Reusable template, viewport and states shown | |
 | Theme and exact palette config path | |
+| Palette notes: mood, 60-30-10 usage, best for, avoid | |
 | Image revision and browser checks | |
 
 | Color role | Value or existing token | Source and use |

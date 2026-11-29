@@ -1,0 +1,42 @@
+[
+ {
+  "file": "burger/burger-01.webp",
+  "set": "burger",
+  "pexels": 22119674,
+  "url": "https://www.pexels.com/photo/22119674/",
+  "w": 640,
+  "h": 784
+ },
+ {
+  "file": "burger/burger-02.webp",
+  "set": "burger",
+  "pexels": 18367330,
+  "url": "https://www.pexels.com/photo/18367330/",
+  "w": 640,
+  "h": 1138
+ },
+ {
+  "file": "burger/burger-03.webp",
+  "set": "burger",
+  "pexels": 3219483,
+  "url": "https://www.pexels.com/photo/3219483/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "burger/burger-04.webp",
+  "set": "burger",
+  "pexels": 70497,
+  "url": "https://www.pexels.com/photo/70497/",
+  "w": 640,
+  "h": 426
+ },
+ {
+  "file": "burger/burger-05.webp",
+  "set": "burger",
+  "pexels": 19247563,
+  "url": "https://www.pexels.com/photo/19247563/",
+  "w": 640,
+  "h": 427
+ }
+]

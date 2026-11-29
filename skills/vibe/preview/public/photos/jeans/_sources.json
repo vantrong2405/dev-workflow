@@ -1,0 +1,50 @@
+[
+ {
+  "file": "jeans/jeans-01.webp",
+  "set": "jeans",
+  "pexels": 4109797,
+  "url": "https://www.pexels.com/photo/4109797/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "jeans/jeans-02.webp",
+  "set": "jeans",
+  "pexels": 6764143,
+  "url": "https://www.pexels.com/photo/6764143/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "jeans/jeans-03.webp",
+  "set": "jeans",
+  "pexels": 7444977,
+  "url": "https://www.pexels.com/photo/7444977/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "jeans/jeans-04.webp",
+  "set": "jeans",
+  "pexels": 2129970,
+  "url": "https://www.pexels.com/photo/2129970/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "jeans/jeans-05.webp",
+  "set": "jeans",
+  "pexels": 1082529,
+  "url": "https://www.pexels.com/photo/1082529/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "jeans/jeans-06.webp",
+  "set": "jeans",
+  "pexels": 6764142,
+  "url": "https://www.pexels.com/photo/6764142/",
+  "w": 640,
+  "h": 960
+ }
+]

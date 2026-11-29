@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "theme": "fin-blue",
+  "mode": "light",
+  "font": "Plus Jakarta Sans",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "workspace": {
+    "style": "market",
+    "shell": "top-nav",
+    "logo": {
+      "mark": "columns"
+    },
+    "navigation": [
+      {
+        "label": "Tổng quan",
+        "href": "bank-home"
+      },
+      {
+        "label": "Tài khoản",
+        "href": "bank-accounts"
+      },
+      {
+        "label": "Chuyển tiền",
+        "href": "bank-transfer"
+      },
+      {
+        "label": "Giao dịch",
+        "href": "bank-activity"
+      }
+    ],
+    "market": {
+      "home": "bank-home",
+      "menu": [
+        {
+          "label": "Tổng quan",
+          "href": "bank-home"
+        },
+        {
+          "label": "Tài khoản",
+          "href": "bank-accounts"
+        },
+        {
+          "label": "Chuyển tiền",
+          "href": "bank-transfer"
+        },
+        {
+          "label": "Giao dịch",
+          "href": "bank-activity"
+        }
+      ],
+      "actions": []
+    }
+  },
+  "screens": [
+    {
+      "id": "bank-home",
+      "label": "Tổng quan",
+      "currentNavigation": "Tổng quan",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-01"
+      ],
+      "data": {
+        "app": "Hải Đăng",
+        "blocks": [
+          {
+            "block": "fx-stage",
+            "kind": "bank-card",
+            "title": "Ngân hàng trong tầm tay",
+            "description": "Theo dõi số dư, khoản tiết kiệm và giao dịch hằng ngày trong một nơi.",
+            "actions": [
+              {
+                "label": "Xem tài khoản",
+                "href": "bank-accounts",
+                "primary": true
+              },
+              {
+                "label": "Xem luồng chuyển tiền",
+                "href": "bank-transfer"
+              }
+            ],
+            "height": 520,
+            "eyebrow": "Ngân hàng số · Bản mẫu"
+          },
+          {
+            "block": "bank-services",
+            "title": "Dịch vụ",
+            "items": [
+              {
+                "title": "Tài khoản và tiết kiệm",
+                "description": "Số dư, khoản gửi và ngày đáo hạn.",
+                "icon": "Wallet",
+                "href": "bank-accounts"
+              },
+              {
+                "title": "Chuyển tiền",
+                "description": "Thông tin người nhận, kiểm tra và biên nhận.",
+                "icon": "ArrowLeftRight",
+                "href": "bank-transfer"
+              },
+              {
+                "title": "Lịch sử giao dịch",
+                "description": "Các khoản tiền ra và tiền vào.",
+                "icon": "ReceiptText",
+                "href": "bank-activity"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bank-accounts",
+      "label": "Tài khoản",
+      "currentNavigation": "Tài khoản",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-02"
+      ],
+      "data": {
+        "app": "Hải Đăng",
+        "blocks": [
+          {
+            "block": "bank-accounts",
+            "title": "Tài khoản của bạn",
+            "description": "Số dư minh họa",
+            "items": [
+              {
+                "title": "Tài khoản thanh toán",
+                "number": "•••• 0864",
+                "balance": "24.380.500₫",
+                "detail": "Khả dụng · VND"
+              },
+              {
+                "title": "Tiết kiệm 6 tháng",
+                "number": "•••• 6123",
+                "balance": "60.000.000₫",
+                "detail": "Đáo hạn 15/02/2027"
+              }
+            ],
+            "action": {
+              "label": "Chuyển tiền mẫu",
+              "href": "bank-transfer"
+            }
+          },
+          {
+            "block": "row",
+            "widths": "1:1",
+            "children": [
+              {
+                "block": "kv",
+                "title": "Thẻ ghi nợ",
+                "items": [
+                  {
+                    "label": "Số thẻ",
+                    "value": "•••• •••• •••• 0864"
+                  },
+                  {
+                    "label": "Loại thẻ",
+                    "value": "Thẻ ghi nợ nội địa"
+                  },
+                  {
+                    "label": "Trạng thái mẫu",
+                    "value": "Đang hoạt động"
+                  }
+                ]
+              },
+              {
+                "block": "fx-panel",
+                "kind": "bank-card",
+                "title": "Thẻ ghi nợ Hải Đăng",
+                "description": "Thẻ nội địa gắn với tài khoản •••• 0864.",
+                "height": 170,
+                "config": {
+                  "centered": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bank-transfer",
+      "label": "Thông tin chuyển tiền",
+      "currentNavigation": "Chuyển tiền",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-03"
+      ],
+      "data": {
+        "app": "Hải Đăng",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Thông tin",
+              "Kiểm tra",
+              "Biên nhận"
+            ],
+            "current": 0
+          },
+          {
+            "block": "bank-review",
+            "amount": "850.000₫",
+            "recipient": "NGUYỄN MINH AN",
+            "items": [
+              {
+                "label": "Tài khoản nguồn",
+                "value": "Thanh toán · •••• 0864"
+              },
+              {
+                "label": "Tài khoản nhận",
+                "value": "•••• 4206 · Ngân hàng mẫu"
+              },
+              {
+                "label": "Nội dung",
+                "value": "Chia tiền bữa tối"
+              },
+              {
+                "label": "Phí",
+                "value": "0₫"
+              }
+            ],
+            "title": "Chuyển tiền mẫu",
+            "description": "Dùng thông tin minh họa để xem bước kiểm tra.",
+            "action": {
+              "label": "Kiểm tra thông tin",
+              "href": "bank-review"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bank-review",
+      "label": "Kiểm tra giao dịch",
+      "currentNavigation": "Chuyển tiền",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-04"
+      ],
+      "data": {
+        "app": "Hải Đăng",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Thông tin",
+              "Kiểm tra",
+              "Biên nhận"
+            ],
+            "current": 1
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "bank-review",
+                "amount": "850.000₫",
+                "recipient": "NGUYỄN MINH AN",
+                "items": [
+                  {
+                    "label": "Tài khoản nguồn",
+                    "value": "Thanh toán · •••• 0864"
+                  },
+                  {
+                    "label": "Tài khoản nhận",
+                    "value": "•••• 4206 · Ngân hàng mẫu"
+                  },
+                  {
+                    "label": "Nội dung",
+                    "value": "Chia tiền bữa tối"
+                  },
+                  {
+                    "label": "Phí",
+                    "value": "0₫"
+                  }
+                ],
+                "title": "Kiểm tra giao dịch",
+                "description": "Đối chiếu người nhận, số tiền và nội dung.",
+                "action": {
+                  "label": "Xem biên nhận mẫu",
+                  "href": "bank-receipt"
+                },
+                "back": {
+                  "label": "Quay lại thông tin",
+                  "href": "bank-transfer"
+                }
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-lock",
+                "title": "Giao dịch được bảo vệ",
+                "description": "Mã OTP chỉ gửi tới thiết bị đã đăng ký.",
+                "height": 220,
+                "legend": [
+                  {
+                    "label": "Xác thực",
+                    "value": "Smart OTP"
+                  },
+                  {
+                    "label": "Mã hóa",
+                    "value": "TLS 1.3"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bank-receipt",
+      "label": "Biên nhận mẫu",
+      "currentNavigation": "Chuyển tiền",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-05"
+      ],
+      "data": {
+        "app": "Hải Đăng",
+        "blocks": [
+          {
+            "block": "steps",
+            "items": [
+              "Thông tin",
+              "Kiểm tra",
+              "Biên nhận"
+            ],
+            "current": 2
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "bank-review",
+                "amount": "850.000₫",
+                "recipient": "NGUYỄN MINH AN",
+                "items": [
+                  {
+                    "label": "Tài khoản nguồn",
+                    "value": "Thanh toán · •••• 0864"
+                  },
+                  {
+                    "label": "Tài khoản nhận",
+                    "value": "•••• 4206 · Ngân hàng mẫu"
+                  },
+                  {
+                    "label": "Nội dung",
+                    "value": "Chia tiền bữa tối"
+                  },
+                  {
+                    "label": "Phí",
+                    "value": "0₫"
+                  }
+                ],
+                "title": "Biên nhận mẫu",
+                "description": "Giao dịch minh họa HD-271126-0042 · Không có tiền được chuyển.",
+                "action": {
+                  "label": "Về tổng quan",
+                  "href": "bank-home"
+                }
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-success",
+                "title": "Đã lập biên nhận",
+                "description": "HD-271126-0042 · 27/11/2026",
+                "height": 240,
+                "legend": [
+                  {
+                    "label": "Số tiền",
+                    "value": "850.000₫"
+                  },
+                  {
+                    "label": "Phí",
+                    "value": "0₫"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bank-activity",
+      "label": "Lịch sử giao dịch",
+      "currentNavigation": "Giao dịch",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-06"
+      ],
+      "data": {
+        "app": "Hải Đăng",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "table",
+                "title": "Tháng 11/2026",
+                "columns": [
+                  "Ngày",
+                  "Nội dung",
+                  "Số tiền",
+                  "Trạng thái"
+                ],
+                "amountColumn": 2,
+                "statusColumn": 3,
+                "statusTones": {
+                  "Hoàn tất": "success"
+                },
+                "rows": [
+                  [
+                    "27/11/2026",
+                    "Chia tiền bữa tối",
+                    "−850.000₫",
+                    "Hoàn tất"
+                  ],
+                  [
+                    "25/11/2026",
+                    "Lương tháng 11",
+                    "+18.500.000₫",
+                    "Hoàn tất"
+                  ],
+                  [
+                    "24/11/2026",
+                    "Cà phê Cây Me",
+                    "−72.000₫",
+                    "Hoàn tất"
+                  ],
+                  [
+                    "22/11/2026",
+                    "Cước Internet tháng 11",
+                    "−255.000₫",
+                    "Hoàn tất"
+                  ]
+                ]
+              },
+              {
+                "block": "fx-panel",
+                "kind": "ui-bars",
+                "title": "Chi tiêu tháng 11",
+                "description": "Nghìn đồng, theo giao dịch",
+                "height": 190,
+                "config": {
+                  "values": [
+                    255,
+                    72,
+                    850
+                  ],
+                  "labels": [
+                    "Internet",
+                    "Cà phê",
+                    "Bữa tối"
+                  ],
+                  "unit": "k",
+                  "highlight": 2
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bank-empty",
+      "label": "Giao dịch · trống",
+      "currentNavigation": "Giao dịch",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-07"
+      ],
+      "data": {
+        "app": "Hải Đăng",
+        "blocks": [
+          {
+            "block": "row",
+            "widths": "1:2",
+            "children": [
+              {
+                "block": "fx-panel",
+                "kind": "ui-empty-box",
+                "height": 220
+              },
+              {
+                "block": "press-notice",
+                "title": "Chưa phát sinh giao dịch",
+                "description": "Lịch sử sẽ hiển thị khi tài khoản có giao dịch đầu tiên.",
+                "icon": "Receipt",
+                "action": {
+                  "label": "Về tài khoản",
+                  "href": "bank-accounts"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -42,8 +42,10 @@ a host that uses a skill picker.
 Named commands, including `/ak:learning` for a targeted refresh and `/ak:status` for progress,
 are also available. The checker and worklogs support manual operation and CI.
 
-Use `/ak:vibe` for React and Next.js features that need a business diagram, a mockup, and
-a reviewed plan before implementation. It uses the installed `diagram-design` skill and
+Use `/ak:vibe` for Next.js features that need a business diagram, a mockup, and
+a reviewed plan before implementation. With a backend it then designs the database, builds `frontend/` and
+`backend/` starters, runs a proof of concept on a real API and database with fixed data, and writes the
+business logic only after you approve it. It uses the installed `diagram-design` skill and
 renders PNGs from the included React/Tailwind templates. [Vibe conventions](references/vibe.md)
 
 [Daily guide](docs/USER-GUIDE.md) · [Install and update](docs/INSTALL.md) · [Repository layout](STRUCTURE.md) · [Stage contract](references/stage-contract.md)

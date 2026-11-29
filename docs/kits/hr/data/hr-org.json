@@ -1,0 +1,159 @@
+{
+  "app": "Nhân Hòa",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Sơ đồ tổ chức",
+      "description": "Công ty Nhân Hòa · 248 nhân sự · cập nhật 20/11/2026",
+      "actions": [
+        {
+          "label": "In sơ đồ",
+          "icon": "Printer",
+          "variant": "outline"
+        },
+        {
+          "label": "Chỉnh sửa cơ cấu",
+          "icon": "Pencil"
+        }
+      ],
+      "effect": {
+        "kind": "team-network"
+      }
+    },
+    {
+      "block": "hr-orgchart",
+      "title": "Cơ cấu điều hành",
+      "root": {
+        "name": "Phạm Hoàng Nam",
+        "role": "Tổng giám đốc",
+        "initials": "HN",
+        "hue": "violet",
+        "count": "248",
+        "href": "hr-profile",
+        "reports": [
+          {
+            "name": "Lê Thanh Sơn",
+            "role": "Giám đốc Công nghệ",
+            "initials": "TS",
+            "hue": "blue",
+            "count": "94",
+            "href": "hr-profile",
+            "reports": [
+              {
+                "name": "Trần Minh Khoa",
+                "role": "Trưởng nhóm Backend",
+                "initials": "MK",
+                "hue": "blue",
+                "count": "28",
+                "href": "hr-profile"
+              },
+              {
+                "name": "Hoàng Mai Phương",
+                "role": "Trưởng nhóm Sản phẩm",
+                "initials": "MP",
+                "hue": "violet",
+                "count": "14",
+                "href": "hr-profile"
+              },
+              {
+                "name": "Bùi Thanh Tùng",
+                "role": "Trưởng nhóm DevOps",
+                "initials": "TT",
+                "hue": "blue",
+                "count": "9",
+                "href": "hr-profile"
+              }
+            ]
+          },
+          {
+            "name": "Võ Thị Mai",
+            "role": "Giám đốc Kinh doanh",
+            "initials": "TM",
+            "hue": "green",
+            "count": "100",
+            "href": "hr-profile",
+            "reports": [
+              {
+                "name": "Lê Thu Trang",
+                "role": "Trưởng nhóm Doanh nghiệp",
+                "initials": "TT",
+                "hue": "green",
+                "count": "34",
+                "href": "hr-profile"
+              },
+              {
+                "name": "Ngô Đức Long",
+                "role": "Trưởng nhóm Bán lẻ",
+                "initials": "ĐL",
+                "hue": "green",
+                "count": "41",
+                "href": "hr-profile"
+              },
+              {
+                "name": "Phạm Thị Yến",
+                "role": "Trưởng nhóm Marketing",
+                "initials": "TY",
+                "hue": "amber",
+                "count": "24",
+                "href": "hr-profile"
+              }
+            ]
+          },
+          {
+            "name": "Đặng Quốc Huy",
+            "role": "Giám đốc Tài chính",
+            "initials": "QH",
+            "hue": "red",
+            "count": "28",
+            "href": "hr-profile",
+            "reports": [
+              {
+                "name": "Võ Ngọc Anh",
+                "role": "Kế toán trưởng",
+                "initials": "NA",
+                "hue": "red",
+                "count": "11",
+                "href": "hr-profile"
+              },
+              {
+                "name": "Nguyễn Thế Vinh",
+                "role": "Trưởng phòng Kiểm soát",
+                "initials": "TV",
+                "hue": "red",
+                "count": "6",
+                "href": "hr-profile"
+              }
+            ]
+          },
+          {
+            "name": "Trần Ngọc Diệp",
+            "role": "Giám đốc Nhân sự",
+            "initials": "ND",
+            "hue": "violet",
+            "count": "26",
+            "href": "hr-profile",
+            "reports": [
+              {
+                "name": "Đặng Gia Hân",
+                "role": "Trưởng nhóm Nhân sự",
+                "initials": "GH",
+                "hue": "violet",
+                "count": "7",
+                "href": "hr-profile"
+              },
+              {
+                "name": "Lý Bảo Ngọc",
+                "role": "Trưởng nhóm Tuyển dụng",
+                "initials": "BN",
+                "hue": "violet",
+                "count": "5",
+                "href": "hr-profile"
+              }
+            ]
+          }
+        ]
+      },
+      "legend": "Số trong ô là tổng nhân sự của khối"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "app": "Học Hay",
+  "blocks": [
+    {
+      "block": "crumbs",
+      "items": [
+        "Học Hay",
+        "Lập trình Python từ con số 0",
+        "Chương 2",
+        "Vòng lặp for và range()"
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "3:1",
+      "children": [
+        {
+          "block": "ln-player",
+          "title": "Vòng lặp for và range()",
+          "section": "Chương 2 · Bài 14",
+          "image": "course-coding/course-coding-03.webp",
+          "tone": "success",
+          "time": "04:12",
+          "total": "11:36",
+          "progress": 36,
+          "captions": "CC",
+          "speed": "1.0x",
+          "quality": "720p",
+          "prev": "Bài trước",
+          "prevHref": "ln-lesson",
+          "next": "Bài tiếp theo",
+          "nextHref": "ln-lesson"
+        },
+        {
+          "block": "ln-outline",
+          "title": "Nội dung khóa học",
+          "display": "14/148 bài · 9%",
+          "progress": 9,
+          "href": "ln-lesson",
+          "sections": [
+            {
+              "title": "Chương 1: Làm quen với Python",
+              "meta": "5/5 bài · 38 phút",
+              "lessons": [
+                {
+                  "title": "Giới thiệu khóa học",
+                  "duration": "04:20",
+                  "state": "done"
+                },
+                {
+                  "title": "Cài đặt Python và VS Code",
+                  "duration": "09:15",
+                  "state": "done"
+                },
+                {
+                  "title": "Biến và kiểu dữ liệu",
+                  "duration": "12:40",
+                  "state": "done"
+                },
+                {
+                  "title": "Bài kiểm tra: Kiểu dữ liệu",
+                  "duration": "10 câu",
+                  "state": "done"
+                }
+              ]
+            },
+            {
+              "title": "Chương 2: Cấu trúc điều khiển",
+              "meta": "2/8 bài · 1 giờ 12 phút",
+              "lessons": [
+                {
+                  "title": "Câu lệnh if và else",
+                  "duration": "10:05",
+                  "state": "done"
+                },
+                {
+                  "title": "Vòng lặp for và range()",
+                  "duration": "11:36",
+                  "state": "current"
+                },
+                {
+                  "title": "Vòng lặp while",
+                  "duration": "08:48",
+                  "state": "todo"
+                },
+                {
+                  "title": "Thực hành: Đoán số",
+                  "duration": "18:20",
+                  "state": "todo"
+                }
+              ]
+            },
+            {
+              "title": "Chương 3: Hàm và mô-đun",
+              "meta": "0/9 bài · 1 giờ 25 phút",
+              "lessons": [
+                {
+                  "title": "Định nghĩa hàm",
+                  "duration": "09:30",
+                  "state": "todo"
+                },
+                {
+                  "title": "Tham số và giá trị trả về",
+                  "duration": "12:10",
+                  "state": "todo"
+                },
+                {
+                  "title": "Chương nâng cao",
+                  "duration": "15:00",
+                  "state": "locked"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "3:1",
+      "children": [
+        {
+          "block": "ln-discuss",
+          "tabs": [
+            "Hỏi đáp",
+            "Ghi chú của tôi",
+            "Tài liệu",
+            "Thông báo"
+          ],
+          "active": 0,
+          "composer": "Đặt câu hỏi cho giảng viên và cộng đồng...",
+          "items": [
+            {
+              "author": "Thu Hà",
+              "image": "portrait-woman/portrait-woman-01.webp",
+              "time": "2 giờ trước",
+              "text": "Tại sao range(1, 5) lại không bao gồm số 5 ạ?",
+              "meta": "Đã có câu trả lời · 3 phản hồi",
+              "answered": true
+            },
+            {
+              "author": "Nguyễn Thanh Hà",
+              "image": "instructor/instructor-03.webp",
+              "time": "1 giờ trước",
+              "text": "Vì range dừng trước giá trị cuối. Bạn hãy nhớ: range(a, b) cho a, a+1, ... b-1.",
+              "badge": "Giảng viên"
+            },
+            {
+              "author": "Minh Khôi",
+              "image": "portrait-man/portrait-man-12.webp",
+              "time": "Hôm qua",
+              "text": "Có cách nào lặp ngược từ 10 về 1 không?",
+              "meta": "Chưa có phản hồi"
+            }
+          ]
+        },
+        {
+          "block": "ln-learn",
+          "title": "Trong bài này",
+          "columns": 1,
+          "items": [
+            "Cú pháp vòng lặp for",
+            "Hàm range() với 1, 2 và 3 tham số",
+            "Lặp qua chuỗi và danh sách",
+            "Bài tập: in bảng cửu chương"
+          ]
+        }
+      ]
+    }
+  ]
+}

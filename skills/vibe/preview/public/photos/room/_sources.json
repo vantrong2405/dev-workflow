@@ -1,0 +1,58 @@
+[
+ {
+  "file": "room/room-01.webp",
+  "set": "room",
+  "pexels": 16641319,
+  "url": "https://www.pexels.com/photo/16641319/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "room/room-03.webp",
+  "set": "room",
+  "pexels": 7786785,
+  "url": "https://www.pexels.com/photo/7786785/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "room/room-04.webp",
+  "set": "room",
+  "pexels": 39338455,
+  "url": "https://www.pexels.com/photo/39338455/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "room/room-05.webp",
+  "set": "room",
+  "pexels": 7746085,
+  "url": "https://www.pexels.com/photo/7746085/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "room/room-06.webp",
+  "set": "room",
+  "pexels": 18470959,
+  "url": "https://www.pexels.com/photo/18470959/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "room/room-08.webp",
+  "set": "room",
+  "pexels": 28054887,
+  "url": "https://www.pexels.com/photo/28054887/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "room/room-10.webp",
+  "set": "room",
+  "pexels": 16197244,
+  "url": "https://www.pexels.com/photo/16197244/",
+  "w": 1200,
+  "h": 800
+ }
+]

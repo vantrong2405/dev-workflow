@@ -1,0 +1,215 @@
+{
+  "app": "Hỗ Trợ Nhanh",
+  "blocks": [
+    {
+      "block": "banner",
+      "tone": "warning",
+      "icon": "Timer",
+      "title": "SLA phản hồi sắp hết hạn: còn 12 phút",
+      "description": "Ticket Khẩn của khách gói Business. Gửi phản hồi trước 09:30 để giữ đúng cam kết.",
+      "action": "Trả lời ngay",
+      "effect": {
+        "kind": "ui-waves"
+      }
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "hd-thread",
+          "id": "#HT-2041",
+          "subject": "Không đăng nhập được sau khi đổi số điện thoại",
+          "status": "Đang xử lý",
+          "statusTone": "warning",
+          "meta": [
+            "Email",
+            "Tạo lúc 09:02 hôm nay",
+            "Nhóm: Tài khoản và bảo mật"
+          ],
+          "actions": [
+            {
+              "label": "Gán",
+              "icon": "UserPlus"
+            },
+            {
+              "label": "Hợp nhất",
+              "icon": "Copy"
+            },
+            {
+              "label": "Đóng ticket",
+              "icon": "Check"
+            }
+          ],
+          "messages": [
+            {
+              "kind": "customer",
+              "who": "Đỗ Mai Anh",
+              "role": "Khách hàng",
+              "time": "09:02",
+              "channel": "Email",
+              "paragraphs": [
+                "Chào anh chị, tôi vừa đổi số điện thoại sang số mới nhưng khi đăng nhập hệ thống vẫn gửi mã OTP về số cũ. Tôi cần vào gấp để chốt đơn hàng cuối ngày.",
+                "Nhờ bên mình hỗ trợ giúp tôi sớm nhất có thể. Cảm ơn nhiều."
+              ],
+              "attachments": [
+                {
+                  "name": "man-hinh-dang-nhap.png",
+                  "size": "218 KB"
+                }
+              ]
+            },
+            {
+              "kind": "event",
+              "who": "Hệ thống gán ticket cho Trần Gia Khánh và nâng ưu tiên lên Khẩn",
+              "time": "09:04"
+            },
+            {
+              "kind": "agent",
+              "who": "Trần Gia Khánh",
+              "role": "Nhân viên hỗ trợ",
+              "time": "09:11",
+              "paragraphs": [
+                "Chào chị Mai Anh, em đã nhận được yêu cầu. Em đang xác minh tài khoản và sẽ cập nhật số điện thoại ngay khi xác minh xong ạ.",
+                "Chị cho em xin email đăng ký và 4 số cuối CCCD của chủ tài khoản nhé."
+              ]
+            },
+            {
+              "kind": "customer",
+              "who": "Đỗ Mai Anh",
+              "role": "Khách hàng",
+              "time": "09:14",
+              "paragraphs": [
+                "Email đăng ký là maianh.do@thienlongphat.vn, CCCD đuôi 4821. Chị cần xong trước 10 giờ được không em?"
+              ]
+            },
+            {
+              "kind": "note",
+              "who": "Trần Gia Khánh",
+              "role": "Nhân viên hỗ trợ",
+              "time": "09:16",
+              "paragraphs": [
+                "Đã đối chiếu hồ sơ, thông tin khớp. Tài khoản gói Business nên cần trưởng nhóm duyệt đổi số. Yến xác nhận giúp mình nhé."
+              ]
+            }
+          ],
+          "reply": {
+            "tabs": [
+              "Trả lời khách",
+              "Ghi chú nội bộ"
+            ],
+            "draft": "Chào chị Mai Anh, em là Hải Yến, trưởng nhóm hỗ trợ. Em đã duyệt yêu cầu đổi số điện thoại, chị vui lòng đăng nhập lại và nhận mã OTP về số mới trong 2 phút tới. Nếu cần gì thêm, chị cứ trả lời email này ạ.",
+            "to": "Gửi tới Đỗ Mai Anh · maianh.do@thienlongphat.vn",
+            "canned": [
+              "Xác minh danh tính",
+              "Đã cập nhật thông tin",
+              "Chờ phản hồi 24 giờ",
+              "Cảm ơn và đóng ticket"
+            ],
+            "then": "Sau khi gửi: Chờ khách",
+            "send": "Gửi trả lời"
+          }
+        },
+        {
+          "block": "hd-side",
+          "requester": {
+            "name": "Đỗ Mai Anh",
+            "email": "maianh.do@thienlongphat.vn",
+            "org": "Thiên Long Phát · gói Business",
+            "stats": [
+              {
+                "label": "Ticket",
+                "value": "14"
+              },
+              {
+                "label": "CSAT",
+                "value": "4,6"
+              },
+              {
+                "label": "Khách từ",
+                "value": "2023"
+              }
+            ]
+          },
+          "propsTitle": "Thuộc tính",
+          "props": [
+            {
+              "label": "Trạng thái",
+              "value": "Đang xử lý",
+              "tone": "warning"
+            },
+            {
+              "label": "Ưu tiên",
+              "value": "Khẩn",
+              "tone": "error"
+            },
+            {
+              "label": "Phụ trách",
+              "value": "Trần Gia Khánh"
+            },
+            {
+              "label": "Nhóm",
+              "value": "Tài khoản và bảo mật"
+            },
+            {
+              "label": "Kênh",
+              "value": "Email"
+            },
+            {
+              "label": "Loại",
+              "value": "Sự cố đăng nhập"
+            }
+          ],
+          "tagsTitle": "Nhãn",
+          "tags": [
+            "đăng nhập",
+            "OTP",
+            "gói business",
+            "VIP"
+          ],
+          "sla": {
+            "title": "SLA phản hồi đầu tiên",
+            "remaining": "12 phút",
+            "pct": 88,
+            "state": "warn",
+            "rows": [
+              {
+                "label": "Hạn phản hồi",
+                "value": "09:30 hôm nay"
+              },
+              {
+                "label": "Hạn giải quyết",
+                "value": "13:00 hôm nay"
+              },
+              {
+                "label": "Chính sách",
+                "value": "Business · Khẩn"
+              }
+            ]
+          },
+          "relatedTitle": "Ticket liên quan",
+          "related": [
+            {
+              "id": "#HT-1987",
+              "title": "OTP không về khi đổi SIM",
+              "status": "Đã giải quyết",
+              "tone": "success"
+            },
+            {
+              "id": "#HT-2012",
+              "title": "Hỏi về quyền quản trị viên",
+              "status": "Đã đóng"
+            },
+            {
+              "id": "#HT-2040",
+              "title": "Hóa đơn tháng 11 tính hai lần",
+              "status": "Mới",
+              "tone": "accent",
+              "href": "hd-inbox"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

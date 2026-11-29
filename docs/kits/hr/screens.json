@@ -1,0 +1,99 @@
+{
+  "theme": "sage-garden",
+  "mode": "light",
+  "font": "Open Sans",
+  "shell": "grouped",
+  "style": "dense",
+  "screens": [
+    {
+      "id": "hr-dashboard",
+      "label": "Tổng quan",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Trang chủ",
+      "file": "hr-dashboard.html"
+    },
+    {
+      "id": "hr-directory",
+      "label": "Danh bạ nhân sự",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Danh bạ",
+      "file": "hr-directory.html"
+    },
+    {
+      "id": "hr-grid",
+      "label": "Danh bạ dạng lưới",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Danh bạ",
+      "file": "hr-grid.html"
+    },
+    {
+      "id": "hr-profile",
+      "label": "Hồ sơ nhân viên",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Danh bạ",
+      "file": "hr-profile.html"
+    },
+    {
+      "id": "hr-leave",
+      "label": "Nghỉ phép",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Nghỉ phép",
+      "file": "hr-leave.html"
+    },
+    {
+      "id": "hr-attendance",
+      "label": "Chấm công",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Chấm công",
+      "file": "hr-attendance.html"
+    },
+    {
+      "id": "hr-payroll",
+      "label": "Kỳ lương",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Lương",
+      "file": "hr-payroll.html"
+    },
+    {
+      "id": "hr-recruiting",
+      "label": "Tuyển dụng",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Tuyển dụng",
+      "file": "hr-recruiting.html"
+    },
+    {
+      "id": "hr-org",
+      "label": "Sơ đồ tổ chức",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Sơ đồ tổ chức",
+      "file": "hr-org.html"
+    },
+    {
+      "id": "hr-empty",
+      "label": "Hộp duyệt trống",
+      "acceptance": [
+        "AC-10"
+      ],
+      "currentNavigation": "Nghỉ phép",
+      "file": "hr-empty.html"
+    }
+  ]
+}

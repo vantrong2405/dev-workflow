@@ -1,0 +1,1187 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kho bộ màu — ak</title>
+  <link rel="icon" href="../assets/logo/favicon.svg?v=orange" type="image/svg+xml">
+  <link rel="stylesheet" href="catalog.css?v=palettes-2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&family=Montserrat:wght@400;600;700&family=Lexend:wght@400;600;700&family=Roboto:wght@400;600;700&family=Nunito:wght@400;600;700&family=Open+Sans:wght@400;600;700&family=Merriweather:wght@400;600;700&display=swap">
+  <style>
+    .palettes h1 { margin-bottom: .5rem; }
+    .lead { max-width: 44rem; margin: 0 0 1.25rem; color: #57534e; }
+    .toolbar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0 -1rem 1rem; padding: .7rem 1rem; background: rgb(251 249 247 / .94); backdrop-filter: blur(6px); border-bottom: 1px solid #e7e5e4; }
+    .chips { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; }
+    .chips button { flex: none; min-height: 2.5rem; padding: 0 1rem; border: 1px solid #d6d3d1; border-radius: 999px; background: #fff; font: inherit; font-size: .9rem; cursor: pointer; }
+    .chips button[aria-pressed="true"] { background: #1c1917; border-color: #1c1917; color: #fff; }
+    .toolbar input { flex: 1 1 14rem; min-height: 2.5rem; padding: 0 .9rem; border: 1px solid #d6d3d1; border-radius: .6rem; font: inherit; }
+    .group-title { margin: 1.75rem 0 .25rem; font-size: 1.2rem; }
+    .group-note { margin: 0 0 1rem; color: #78716c; font-size: .9rem; }
+    .themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr)); gap: 1rem; }
+    .theme { display: flex; flex-direction: column; border: 1px solid #e7e5e4; border-radius: 14px; overflow: hidden; background: #fff; }
+    .theme[hidden] { display: none; }
+    .app { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); background: var(--canvas); color: var(--ink); font: 12px/1.35 var(--font), system-ui, sans-serif; }
+    .rail { display: grid; align-content: start; gap: .25rem; padding: .7rem .45rem; background: var(--rail); color: var(--rail-text); border-right: 1px solid var(--rule); }
+    .mark { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; margin-bottom: .35rem; border-radius: calc(var(--radius) * .6); background: var(--accent); color: var(--on-accent); font-size: 11px; }
+    .nav { display: flex; align-items: center; height: 1.5rem; padding: 0 .45rem; border-radius: calc(var(--radius) * .6); }
+    .nav i { width: 100%; height: 5px; border-radius: 9px; background: var(--rail-text); opacity: .35; }
+    .nav.active { background: var(--rail-active); }
+    .nav.active i { opacity: .9; }
+    .main { display: grid; gap: .5rem; align-content: start; min-width: 0; padding: .7rem; }
+    .head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; font-size: 14px; }
+    .cta { padding: .3rem .65rem; border-radius: var(--radius); background: var(--accent); color: var(--on-accent); font-size: 11px; font-weight: 600; white-space: nowrap; }
+    .kpis { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+    .kpi, .panel { min-width: 0; padding: .45rem .55rem; background: var(--panel); border: 1px solid var(--rule); border-radius: var(--radius); }
+    .kpi { display: grid; }
+    .kpi small { color: var(--muted); font-size: 10px; }
+    .kpi b { font-size: 16px; }
+    .kpi em, .tag { width: fit-content; padding: .05rem .4rem; border-radius: 999px; font-size: 10px; font-style: normal; font-weight: 600; white-space: nowrap; }
+    .up, .ok { background: var(--success-soft); color: var(--success); }
+    .down, .warn { background: var(--warning-soft); color: var(--warning); }
+    .bars { display: flex; align-items: end; gap: 2px; height: 60px; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); }
+    .bars i { flex: 1; border-radius: 3px 3px 0 0; background: var(--accent); }
+    .bars i.b { margin-right: 4px; background: var(--chart-secondary); }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: .4rem; padding-top: .35rem; }
+    .row span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .body { display: grid; gap: .55rem; padding: .9rem 1rem 1rem; color: #44403c; font-size: .9rem; }
+    .body h3 { margin: 0; color: #1c1917; font-size: 1.05rem; }
+    .body p { margin: 0; }
+    .by { margin-top: -.35rem !important; color: #78716c; font-size: .8rem; }
+    .by code { font-size: .78rem; }
+    .mood { color: #1c1917; font-weight: 600; }
+    .fit b { color: #1c1917; }
+    .split { display: flex; height: 8px; border-radius: 999px; overflow: hidden; border: 1px solid rgb(0 0 0 / .08); }
+    .swatches { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .35rem; margin: 0; padding: 0; list-style: none; }
+    .swatches button { display: grid; justify-items: center; gap: .15rem; width: 100%; padding: .25rem 0; border: 0; background: none; font: inherit; cursor: copy; border-radius: .5rem; }
+    .swatches button:hover, .swatches button:focus-visible { background: #f5f5f4; }
+    .swatches i { width: 100%; height: 1.75rem; border-radius: .45rem; border: 1px solid rgb(0 0 0 / .1); }
+    .swatches span { font-size: .75rem; color: #44403c; }
+    .swatches code { font-size: .68rem; color: #78716c; }
+    .meta { color: #78716c; font-size: .8rem; }
+    .toast { position: fixed; left: 50%; bottom: 1.25rem; transform: translateX(-50%); padding: .5rem 1rem; border-radius: 999px; background: #1c1917; color: #fff; font-size: .85rem; opacity: 0; transition: opacity .2s; pointer-events: none; }
+    .toast.show { opacity: 1; }
+    @media (max-width: 40rem) {
+      .toolbar input { flex-basis: 100%; }
+      .app { grid-template-columns: 3.5rem minmax(0, 1fr); }
+      .site-header nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+      .site-header nav a { flex: none; }
+      .palettes h1 { font-size: 2.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="site-header">
+    <header class="shell header">
+      <a class="brand" href="catalog.html" aria-label="ak, về catalog"><img src="../assets/logo/favicon.svg?v=orange" width="34" height="34" alt=""><span>ak<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Điều hướng Vibe">
+        <a href="catalog.html">Catalog</a>
+        <a href="vibe.html">Luồng Vibe</a>
+        <a href="visualize.html">Visualize</a>
+        <a href="palettes.html" aria-current="page">Kho bộ màu</a>
+        <a href="styles.html">Phong cách</a>
+        <a href="vibe-specs.html">Kho spec</a>
+      </nav>
+    </header>
+  </div>
+  <main class="shell section palettes" id="main">
+    <h1>Kho bộ màu</h1>
+    <p class="lead">Bộ màu dịu mắt cho app nghiệp vụ, xem ngay trên một màn mẫu. Bấm ô màu để copy mã, dùng tên trong <code>theme</code> hoặc <code>directions</code> của mockup.</p>
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="Lọc theo tông màu">
+        <button type="button" data-temp="" aria-pressed="true">Tất cả</button>
+        <button type="button" data-temp="am" aria-pressed="false">Ấm</button>
+        <button type="button" data-temp="lanh" aria-pressed="false">Lạnh</button>
+        <button type="button" data-temp="trung-tinh" aria-pressed="false">Trung tính</button>
+      </div>
+      <input type="search" placeholder="Tìm tên, font…" aria-label="Tìm bộ màu">
+    </div>
+    <h2 class="group-title">Chọn lọc từ designer</h2>
+    <p class="group-note">21 bộ từ Happy Hues, Flexoki, Catppuccin, Nord và Rosé Pine, kèm cảm giác và loại sản phẩm phù hợp.</p>
+    <div class="themes">
+      <article class="theme" style="--on-accent:#fffffe;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#ef4565;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#d8eefe;--panel:#fffffe;--ink:#094067;--muted:#5e6b7a;--rule:#d8eefe;--rail:#fffffe;--rail-text:#094067;--rail-active:#d8eefe;--rail-indicator:#3da9fc;--accent:#027bc5;--accent-ink:#094067;--accent-soft:#d8eefe;--radius:0.625rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Happy Hues 03 · Trời trong</h3>
+          <p class="by">Mackenzie Child · Happy Hues · <code>hh-sky</code></p>
+          <p class="mood">Yên tĩnh, đáng tin, sáng sủa</p>
+          <p class="fit"><b>Hợp cho</b> Dashboard vận hành, CRM, công cụ nội bộ cần nhìn lâu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#d8eefe"></i><i style="flex:3;background:#fffffe"></i><i style="flex:1;background:#027bc5"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#027bc5" title="Copy #027bc5"><i style="background:#027bc5"></i><span>Nhấn</span><code>#027bc5</code></button></li>
+            <li><button type="button" data-copy="#d8eefe" title="Copy #d8eefe"><i style="background:#d8eefe"></i><span>Nền</span><code>#d8eefe</code></button></li>
+            <li><button type="button" data-copy="#fffffe" title="Copy #fffffe"><i style="background:#fffffe"></i><span>Thẻ</span><code>#fffffe</code></button></li>
+            <li><button type="button" data-copy="#094067" title="Copy #094067"><i style="background:#094067"></i><span>Chữ</span><code>#094067</code></button></li>
+            <li><button type="button" data-copy="#ef4565" title="Copy #ef4565"><i style="background:#ef4565"></i><span>Biểu đồ</span><code>#ef4565</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.625rem · <a href="https://www.happyhues.co/palettes/3" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#fffffe;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#e45858;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#fffffe;--panel:#fffffe;--ink:#2b2c34;--muted:#2b2c34;--rule:#d1d1e9;--rail:#d1d1e9;--rail-text:#2b2c34;--rail-active:#fffffe;--rail-indicator:#6246ea;--accent:#6246ea;--accent-ink:#6246ea;--accent-soft:#e0e0f8;--radius:0.75rem;--font:'Plus Jakarta Sans'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Happy Hues 06 · Tím gọn</h3>
+          <p class="by">Mackenzie Child · Happy Hues · <code>hh-lilac</code></p>
+          <p class="mood">Gọn gàng, hiện đại, tập trung</p>
+          <p class="fit"><b>Hợp cho</b> SaaS, quản lý dự án, màn nhiều form.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#fffffe"></i><i style="flex:3;background:#d1d1e9"></i><i style="flex:1;background:#6246ea"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#6246ea" title="Copy #6246ea"><i style="background:#6246ea"></i><span>Nhấn</span><code>#6246ea</code></button></li>
+            <li><button type="button" data-copy="#fffffe" title="Copy #fffffe"><i style="background:#fffffe"></i><span>Nền</span><code>#fffffe</code></button></li>
+            <li><button type="button" data-copy="#fffffe" title="Copy #fffffe"><i style="background:#fffffe"></i><span>Thẻ</span><code>#fffffe</code></button></li>
+            <li><button type="button" data-copy="#2b2c34" title="Copy #2b2c34"><i style="background:#2b2c34"></i><span>Chữ</span><code>#2b2c34</code></button></li>
+            <li><button type="button" data-copy="#e45858" title="Copy #e45858"><i style="background:#e45858"></i><span>Biểu đồ</span><code>#e45858</code></button></li>
+          </ul>
+          <p class="meta">Plus Jakarta Sans · bo góc 0.75rem · <a href="https://www.happyhues.co/palettes/6" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#fffffe;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#f25042;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f9f4ef;--panel:#fffffe;--ink:#020826;--muted:#716040;--rule:#eaddcf;--rail:#eaddcf;--rail-text:#020826;--rail-active:#f9f4ef;--rail-indicator:#8c7851;--accent:#87744d;--accent-ink:#716040;--accent-soft:#eaddcf;--radius:0.5rem;--font:'Be Vietnam Pro'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Happy Hues 11 · Giấy kraft</h3>
+          <p class="by">Mackenzie Child · Happy Hues · <code>hh-kraft</code></p>
+          <p class="mood">Ấm, mộc, thủ công</p>
+          <p class="fit"><b>Hợp cho</b> Cửa hàng, kho, đồ gỗ, F&amp;B, sản phẩm thủ công.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f9f4ef"></i><i style="flex:3;background:#eaddcf"></i><i style="flex:1;background:#87744d"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#87744d" title="Copy #87744d"><i style="background:#87744d"></i><span>Nhấn</span><code>#87744d</code></button></li>
+            <li><button type="button" data-copy="#f9f4ef" title="Copy #f9f4ef"><i style="background:#f9f4ef"></i><span>Nền</span><code>#f9f4ef</code></button></li>
+            <li><button type="button" data-copy="#fffffe" title="Copy #fffffe"><i style="background:#fffffe"></i><span>Thẻ</span><code>#fffffe</code></button></li>
+            <li><button type="button" data-copy="#020826" title="Copy #020826"><i style="background:#020826"></i><span>Chữ</span><code>#020826</code></button></li>
+            <li><button type="button" data-copy="#f25042" title="Copy #f25042"><i style="background:#f25042"></i><span>Biểu đồ</span><code>#f25042</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.5rem · <a href="https://www.happyhues.co/palettes/11" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#272343;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#272343;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#e3f6f5;--panel:#fffffe;--ink:#272343;--muted:#2d334a;--rule:#bae8e8;--rail:#fffffe;--rail-text:#272343;--rail-active:#e3f6f5;--rail-indicator:#ffd803;--accent:#ffd803;--accent-ink:#272343;--accent-soft:#bae8e8;--radius:0.75rem;--font:'Nunito'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Happy Hues 14 · Chanh bạc hà</h3>
+          <p class="by">Mackenzie Child · Happy Hues · <code>hh-mint</code></p>
+          <p class="mood">Tươi, thân thiện, vui</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng cho khách hàng, giáo dục, đặt lịch.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#e3f6f5"></i><i style="flex:3;background:#fffffe"></i><i style="flex:1;background:#ffd803"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#ffd803" title="Copy #ffd803"><i style="background:#ffd803"></i><span>Nhấn</span><code>#ffd803</code></button></li>
+            <li><button type="button" data-copy="#e3f6f5" title="Copy #e3f6f5"><i style="background:#e3f6f5"></i><span>Nền</span><code>#e3f6f5</code></button></li>
+            <li><button type="button" data-copy="#fffffe" title="Copy #fffffe"><i style="background:#fffffe"></i><span>Thẻ</span><code>#fffffe</code></button></li>
+            <li><button type="button" data-copy="#272343" title="Copy #272343"><i style="background:#272343"></i><span>Chữ</span><code>#272343</code></button></li>
+            <li><button type="button" data-copy="#272343" title="Copy #272343"><i style="background:#272343"></i><span>Biểu đồ</span><code>#272343</code></button></li>
+          </ul>
+          <p class="meta">Nunito · bo góc 0.75rem · <a href="https://www.happyhues.co/palettes/14" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#fffcf0;--success:#536907;--success-soft:#edeecf;--warning:#664d01;--warning-soft:#faeec6;--error:#942822;--error-soft:#ffe1d5;--chart-secondary:#da702c;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f2f0e5;--panel:#fffcf0;--ink:#100f0f;--muted:#6e6d68;--rule:#dad8ce;--rail:#e6e4d9;--rail-text:#403e3c;--rail-active:#dad8ce;--rail-indicator:#24837b;--accent:#22817a;--accent-ink:#1c6c66;--accent-soft:#ddf1e4;--radius:0.5rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Flexoki · Mực xanh két</h3>
+          <p class="by">Steph Ango · Flexoki · <code>flexoki-cyan</code></p>
+          <p class="mood">Như mực trên giấy, dịu mắt khi đọc lâu</p>
+          <p class="fit"><b>Hợp cho</b> Màn nhiều chữ và bảng: báo cáo, tài liệu, quản trị.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f2f0e5"></i><i style="flex:3;background:#e6e4d9"></i><i style="flex:1;background:#22817a"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#22817a" title="Copy #22817a"><i style="background:#22817a"></i><span>Nhấn</span><code>#22817a</code></button></li>
+            <li><button type="button" data-copy="#f2f0e5" title="Copy #f2f0e5"><i style="background:#f2f0e5"></i><span>Nền</span><code>#f2f0e5</code></button></li>
+            <li><button type="button" data-copy="#fffcf0" title="Copy #fffcf0"><i style="background:#fffcf0"></i><span>Thẻ</span><code>#fffcf0</code></button></li>
+            <li><button type="button" data-copy="#100f0f" title="Copy #100f0f"><i style="background:#100f0f"></i><span>Chữ</span><code>#100f0f</code></button></li>
+            <li><button type="button" data-copy="#da702c" title="Copy #da702c"><i style="background:#da702c"></i><span>Biểu đồ</span><code>#da702c</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.5rem · <a href="https://github.com/kepano/flexoki" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#fffcf0;--success:#536907;--success-soft:#edeecf;--warning:#664d01;--warning-soft:#faeec6;--error:#942822;--error-soft:#ffe1d5;--chart-secondary:#3aa99f;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f2f0e5;--panel:#fffcf0;--ink:#100f0f;--muted:#6e6d68;--rule:#dad8ce;--rail:#e6e4d9;--rail-text:#403e3c;--rail-active:#dad8ce;--rail-indicator:#bc5215;--accent:#bc5215;--accent-ink:#9d4310;--accent-soft:#ffe7ce;--radius:0.5rem;--font:'Be Vietnam Pro'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Flexoki · Mực cam</h3>
+          <p class="by">Steph Ango · Flexoki · <code>flexoki-orange</code></p>
+          <p class="mood">Ấm, rõ ràng, có điểm nhấn</p>
+          <p class="fit"><b>Hợp cho</b> Vận hành kho, bán hàng: cam cho hành động, xám ấm cho dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f2f0e5"></i><i style="flex:3;background:#e6e4d9"></i><i style="flex:1;background:#bc5215"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#bc5215" title="Copy #bc5215"><i style="background:#bc5215"></i><span>Nhấn</span><code>#bc5215</code></button></li>
+            <li><button type="button" data-copy="#f2f0e5" title="Copy #f2f0e5"><i style="background:#f2f0e5"></i><span>Nền</span><code>#f2f0e5</code></button></li>
+            <li><button type="button" data-copy="#fffcf0" title="Copy #fffcf0"><i style="background:#fffcf0"></i><span>Thẻ</span><code>#fffcf0</code></button></li>
+            <li><button type="button" data-copy="#100f0f" title="Copy #100f0f"><i style="background:#100f0f"></i><span>Chữ</span><code>#100f0f</code></button></li>
+            <li><button type="button" data-copy="#3aa99f" title="Copy #3aa99f"><i style="background:#3aa99f"></i><span>Biểu đồ</span><code>#3aa99f</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.5rem · <a href="https://github.com/kepano/flexoki" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#eff1f5;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#fe640b;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#e6e9ef;--panel:#eff1f5;--ink:#4c4f69;--muted:#65687e;--rule:#ccd0da;--rail:#dce0e8;--rail-text:#4c4f69;--rail-active:#ccd0da;--rail-indicator:#8839ef;--accent:#8839ef;--accent-ink:#8737ed;--accent-soft:#e4e8f0;--radius:0.625rem;--font:'Lexend'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Catppuccin Latte · Tím mauve</h3>
+          <p class="by">Catppuccin org · <code>catppuccin-latte</code></p>
+          <p class="mood">Pastel, mềm, dễ chịu</p>
+          <p class="fit"><b>Hợp cho</b> Công cụ cho dev, ứng dụng cá nhân, sản phẩm trẻ.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#e6e9ef"></i><i style="flex:3;background:#dce0e8"></i><i style="flex:1;background:#8839ef"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#8839ef" title="Copy #8839ef"><i style="background:#8839ef"></i><span>Nhấn</span><code>#8839ef</code></button></li>
+            <li><button type="button" data-copy="#e6e9ef" title="Copy #e6e9ef"><i style="background:#e6e9ef"></i><span>Nền</span><code>#e6e9ef</code></button></li>
+            <li><button type="button" data-copy="#eff1f5" title="Copy #eff1f5"><i style="background:#eff1f5"></i><span>Thẻ</span><code>#eff1f5</code></button></li>
+            <li><button type="button" data-copy="#4c4f69" title="Copy #4c4f69"><i style="background:#4c4f69"></i><span>Chữ</span><code>#4c4f69</code></button></li>
+            <li><button type="button" data-copy="#fe640b" title="Copy #fe640b"><i style="background:#fe640b"></i><span>Biểu đồ</span><code>#fe640b</code></button></li>
+          </ul>
+          <p class="meta">Lexend · bo góc 0.625rem · <a href="https://github.com/catppuccin/palette" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#eceff4;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#d08770;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#e5e9f0;--panel:#eceff4;--ink:#2e3440;--muted:#4c566a;--rule:#d8dee9;--rail:#d8dee9;--rail-text:#2e3440;--rail-active:#e5e9f0;--rail-indicator:#5e81ac;--accent:#4c6e98;--accent-ink:#496b95;--accent-soft:#e3eaf5;--radius:0.5rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Nord · Snow Storm</h3>
+          <p class="by">Sven Greb · Nord · <code>nord-snow</code></p>
+          <p class="mood">Bắc Âu, sạch, lạnh và nhẹ</p>
+          <p class="fit"><b>Hợp cho</b> Hệ thống kỹ thuật, giám sát, quản trị dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#e5e9f0"></i><i style="flex:3;background:#d8dee9"></i><i style="flex:1;background:#4c6e98"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#4c6e98" title="Copy #4c6e98"><i style="background:#4c6e98"></i><span>Nhấn</span><code>#4c6e98</code></button></li>
+            <li><button type="button" data-copy="#e5e9f0" title="Copy #e5e9f0"><i style="background:#e5e9f0"></i><span>Nền</span><code>#e5e9f0</code></button></li>
+            <li><button type="button" data-copy="#eceff4" title="Copy #eceff4"><i style="background:#eceff4"></i><span>Thẻ</span><code>#eceff4</code></button></li>
+            <li><button type="button" data-copy="#2e3440" title="Copy #2e3440"><i style="background:#2e3440"></i><span>Chữ</span><code>#2e3440</code></button></li>
+            <li><button type="button" data-copy="#d08770" title="Copy #d08770"><i style="background:#d08770"></i><span>Biểu đồ</span><code>#d08770</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.5rem · <a href="https://github.com/nordtheme/nord" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#fffaf3;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#d7827e;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#faf4ed;--panel:#fffaf3;--ink:#464261;--muted:#706c8a;--rule:#dfdad9;--rail:#f2e9e1;--rail-text:#464261;--rail-active:#dfdad9;--rail-indicator:#286983;--accent:#286983;--accent-ink:#286983;--accent-soft:#f4ede8;--radius:0.75rem;--font:'Plus Jakarta Sans'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Rosé Pine Dawn</h3>
+          <p class="by">Rosé Pine · <code>rose-pine-dawn</code></p>
+          <p class="mood">Bình minh, thanh lịch, nhẹ nhàng</p>
+          <p class="fit"><b>Hợp cho</b> Spa, lịch hẹn, thời trang, nội dung cần cảm giác mềm.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#faf4ed"></i><i style="flex:3;background:#f2e9e1"></i><i style="flex:1;background:#286983"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#286983" title="Copy #286983"><i style="background:#286983"></i><span>Nhấn</span><code>#286983</code></button></li>
+            <li><button type="button" data-copy="#faf4ed" title="Copy #faf4ed"><i style="background:#faf4ed"></i><span>Nền</span><code>#faf4ed</code></button></li>
+            <li><button type="button" data-copy="#fffaf3" title="Copy #fffaf3"><i style="background:#fffaf3"></i><span>Thẻ</span><code>#fffaf3</code></button></li>
+            <li><button type="button" data-copy="#464261" title="Copy #464261"><i style="background:#464261"></i><span>Chữ</span><code>#464261</code></button></li>
+            <li><button type="button" data-copy="#d7827e" title="Copy #d7827e"><i style="background:#d7827e"></i><span>Biểu đồ</span><code>#d7827e</code></button></li>
+          </ul>
+          <p class="meta">Plus Jakarta Sans · bo góc 0.75rem · <a href="https://rosepinetheme.com/palette/ingredients/" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#14b8a6;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f6f6fb;--panel:#ffffff;--ink:#1b1b2f;--muted:#6b6b82;--rule:#e7e7f0;--rail:#ffffff;--rail-text:#1b1b2f;--rail-active:#eeecfd;--rail-indicator:#5b4bdb;--accent:#5b4bdb;--accent-ink:#4a3bc4;--accent-soft:#eeecfd;--radius:1rem;--font:'Plus Jakarta Sans'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Chợ trực tuyến · Tím chàm</h3>
+          <p class="by">Thiết kế gốc cho kit chợ trực tuyến · <code>market-indigo</code></p>
+          <p class="mood">Hiện đại, sạch, nổi bật nút mua và giảm giá</p>
+          <p class="fit"><b>Hợp cho</b> Chợ trực tuyến, cửa hàng nhiều sản phẩm, trang khuyến mãi.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f6f6fb"></i><i style="flex:3;background:#ffffff"></i><i style="flex:1;background:#5b4bdb"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#5b4bdb" title="Copy #5b4bdb"><i style="background:#5b4bdb"></i><span>Nhấn</span><code>#5b4bdb</code></button></li>
+            <li><button type="button" data-copy="#f6f6fb" title="Copy #f6f6fb"><i style="background:#f6f6fb"></i><span>Nền</span><code>#f6f6fb</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#1b1b2f" title="Copy #1b1b2f"><i style="background:#1b1b2f"></i><span>Chữ</span><code>#1b1b2f</code></button></li>
+            <li><button type="button" data-copy="#14b8a6" title="Copy #14b8a6"><i style="background:#14b8a6"></i><span>Biểu đồ</span><code>#14b8a6</code></button></li>
+          </ul>
+          <p class="meta">Plus Jakarta Sans · bo góc 1rem · <a href="https://github.com/vantrong2405/dev-workflow" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#f8fafc;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#2a9d90;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#ffffff;--panel:#ffffff;--ink:#0f172a;--muted:#64748b;--rule:#e5e5e5;--rail:#ffffff;--rail-text:#0f172a;--rail-active:#df1a47;--rail-active-text:#f8fafc;--rail-indicator:#e11d48;--accent:#df1a47;--accent-ink:#e11d48;--accent-soft:#fefafb;--chart-1:#e76e50;--chart-2:#2a9d90;--chart-3:#274754;--chart-4:#e8c468;--chart-5:#f4a462;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Rose</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-rose</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#ffffff"></i><i style="flex:3;background:#ffffff"></i><i style="flex:1;background:#df1a47"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#df1a47" title="Copy #df1a47"><i style="background:#df1a47"></i><span>Nhấn</span><code>#df1a47</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Nền</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#0f172a" title="Copy #0f172a"><i style="background:#0f172a"></i><span>Chữ</span><code>#0f172a</code></button></li>
+            <li><button type="button" data-copy="#2a9d90" title="Copy #2a9d90"><i style="background:#2a9d90"></i><span>Biểu đồ</span><code>#2a9d90</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#20afdf;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f8fafc;--panel:#ffffff;--ink:#192434;--muted:#476185;--rule:#dde6ee;--rail:#f0f5f9;--rail-text:#192434;--rail-active:#1173d4;--rail-active-text:#ffffff;--rail-indicator:#1173d4;--accent:#1173d4;--accent-ink:#1173d4;--accent-soft:#f6fafe;--chart-1:#2b8cee;--chart-2:#20afdf;--chart-3:#3c64dd;--chart-4:#28bdbd;--chart-5:#5252e0;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Blue</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-blue</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f8fafc"></i><i style="flex:3;background:#f0f5f9"></i><i style="flex:1;background:#1173d4"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#1173d4" title="Copy #1173d4"><i style="background:#1173d4"></i><span>Nhấn</span><code>#1173d4</code></button></li>
+            <li><button type="button" data-copy="#f8fafc" title="Copy #f8fafc"><i style="background:#f8fafc"></i><span>Nền</span><code>#f8fafc</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#192434" title="Copy #192434"><i style="background:#192434"></i><span>Chữ</span><code>#192434</code></button></li>
+            <li><button type="button" data-copy="#20afdf" title="Copy #20afdf"><i style="background:#20afdf"></i><span>Biểu đồ</span><code>#20afdf</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#fff1f2;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#787887;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f8fafc;--panel:#f1f5f9;--ink:#2b323b;--muted:#6e6e77;--rule:#e4e4e7;--rail:#f1f5f9;--rail-text:#2b323b;--rail-active:#db1244;--rail-active-text:#fff1f2;--rail-indicator:#e11d48;--accent:#db1244;--accent-ink:#db1244;--accent-soft:#fff0f7;--chart-1:#e11d48;--chart-2:#787887;--chart-3:#64748b;--chart-4:#ff5864;--chart-5:#9e9ea9;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Modern</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-modern</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f8fafc"></i><i style="flex:3;background:#f1f5f9"></i><i style="flex:1;background:#db1244"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#db1244" title="Copy #db1244"><i style="background:#db1244"></i><span>Nhấn</span><code>#db1244</code></button></li>
+            <li><button type="button" data-copy="#f8fafc" title="Copy #f8fafc"><i style="background:#f8fafc"></i><span>Nền</span><code>#f8fafc</code></button></li>
+            <li><button type="button" data-copy="#f1f5f9" title="Copy #f1f5f9"><i style="background:#f1f5f9"></i><span>Thẻ</span><code>#f1f5f9</code></button></li>
+            <li><button type="button" data-copy="#2b323b" title="Copy #2b323b"><i style="background:#2b323b"></i><span>Chữ</span><code>#2b323b</code></button></li>
+            <li><button type="button" data-copy="#787887" title="Copy #787887"><i style="background:#787887"></i><span>Biểu đồ</span><code>#787887</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#30281d;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#ecb379;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#fffcf5;--panel:#fffaeb;--ink:#504230;--muted:#866f4d;--rule:#e4dbcd;--rail:#fffaeb;--rail-text:#504230;--rail-active:#f2b25a;--rail-active-text:#30281d;--rail-indicator:#f2b25a;--accent:#f2b25a;--accent-ink:#9e6805;--accent-soft:#fffaf1;--chart-1:#f2b25a;--chart-2:#ecb379;--chart-3:#ecce93;--chart-4:#e4aa81;--chart-5:#ecd693;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Amber</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-amber</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#fffcf5"></i><i style="flex:3;background:#fffaeb"></i><i style="flex:1;background:#f2b25a"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#f2b25a" title="Copy #f2b25a"><i style="background:#f2b25a"></i><span>Nhấn</span><code>#f2b25a</code></button></li>
+            <li><button type="button" data-copy="#fffcf5" title="Copy #fffcf5"><i style="background:#fffcf5"></i><span>Nền</span><code>#fffcf5</code></button></li>
+            <li><button type="button" data-copy="#fffaeb" title="Copy #fffaeb"><i style="background:#fffaeb"></i><span>Thẻ</span><code>#fffaeb</code></button></li>
+            <li><button type="button" data-copy="#504230" title="Copy #504230"><i style="background:#504230"></i><span>Chữ</span><code>#504230</code></button></li>
+            <li><button type="button" data-copy="#ecb379" title="Copy #ecb379"><i style="background:#ecb379"></i><span>Biểu đồ</span><code>#ecb379</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#f8fafc;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#d0bc39;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#faf9fb;--panel:#ffffff;--ink:#0f172a;--muted:#64748b;--rule:#e4e1ea;--rail:#f7f5f9;--rail-text:#0f172a;--rail-active:#6826d9;--rail-active-text:#f8fafc;--rail-indicator:#6826d9;--accent:#6826d9;--accent-ink:#6826d9;--accent-soft:#f0e9fb;--chart-1:#6425d0;--chart-2:#d0bc39;--chart-3:#b22fc6;--chart-4:#4dd039;--chart-5:#2f43c6;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Violet</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-violet</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#faf9fb"></i><i style="flex:3;background:#f7f5f9"></i><i style="flex:1;background:#6826d9"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#6826d9" title="Copy #6826d9"><i style="background:#6826d9"></i><span>Nhấn</span><code>#6826d9</code></button></li>
+            <li><button type="button" data-copy="#faf9fb" title="Copy #faf9fb"><i style="background:#faf9fb"></i><span>Nền</span><code>#faf9fb</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#0f172a" title="Copy #0f172a"><i style="background:#0f172a"></i><span>Chữ</span><code>#0f172a</code></button></li>
+            <li><button type="button" data-copy="#d0bc39" title="Copy #d0bc39"><i style="background:#d0bc39"></i><span>Biểu đồ</span><code>#d0bc39</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#f8fafc;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#d06e39;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f9f9fb;--panel:#ffffff;--ink:#0f172a;--muted:#64748b;--rule:#e1e2ea;--rail:#f5f6f9;--rail-text:#0f172a;--rail-active:#3048cf;--rail-active-text:#f8fafc;--rail-indicator:#3048cf;--accent:#3048cf;--accent-ink:#3048cf;--accent-soft:#eaedfa;--chart-1:#2f45c6;--chart-2:#d06e39;--chart-3:#642fc6;--chart-4:#9bd039;--chart-5:#2f91c6;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Indigo</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-indigo</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f9f9fb"></i><i style="flex:3;background:#f5f6f9"></i><i style="flex:1;background:#3048cf"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#3048cf" title="Copy #3048cf"><i style="background:#3048cf"></i><span>Nhấn</span><code>#3048cf</code></button></li>
+            <li><button type="button" data-copy="#f9f9fb" title="Copy #f9f9fb"><i style="background:#f9f9fb"></i><span>Nền</span><code>#f9f9fb</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#0f172a" title="Copy #0f172a"><i style="background:#0f172a"></i><span>Chữ</span><code>#0f172a</code></button></li>
+            <li><button type="button" data-copy="#d06e39" title="Copy #d06e39"><i style="background:#d06e39"></i><span>Biểu đồ</span><code>#d06e39</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#f8fafc;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#d039b7;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f9fbfa;--panel:#ffffff;--ink:#0f172a;--muted:#64748b;--rule:#e1eae7;--rail:#f5f9f8;--rail-text:#0f172a;--rail-active:#02825b;--rail-active-text:#f8fafc;--rail-indicator:#129167;--accent:#02825b;--accent-ink:#06845d;--accent-soft:#f1fefa;--chart-1:#1bda9a;--chart-2:#d039b7;--chart-3:#2fadc6;--chart-4:#d05239;--chart-5:#2fc648;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Emerald</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-emerald</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f9fbfa"></i><i style="flex:3;background:#f5f9f8"></i><i style="flex:1;background:#02825b"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#02825b" title="Copy #02825b"><i style="background:#02825b"></i><span>Nhấn</span><code>#02825b</code></button></li>
+            <li><button type="button" data-copy="#f9fbfa" title="Copy #f9fbfa"><i style="background:#f9fbfa"></i><span>Nền</span><code>#f9fbfa</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#0f172a" title="Copy #0f172a"><i style="background:#0f172a"></i><span>Chữ</span><code>#0f172a</code></button></li>
+            <li><button type="button" data-copy="#d039b7" title="Copy #d039b7"><i style="background:#d039b7"></i><span>Biểu đồ</span><code>#d039b7</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#f8fafc;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#d0398a;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f9fbfb;--panel:#ffffff;--ink:#0f172a;--muted:#64748b;--rule:#e1eaea;--rail:#f5f9f9;--rail-text:#0f172a;--rail-active:#00817d;--rail-active-text:#f8fafc;--rail-indicator:#128783;--accent:#00817d;--accent-ink:#00817d;--accent-soft:#f1fdfd;--chart-1:#1dd7d1;--chart-2:#d0398a;--chart-3:#2f7fc6;--chart-4:#d08039;--chart-5:#2fc675;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Teal</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-teal</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f9fbfb"></i><i style="flex:3;background:#f5f9f9"></i><i style="flex:1;background:#00817d"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#00817d" title="Copy #00817d"><i style="background:#00817d"></i><span>Nhấn</span><code>#00817d</code></button></li>
+            <li><button type="button" data-copy="#f9fbfb" title="Copy #f9fbfb"><i style="background:#f9fbfb"></i><span>Nền</span><code>#f9fbfb</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#0f172a" title="Copy #0f172a"><i style="background:#0f172a"></i><span>Chữ</span><code>#0f172a</code></button></li>
+            <li><button type="button" data-copy="#d0398a" title="Copy #d0398a"><i style="background:#d0398a"></i><span>Biểu đồ</span><code>#d0398a</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#f8fafc;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#39d0c1;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#fbfaf9;--panel:#ffffff;--ink:#0f172a;--muted:#64748b;--rule:#eae5e1;--rail:#f9f7f5;--rail-text:#0f172a;--rail-active:#bf5104;--rail-active-text:#f8fafc;--rail-indicator:#d55c0b;--accent:#bf5104;--accent-ink:#bf5104;--accent-soft:#fef7f1;--chart-1:#e9640c;--chart-2:#39d0c1;--chart-3:#c6b72f;--chart-4:#3948d0;--chart-5:#c62f3e;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Orange</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-orange</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#fbfaf9"></i><i style="flex:3;background:#f9f7f5"></i><i style="flex:1;background:#bf5104"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#bf5104" title="Copy #bf5104"><i style="background:#bf5104"></i><span>Nhấn</span><code>#bf5104</code></button></li>
+            <li><button type="button" data-copy="#fbfaf9" title="Copy #fbfaf9"><i style="background:#fbfaf9"></i><span>Nền</span><code>#fbfaf9</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#0f172a" title="Copy #0f172a"><i style="background:#0f172a"></i><span>Chữ</span><code>#0f172a</code></button></li>
+            <li><button type="button" data-copy="#39d0c1" title="Copy #39d0c1"><i style="background:#39d0c1"></i><span>Biểu đồ</span><code>#39d0c1</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#f8fafc;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#99d039;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#fbf9fb;--panel:#ffffff;--ink:#0f172a;--muted:#64748b;--rule:#e9e1ea;--rail:#f9f5f9;--rail-text:#0f172a;--rail-active:#bf23d7;--rail-active-text:#f8fafc;--rail-indicator:#c126d9;--accent:#bf23d7;--accent-ink:#bf23d7;--accent-soft:#fef9ff;--chart-1:#b925d0;--chart-2:#99d039;--chart-3:#c62f8f;--chart-4:#39d070;--chart-5:#662fc6;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Fuchsia</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-fuchsia</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#fbf9fb"></i><i style="flex:3;background:#f9f5f9"></i><i style="flex:1;background:#bf23d7"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#bf23d7" title="Copy #bf23d7"><i style="background:#bf23d7"></i><span>Nhấn</span><code>#bf23d7</code></button></li>
+            <li><button type="button" data-copy="#fbf9fb" title="Copy #fbf9fb"><i style="background:#fbf9fb"></i><span>Nền</span><code>#fbf9fb</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#0f172a" title="Copy #0f172a"><i style="background:#0f172a"></i><span>Chữ</span><code>#0f172a</code></button></li>
+            <li><button type="button" data-copy="#99d039" title="Copy #99d039"><i style="background:#99d039"></i><span>Biểu đồ</span><code>#99d039</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#f8fafc;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#d04539;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--canvas:#f9fafa;--panel:#ffffff;--ink:#0f172a;--muted:#64748b;--rule:#e6e6e6;--rail:#f7f7f8;--rail-text:#0f172a;--rail-active:#344051;--rail-active-text:#f8fafc;--rail-indicator:#344051;--accent:#344051;--accent-ink:#344051;--accent-soft:#ebecee;--chart-1:#5f7695;--chart-2:#d04539;--chart-3:#3b2fc6;--chart-4:#c4d039;--chart-5:#2fbac6;--violet:#8b5cf6;--violet-soft:#ede9fe;--violet-ink:#6d28d9;--green:#22c55e;--green-soft:#dcfce7;--green-ink:#15803d;--red:#ef4444;--red-soft:#fee2e2;--red-ink:#b91c1c;--blue:#3b82f6;--blue-soft:#dbeafe;--blue-ink:#1d4ed8;--amber:#f59e0b;--amber-soft:#fef3c7;--amber-ink:#b45309;--radius:0.6rem;--font:'Inter'" data-temp="trung-tinh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tài chính · Slate</h3>
+          <p class="by">Phong cách ứng dụng tài chính gọn (tham khảo GPQLTCTM4983) · <code>fin-slate</code></p>
+          <p class="mood">Bảng điều khiển tài chính: thẻ gọn, chip icon màu, nhấn bằng màu chính</p>
+          <p class="fit"><b>Hợp cho</b> Ứng dụng tài chính, quản trị, bảng điều khiển dày dữ liệu.</p>
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f9fafa"></i><i style="flex:3;background:#f7f7f8"></i><i style="flex:1;background:#344051"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#344051" title="Copy #344051"><i style="background:#344051"></i><span>Nhấn</span><code>#344051</code></button></li>
+            <li><button type="button" data-copy="#f9fafa" title="Copy #f9fafa"><i style="background:#f9fafa"></i><span>Nền</span><code>#f9fafa</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#0f172a" title="Copy #0f172a"><i style="background:#0f172a"></i><span>Chữ</span><code>#0f172a</code></button></li>
+            <li><button type="button" data-copy="#d04539" title="Copy #d04539"><i style="background:#d04539"></i><span>Biểu đồ</span><code>#d04539</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.6rem · <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+    </div>
+    <h2 class="group-title">Thêm lựa chọn</h2>
+    <p class="group-note">15 bộ trung tính và gọn từ Radix và tweakcn.</p>
+    <div class="themes">
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#5a7ca6;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#fefdfc;--canvas:#fcf9f6;--ink:#21201c;--muted:#63635e;--rule:#e2e1de;--rail:#f6eee7;--rail-text:#3e332e;--rail-active:#ffefd6;--rail-indicator:#cc4e00;--accent:#cc4e00;--accent-ink:#582d1d;--accent-soft:#ffefd6;--radius:0.625rem;--font:'Be Vietnam Pro'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Radix Orange</h3>
+          <p class="by">Radix Colors · <code>orange</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#fcf9f6"></i><i style="flex:3;background:#f6eee7"></i><i style="flex:1;background:#cc4e00"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#cc4e00" title="Copy #cc4e00"><i style="background:#cc4e00"></i><span>Nhấn</span><code>#cc4e00</code></button></li>
+            <li><button type="button" data-copy="#fcf9f6" title="Copy #fcf9f6"><i style="background:#fcf9f6"></i><span>Nền</span><code>#fcf9f6</code></button></li>
+            <li><button type="button" data-copy="#fefdfc" title="Copy #fefdfc"><i style="background:#fefdfc"></i><span>Thẻ</span><code>#fefdfc</code></button></li>
+            <li><button type="button" data-copy="#21201c" title="Copy #21201c"><i style="background:#21201c"></i><span>Chữ</span><code>#21201c</code></button></li>
+            <li><button type="button" data-copy="#5a7ca6" title="Copy #5a7ca6"><i style="background:#5a7ca6"></i><span>Biểu đồ</span><code>#5a7ca6</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.625rem · <a href="https://www.radix-ui.com/colors" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#5a7ca6;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#fbfdff;--canvas:#f4faff;--ink:#1c2024;--muted:#60646c;--rule:#acd8fc;--rail:#111927;--rail-text:#c2e6ff;--rail-active:#003362;--rail-indicator:#70b8ff;--accent:#0d74ce;--accent-ink:#113264;--accent-soft:#e6f4fe;--radius:0.625rem;--font:'Be Vietnam Pro'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Radix Blue</h3>
+          <p class="by">Radix Colors · <code>blue</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f4faff"></i><i style="flex:3;background:#111927"></i><i style="flex:1;background:#0d74ce"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#0d74ce" title="Copy #0d74ce"><i style="background:#0d74ce"></i><span>Nhấn</span><code>#0d74ce</code></button></li>
+            <li><button type="button" data-copy="#f4faff" title="Copy #f4faff"><i style="background:#f4faff"></i><span>Nền</span><code>#f4faff</code></button></li>
+            <li><button type="button" data-copy="#fbfdff" title="Copy #fbfdff"><i style="background:#fbfdff"></i><span>Thẻ</span><code>#fbfdff</code></button></li>
+            <li><button type="button" data-copy="#1c2024" title="Copy #1c2024"><i style="background:#1c2024"></i><span>Chữ</span><code>#1c2024</code></button></li>
+            <li><button type="button" data-copy="#5a7ca6" title="Copy #5a7ca6"><i style="background:#5a7ca6"></i><span>Biểu đồ</span><code>#5a7ca6</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.625rem · <a href="https://www.radix-ui.com/colors" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#5a7ca6;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#fbfdfc;--canvas:#eef1f0;--ink:#1a211e;--muted:#5f6563;--rule:#d7dad9;--rail:#272a29;--rail-text:#eceeed;--rail-active:#373b39;--rail-indicator:#adf0d4;--accent:#1b5745;--accent-ink:#1d3b31;--accent-soft:#e6f7ed;--radius:0.625rem;--font:'Be Vietnam Pro'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Radix Slate</h3>
+          <p class="by">Radix Colors · <code>slate</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#eef1f0"></i><i style="flex:3;background:#272a29"></i><i style="flex:1;background:#1b5745"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#1b5745" title="Copy #1b5745"><i style="background:#1b5745"></i><span>Nhấn</span><code>#1b5745</code></button></li>
+            <li><button type="button" data-copy="#eef1f0" title="Copy #eef1f0"><i style="background:#eef1f0"></i><span>Nền</span><code>#eef1f0</code></button></li>
+            <li><button type="button" data-copy="#fbfdfc" title="Copy #fbfdfc"><i style="background:#fbfdfc"></i><span>Thẻ</span><code>#fbfdfc</code></button></li>
+            <li><button type="button" data-copy="#1a211e" title="Copy #1a211e"><i style="background:#1a211e"></i><span>Chữ</span><code>#1a211e</code></button></li>
+            <li><button type="button" data-copy="#5a7ca6" title="Copy #5a7ca6"><i style="background:#5a7ca6"></i><span>Biểu đồ</span><code>#5a7ca6</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.625rem · <a href="https://www.radix-ui.com/colors" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#1e3a8a;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#ffffff;--canvas:#ffffff;--ink:#333333;--muted:#6b7280;--rule:#e5e7eb;--rail:#f9fafb;--rail-text:#333333;--rail-active:#e0f2fe;--rail-indicator:#3b82f6;--accent:#2b72e5;--accent-ink:#1e3a8a;--accent-soft:#e0f2fe;--radius:0.375rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Modern Minimal</h3>
+          <p class="by">tweakcn · <code>modern-minimal</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#ffffff"></i><i style="flex:3;background:#f9fafb"></i><i style="flex:1;background:#2b72e5"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#2b72e5" title="Copy #2b72e5"><i style="background:#2b72e5"></i><span>Nhấn</span><code>#2b72e5</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Nền</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#333333" title="Copy #333333"><i style="background:#333333"></i><span>Chữ</span><code>#333333</code></button></li>
+            <li><button type="button" data-copy="#1e3a8a" title="Copy #1e3a8a"><i style="background:#1e3a8a"></i><span>Biểu đồ</span><code>#1e3a8a</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.375rem · <a href="https://tweakcn.com/r/themes/modern-minimal.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#fd822b;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#fdfdfd;--canvas:#fdfdfd;--ink:#000000;--muted:#525252;--rule:#e7e7ee;--rail:#f5f8fb;--rail-text:#000000;--rail-active:#ebebeb;--rail-indicator:#000000;--accent:#7033ff;--accent-ink:#1e69dc;--accent-soft:#edf2fe;--radius:1.4rem;--font:'Plus Jakarta Sans'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Violet Bloom</h3>
+          <p class="by">tweakcn · <code>violet-bloom</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#fdfdfd"></i><i style="flex:3;background:#f5f8fb"></i><i style="flex:1;background:#7033ff"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#7033ff" title="Copy #7033ff"><i style="background:#7033ff"></i><span>Nhấn</span><code>#7033ff</code></button></li>
+            <li><button type="button" data-copy="#fdfdfd" title="Copy #fdfdfd"><i style="background:#fdfdfd"></i><span>Nền</span><code>#fdfdfd</code></button></li>
+            <li><button type="button" data-copy="#fdfdfd" title="Copy #fdfdfd"><i style="background:#fdfdfd"></i><span>Thẻ</span><code>#fdfdfd</code></button></li>
+            <li><button type="button" data-copy="#000000" title="Copy #000000"><i style="background:#000000"></i><span>Chữ</span><code>#000000</code></button></li>
+            <li><button type="button" data-copy="#fd822b" title="Copy #fd822b"><i style="background:#fd822b"></i><span>Biểu đồ</span><code>#fd822b</code></button></li>
+          </ul>
+          <p class="meta">Plus Jakarta Sans · bo góc 1.4rem · <a href="https://tweakcn.com/r/themes/violet-bloom.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#baab92;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#f1f0e5;--canvas:#f1f0e5;--ink:#56453f;--muted:#886459;--rule:#baab92;--rail:#ebd6cb;--rail-text:#56453f;--rail-active:#d7b19a;--rail-indicator:#a37764;--accent:#966b59;--accent-ink:#56453f;--accent-soft:#e4c7b8;--radius:0.5rem;--font:'Be Vietnam Pro'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Mocha Mousse</h3>
+          <p class="by">tweakcn · <code>mocha-mousse</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f1f0e5"></i><i style="flex:3;background:#ebd6cb"></i><i style="flex:1;background:#966b59"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#966b59" title="Copy #966b59"><i style="background:#966b59"></i><span>Nhấn</span><code>#966b59</code></button></li>
+            <li><button type="button" data-copy="#f1f0e5" title="Copy #f1f0e5"><i style="background:#f1f0e5"></i><span>Nền</span><code>#f1f0e5</code></button></li>
+            <li><button type="button" data-copy="#f1f0e5" title="Copy #f1f0e5"><i style="background:#f1f0e5"></i><span>Thẻ</span><code>#f1f0e5</code></button></li>
+            <li><button type="button" data-copy="#56453f" title="Copy #56453f"><i style="background:#56453f"></i><span>Chữ</span><code>#56453f</code></button></li>
+            <li><button type="button" data-copy="#baab92" title="Copy #baab92"><i style="background:#baab92"></i><span>Biểu đồ</span><code>#baab92</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.5rem · <a href="https://tweakcn.com/r/themes/mocha-mousse.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#334c82;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#ffffff;--canvas:#e8ebed;--ink:#333333;--muted:#626977;--rule:#dcdfe2;--rail:#dddfe2;--rail-text:#333333;--rail-active:#d6e4f0;--rail-indicator:#e05d38;--accent:#cd4b25;--accent-ink:#1e3a8a;--accent-soft:#d6e4f0;--radius:0.75rem;--font:'Inter'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Tangerine</h3>
+          <p class="by">tweakcn · <code>tangerine</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#e8ebed"></i><i style="flex:3;background:#dddfe2"></i><i style="flex:1;background:#cd4b25"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#cd4b25" title="Copy #cd4b25"><i style="background:#cd4b25"></i><span>Nhấn</span><code>#cd4b25</code></button></li>
+            <li><button type="button" data-copy="#e8ebed" title="Copy #e8ebed"><i style="background:#e8ebed"></i><span>Nền</span><code>#e8ebed</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#333333" title="Copy #333333"><i style="background:#333333"></i><span>Chữ</span><code>#333333</code></button></li>
+            <li><button type="button" data-copy="#334c82" title="Copy #334c82"><i style="background:#334c82"></i><span>Biểu đồ</span><code>#334c82</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.75rem · <a href="https://tweakcn.com/r/themes/tangerine.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#0a1f0c;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#f8f5f0;--canvas:#f8f5f0;--ink:#3e2723;--muted:#6d4c41;--rule:#e0d6c9;--rail:#f0e9e0;--rail-text:#3e2723;--rail-active:#c8e6c9;--rail-indicator:#2e7d32;--accent:#2e7d32;--accent-ink:#1b5e20;--accent-soft:#c8e6c9;--radius:0.5rem;--font:'Montserrat'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Nature</h3>
+          <p class="by">tweakcn · <code>nature</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f8f5f0"></i><i style="flex:3;background:#f0e9e0"></i><i style="flex:1;background:#2e7d32"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#2e7d32" title="Copy #2e7d32"><i style="background:#2e7d32"></i><span>Nhấn</span><code>#2e7d32</code></button></li>
+            <li><button type="button" data-copy="#f8f5f0" title="Copy #f8f5f0"><i style="background:#f8f5f0"></i><span>Nền</span><code>#f8f5f0</code></button></li>
+            <li><button type="button" data-copy="#f8f5f0" title="Copy #f8f5f0"><i style="background:#f8f5f0"></i><span>Thẻ</span><code>#f8f5f0</code></button></li>
+            <li><button type="button" data-copy="#3e2723" title="Copy #3e2723"><i style="background:#3e2723"></i><span>Chữ</span><code>#3e2723</code></button></li>
+            <li><button type="button" data-copy="#0a1f0c" title="Copy #0a1f0c"><i style="background:#0a1f0c"></i><span>Biểu đồ</span><code>#0a1f0c</code></button></li>
+          </ul>
+          <p class="meta">Montserrat · bo góc 0.5rem · <a href="https://tweakcn.com/r/themes/nature.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#000000;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#78350f;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#ffffff;--canvas:#ffffff;--ink:#262626;--muted:#6b7280;--rule:#e5e7eb;--rail:#f9fafb;--rail-text:#262626;--rail-active:#fffbeb;--rail-indicator:#f59e0b;--accent:#f59e0b;--accent-ink:#92400e;--accent-soft:#fffbeb;--radius:0.375rem;--font:'Inter'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Amber Minimal</h3>
+          <p class="by">tweakcn · <code>amber-minimal</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#ffffff"></i><i style="flex:3;background:#f9fafb"></i><i style="flex:1;background:#f59e0b"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#f59e0b" title="Copy #f59e0b"><i style="background:#f59e0b"></i><span>Nhấn</span><code>#f59e0b</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Nền</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#262626" title="Copy #262626"><i style="background:#262626"></i><span>Chữ</span><code>#262626</code></button></li>
+            <li><button type="button" data-copy="#78350f" title="Copy #78350f"><i style="background:#78350f"></i><span>Biểu đồ</span><code>#78350f</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.375rem · <a href="https://tweakcn.com/r/themes/amber-minimal.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#312e81;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#ffffff;--canvas:#f8fafc;--ink:#1e293b;--muted:#6b7280;--rule:#d1d5db;--rail:#f3f4f6;--rail-text:#1e293b;--rail-active:#e0e7ff;--rail-indicator:#6366f1;--accent:#6264ef;--accent-ink:#374151;--accent-soft:#e0e7ff;--radius:0.5rem;--font:'Inter'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Clean Slate</h3>
+          <p class="by">tweakcn · <code>clean-slate</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f8fafc"></i><i style="flex:3;background:#f3f4f6"></i><i style="flex:1;background:#6264ef"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#6264ef" title="Copy #6264ef"><i style="background:#6264ef"></i><span>Nhấn</span><code>#6264ef</code></button></li>
+            <li><button type="button" data-copy="#f8fafc" title="Copy #f8fafc"><i style="background:#f8fafc"></i><span>Nền</span><code>#f8fafc</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#1e293b" title="Copy #1e293b"><i style="background:#1e293b"></i><span>Chữ</span><code>#1e293b</code></button></li>
+            <li><button type="button" data-copy="#312e81" title="Copy #312e81"><i style="background:#312e81"></i><span>Biểu đồ</span><code>#312e81</code></button></li>
+          </ul>
+          <p class="meta">Inter · bo góc 0.5rem · <a href="https://tweakcn.com/r/themes/clean-slate.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#fee6c5;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#fcfcfc;--canvas:#f9f9f9;--ink:#202020;--muted:#646464;--rule:#d8d8d8;--rail:#fbfbfb;--rail-text:#252525;--rail-active:#f7f7f7;--rail-indicator:#343434;--accent:#644a40;--accent-ink:#202020;--accent-soft:#e8e8e8;--radius:0.5rem;--font:'Be Vietnam Pro'" data-temp="trung-tinh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Caffeine</h3>
+          <p class="by">tweakcn · <code>caffeine</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f9f9f9"></i><i style="flex:3;background:#fbfbfb"></i><i style="flex:1;background:#644a40"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#644a40" title="Copy #644a40"><i style="background:#644a40"></i><span>Nhấn</span><code>#644a40</code></button></li>
+            <li><button type="button" data-copy="#f9f9f9" title="Copy #f9f9f9"><i style="background:#f9f9f9"></i><span>Nền</span><code>#f9f9f9</code></button></li>
+            <li><button type="button" data-copy="#fcfcfc" title="Copy #fcfcfc"><i style="background:#fcfcfc"></i><span>Thẻ</span><code>#fcfcfc</code></button></li>
+            <li><button type="button" data-copy="#202020" title="Copy #202020"><i style="background:#202020"></i><span>Chữ</span><code>#202020</code></button></li>
+            <li><button type="button" data-copy="#fee6c5" title="Copy #fee6c5"><i style="background:#fee6c5"></i><span>Biểu đồ</span><code>#fee6c5</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.5rem · <a href="https://tweakcn.com/r/themes/caffeine.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#065f46;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#ffffff;--canvas:#f0f8ff;--ink:#374151;--muted:#6b7280;--rule:#e5e7eb;--rail:#e0f2fe;--rail-text:#374151;--rail-active:#d1fae5;--rail-indicator:#22c55e;--accent:#01883b;--accent-ink:#374151;--accent-soft:#d1fae5;--radius:0.5rem;--font:'Be Vietnam Pro'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Ocean Breeze</h3>
+          <p class="by">tweakcn · <code>ocean-breeze</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f0f8ff"></i><i style="flex:3;background:#e0f2fe"></i><i style="flex:1;background:#01883b"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#01883b" title="Copy #01883b"><i style="background:#01883b"></i><span>Nhấn</span><code>#01883b</code></button></li>
+            <li><button type="button" data-copy="#f0f8ff" title="Copy #f0f8ff"><i style="background:#f0f8ff"></i><span>Nền</span><code>#f0f8ff</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#374151" title="Copy #374151"><i style="background:#374151"></i><span>Chữ</span><code>#374151</code></button></li>
+            <li><button type="button" data-copy="#065f46" title="Copy #065f46"><i style="background:#065f46"></i><span>Biểu đồ</span><code>#065f46</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.5rem · <a href="https://tweakcn.com/r/themes/ocean-breeze.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#fffbe6;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#f7c873;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#e3eaf2;--canvas:#f5f7fa;--ink:#1a2238;--muted:#3a5ba0;--rule:#b0b8c1;--rail:#e3eaf2;--rail-text:#1a2238;--rail-active:#f7c873;--rail-indicator:#3a5ba0;--accent:#3a5ba0;--accent-ink:#6c6856;--accent-soft:#cfedff;--radius:0.5rem;--font:'Be Vietnam Pro'" data-temp="lanh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Starry Night</h3>
+          <p class="by">tweakcn · <code>starry-night</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f5f7fa"></i><i style="flex:3;background:#e3eaf2"></i><i style="flex:1;background:#3a5ba0"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#3a5ba0" title="Copy #3a5ba0"><i style="background:#3a5ba0"></i><span>Nhấn</span><code>#3a5ba0</code></button></li>
+            <li><button type="button" data-copy="#f5f7fa" title="Copy #f5f7fa"><i style="background:#f5f7fa"></i><span>Nền</span><code>#f5f7fa</code></button></li>
+            <li><button type="button" data-copy="#e3eaf2" title="Copy #e3eaf2"><i style="background:#e3eaf2"></i><span>Thẻ</span><code>#e3eaf2</code></button></li>
+            <li><button type="button" data-copy="#1a2238" title="Copy #1a2238"><i style="background:#1a2238"></i><span>Chữ</span><code>#1a2238</code></button></li>
+            <li><button type="button" data-copy="#f7c873" title="Copy #f7c873"><i style="background:#f7c873"></i><span>Biểu đồ</span><code>#f7c873</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.5rem · <a href="https://tweakcn.com/r/themes/starry-night.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#dbd3f0;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#faf9f5;--canvas:#faf9f5;--ink:#3d3929;--muted:#74736e;--rule:#dad9d4;--rail:#f5f4ee;--rail-text:#3d3d3a;--rail-active:#e9e6dc;--rail-indicator:#c96442;--accent:#bd5937;--accent-ink:#28261b;--accent-soft:#e9e6dc;--radius:0.5rem;--font:'Be Vietnam Pro'" data-temp="am">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Claude</h3>
+          <p class="by">tweakcn · <code>claude</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#faf9f5"></i><i style="flex:3;background:#f5f4ee"></i><i style="flex:1;background:#bd5937"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#bd5937" title="Copy #bd5937"><i style="background:#bd5937"></i><span>Nhấn</span><code>#bd5937</code></button></li>
+            <li><button type="button" data-copy="#faf9f5" title="Copy #faf9f5"><i style="background:#faf9f5"></i><span>Nền</span><code>#faf9f5</code></button></li>
+            <li><button type="button" data-copy="#faf9f5" title="Copy #faf9f5"><i style="background:#faf9f5"></i><span>Thẻ</span><code>#faf9f5</code></button></li>
+            <li><button type="button" data-copy="#3d3929" title="Copy #3d3929"><i style="background:#3d3929"></i><span>Chữ</span><code>#3d3929</code></button></li>
+            <li><button type="button" data-copy="#dbd3f0" title="Copy #dbd3f0"><i style="background:#dbd3f0"></i><span>Biểu đồ</span><code>#dbd3f0</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.5rem · <a href="https://tweakcn.com/r/themes/claude.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+      <article class="theme" style="--on-accent:#ffffff;--success:#193b2d;--success-soft:#e6f6eb;--warning:#4f3422;--warning-soft:#fff7c2;--error:#641723;--error-soft:#feebec;--chart-secondary:#e8e6e1;--success-fill:#30a46c;--warning-fill:#ffc53d;--error-fill:#e5484d;--panel:#ffffff;--canvas:#f8f7f4;--ink:#1a1f2e;--muted:#6b7280;--rule:#e8e6e1;--rail:#fafaf8;--rail-text:#1a1f2e;--rail-active:#e8e6e1;--rail-indicator:#7c9082;--accent:#687b6e;--accent-ink:#1a1f2e;--accent-soft:#bfc9bb;--radius:0.35rem;--font:'Be Vietnam Pro'" data-temp="trung-tinh">
+        <div class="app" aria-hidden="true">
+          <div class="rail"><b class="mark">K</b><span class="nav active"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span><span class="nav"><i></i></span></div>
+          <div class="main">
+            <div class="head"><strong>Đơn hàng</strong><span class="cta">Tạo đơn</span></div>
+            <div class="kpis"><div class="kpi"><small>Đơn mới</small><b>186</b><em class="up">▲ 12%</em></div><div class="kpi"><small>Chờ xử lý</small><b>27</b><em class="down">▼ 5%</em></div></div>
+            <div class="panel">
+              <div class="bars"><i style="height:41.6px"></i><i class="b" style="height:31.2px"></i><i style="height:49.6px"></i><i class="b" style="height:37.199999999999996px"></i><i style="height:44.800000000000004px"></i><i class="b" style="height:33.6px"></i><i style="height:57.6px"></i><i class="b" style="height:43.199999999999996px"></i><i style="height:54.400000000000006px"></i><i class="b" style="height:40.8px"></i><i style="height:28.8px"></i><i class="b" style="height:21.599999999999998px"></i><i style="height:20.8px"></i><i class="b" style="height:15.6px"></i></div>
+              <div class="row"><span>DH-1042 · Minh An</span><em class="tag warn">Đang xử lý</em></div>
+              <div class="row"><span>DH-1041 · Hồng Vân</span><em class="tag ok">Đã giao</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Sage Garden</h3>
+          <p class="by">tweakcn · <code>sage-garden</code></p>
+          
+          
+          <div class="split" title="Tỉ lệ 60-30-10"><i style="flex:6;background:#f8f7f4"></i><i style="flex:3;background:#fafaf8"></i><i style="flex:1;background:#687b6e"></i></div>
+          <ul class="swatches">
+            <li><button type="button" data-copy="#687b6e" title="Copy #687b6e"><i style="background:#687b6e"></i><span>Nhấn</span><code>#687b6e</code></button></li>
+            <li><button type="button" data-copy="#f8f7f4" title="Copy #f8f7f4"><i style="background:#f8f7f4"></i><span>Nền</span><code>#f8f7f4</code></button></li>
+            <li><button type="button" data-copy="#ffffff" title="Copy #ffffff"><i style="background:#ffffff"></i><span>Thẻ</span><code>#ffffff</code></button></li>
+            <li><button type="button" data-copy="#1a1f2e" title="Copy #1a1f2e"><i style="background:#1a1f2e"></i><span>Chữ</span><code>#1a1f2e</code></button></li>
+            <li><button type="button" data-copy="#e8e6e1" title="Copy #e8e6e1"><i style="background:#e8e6e1"></i><span>Biểu đồ</span><code>#e8e6e1</code></button></li>
+          </ul>
+          <p class="meta">Be Vietnam Pro · bo góc 0.35rem · <a href="https://tweakcn.com/r/themes/sage-garden.json" target="_blank" rel="noopener">Nguồn</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <p class="toast" role="status" aria-live="polite"></p>
+  <script>
+    const cards = [...document.querySelectorAll('.theme')];
+    const search = document.querySelector('.toolbar input');
+    const toast = document.querySelector('.toast');
+    let temp = '';
+    const apply = () => {
+      const query = search.value.trim().toLowerCase();
+      for (const card of cards) card.hidden = (temp && card.dataset.temp !== temp) || !card.textContent.toLowerCase().includes(query);
+      for (const grid of document.querySelectorAll('.themes')) {
+        const empty = ![...grid.children].some(card => !card.hidden);
+        grid.hidden = empty;
+        grid.previousElementSibling.hidden = empty;
+        grid.previousElementSibling.previousElementSibling.hidden = empty;
+      }
+    };
+    for (const button of document.querySelectorAll('[data-temp]')) {
+      if (button.tagName !== 'BUTTON') continue;
+      button.addEventListener('click', () => {
+        temp = button.dataset.temp;
+        for (const other of document.querySelectorAll('.chips button')) other.setAttribute('aria-pressed', other === button);
+        apply();
+      });
+    }
+    search.addEventListener('input', apply);
+    document.addEventListener('click', event => {
+      const swatch = event.target.closest('[data-copy]');
+      if (!swatch) return;
+      navigator.clipboard?.writeText(swatch.dataset.copy);
+      toast.textContent = 'Đã copy ' + swatch.dataset.copy;
+      toast.classList.add('show');
+      clearTimeout(toast.timer);
+      toast.timer = setTimeout(() => toast.classList.remove('show'), 1400);
+    });
+  </script>
+</body>
+</html>

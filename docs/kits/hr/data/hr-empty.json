@@ -1,0 +1,75 @@
+{
+  "app": "Nhân Hòa",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Đơn nghỉ phép",
+      "description": "Phòng Kỹ thuật · tháng 11/2026",
+      "actions": [
+        {
+          "label": "Tạo đơn thay",
+          "icon": "Plus"
+        }
+      ]
+    },
+    {
+      "block": "chips",
+      "items": [
+        "Chờ duyệt 0",
+        "Đã duyệt 9",
+        "Từ chối 2",
+        "Tất cả 11"
+      ],
+      "active": 0
+    },
+    {
+      "block": "empty",
+      "icon": "ClipboardCheck",
+      "title": "Không còn yêu cầu nào chờ bạn duyệt",
+      "description": "Tất cả đơn nghỉ phép, tăng ca và điều chỉnh công đã được xử lý. Khi nhân viên gửi đơn mới, bạn sẽ nhận thông báo và đơn xuất hiện ở đây.",
+      "action": "Xem đơn đã xử lý",
+      "effect": {
+        "kind": "ui-success"
+      }
+    },
+    {
+      "block": "hr-balances",
+      "title": "Số dư phép trung bình của phòng",
+      "columns": 4,
+      "items": [
+        {
+          "label": "Phép năm",
+          "icon": "Umbrella",
+          "used": 9,
+          "total": 14,
+          "display": "Còn 5 / 14 ngày",
+          "hue": "blue"
+        },
+        {
+          "label": "Nghỉ ốm",
+          "icon": "Thermometer",
+          "used": 2,
+          "total": 10,
+          "display": "Còn 8 / 10 ngày",
+          "hue": "red"
+        },
+        {
+          "label": "Nghỉ bù",
+          "icon": "Repeat",
+          "used": 1,
+          "total": 5,
+          "display": "Còn 4 / 5 ngày",
+          "hue": "amber"
+        },
+        {
+          "label": "Không lương",
+          "icon": "Wallet",
+          "used": 1,
+          "total": 30,
+          "display": "Còn 29 / 30 ngày",
+          "hue": "green"
+        }
+      ]
+    }
+  ]
+}

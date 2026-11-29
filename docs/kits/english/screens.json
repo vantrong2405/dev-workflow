@@ -1,0 +1,63 @@
+{
+  "theme": "violet-bloom",
+  "mode": "light",
+  "font": "Plus Jakarta Sans",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "en-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Trang chủ",
+      "file": "en-home.html"
+    },
+    {
+      "id": "en-path",
+      "label": "Lộ trình giao tiếp",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Lộ trình",
+      "file": "en-path.html"
+    },
+    {
+      "id": "en-lesson",
+      "label": "Gọi món ở quán cà phê",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Lộ trình",
+      "file": "en-lesson.html"
+    },
+    {
+      "id": "en-cards",
+      "label": "Thẻ từ vựng",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Thẻ từ",
+      "file": "en-cards.html"
+    },
+    {
+      "id": "en-review",
+      "label": "Kiểm tra nhanh",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Thẻ từ",
+      "file": "en-review.html"
+    },
+    {
+      "id": "en-progress",
+      "label": "Tiến độ học",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Tiến độ",
+      "file": "en-progress.html"
+    }
+  ]
+}

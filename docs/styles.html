@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phong cách — ak</title>
+  <link rel="icon" href="../assets/logo/favicon.svg?v=orange" type="image/svg+xml">
+  <link rel="stylesheet" href="catalog.css?v=styles-2">
+  <style>
+    .st-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; margin-top: 1.1rem; }
+    .st-card { display: block; overflow: hidden; border: 1px solid #e7e5e4; border-radius: 12px; background: #fff; color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
+    .st-card:hover, .st-card:focus-visible { border-color: #1c1917; box-shadow: 0 8px 28px rgb(0 0 0 / .12); transform: translateY(-2px); outline: none; }
+    .st-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; background: #f5f5f4; border-bottom: 1px solid #e7e5e4; }
+    .st-meta { display: grid; gap: .2rem; padding: .8rem 1rem 1rem; position: relative; }
+    .st-meta strong { font-size: 1.05rem; } .st-meta em { font-style: normal; color: #57534e; } .st-meta small { color: #78716c; }
+    .st-meta b { position: absolute; top: .8rem; right: 1rem; font-size: .85rem; opacity: 0; transition: opacity .15s; }
+    .st-card:hover .st-meta b, .st-card:focus-visible .st-meta b { opacity: 1; }
+    @media (max-width: 64rem) { .st-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 40rem) { .st-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="site-header">
+    <header class="shell header">
+      <a class="brand" href="catalog.html" aria-label="ak, về catalog"><img src="../assets/logo/favicon.svg?v=orange" width="34" height="34" alt=""><span>ak<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Điều hướng Vibe">
+        <a href="catalog.html">Catalog</a>
+        <a href="vibe.html">Luồng Vibe</a>
+        <a href="visualize.html">Visualize</a>
+        <a href="palettes.html">Kho bộ màu</a>
+        <a href="styles.html" aria-current="page">Phong cách</a>
+        <a href="vibe-specs.html">Kho spec</a>
+      </nav>
+    </header>
+  </div>
+  <main class="shell section vibe-page" id="main">
+    <header class="vibe-page-heading">
+      <p class="eyebrow"><code>workspace.look</code> · <code>theme</code></p>
+      <h1>Phong cách</h1>
+      <p>Cùng một màn hình, hai thứ đổi độc lập: cách vẽ và bảng màu, ghép cặp nào cũng được. Dựng theo ngôn ngữ thiết kế của <a href="https://github.com/Khoa-CNTT/GPQLTCTM4983" target="_blank" rel="noopener">GPQLTCTM4983</a>.</p>
+    </header>
+    <section class="mockup-group" id="looks" aria-labelledby="looks-title">
+      <h2 id="looks-title">6 phong cách vẽ</h2>
+      <p>Cùng một màn, đổi cách vẽ (viền, bóng, kính mờ, nền tối). Bấm thẻ để mở bản live rồi đổi tiếp ở thanh dưới.</p>
+      <div class="st-grid">
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-rose&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/looks/classic.webp" alt="Phong cách Classic" loading="lazy">
+          <span class="st-meta"><strong>Classic</strong><em>Gốc: thẻ viền mảnh, bóng nhẹ, chip icon, mục menu tô kín</em><small><code>look: "classic"</code> · màu <code>fin-rose</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-violet&look=soft" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/looks/soft.webp" alt="Phong cách Soft" loading="lazy">
+          <span class="st-meta"><strong>Soft</strong><em>Bo lớn, không viền, bóng mềm, nền phủ nhẹ, nút viên thuốc</em><small><code>look: "soft"</code> · màu <code>fin-violet</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-indigo&look=glass" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/looks/glass.webp" alt="Phong cách Glass" loading="lazy">
+          <span class="st-meta"><strong>Glass</strong><em>Kính mờ trên nền gradient, viền sáng, sidebar trong suốt</em><small><code>look: "glass"</code> · màu <code>fin-indigo</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-slate&look=flat" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/looks/flat.webp" alt="Phong cách Flat" loading="lazy">
+          <span class="st-meta"><strong>Flat</strong><em>Viền rõ, không bóng, góc vuông vừa, số dạng bảng, hàng kẻ sọc</em><small><code>look: "flat"</code> · màu <code>fin-slate</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-emerald&look=neon&mode=dark" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/looks/neon.webp" alt="Phong cách Neon" loading="lazy">
+          <span class="st-meta"><strong>Neon</strong><em>Tối, viền phát sáng màu chính, nút gradient, lưới nền mờ</em><small><code>look: "neon"</code> · màu <code>fin-emerald</code> · tối</small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-orange&look=editorial" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/looks/editorial.webp" alt="Phong cách Editorial" loading="lazy">
+          <span class="st-meta"><strong>Editorial</strong><em>Tiêu đề chữ có chân, nền giấy ấm, đường kẻ mảnh, ít khối màu</em><small><code>look: "editorial"</code> · màu <code>fin-orange</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="mockup-group" id="themes" aria-labelledby="themes-title">
+      <h2 id="themes-title">11 bảng màu</h2>
+      <p>Mỗi bảng màu có sẵn sáng và tối. Hình dưới dùng phong cách classic; bấm để xem live.</p>
+      <div class="st-grid">
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-rose&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-rose.webp" alt="Màu Tài chính · Rose" loading="lazy">
+          <span class="st-meta"><strong>Rose</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-rose"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-blue&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-blue.webp" alt="Màu Tài chính · Blue" loading="lazy">
+          <span class="st-meta"><strong>Blue</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-blue"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-modern&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-modern.webp" alt="Màu Tài chính · Modern" loading="lazy">
+          <span class="st-meta"><strong>Modern</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-modern"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-amber&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-amber.webp" alt="Màu Tài chính · Amber" loading="lazy">
+          <span class="st-meta"><strong>Amber</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-amber"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-violet&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-violet.webp" alt="Màu Tài chính · Violet" loading="lazy">
+          <span class="st-meta"><strong>Violet</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-violet"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-indigo&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-indigo.webp" alt="Màu Tài chính · Indigo" loading="lazy">
+          <span class="st-meta"><strong>Indigo</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-indigo"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-emerald&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-emerald.webp" alt="Màu Tài chính · Emerald" loading="lazy">
+          <span class="st-meta"><strong>Emerald</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-emerald"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-teal&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-teal.webp" alt="Màu Tài chính · Teal" loading="lazy">
+          <span class="st-meta"><strong>Teal</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-teal"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-orange&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-orange.webp" alt="Màu Tài chính · Orange" loading="lazy">
+          <span class="st-meta"><strong>Orange</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-orange"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-fuchsia&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-fuchsia.webp" alt="Màu Tài chính · Fuchsia" loading="lazy">
+          <span class="st-meta"><strong>Fuchsia</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-fuchsia"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+        <a class="st-card" href="kits/expense/fin-home.html?theme=fin-slate&look=classic" target="_blank" rel="noopener">
+          <img src="vibe-previews/styles/themes/fin-slate.webp" alt="Màu Tài chính · Slate" loading="lazy">
+          <span class="st-meta"><strong>Slate</strong><em>Có chế độ sáng và tối.</em><small><code>theme: "fin-slate"</code></small><b aria-hidden="true">Mở live ↗</b></span>
+        </a>
+      </div>
+    </section>
+    <section class="mockup-group" id="usage" aria-labelledby="usage-title">
+      <h2 id="usage-title">Cách dùng</h2>
+      <p>Trong cấu hình mockup: <code>"theme": "fin-violet"</code>, <code>"mode": "dark"</code>, <code>"workspace": { "style": "dense", "look": "glass" }</code>. Để so sánh nhiều hướng một lần, đặt <code>directions</code> với mỗi hướng một <code>theme</code>, <code>mode</code>, <code>look</code>. Xuất kit HTML: <code>node export-kit.mjs kits/expense.json &lt;thư mục&gt;</code>, mở <code>index.html</code>, đổi theme, phong cách và chế độ tối ở thanh công cụ.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,126 @@
+{
+  "theme": "fin-emerald",
+  "mode": "dark",
+  "font": "Inter",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "gym-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Trang chủ",
+      "file": "gym-home.html"
+    },
+    {
+      "id": "gym-schedule",
+      "label": "Lịch lớp",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Lịch lớp",
+      "file": "gym-schedule.html"
+    },
+    {
+      "id": "gym-strength",
+      "label": "Sức mạnh nền tảng",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Lịch lớp",
+      "file": "gym-strength.html"
+    },
+    {
+      "id": "gym-strength-confirmed",
+      "label": "Xác nhận · Sức mạnh nền tảng",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Lịch lớp",
+      "file": "gym-strength-confirmed.html"
+    },
+    {
+      "id": "gym-cardio",
+      "label": "Cardio theo nhịp",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Lịch lớp",
+      "file": "gym-cardio.html"
+    },
+    {
+      "id": "gym-cardio-confirmed",
+      "label": "Xác nhận · Cardio theo nhịp",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Lịch lớp",
+      "file": "gym-cardio-confirmed.html"
+    },
+    {
+      "id": "gym-mobility",
+      "label": "Giãn cơ và phục hồi",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Lịch lớp",
+      "file": "gym-mobility.html"
+    },
+    {
+      "id": "gym-mobility-confirmed",
+      "label": "Xác nhận · Giãn cơ và phục hồi",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Lịch lớp",
+      "file": "gym-mobility-confirmed.html"
+    },
+    {
+      "id": "gym-passes",
+      "label": "Hội viên",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Hội viên",
+      "file": "gym-passes.html"
+    },
+    {
+      "id": "gym-pass-basic",
+      "label": "Tập tự do",
+      "acceptance": [
+        "AC-10"
+      ],
+      "currentNavigation": "Hội viên",
+      "file": "gym-pass-basic.html"
+    },
+    {
+      "id": "gym-pass-studio",
+      "label": "Studio",
+      "acceptance": [
+        "AC-11"
+      ],
+      "currentNavigation": "Hội viên",
+      "file": "gym-pass-studio.html"
+    },
+    {
+      "id": "gym-pass-plus",
+      "label": "Studio Plus",
+      "acceptance": [
+        "AC-12"
+      ],
+      "currentNavigation": "Hội viên",
+      "file": "gym-pass-plus.html"
+    },
+    {
+      "id": "gym-empty",
+      "label": "Lịch của tôi · trống",
+      "acceptance": [
+        "AC-13"
+      ],
+      "currentNavigation": "Lịch của tôi",
+      "file": "gym-empty.html"
+    }
+  ]
+}

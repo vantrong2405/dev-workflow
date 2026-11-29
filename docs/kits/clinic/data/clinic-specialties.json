@@ -1,0 +1,75 @@
+{
+  "app": "An Mạch",
+  "blocks": [
+    {
+      "block": "care-specialties",
+      "title": "Khám theo chuyên khoa",
+      "action": {
+        "label": "Xem đội ngũ",
+        "href": "clinic-team"
+      },
+      "items": [
+        {
+          "title": "Nội tổng quát",
+          "description": "Khám định kỳ và theo dõi sức khỏe người lớn.",
+          "icon": "Stethoscope",
+          "href": "clinic-general"
+        },
+        {
+          "title": "Tim mạch",
+          "description": "Tư vấn sức khỏe tim mạch và theo dõi huyết áp.",
+          "icon": "HeartPulse",
+          "href": "clinic-cardiology"
+        },
+        {
+          "title": "Nhi khoa",
+          "description": "Khám định kỳ và theo dõi phát triển của trẻ.",
+          "icon": "Baby",
+          "href": "clinic-pediatrics"
+        }
+      ]
+    },
+    {
+      "block": "care-appointments",
+      "title": "Lịch khám gần nhất",
+      "items": [
+        {
+          "day": "Thứ 2",
+          "date": "07/12",
+          "time": "08:30",
+          "title": "Khám nội tổng quát",
+          "detail": "BS. Lê Minh Dung · Phòng 202",
+          "status": "Còn lịch",
+          "action": {
+            "label": "Chọn giờ này",
+            "href": "clinic-confirmed"
+          }
+        },
+        {
+          "day": "Thứ 3",
+          "date": "08/12",
+          "time": "14:00",
+          "title": "Khám tim mạch",
+          "detail": "BS. Nguyễn Trần An · Phòng 301",
+          "status": "Còn lịch",
+          "action": {
+            "label": "Chọn giờ này",
+            "href": "clinic-cardiology-confirmed"
+          }
+        },
+        {
+          "day": "Thứ 5",
+          "date": "10/12",
+          "time": "09:00",
+          "title": "Khám nhi khoa",
+          "detail": "BS. Trần Bảo Nhi · Phòng 204",
+          "status": "Còn lịch",
+          "action": {
+            "label": "Chọn giờ này",
+            "href": "clinic-pediatrics-confirmed"
+          }
+        }
+      ]
+    }
+  ]
+}

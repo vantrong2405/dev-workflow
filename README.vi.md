@@ -26,6 +26,7 @@ host có danh sách skill.
 /ak Sửa export CSV để giữ lại bộ lọc đang chọn
 /ak TICKET-123 https://tracker.example/TICKET-123
 /ak TICKET-123 Chuẩn bị phát hành --ship
+/ak:vibe Thêm màn quản lý đơn hàng cho nhân viên hỗ trợ
 ```
 
 ## Một luồng hằng ngày
@@ -40,6 +41,11 @@ host có danh sách skill.
 
 Các lệnh riêng vẫn có sẵn khi cần, ví dụ `/ak:learning` để cập nhật một mục và
 `/ak:status` để xem tiến độ. Checker và worklog dùng được cho thao tác thủ công và CI.
+
+Dùng `/ak:vibe` cho tính năng Next.js cần sơ đồ nghiệp vụ, mockup và kế hoạch đã được phản biện trước khi code.
+Nếu cần backend, sau khi bạn chốt kế hoạch nó thiết kế database, dựng khung `frontend/` và `backend/`,
+chạy thử POC trên API và DB thật với dữ liệu cứng, và chỉ viết logic nghiệp vụ sau khi bạn đồng ý.
+[Quy ước Vibe](references/vibe.md) · [Kho bộ màu](docs/palettes.html)
 
 [Hướng dẫn sử dụng](docs/USER-GUIDE.vi.md) · [Cài đặt và cập nhật](docs/INSTALL.md) · [Cấu trúc repo](STRUCTURE.md) · [Hợp đồng các stage](references/stage-contract.md)
 

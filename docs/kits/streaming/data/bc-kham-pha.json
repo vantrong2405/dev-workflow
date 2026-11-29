@@ -1,0 +1,56 @@
+{
+  "app": "Bản Chiếu",
+  "blocks": [
+    {
+      "block": "me-shelf",
+      "title": "Khám phá phim",
+      "description": "Phim độc lập và tài liệu từ những góc nhìn Việt Nam.",
+      "layout": "poster",
+      "filters": [
+        "Khoa học viễn tưởng",
+        "Tâm lý",
+        "Tài liệu"
+      ],
+      "pageTitle": true,
+      "items": [
+        {
+          "id": "tan-so-cuoi-cung",
+          "title": "Tần số cuối cùng",
+          "meta": "Khoa học viễn tưởng · 96 phút · 2026",
+          "category": "Khoa học viễn tưởng",
+          "image": "film-stills/tan-so-cuoi-cung.webp",
+          "href": "bc-tan-so",
+          "rating": "T13"
+        },
+        {
+          "id": "song-duoi-deo-suong",
+          "title": "Sống dưới đèo sương",
+          "meta": "Tài liệu · 64 phút · 2025",
+          "category": "Tài liệu",
+          "image": "da-lat/mist-01.webp",
+          "href": "bc-deo-suong",
+          "rating": "P",
+          "saved": true
+        },
+        {
+          "id": "be-song-thang-ba",
+          "title": "Bờ sông tháng ba",
+          "meta": "Tâm lý · 88 phút · 2026",
+          "category": "Tâm lý",
+          "image": "hoi-an/river-01.webp",
+          "href": "bc-bo-song",
+          "rating": "T13"
+        },
+        {
+          "id": "phia-sau-binh-minh",
+          "title": "Phía sau bình minh",
+          "meta": "Tài liệu · 54 phút · 2025",
+          "category": "Tài liệu",
+          "image": "ha-long/bay-04.webp",
+          "href": "bc-binh-minh",
+          "rating": "P"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "app": "Cánh Én",
+  "blocks": [
+    {
+      "block": "banner",
+      "tone": "success",
+      "icon": "CircleCheck",
+      "title": "Thanh toán thành công, vé đã được xuất",
+      "description": "Vé điện tử đã gửi đến lananh.nguyen@mail.vn. Mã đặt chỗ của bạn là CE7K9P.",
+      "action": "Gửi lại email",
+      "effect": {
+        "kind": "ui-success"
+      }
+    },
+    {
+      "block": "fl-boarding",
+      "airline": "Sao Việt Air",
+      "mark": "SV",
+      "flight": "SV 215",
+      "cabin": "Phổ thông Linh hoạt",
+      "date": "T7, 05/12/2026",
+      "status": "Đã xuất vé",
+      "from": {
+        "code": "SGN",
+        "city": "Hồ Chí Minh",
+        "time": "06:00"
+      },
+      "to": {
+        "code": "HAN",
+        "city": "Hà Nội",
+        "time": "08:10"
+      },
+      "duration": "2g 10p · Bay thẳng",
+      "passenger": "NGUYEN LAN ANH",
+      "seat": "12A",
+      "gate": "B12",
+      "boarding": "05:25",
+      "terminal": "Nhà ga T1",
+      "booking": "CE7K9P",
+      "note": "Có mặt tại cổng lên máy bay trước 05:35. Quầy làm thủ tục đóng 45 phút trước giờ bay.",
+      "actions": [
+        {
+          "label": "Tải vé điện tử",
+          "primary": true,
+          "icon": "Download"
+        },
+        {
+          "label": "Gửi qua email",
+          "icon": "Mail"
+        },
+        {
+          "label": "In vé",
+          "icon": "Printer"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "kv",
+          "icon": "Receipt",
+          "title": "Chi tiết đặt chỗ",
+          "items": [
+            {
+              "label": "Mã đặt chỗ",
+              "value": "CE7K9P"
+            },
+            {
+              "label": "Hành khách",
+              "value": "Nguyễn Lan Anh, Trần Minh Quân"
+            },
+            {
+              "label": "Hạng vé",
+              "value": "Phổ thông Linh hoạt"
+            },
+            {
+              "label": "Hành lý",
+              "value": "20kg + 15kg ký gửi thêm"
+            },
+            {
+              "label": "Thanh toán",
+              "value": "Visa •••• 8841"
+            },
+            {
+              "label": "Tổng cộng",
+              "value": "4.610.000₫"
+            }
+          ]
+        },
+        {
+          "block": "activity",
+          "icon": "ListChecks",
+          "title": "Việc cần làm tiếp theo",
+          "items": [
+            {
+              "title": "Làm thủ tục trực tuyến",
+              "meta": "Mở từ 24 giờ trước giờ bay",
+              "icon": "ClipboardCheck",
+              "tone": "accent"
+            },
+            {
+              "title": "Chuẩn bị giấy tờ",
+              "meta": "Mang theo CCCD hoặc hộ chiếu còn hạn",
+              "icon": "Contact",
+              "tone": "warning"
+            },
+            {
+              "title": "Đặt xe ra sân bay",
+              "meta": "Cánh Én Go giảm 50.000₫ cho chuyến này",
+              "icon": "CarFront",
+              "tone": "success"
+            },
+            {
+              "title": "Thêm vào lịch",
+              "meta": "Nhắc trước 3 giờ khi tới giờ bay",
+              "icon": "CalendarCheck",
+              "tone": "chart"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

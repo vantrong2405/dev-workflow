@@ -1,0 +1,152 @@
+{
+  "app": "Học Hay",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Học tập của tôi",
+      "description": "Các khóa học bạn đã đăng ký sẽ xuất hiện ở đây."
+    },
+    {
+      "block": "tabs",
+      "items": [
+        "Đang học",
+        "Đã hoàn thành",
+        "Danh sách yêu thích",
+        "Lưu trữ"
+      ],
+      "active": 0
+    },
+    {
+      "block": "empty",
+      "icon": "GraduationCap",
+      "title": "Bạn chưa đăng ký khóa học nào",
+      "description": "Chọn một lộ trình phù hợp hoặc học thử miễn phí hai bài đầu của bất kỳ khóa nào.",
+      "action": "Khám phá khóa học",
+      "effect": {
+        "kind": "ui-empty-box"
+      }
+    },
+    {
+      "block": "ln-paths",
+      "title": "Bắt đầu từ một lộ trình",
+      "link": "Tất cả lộ trình",
+      "items": [
+        {
+          "title": "Lập trình viên Python",
+          "description": "Từ cú pháp đầu tiên đến dự án web và dữ liệu đầu tiên của bạn.",
+          "image": "course-coding/course-coding-02.webp",
+          "tone": "success",
+          "courses": "6 khóa",
+          "hours": "96 giờ",
+          "level": "Cơ bản đến Trung cấp",
+          "steps": [
+            "Python căn bản",
+            "Cấu trúc dữ liệu",
+            "Web với Flask",
+            "Dự án cuối khóa"
+          ],
+          "href": "ln-catalog"
+        },
+        {
+          "title": "Nhà thiết kế sản phẩm",
+          "description": "Học tư duy thiết kế, Figma và cách trình bày dự án với nhà tuyển dụng.",
+          "image": "course-design/course-design-03.webp",
+          "tone": "chart",
+          "courses": "5 khóa",
+          "hours": "64 giờ",
+          "level": "Cơ bản đến Trung cấp",
+          "steps": [
+            "Nguyên lý thiết kế",
+            "UI với Figma",
+            "UX research",
+            "Portfolio"
+          ],
+          "href": "ln-catalog"
+        },
+        {
+          "title": "Chuyên viên phân tích dữ liệu",
+          "description": "Làm sạch, trực quan hóa và kể chuyện bằng dữ liệu thật.",
+          "image": "course-data/course-data-04.webp",
+          "tone": "warning",
+          "courses": "7 khóa",
+          "hours": "110 giờ",
+          "level": "Cơ bản đến Nâng cao",
+          "steps": [
+            "Excel nâng cao",
+            "SQL căn bản",
+            "Power BI",
+            "Báo cáo kinh doanh"
+          ],
+          "href": "ln-catalog"
+        }
+      ]
+    },
+    {
+      "block": "ln-courses",
+      "title": "Khóa học miễn phí cho người mới",
+      "columns": 4,
+      "items": [
+        {
+          "title": "Làm quen với máy tính",
+          "instructor": "Hoàng Ngọc Mai",
+          "image": "course-coding/course-coding-04.webp",
+          "tone": "neutral",
+          "level": "Cơ bản",
+          "duration": "2 giờ",
+          "lessons": "12 bài",
+          "rating": 4.7,
+          "reviews": "(1,8k)",
+          "students": "40k học viên",
+          "price": "Miễn phí",
+          "tag": "Miễn phí",
+          "href": "ln-course"
+        },
+        {
+          "title": "Kỹ năng học tập hiệu quả",
+          "instructor": "Hoàng Ngọc Mai",
+          "image": "course-language/course-language-05.webp",
+          "tone": "warning",
+          "level": "Mọi trình độ",
+          "duration": "3 giờ",
+          "lessons": "16 bài",
+          "rating": 4.8,
+          "reviews": "(2,2k)",
+          "students": "31k học viên",
+          "price": "Miễn phí",
+          "tag": "Miễn phí",
+          "href": "ln-course"
+        },
+        {
+          "title": "Nhập môn Excel trong 2 giờ",
+          "instructor": "Phạm Thu Trang",
+          "image": "course-data/course-data-04.webp",
+          "tone": "success",
+          "level": "Cơ bản",
+          "duration": "2 giờ",
+          "lessons": "14 bài",
+          "rating": 4.7,
+          "reviews": "(3,0k)",
+          "students": "52k học viên",
+          "price": "Miễn phí",
+          "tag": "Miễn phí",
+          "href": "ln-course"
+        },
+        {
+          "title": "Giao tiếp tiếng Anh ngày đầu",
+          "instructor": "Trần Bảo Châu",
+          "image": "course-language/course-language-04.webp",
+          "tone": "accent",
+          "level": "Cơ bản",
+          "duration": "3 giờ",
+          "lessons": "18 bài",
+          "rating": 4.6,
+          "reviews": "(1,5k)",
+          "students": "28k học viên",
+          "price": "Miễn phí",
+          "tag": "Miễn phí",
+          "href": "ln-course"
+        }
+      ]
+    }
+  ]
+}

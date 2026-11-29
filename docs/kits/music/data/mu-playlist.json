@@ -1,0 +1,49 @@
+{
+  "app": "Sóng Âm",
+  "blocks": [
+    {
+      "block": "mu-record",
+      "title": "Sài Gòn sau 10 giờ",
+      "eyebrow": "Danh sách phát",
+      "artist": "Sóng Âm tuyển chọn",
+      "description": "Một chuyến về nhà qua những con đường còn sáng đèn. Piano, tiếng mưa và nhịp trống thưa.",
+      "image": "ho-chi-minh/skyline-03.webp",
+      "meta": "Lo-fi · 4 bài · 12 phút 41 giây",
+      "action": {
+        "label": "Nghe thử bài mở đầu",
+        "href": "mu-player"
+      }
+    },
+    {
+      "block": "mu-tracks",
+      "title": "Trong danh sách phát",
+      "items": [
+        {
+          "title": "Qua ô cửa sổ",
+          "artist": "Lam Vũ",
+          "duration": "02:48",
+          "image": "da-lat/mist-01.webp",
+          "href": "mu-player"
+        },
+        {
+          "title": "Đèn vàng cuối phố",
+          "artist": "Mộc Linh",
+          "duration": "03:12",
+          "image": "ho-chi-minh/skyline-03.webp"
+        },
+        {
+          "title": "Tách trà thứ hai",
+          "artist": "Hạ Mộc",
+          "duration": "02:36",
+          "image": "hoi-an/lanterns-02.webp"
+        },
+        {
+          "title": "Khoảng lặng",
+          "artist": "Vũ An",
+          "duration": "04:05",
+          "image": "course-music/course-music-04.webp"
+        }
+      ]
+    }
+  ]
+}

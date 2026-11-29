@@ -1,0 +1,211 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Dự án",
+      "description": "6 dự án đang hoạt động trong không gian làm việc Nhịp",
+      "actions": [
+        {
+          "label": "Nhập từ CSV",
+          "icon": "Download",
+          "variant": "outline"
+        },
+        {
+          "label": "Dự án mới",
+          "icon": "Plus"
+        }
+      ]
+    },
+    {
+      "block": "chips",
+      "items": [
+        "Tất cả 6",
+        "Đang chạy 4",
+        "Tạm dừng 1",
+        "Hoàn thành 1",
+        "Lưu trữ"
+      ],
+      "active": 0
+    },
+    {
+      "block": "pj-projects",
+      "columns": 3,
+      "items": [
+        {
+          "code": "NH",
+          "name": "Ra mắt ứng dụng Mây v2.0",
+          "description": "Làm lại trải nghiệm mua sắm trên di động với giỏ hàng nhanh và thanh toán một chạm.",
+          "icon": "Smartphone",
+          "image": "course-coding/course-coding-03.webp",
+          "tone": "accent",
+          "href": "nh-overview",
+          "lead": {
+            "initials": "LA",
+            "hue": "violet"
+          },
+          "members": [
+            {
+              "initials": "MQ",
+              "hue": "blue"
+            },
+            {
+              "initials": "TH",
+              "hue": "green"
+            },
+            {
+              "initials": "ĐA",
+              "hue": "amber"
+            }
+          ],
+          "extra": "+2",
+          "percent": 64,
+          "tasks": "92 / 144 việc",
+          "due": "15/02/2027",
+          "status": "Đúng tiến độ",
+          "statusTone": "success"
+        },
+        {
+          "code": "CD",
+          "name": "Cổng thông tin đối tác",
+          "description": "Cổng cho nhà bán hàng theo dõi đơn, đối soát và rút tiền.",
+          "icon": "Handshake",
+          "image": "team/team-01.webp",
+          "tone": "chart",
+          "href": "nh-overview",
+          "lead": {
+            "initials": "TH",
+            "hue": "green"
+          },
+          "members": [
+            {
+              "initials": "MQ",
+              "hue": "blue"
+            },
+            {
+              "initials": "BC",
+              "hue": "red"
+            }
+          ],
+          "percent": 41,
+          "tasks": "37 / 90 việc",
+          "due": "15/03/2027",
+          "status": "Cần chú ý",
+          "statusTone": "warning"
+        },
+        {
+          "code": "MK",
+          "name": "Website marketing mùa lễ hội",
+          "description": "Landing page, banner và chuỗi email cho chiến dịch cuối năm.",
+          "icon": "Megaphone",
+          "image": "course-marketing/course-marketing-03.webp",
+          "tone": "warning",
+          "href": "nh-overview",
+          "lead": {
+            "initials": "BC",
+            "hue": "red"
+          },
+          "members": [
+            {
+              "initials": "LA",
+              "hue": "violet"
+            },
+            {
+              "initials": "TK",
+              "hue": "blue"
+            }
+          ],
+          "percent": 88,
+          "tasks": "44 / 50 việc",
+          "due": "10/12/2026",
+          "status": "Đúng tiến độ",
+          "statusTone": "success"
+        },
+        {
+          "code": "HK",
+          "name": "Hệ thống quản lý kho",
+          "description": "Quét mã vạch, kiểm kê và đề xuất nhập hàng tự động.",
+          "icon": "Warehouse",
+          "image": "cover/warehouse-01.webp",
+          "tone": "success",
+          "href": "nh-overview",
+          "lead": {
+            "initials": "ĐA",
+            "hue": "amber"
+          },
+          "members": [
+            {
+              "initials": "TH",
+              "hue": "green"
+            },
+            {
+              "initials": "TK",
+              "hue": "blue"
+            },
+            {
+              "initials": "MQ",
+              "hue": "blue"
+            }
+          ],
+          "percent": 23,
+          "tasks": "21 / 92 việc",
+          "due": "30/04/2027",
+          "status": "Trễ hạn",
+          "statusTone": "error"
+        },
+        {
+          "code": "CB",
+          "name": "Chatbot chăm sóc khách hàng",
+          "description": "Trả lời tự động 70% câu hỏi thường gặp trên ứng dụng và Zalo.",
+          "icon": "MessageCircle",
+          "image": "course-data/course-data-04.webp",
+          "tone": "accent",
+          "href": "nh-overview",
+          "lead": {
+            "initials": "MQ",
+            "hue": "blue"
+          },
+          "members": [
+            {
+              "initials": "LA",
+              "hue": "violet"
+            },
+            {
+              "initials": "ĐA",
+              "hue": "amber"
+            }
+          ],
+          "percent": 57,
+          "tasks": "29 / 51 việc",
+          "due": "28/02/2027",
+          "status": "Đúng tiến độ",
+          "statusTone": "success"
+        },
+        {
+          "code": "TD",
+          "name": "Trang tuyển dụng",
+          "description": "Trang việc làm và biểu mẫu ứng tuyển cho bộ phận nhân sự.",
+          "icon": "Users",
+          "image": "team/team-03.webp",
+          "tone": "neutral",
+          "href": "nh-overview",
+          "lead": {
+            "initials": "LA",
+            "hue": "violet"
+          },
+          "members": [
+            {
+              "initials": "BC",
+              "hue": "red"
+            }
+          ],
+          "percent": 100,
+          "tasks": "18 / 18 việc",
+          "due": "Đã xong 12/11",
+          "status": "Hoàn thành",
+          "statusTone": "neutral"
+        }
+      ]
+    }
+  ]
+}

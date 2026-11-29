@@ -1,0 +1,15 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "block": "care-notice",
+      "title": "Bạn chưa có buổi tập nào",
+      "description": "Các lớp đã giữ chỗ sẽ xuất hiện ở đây.",
+      "icon": "Dumbbell",
+      "action": {
+        "label": "Tìm lớp tập",
+        "href": "gym-schedule"
+      }
+    }
+  ]
+}

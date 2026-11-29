@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kho spec nghiệp vụ — ak</title>
   <link rel="icon" href="../assets/logo/favicon.svg?v=orange" type="image/svg+xml">
-  <link rel="stylesheet" href="catalog.css?v=vibe-pages">
-  <script src="catalog.js?v=vibe-pages" defer></script>
+  <link rel="stylesheet" href="catalog.css?v=refactor-1">
+  <script src="catalog.js?v=refactor-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Đến nội dung chính</a>
@@ -16,7 +16,9 @@
       <nav aria-label="Điều hướng Vibe">
         <a href="catalog.html">Catalog</a>
         <a href="vibe.html">Luồng Vibe</a>
-        <a href="mockups.html">Kho Mockup</a>
+        <a href="visualize.html">Visualize</a>
+        <a href="palettes.html">Kho bộ màu</a>
+        <a href="styles.html">Phong cách</a>
         <a href="vibe-specs.html" aria-current="page">Kho spec</a>
       </nav>
       <a class="source-link" href="https://github.com/vantrong2405/dev-workflow">GitHub</a>
@@ -88,20 +90,5 @@
       </div>
     </section>
   </main>
-  <dialog class="skill-dialog" id="skill-dialog" aria-labelledby="skill-dialog-title">
-    <header class="skill-dialog-header">
-      <div>
-        <code id="skill-dialog-command" hidden></code>
-        <h2 id="skill-dialog-title" tabindex="-1">Chi tiết skill</h2>
-      </div>
-      <form method="dialog">
-        <button type="submit" class="skill-dialog-close" aria-label="Đóng popup">×</button>
-      </form>
-    </header>
-    <div class="skill-dialog-content">
-      <button type="button" id="skill-dialog-back" class="skill-dialog-back" hidden>← Quay lại</button>
-      <div id="skill-dialog-body"></div>
-    </div>
-  </dialog>
 </body>
 </html>

@@ -129,7 +129,7 @@ if [[ -n "$ONLY_RAW" ]]; then
   [[ "${#STAGES[@]}" -gt 0 ]] || { echo "ERROR: --only matched no stages" >&2; exit 2; }
   _dependencies=()
   case " ${STAGES[*]} " in
-    *" vibe "*) _dependencies=(vibe-design start "${START_STAGES[@]}") ;;
+    *" vibe "*) _dependencies=(vibe-design vibe-render vibe-db vibe-core vibe-poc vibe-live start "${START_STAGES[@]}") ;;
     *" start "*) _dependencies=("${START_STAGES[@]}") ;;
     *" build "*) _dependencies=(spec plan redteam clarify flow-diagram) ;;
     *" plan "*) _dependencies=(redteam) ;;

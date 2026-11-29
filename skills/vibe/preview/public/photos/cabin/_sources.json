@@ -1,0 +1,50 @@
+[
+ {
+  "file": "cabin/cabin-01.webp",
+  "set": "cabin",
+  "pexels": 11989285,
+  "url": "https://www.pexels.com/photo/11989285/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "cabin/cabin-02.webp",
+  "set": "cabin",
+  "pexels": 1547739,
+  "url": "https://www.pexels.com/photo/1547739/",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "file": "cabin/cabin-03.webp",
+  "set": "cabin",
+  "pexels": 35291195,
+  "url": "https://www.pexels.com/photo/35291195/",
+  "w": 1200,
+  "h": 1800
+ },
+ {
+  "file": "cabin/cabin-04.webp",
+  "set": "cabin",
+  "pexels": 28259921,
+  "url": "https://www.pexels.com/photo/28259921/",
+  "w": 1200,
+  "h": 1800
+ },
+ {
+  "file": "cabin/cabin-05.webp",
+  "set": "cabin",
+  "pexels": 3861783,
+  "url": "https://www.pexels.com/photo/3861783/",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "file": "cabin/cabin-07.webp",
+  "set": "cabin",
+  "pexels": 3119983,
+  "url": "https://www.pexels.com/photo/3119983/",
+  "w": 1200,
+  "h": 800
+ }
+]

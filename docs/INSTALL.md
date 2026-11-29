@@ -45,7 +45,9 @@ partial Claude/Cursor/Codex installation.
 Use `--only spec,build,review` for direct access to selected stages. Selecting `start`
 also includes its delivery stages. Selecting `plan` includes `redteam`. Selecting
 `clarify` or `fix` includes `flow-diagram`. Standalone `build` bundles planning and
-UI reproduction. Selecting `vibe` includes its preview files and the delivery stages.
+UI reproduction. Selecting `vibe` includes its preview files, the design and render stages (`vibe-design`, `vibe-render`),
+the fullstack stages (`vibe-db`, `vibe-core`, `vibe-poc`, `vibe-live`) with the `frontend/` and `backend/` starter
+projects, and the delivery stages.
 With `--path <dir>`, the installer makes a self-contained
 project installation under `<dir>/.claude`.
 

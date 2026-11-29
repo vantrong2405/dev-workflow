@@ -1,0 +1,157 @@
+{
+  "app": "Chợ Xinh",
+  "blocks": [
+    {
+      "block": "cart-groups",
+      "groups": [
+        {
+          "shop": "Áo Thun Store Official",
+          "favorite": true,
+          "voucher": "Voucher giảm 20k cho đơn từ 199k · Xem thêm",
+          "lines": [
+            {
+              "name": "Áo thun nam cotton cổ tròn basic form rộng unisex",
+              "variant": "Trắng, M",
+              "price": "189.000",
+              "oldPrice": "249.000",
+              "qty": 2,
+              "total": "378.000",
+              "image": "tshirt/tshirt-01.webp",
+              "tone": "accent",
+              "href": "shop-product"
+            },
+            {
+              "name": "Nón lưỡi trai thêu chữ unisex phong cách",
+              "variant": "Đen",
+              "price": "59.000",
+              "oldPrice": "99.000",
+              "qty": 1,
+              "total": "59.000",
+              "image": "cap/cap-04.webp",
+              "tone": "neutral",
+              "href": "shop-product"
+            }
+          ]
+        },
+        {
+          "shop": "Sneaker Việt",
+          "voucher": "Giao nhanh 2h: giảm tối đa 30k phí vận chuyển",
+          "lines": [
+            {
+              "name": "Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ",
+              "variant": "Trắng, 42",
+              "price": "359.000",
+              "oldPrice": "520.000",
+              "qty": 1,
+              "total": "359.000",
+              "image": "sneakers/sneakers-02.webp",
+              "tone": "chart",
+              "href": "shop-product"
+            }
+          ]
+        }
+      ],
+      "bar": {
+        "selected": "Đã chọn 3 sản phẩm",
+        "total": "₫796.000",
+        "saved": "₫256.000",
+        "cta": "Thanh toán"
+      }
+    },
+    {
+      "block": "market-products",
+      "title": "Có thể bạn cũng thích",
+      "link": "Xem tất cả",
+      "columns": 6,
+      "items": [
+        {
+          "name": "Ốp lưng iPhone 15 Pro Max trong suốt chống sốc",
+          "price": "45.000",
+          "oldPrice": "89.000",
+          "discount": "-49%",
+          "image": "phone-case/phone-case-03.webp",
+          "tone": "chart",
+          "sold": "Đã bán 31,2k",
+          "location": "TP. Hồ Chí Minh",
+          "tags": [
+            "Giao nhanh 2h"
+          ],
+          "rating": 4.8,
+          "href": "shop-product"
+        },
+        {
+          "name": "Nồi chiên không dầu 6L điện tử màn hình cảm ứng",
+          "price": "1.190.000",
+          "oldPrice": "1.990.000",
+          "discount": "-40%",
+          "image": "airfryer/airfryer-01.webp",
+          "tone": "accent",
+          "mall": true,
+          "sold": "Đã bán 9,8k",
+          "location": "Hà Nội",
+          "tags": [
+            "Hoàn điểm"
+          ],
+          "rating": 4.9,
+          "href": "shop-product"
+        },
+        {
+          "name": "Son kem lì mịn môi lâu trôi bộ 12 màu",
+          "price": "79.000",
+          "oldPrice": "149.000",
+          "discount": "-47%",
+          "image": "lipstick/lipstick-03.webp",
+          "tone": "accent",
+          "favorite": true,
+          "sold": "Đã bán 18,9k",
+          "location": "TP. Hồ Chí Minh",
+          "tags": [
+            "Giao nhanh 2h"
+          ],
+          "rating": 4.8,
+          "href": "shop-product"
+        },
+        {
+          "name": "Gấu bông Teddy cao cấp mềm mịn 80cm",
+          "price": "165.000",
+          "oldPrice": "250.000",
+          "discount": "-34%",
+          "image": "toy/toy-01.webp",
+          "tone": "warning",
+          "sold": "Đã bán 7,5k",
+          "location": "Đà Nẵng",
+          "rating": 4.9,
+          "href": "shop-product"
+        },
+        {
+          "name": "Sách đắc nhân tâm bản đặc biệt bìa cứng",
+          "price": "76.000",
+          "oldPrice": "118.000",
+          "discount": "-36%",
+          "image": "book/book-03.webp",
+          "tone": "neutral",
+          "mall": true,
+          "sold": "Đã bán 40,1k",
+          "location": "Hà Nội",
+          "tags": [
+            "Mã -5k"
+          ],
+          "rating": 4.9,
+          "href": "shop-product"
+        },
+        {
+          "name": "Máy hút bụi cầm tay không dây lực hút 12000Pa",
+          "price": "689.000",
+          "oldPrice": "1.290.000",
+          "discount": "-47%",
+          "image": "vacuum/vacuum-01.webp",
+          "tone": "chart",
+          "sold": "Đã bán 2,3k",
+          "location": "TP. Hồ Chí Minh",
+          "rating": 4.6,
+          "href": "shop-product"
+        }
+      ]
+    }
+  ]
+}

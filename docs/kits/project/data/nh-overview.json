@@ -1,0 +1,368 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "pj-toolbar",
+      "title": "Mây v2.0",
+      "code": "NH",
+      "sprint": "Sprint 14",
+      "views": [
+        {
+          "label": "Tổng quan",
+          "icon": "LayoutDashboard",
+          "href": "nh-overview",
+          "current": true
+        },
+        {
+          "label": "Bảng",
+          "icon": "SquareKanban",
+          "href": "nh-board"
+        },
+        {
+          "label": "Backlog",
+          "icon": "ListTodo",
+          "href": "nh-backlog"
+        },
+        {
+          "label": "Lộ trình",
+          "icon": "Route",
+          "href": "nh-roadmap"
+        },
+        {
+          "label": "Báo cáo",
+          "icon": "ChartColumn",
+          "href": "nh-report"
+        }
+      ],
+      "people": [
+        {
+          "initials": "LA",
+          "hue": "violet"
+        },
+        {
+          "initials": "MQ",
+          "hue": "blue"
+        },
+        {
+          "initials": "TH",
+          "hue": "green"
+        },
+        {
+          "initials": "ĐA",
+          "hue": "amber"
+        },
+        {
+          "initials": "BC",
+          "hue": "red"
+        }
+      ],
+      "more": "+2",
+      "action": {
+        "label": "Tạo công việc",
+        "icon": "Plus"
+      }
+    },
+    {
+      "block": "pj-overview",
+      "code": "NH",
+      "title": "Ra mắt ứng dụng Mây v2.0",
+      "description": "Làm lại trải nghiệm mua sắm trên di động: giỏ hàng nhanh, thanh toán một chạm và thông báo đẩy cá nhân hóa. Mục tiêu phát hành chính thức trước 15/02/2027.",
+      "effect": {
+        "kind": "sprint-path"
+      },
+      "status": "Đúng tiến độ",
+      "statusTone": "success",
+      "percent": 64,
+      "ringLabel": "hoàn thành",
+      "meta": [
+        {
+          "label": "Quản lý dự án",
+          "value": "Lan Anh"
+        },
+        {
+          "label": "Sprint hiện tại",
+          "value": "Sprint 14 · còn 3 ngày"
+        },
+        {
+          "label": "Ngày bắt đầu",
+          "value": "05/10/2026"
+        },
+        {
+          "label": "Hạn phát hành",
+          "value": "15/02/2027"
+        },
+        {
+          "label": "Công việc",
+          "value": "92 / 144 xong"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Khởi động",
+          "date": "05/10",
+          "state": "done"
+        },
+        {
+          "label": "UI kit & demo",
+          "date": "20/11",
+          "state": "done"
+        },
+        {
+          "label": "Alpha nội bộ",
+          "date": "18/12",
+          "state": "current"
+        },
+        {
+          "label": "Beta kín",
+          "date": "25/01",
+          "state": "todo"
+        },
+        {
+          "label": "Phát hành",
+          "date": "15/02",
+          "state": "todo"
+        }
+      ]
+    },
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Việc đang mở",
+          "value": "38",
+          "badge": "+5 tuần này",
+          "icon": "ListTodo",
+          "hue": "violet"
+        },
+        {
+          "label": "Xong trong sprint",
+          "value": "22 / 36",
+          "badge": "61% phạm vi",
+          "icon": "CircleCheck",
+          "hue": "green"
+        },
+        {
+          "label": "Điểm còn lại",
+          "value": "14 điểm",
+          "badge": "Lý tưởng: 9,2",
+          "icon": "Target",
+          "hue": "amber"
+        },
+        {
+          "label": "Rủi ro mở",
+          "value": "3",
+          "badge": "1 mức cao",
+          "icon": "Flag",
+          "hue": "red"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "pj-burndown",
+          "title": "Burndown Sprint 14",
+          "description": "18/11 – 01/12 · 46 điểm cam kết",
+          "icon": "TrendingDown",
+          "unit": "Điểm còn lại theo ngày làm việc",
+          "ideal": [
+            46,
+            41.4,
+            36.8,
+            32.2,
+            27.6,
+            23,
+            18.4,
+            13.8,
+            9.2,
+            4.6,
+            0
+          ],
+          "actual": [
+            46,
+            44,
+            40,
+            36,
+            31,
+            27,
+            23,
+            18,
+            14
+          ],
+          "labels": [
+            "18/11",
+            "20/11",
+            "24/11",
+            "26/11",
+            "30/11",
+            "01/12"
+          ],
+          "todayLabel": "Hôm nay · 14",
+          "summary": [
+            {
+              "label": "Còn lại",
+              "value": "14 điểm"
+            },
+            {
+              "label": "So với lý tưởng",
+              "value": "+4,8 điểm",
+              "tone": "warning"
+            },
+            {
+              "label": "Dự báo xong",
+              "value": "02/12",
+              "tone": "warning"
+            }
+          ]
+        },
+        {
+          "block": "progress-list",
+          "icon": "Layers",
+          "hue": "violet",
+          "title": "Tiến độ theo epic",
+          "items": [
+            {
+              "label": "Giỏ hàng & thanh toán",
+              "value": 38,
+              "max": 100,
+              "display": "38%",
+              "icon": "ShoppingCart"
+            },
+            {
+              "label": "Thông báo đẩy",
+              "value": 30,
+              "max": 100,
+              "display": "30%",
+              "icon": "Bell"
+            },
+            {
+              "label": "Tích hợp cổng thanh toán",
+              "value": 0,
+              "max": 100,
+              "display": "Chưa bắt đầu",
+              "icon": "CreditCard"
+            },
+            {
+              "label": "Kiểm thử hiệu năng & bảo mật",
+              "value": 0,
+              "max": 100,
+              "display": "Chưa bắt đầu",
+              "icon": "ShieldCheck"
+            },
+            {
+              "label": "Phát hành beta kín",
+              "value": 0,
+              "max": 100,
+              "display": "Chưa bắt đầu",
+              "icon": "Rocket"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "pj-workload",
+          "title": "Khối lượng theo thành viên",
+          "description": "Tuần 23 – 29/11",
+          "icon": "Users",
+          "href": "nh-team",
+          "unit": "giờ",
+          "items": [
+            {
+              "name": "Minh Quân",
+              "role": "Frontend",
+              "initials": "MQ",
+              "hue": "blue",
+              "load": 46,
+              "capacity": 40,
+              "tasks": "7 việc",
+              "note": "Quá tải +6 giờ"
+            },
+            {
+              "name": "Tuấn Kiệt",
+              "role": "Mobile",
+              "initials": "TK",
+              "hue": "blue",
+              "load": 38,
+              "capacity": 40,
+              "tasks": "6 việc"
+            },
+            {
+              "name": "Thu Hà",
+              "role": "Backend",
+              "initials": "TH",
+              "hue": "green",
+              "load": 34,
+              "capacity": 40,
+              "tasks": "5 việc"
+            },
+            {
+              "name": "Đức Anh",
+              "role": "QA",
+              "initials": "ĐA",
+              "hue": "amber",
+              "load": 30,
+              "capacity": 40,
+              "tasks": "9 việc"
+            },
+            {
+              "name": "Bảo Châu",
+              "role": "Thiết kế",
+              "initials": "BC",
+              "hue": "red",
+              "load": 18,
+              "capacity": 32,
+              "tasks": "3 việc"
+            }
+          ]
+        },
+        {
+          "block": "activity",
+          "icon": "Activity",
+          "hue": "blue",
+          "title": "Hoạt động gần đây",
+          "link": "Xem tất cả",
+          "items": [
+            {
+              "title": "Thu Hà chuyển NH-142 sang Review",
+              "meta": "Giỏ hàng: gộp đơn nhiều cửa hàng · 10 phút trước",
+              "icon": "ArrowRight",
+              "tone": "accent"
+            },
+            {
+              "title": "Bảo Châu tải lên 3 tệp thiết kế",
+              "meta": "NH-151 Màn thanh toán · 42 phút trước",
+              "icon": "Paperclip",
+              "tone": "chart"
+            },
+            {
+              "title": "Đức Anh báo lỗi NH-158",
+              "meta": "Crash khi xoay màn hình ở bước chọn voucher · 1 giờ trước",
+              "icon": "Bug",
+              "tone": "warning"
+            },
+            {
+              "title": "Lan Anh đóng Sprint 13",
+              "meta": "41 / 46 điểm hoàn thành · hôm qua",
+              "icon": "Flag",
+              "tone": "success"
+            },
+            {
+              "title": "Minh Quân hoàn thành NH-139",
+              "meta": "Hiệu ứng trượt thêm vào giỏ · hôm qua",
+              "icon": "CircleCheck",
+              "tone": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

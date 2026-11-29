@@ -1,0 +1,180 @@
+{
+  "app": "Hỗ Trợ Nhanh",
+  "blocks": [
+    {
+      "block": "hd-kb-search",
+      "eyebrow": "Trung tâm trợ giúp",
+      "title": "Chúng tôi có thể giúp gì cho bạn?",
+      "description": "Tìm câu trả lời trong hơn 240 bài hướng dẫn, hoặc gửi yêu cầu để đội hỗ trợ phản hồi trong vài phút.",
+      "placeholder": "Nhập câu hỏi, ví dụ: đổi số điện thoại đăng nhập",
+      "button": "Tìm kiếm",
+      "popularLabel": "Tìm nhiều:",
+      "popular": [
+        "Đổi số điện thoại",
+        "Xuất hóa đơn",
+        "Quên mật khẩu",
+        "Kết nối máy in"
+      ],
+      "image": "team/team-01.webp"
+    },
+    {
+      "block": "hd-categories",
+      "columns": 4,
+      "items": [
+        {
+          "icon": "Rocket",
+          "label": "Bắt đầu nhanh",
+          "description": "Tạo tài khoản, mời nhân viên, thiết lập cửa hàng đầu tiên.",
+          "count": "24 bài",
+          "tone": "accent",
+          "href": "hd-article"
+        },
+        {
+          "icon": "ShieldCheck",
+          "label": "Tài khoản và bảo mật",
+          "description": "Đăng nhập, mã OTP, phân quyền và xác thực hai bước.",
+          "count": "31 bài",
+          "tone": "chart",
+          "href": "hd-article"
+        },
+        {
+          "icon": "Receipt",
+          "label": "Hóa đơn và thanh toán",
+          "description": "Gói dịch vụ, xuất hóa đơn điện tử, hoàn tiền.",
+          "count": "38 bài",
+          "tone": "warning",
+          "href": "hd-article"
+        },
+        {
+          "icon": "Package",
+          "label": "Kho và đơn hàng",
+          "description": "Nhập xuất kho, kiểm kê, đồng bộ đơn từ sàn.",
+          "count": "46 bài",
+          "tone": "success",
+          "href": "hd-article"
+        },
+        {
+          "icon": "Printer",
+          "label": "Thiết bị và máy in",
+          "description": "Máy in nhiệt, máy quét mã vạch, ngăn kéo tiền.",
+          "count": "19 bài",
+          "tone": "neutral",
+          "href": "hd-article"
+        },
+        {
+          "icon": "ChartColumn",
+          "label": "Báo cáo",
+          "description": "Xuất Excel, lịch gửi báo cáo, biểu đồ doanh thu.",
+          "count": "27 bài",
+          "tone": "accent",
+          "href": "hd-article"
+        },
+        {
+          "icon": "Link",
+          "label": "Tích hợp",
+          "description": "Kết nối sàn thương mại điện tử, kế toán, vận chuyển.",
+          "count": "33 bài",
+          "tone": "chart",
+          "href": "hd-article"
+        },
+        {
+          "icon": "Smartphone",
+          "label": "Ứng dụng di động",
+          "description": "Cài đặt, thông báo, lỗi thường gặp trên iOS và Android.",
+          "count": "22 bài",
+          "tone": "warning",
+          "href": "hd-article"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "hd-articles",
+          "title": "Bài viết được xem nhiều",
+          "link": "Xem tất cả",
+          "layout": "list",
+          "items": [
+            {
+              "title": "Đổi số điện thoại đăng nhập khi mất SIM cũ",
+              "excerpt": "Các bước xác minh và cập nhật số điện thoại mới cho tài khoản.",
+              "category": "Tài khoản",
+              "views": "12,4 nghìn",
+              "helpful": "94%",
+              "updated": "Cập nhật 20/11",
+              "icon": "Lock",
+              "tone": "chart",
+              "href": "hd-article"
+            },
+            {
+              "title": "Xuất hóa đơn điện tử theo chuẩn mới",
+              "excerpt": "Cấu hình mẫu số, ký hiệu và gửi hóa đơn tự động cho khách.",
+              "category": "Hóa đơn",
+              "views": "9,8 nghìn",
+              "helpful": "91%",
+              "updated": "Cập nhật 12/11",
+              "icon": "Receipt",
+              "tone": "warning"
+            },
+            {
+              "title": "Kết nối máy in nhiệt qua Bluetooth",
+              "excerpt": "Ghép đôi, chọn khổ giấy 58mm hoặc 80mm và in thử.",
+              "category": "Thiết bị",
+              "views": "7,1 nghìn",
+              "helpful": "89%",
+              "updated": "Cập nhật 03/11",
+              "icon": "Printer",
+              "tone": "neutral"
+            },
+            {
+              "title": "Xuất báo cáo doanh thu ra Excel",
+              "excerpt": "Chọn kỳ báo cáo, lọc theo chi nhánh và tải tệp .xlsx.",
+              "category": "Báo cáo",
+              "views": "5,6 nghìn",
+              "helpful": "87%",
+              "updated": "Cập nhật 29/10",
+              "icon": "ChartColumn",
+              "tone": "accent"
+            }
+          ]
+        },
+        {
+          "block": "hd-articles",
+          "title": "Mới cập nhật",
+          "layout": "list",
+          "items": [
+            {
+              "title": "Phân quyền nhân viên theo chi nhánh",
+              "category": "Tài khoản",
+              "views": "1,2 nghìn",
+              "helpful": "96%",
+              "updated": "Hôm qua",
+              "icon": "Users",
+              "tone": "success"
+            },
+            {
+              "title": "Quét mã vạch trên điện thoại",
+              "category": "Ứng dụng",
+              "views": "860",
+              "helpful": "90%",
+              "updated": "25/11",
+              "icon": "Barcode",
+              "tone": "warning"
+            },
+            {
+              "title": "Đồng bộ đơn từ sàn thương mại điện tử",
+              "category": "Tích hợp",
+              "views": "2,3 nghìn",
+              "helpful": "92%",
+              "updated": "24/11",
+              "icon": "Repeat",
+              "tone": "chart"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

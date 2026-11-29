@@ -1,0 +1,22 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "kind": "ui-success",
+      "block": "fx-panel",
+      "title": "Đã giữ chỗ",
+      "description": "Giãn cơ và phục hồi · 07/12",
+      "height": 260
+    },
+    {
+      "block": "care-notice",
+      "title": "Xác nhận giữ chỗ",
+      "description": "Lịch mẫu: Giãn cơ và phục hồi, 18:30 ngày 07/12 tại Studio 3 · Tầng 2. Đây là bản xem trước.",
+      "icon": "CircleCheck",
+      "action": {
+        "label": "Quay lại lịch lớp",
+        "href": "gym-schedule"
+      }
+    }
+  ]
+}

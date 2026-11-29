@@ -77,7 +77,7 @@ ak/
 ```
 
 **Stages in `install.sh`:**
-`decompose start learning coaching spec clarify confirm plan redteam build review fix test check ship audit status clean feedback flow-diagram`
+`decompose start learning coaching spec clarify confirm plan redteam build review fix test check ship audit status clean feedback flow-diagram vibe vibe-design vibe-render vibe-db vibe-core vibe-poc vibe-live`
 
 **Host selection:** default is `claude`; shorthand flags are `--claude`, `--cursor`, `--codex`,
 `--agy`, `--all` (the long-form `--host`/`--agent` is also supported). Cursor and Codex receive live

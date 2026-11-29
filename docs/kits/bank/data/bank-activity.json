@@ -1,0 +1,73 @@
+{
+  "app": "Hải Đăng",
+  "blocks": [
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "table",
+          "title": "Tháng 11/2026",
+          "columns": [
+            "Ngày",
+            "Nội dung",
+            "Số tiền",
+            "Trạng thái"
+          ],
+          "rows": [
+            [
+              "27/11/2026",
+              "Chia tiền bữa tối",
+              "−850.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "25/11/2026",
+              "Lương tháng 11",
+              "+18.500.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "24/11/2026",
+              "Cà phê Cây Me",
+              "−72.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "22/11/2026",
+              "Cước Internet tháng 11",
+              "−255.000₫",
+              "Hoàn tất"
+            ]
+          ],
+          "statusColumn": 3,
+          "statusTones": {
+            "Hoàn tất": "success"
+          },
+          "amountColumn": 2
+        },
+        {
+          "kind": "ui-bars",
+          "config": {
+            "values": [
+              255,
+              72,
+              850
+            ],
+            "labels": [
+              "Internet",
+              "Cà phê",
+              "Bữa tối"
+            ],
+            "unit": "k",
+            "highlight": 2
+          },
+          "block": "fx-panel",
+          "title": "Chi tiêu tháng 11",
+          "description": "Nghìn đồng, theo giao dịch",
+          "height": 190
+        }
+      ]
+    }
+  ]
+}

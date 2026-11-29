@@ -1,0 +1,196 @@
+{
+  "app": "Ăn Là Mê",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Đơn #AL-20418",
+      "description": "Phở Gánh Bà Tư · đặt lúc 11:42 hôm nay",
+      "actions": [
+        {
+          "label": "Trợ giúp",
+          "icon": "LifeBuoy",
+          "variant": "outline"
+        },
+        {
+          "label": "Hủy đơn",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "fd-tracker",
+          "map": "map/ho-chi-minh.webp",
+          "status": "Tài xế đang trên đường",
+          "eta": "Còn 8 phút",
+          "etaNote": "Dự kiến đến lúc 12:05, cách bạn 1,4 km",
+          "steps": [
+            {
+              "label": "Đã nhận đơn",
+              "icon": "ReceiptText",
+              "done": true
+            },
+            {
+              "label": "Quán đang nấu",
+              "icon": "ChefHat",
+              "done": true
+            },
+            {
+              "label": "Tài xế lấy món",
+              "icon": "Store",
+              "done": true
+            },
+            {
+              "label": "Đang giao",
+              "icon": "Bike",
+              "current": true
+            },
+            {
+              "label": "Đã đến nơi",
+              "icon": "MapPin"
+            }
+          ],
+          "route": {
+            "from": "Phở Gánh Bà Tư",
+            "to": "Nhà bạn",
+            "distance": "1,4 km còn lại"
+          }
+        },
+        {
+          "block": "tracking",
+          "title": "Tiến trình",
+          "steps": [
+            {
+              "title": "Tài xế đang giao",
+              "time": "12:00",
+              "note": "Cách bạn 1,4 km",
+              "current": true
+            },
+            {
+              "title": "Tài xế đã lấy món",
+              "time": "11:58",
+              "done": true
+            },
+            {
+              "title": "Quán đã nấu xong",
+              "time": "11:56",
+              "done": true
+            },
+            {
+              "title": "Quán xác nhận đơn",
+              "time": "11:44",
+              "done": true
+            },
+            {
+              "title": "Đặt đơn thành công",
+              "time": "11:42",
+              "done": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1:1",
+      "children": [
+        {
+          "block": "fd-courier",
+          "name": "Trần Quốc Bảo",
+          "image": "portrait-man/portrait-man-06.webp",
+          "vehicle": "Honda Vision xanh",
+          "plate": "59X1 - 482.17",
+          "rating": 4.9,
+          "trips": "1.284 chuyến",
+          "note": "Tài xế đã lấy món lúc 11:58 và đang đi trên đường Lê Lợi.",
+          "actions": [
+            {
+              "label": "Gọi",
+              "icon": "Phone",
+              "primary": true
+            },
+            {
+              "label": "Nhắn tin",
+              "icon": "MessageCircle"
+            }
+          ]
+        },
+        {
+          "block": "fd-cart",
+          "title": "Tóm tắt đơn",
+          "restaurant": "Phở Gánh Bà Tư",
+          "compact": true,
+          "lines": [
+            {
+              "name": "Phở bò đặc biệt",
+              "note": "Tô vừa, thêm trứng chần",
+              "qty": 2,
+              "price": "188.000₫",
+              "image": "pho/pho-01.webp",
+              "tone": "warning"
+            },
+            {
+              "name": "Chả giò tôm thịt",
+              "qty": 1,
+              "price": "35.000₫",
+              "image": "goi-cuon/goi-cuon-02.webp",
+              "tone": "success"
+            },
+            {
+              "name": "Trà táo đá",
+              "qty": 1,
+              "price": "18.000₫",
+              "image": "bubble-tea/fruit-tea-01.webp",
+              "tone": "success"
+            }
+          ],
+          "rows": [
+            {
+              "label": "Phí giao hàng",
+              "value": "12.000₫"
+            },
+            {
+              "label": "Giảm giá EMLAN30",
+              "value": "-30.000₫",
+              "tone": "success"
+            },
+            {
+              "label": "Tổng cộng",
+              "value": "226.000₫",
+              "strong": true
+            }
+          ]
+        },
+        {
+          "block": "kv",
+          "title": "Thông tin giao hàng",
+          "items": [
+            {
+              "label": "Người nhận",
+              "value": "Nguyễn Minh An"
+            },
+            {
+              "label": "Số điện thoại",
+              "value": "0903 123 456"
+            },
+            {
+              "label": "Địa chỉ",
+              "value": "12 Lê Lợi, Q.1, TP.HCM"
+            },
+            {
+              "label": "Thanh toán",
+              "value": "Ví MeoPay"
+            },
+            {
+              "label": "Ghi chú",
+              "value": "Gọi khi đến tòa nhà"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

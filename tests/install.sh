@@ -161,6 +161,12 @@ if run_install --path "$TEST_HOME/vibe-app" --only vibe &&
    [[ -f "$project_install/skills/ak-vibe/preview/render.mjs" ]] &&
    [[ -f "$project_install/skills/ak-vibe-design/SKILL.md" ]] &&
    [[ -f "$project_install/skills/ak-vibe-design/templates/vibe/design.md" ]] &&
+   [[ -f "$project_install/skills/ak-vibe-render/SKILL.md" ]] &&
+   [[ -f "$project_install/skills/ak-vibe-db/SKILL.md" ]] &&
+   [[ -f "$project_install/skills/ak-vibe-core/SKILL.md" ]] &&
+   [[ -f "$project_install/skills/ak-vibe-poc/SKILL.md" ]] &&
+   [[ -f "$project_install/skills/ak-vibe-live/SKILL.md" ]] &&
+   [[ -f "$project_install/skills/ak-vibe-core/templates/vibe/stack/backend/package.json" ]] &&
    [[ -x "$project_install/bin/vibe-specs.sh" ]] &&
    [[ -f "$project_install/bin/lib/vibe_specs.py" ]] &&
    [[ -f "$project_install/shared/templates/vibe/spec-archive/spec.md" ]] &&

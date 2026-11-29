@@ -1,0 +1,147 @@
+{
+  "app": "Hỗ Trợ Nhanh",
+  "blocks": [
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Quy tắc đang bật",
+          "value": "18 / 23",
+          "badge": "5 đang tắt",
+          "icon": "Zap",
+          "hue": "violet",
+          "effect": {
+            "kind": "ui-orbit"
+          }
+        },
+        {
+          "label": "Ticket tự xử lý tuần này",
+          "value": "412",
+          "badge": "64% tổng số ticket",
+          "icon": "Sparkles",
+          "hue": "green"
+        },
+        {
+          "label": "Giờ làm tiết kiệm",
+          "value": "36 giờ",
+          "badge": "+8 giờ so với tuần trước",
+          "icon": "Hourglass",
+          "hue": "blue"
+        },
+        {
+          "label": "Macro dùng nhiều nhất",
+          "value": "Xác minh danh tính",
+          "badge": "186 lượt trong tuần",
+          "icon": "Reply",
+          "hue": "amber"
+        }
+      ]
+    },
+    {
+      "block": "chips",
+      "items": [
+        "Tất cả 23",
+        "Tự động 12",
+        "Macro 7",
+        "SLA 4"
+      ],
+      "active": 0
+    },
+    {
+      "block": "hd-rules",
+      "search": "Tìm quy tắc hoặc macro",
+      "filters": [
+        "Loại",
+        "Trạng thái"
+      ],
+      "primary": "Tạo quy tắc",
+      "columns": [
+        "Tên",
+        "Loại",
+        "Điều kiện và hành động",
+        "Lượt chạy tuần này",
+        "Trạng thái"
+      ],
+      "rows": [
+        {
+          "name": "Gán ticket Thanh toán cho Lê Thu Trang",
+          "description": "Tự động theo nhóm khi tiêu đề chứa \"hóa đơn\" hoặc \"thanh toán\".",
+          "type": "Tự động",
+          "typeTone": "accent",
+          "trigger": "Tiêu đề chứa \"hóa đơn\"",
+          "action": "Gán cho nhóm Thanh toán",
+          "runs": "138",
+          "on": true,
+          "status": "Đang bật"
+        },
+        {
+          "name": "Nâng ưu tiên khách gói Business",
+          "description": "Ticket từ khách Business tự lên mức Cao.",
+          "type": "Tự động",
+          "typeTone": "accent",
+          "trigger": "Khách thuộc gói Business",
+          "action": "Đặt ưu tiên Cao",
+          "runs": "97",
+          "on": true,
+          "status": "Đang bật"
+        },
+        {
+          "name": "Nhắc khi SLA còn 15 phút",
+          "description": "Gửi thông báo cho người phụ trách và trưởng nhóm.",
+          "type": "SLA",
+          "typeTone": "warning",
+          "trigger": "SLA phản hồi còn dưới 15 phút",
+          "action": "Thông báo Slack và email",
+          "runs": "64",
+          "on": true,
+          "status": "Đang bật"
+        },
+        {
+          "name": "Xác minh danh tính",
+          "description": "Mẫu trả lời xin thông tin xác minh tài khoản.",
+          "type": "Macro",
+          "typeTone": "success",
+          "trigger": "Nhân viên chọn thủ công",
+          "action": "Chèn mẫu, đặt trạng thái Chờ khách",
+          "runs": "186",
+          "on": true,
+          "status": "Đang bật"
+        },
+        {
+          "name": "Tự đóng ticket chờ khách 7 ngày",
+          "description": "Đóng ticket nếu khách không trả lời.",
+          "type": "Tự động",
+          "typeTone": "accent",
+          "trigger": "Chờ khách quá 7 ngày",
+          "action": "Gửi lời cảm ơn rồi đóng",
+          "runs": "41",
+          "on": true,
+          "status": "Đang bật"
+        },
+        {
+          "name": "Khảo sát CSAT sau khi đóng",
+          "description": "Gửi 1 câu hỏi hài lòng qua email.",
+          "type": "Tự động",
+          "typeTone": "accent",
+          "trigger": "Ticket chuyển sang Đã đóng",
+          "action": "Gửi khảo sát sau 2 giờ",
+          "runs": "312",
+          "on": true,
+          "status": "Đang bật"
+        },
+        {
+          "name": "Chuyển ticket ngoài giờ cho ca tối",
+          "description": "Tạm tắt cho đến khi tuyển đủ nhân sự.",
+          "type": "Tự động",
+          "typeTone": "accent",
+          "trigger": "Tạo ngoài 08:00 - 21:00",
+          "action": "Gán nhóm ca tối",
+          "runs": "0",
+          "on": false,
+          "status": "Đang tắt"
+        }
+      ]
+    }
+  ]
+}

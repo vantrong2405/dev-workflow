@@ -1,0 +1,32 @@
+[
+  {
+    "file": "hien-homes/villa.webp",
+    "set": "hien-homes",
+    "source": "OpenAI ImageGen (built-in)",
+    "prompt": "Use case: photorealistic-natural. A polished landscape 3:2 real estate listing photograph of a modern two-story tropical villa in a leafy residential neighborhood in Da Nang, pale travertine horizontal overhangs, warm wood slats, dark pine-green glass, landscaped front garden, seen from street-level in warm morning light. Quiet residential architecture with natural materials and authentic Vietnamese details, architectural editorial magazine photograph, clean vertical lines, realistic perspective, wide comfortable composition, room for slight website crop. Entire asset is a single still photo. No visible people, no text, no logo or watermark."
+  },
+  {
+    "file": "hien-homes/apartment.webp",
+    "set": "hien-homes",
+    "source": "OpenAI ImageGen (built-in)",
+    "prompt": "Use case: photorealistic-natural. A polished landscape 3:2 real estate listing photograph of an airy modern two-bedroom condominium living room in Da Nang, Vietnamese modernist design, cream travertine and teak furniture, tall full-width windows toward the river and distant city on a quiet morning. Quiet residential architecture with natural materials and authentic Vietnamese details, architectural editorial magazine photograph, clean vertical lines, realistic perspective, wide comfortable composition, room for slight website crop. Entire asset is a single still photo. No visible people, no text, no logo or watermark."
+  },
+  {
+    "file": "hien-homes/townhouse.webp",
+    "set": "hien-homes",
+    "source": "OpenAI ImageGen (built-in)",
+    "prompt": "Use case: photorealistic-natural. A polished landscape 3:2 real estate listing photograph of a narrow three-story contemporary Vietnamese townhouse in a quiet Da Nang lane, handmade terracotta breeze blocks, ivory concrete, leafy planters along terraces, timber entrance from street, refined restrained architecture under late afternoon sunlight. Quiet residential architecture with natural materials and authentic Vietnamese details, architectural editorial magazine photograph, clean vertical lines, realistic perspective, wide comfortable composition, room for slight website crop. Entire asset is a single still photo. No visible people, no text, no logo or watermark."
+  },
+  {
+    "file": "hien-homes/villa-living.webp",
+    "set": "hien-homes",
+    "source": "OpenAI ImageGen (built-in)",
+    "prompt": "Use case: photorealistic-natural. Landscape 3:2 professional real estate listing photo for an original fictional property. Ground-floor living room of a two-story tropical villa in Da Nang, pale travertine floor, warm timber slat wall and cream sofa, tall dark-framed glass sliders open onto a small courtyard garden with tropical planting, sun filtered under horizontal roof overhang. Architectural editorial photograph, clean vertical lines, real morning light, natural materials. Wide comfortable composition, no people, no text, no watermarks."
+  },
+  {
+    "file": "hien-homes/villa-bedroom.webp",
+    "set": "hien-homes",
+    "source": "OpenAI ImageGen (built-in)",
+    "prompt": "Use case: photorealistic-natural. Landscape 3:2 professional real estate listing photo for an original fictional property. Quiet main bedroom on the second floor of a tropical villa in Da Nang, warm muted modern Vietnamese architecture, pale travertine floor, creamy linen bed, teak furniture and warm timber slats at one side, wide floor-to-ceiling dark-framed window overlooking a green garden. Architectural editorial photograph, clean vertical lines, real morning light, natural materials. Wide comfortable composition, no people, no text, no watermarks."
+  }
+]

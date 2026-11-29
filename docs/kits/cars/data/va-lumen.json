@@ -1,0 +1,55 @@
+{
+  "app": "Vạch Đỏ",
+  "blocks": [
+    {
+      "block": "lst-detail",
+      "style": "vehicle",
+      "title": "Lumen S",
+      "subtitle": "Sedan điện · Bạc champagne",
+      "tag": "Sedan",
+      "price": "1,19 tỷ ₫",
+      "description": "Sedan thân dài với kính cách âm và khoảng để chân rộng phía sau. Dáng mui thoải giúp đi xa hơn với bộ pin dung lượng 77 kWh.",
+      "image": "va-cars/sedan.webp",
+      "facts": [
+        {
+          "label": "Tầm hoạt động",
+          "value": "560 km",
+          "icon": "Route"
+        },
+        {
+          "label": "0–100 km/h",
+          "value": "6,2 giây",
+          "icon": "Gauge"
+        },
+        {
+          "label": "Công suất",
+          "value": "235 kW",
+          "icon": "Zap"
+        },
+        {
+          "label": "Dẫn động",
+          "value": "Cầu sau",
+          "icon": "Settings"
+        },
+        {
+          "label": "Pin",
+          "value": "77 kWh",
+          "icon": "Zap"
+        },
+        {
+          "label": "Sạc DC",
+          "value": "Tối đa 175 kW",
+          "icon": "Fuel"
+        }
+      ],
+      "primary": {
+        "label": "Lái thử",
+        "href": "va-visit"
+      },
+      "back": {
+        "label": "Dòng xe",
+        "href": "va-inventory"
+      }
+    }
+  ]
+}

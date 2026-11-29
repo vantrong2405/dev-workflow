@@ -1,0 +1,146 @@
+{
+  "app": "Học Hay",
+  "blocks": [
+    {
+      "block": "ln-instructor",
+      "name": "Nguyễn Thanh Hà",
+      "role": "Kỹ sư phần mềm · Giảng viên Python và Dữ liệu",
+      "image": "instructor/instructor-03.webp",
+      "tone": "accent",
+      "bio": [
+        "Chị Hà có 12 năm làm việc ở các công ty công nghệ và đã hướng dẫn hơn 110.000 học viên từ người mới đến lập trình viên chuyên nghiệp.",
+        "Khóa học của chị nổi tiếng với bài tập thực tế, dự án nhỏ sau mỗi chương và phản hồi nhanh trong phần hỏi đáp."
+      ],
+      "stats": [
+        {
+          "label": "Đánh giá",
+          "value": "4,8"
+        },
+        {
+          "label": "Học viên",
+          "value": "110.482"
+        },
+        {
+          "label": "Khóa học",
+          "value": "8"
+        },
+        {
+          "label": "Lượt đánh giá",
+          "value": "24.916"
+        }
+      ],
+      "links": [
+        "Python",
+        "Dữ liệu",
+        "Web",
+        "Tự động hóa"
+      ],
+      "action": "Theo dõi giảng viên",
+      "href": "ln-instructor"
+    },
+    {
+      "block": "ln-courses",
+      "title": "Khóa học của Nguyễn Thanh Hà",
+      "columns": 4,
+      "items": [
+        {
+          "title": "Lập trình Python từ con số 0",
+          "instructor": "Nguyễn Thanh Hà",
+          "image": "course-coding/course-coding-01.webp",
+          "tone": "success",
+          "level": "Cơ bản",
+          "duration": "32 giờ",
+          "lessons": "148 bài",
+          "rating": 4.8,
+          "reviews": "(12,4k)",
+          "students": "58k học viên",
+          "price": "399.000₫",
+          "oldPrice": "799.000₫",
+          "tag": "Bán chạy",
+          "href": "ln-course"
+        },
+        {
+          "title": "Machine Learning cơ bản với Python",
+          "instructor": "Nguyễn Thanh Hà",
+          "image": "course-data/course-data-03.webp",
+          "tone": "chart",
+          "level": "Nâng cao",
+          "duration": "40 giờ",
+          "lessons": "160 bài",
+          "rating": 4.8,
+          "reviews": "(4,6k)",
+          "students": "19k học viên",
+          "price": "699.000₫",
+          "oldPrice": "1.290.000₫",
+          "href": "ln-course"
+        },
+        {
+          "title": "Xây dựng web với Flask",
+          "instructor": "Nguyễn Thanh Hà",
+          "image": "course-coding/course-coding-02.webp",
+          "tone": "chart",
+          "level": "Trung cấp",
+          "duration": "14 giờ",
+          "lessons": "68 bài",
+          "rating": 4.7,
+          "reviews": "(3,1k)",
+          "students": "15k học viên",
+          "price": "329.000₫",
+          "href": "ln-course"
+        },
+        {
+          "title": "Tự động hóa công việc văn phòng bằng Python",
+          "instructor": "Nguyễn Thanh Hà",
+          "image": "course-coding/course-coding-05.webp",
+          "tone": "warning",
+          "level": "Cơ bản",
+          "duration": "9 giờ",
+          "lessons": "44 bài",
+          "rating": 4.8,
+          "reviews": "(4,0k)",
+          "students": "22k học viên",
+          "price": "259.000₫",
+          "oldPrice": "450.000₫",
+          "href": "ln-course"
+        }
+      ]
+    },
+    {
+      "block": "reviews",
+      "title": "Học viên nói gì về giảng viên",
+      "rating": "4,8",
+      "stars": 4.8,
+      "filters": [
+        {
+          "label": "Tất cả",
+          "active": true
+        },
+        {
+          "label": "Python"
+        },
+        {
+          "label": "Dữ liệu"
+        },
+        {
+          "label": "Web"
+        }
+      ],
+      "items": [
+        {
+          "user": "Hoàng Anh",
+          "stars": 5,
+          "text": "Cô giảng rất có tâm, trả lời câu hỏi chỉ sau vài giờ. Bài tập sát thực tế công việc.",
+          "date": "2 tuần trước",
+          "likes": "128"
+        },
+        {
+          "user": "Ngọc Lan",
+          "stars": 5,
+          "text": "Từ người chưa biết gì về lập trình, mình đã tự làm được công cụ cho phòng kế toán.",
+          "date": "1 tháng trước",
+          "likes": "96"
+        }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,9 @@ fingerprints in the worklog so an approval refers to a specific set of images.
 For lasting business behavior, read [Vibe business specifications](vibe-specs.md). Use the
 change's checklist for progress and the linked worklog for review and test evidence.
 
+For features with a backend and a database, the stages after plan approval (database design, core, POC,
+live logic) are in [Vibe fullstack flow](vibe-fullstack.md).
+
 ## Files in the worklog
 
 | Artifact | Source template | Convention |
@@ -32,6 +35,20 @@ identifies a business action or outcome. Put each branch's condition on its conn
 the same IDs into the implementation and test mapping. Show the diagram alongside the draft
 plan before asking the user to approve the mockup.
 
+## Page shell
+
+`workspace.shell` only picks how the menu is laid out: `grouped` (sidebar, the default for dashboards),
+`icon-hover` (icon rail that opens on hover), `top-nav` (horizontal menu, used by storefronts), plus a few
+sidebar variants listed in `preview/shells.mjs`. It is a setting, not something to show the user: the screens
+and the domain kit matter, and an AI changes the shell in one line. Navigation items take `icon`, `group`,
+`badge` and `children`; `workspace.user` fills the footer menu; the breadcrumb comes from the screen label,
+split on ` / `. On a phone the sidebar becomes a sheet.
+
+## Kits
+
+For common domains start from a complete kit instead of the four templates below: `shop` and `expense`
+today, as real HTML pages built from framework-neutral blocks. See [Mockup kits](vibe-kits.md).
+
 ## Mockup catalog
 
 | Template | Variants | Scenes |
@@ -50,12 +67,19 @@ CSS and remote asset URLs as out of scope for mockup data.
 
 The preview UI uses registry components from shadcn/ui under `preview/src/components/ui/`.
 Use those components and allowed variants for app controls, then apply the Vibe theme tokens
-and compose the screen layout. The catalog's [Kho Mockup](../docs/mockups.html) includes
-a dashboard rendered with two palettes. To regenerate the gallery input, run
-`node gallery-config.mjs > /tmp/vibe-gallery.json` from the preview folder and pass that file
-to `render.mjs`. Use `--comparison` to generate the alternate dashboard input.
+and compose the screen layout. The four templates above are for a single quick screen; for a
+whole app start from a kit ([Mockup kits](vibe-kits.md)). The site's [Visualize](../docs/visualize.html)
+lists the kits. After changing a kit, block, theme, look or the runtime, run `node build-docs.mjs`
+in the preview folder: it rebuilds the exported kit pages, every image and the gallery pages so
+the site never shows stale UI.
 
-Choose one theme for a related set of screens. `orange` pairs terracotta with a warm paper
+Choose one theme for a related set of screens. Start from the designer-curated themes in
+`preview/palettes-curated.mjs` (Happy Hues, Flexoki, Catppuccin Latte, Nord, Rosé Pine Dawn); the
+Radix recipes `orange`, `blue`, `slate` and twelve calm tweakcn presets are also bundled. All
+are shown on a sample screen with designer notes in [Kho bộ màu](../docs/palettes.html). Each theme brings its corner radius and a suggested font;
+`font` (top level or per direction) picks one of the bundled Vietnamese-capable fonts in
+`preview/roles.mjs`. To compare looks, render `directions` as contact sheets with
+[vibe-render](vibe-render.md). `orange` pairs terracotta with a warm paper
 surface and dark brown navigation. `blue` uses a cool paper surface and navy navigation.
 `slate` uses mineral gray and forest green. Reuse the same `workspace` mark and navigation
 throughout the set. For list layouts, `summary` and `statusTones` map real fixture counts

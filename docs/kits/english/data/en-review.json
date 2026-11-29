@@ -1,0 +1,50 @@
+{
+  "app": "Nói Mỗi Ngày",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Kiểm tra nhanh",
+      "description": "Bài 1 · Gọi món ở quán cà phê"
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "li-quiz",
+          "title": "Gọi đồ uống mang đi",
+          "prompt": "Chọn cụm từ để hoàn tất câu gọi món.",
+          "sentence": "Could I have a coffee ___, please?",
+          "options": [
+            {
+              "choice": "for here",
+              "feedback": "“For here” nghĩa là dùng tại quán. Hãy thử cụm chỉ mang đi.",
+              "correct": false
+            },
+            {
+              "choice": "to go",
+              "feedback": "Đúng rồi. “To go” cho nhân viên biết bạn muốn mang đồ uống đi.",
+              "correct": true
+            },
+            {
+              "choice": "of course",
+              "feedback": "“Of course” là cách đồng ý. Trong câu này bạn cần nói cách nhận đồ uống.",
+              "correct": false
+            }
+          ],
+          "action": {
+            "label": "Xem tiến độ",
+            "href": "en-progress"
+          }
+        },
+        {
+          "kind": "ui-success",
+          "block": "fx-panel",
+          "title": "Sắp xong bài 1",
+          "description": "Chọn đúng câu này là bạn hoàn thành tình huống gọi món đầu tiên.",
+          "height": 240
+        }
+      ]
+    }
+  ]
+}

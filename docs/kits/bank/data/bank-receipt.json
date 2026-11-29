@@ -1,0 +1,66 @@
+{
+  "app": "Hải Đăng",
+  "blocks": [
+    {
+      "block": "steps",
+      "items": [
+        "Thông tin",
+        "Kiểm tra",
+        "Biên nhận"
+      ],
+      "current": 2
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "bank-review",
+          "title": "Biên nhận mẫu",
+          "description": "Giao dịch minh họa HD-271126-0042 · Không có tiền được chuyển.",
+          "amount": "850.000₫",
+          "recipient": "NGUYỄN MINH AN",
+          "items": [
+            {
+              "label": "Tài khoản nguồn",
+              "value": "Thanh toán · •••• 0864"
+            },
+            {
+              "label": "Tài khoản nhận",
+              "value": "•••• 4206 · Ngân hàng mẫu"
+            },
+            {
+              "label": "Nội dung",
+              "value": "Chia tiền bữa tối"
+            },
+            {
+              "label": "Phí",
+              "value": "0₫"
+            }
+          ],
+          "action": {
+            "label": "Về tổng quan",
+            "href": "bank-home"
+          }
+        },
+        {
+          "kind": "ui-success",
+          "block": "fx-panel",
+          "title": "Đã lập biên nhận",
+          "description": "HD-271126-0042 · 27/11/2026",
+          "height": 240,
+          "legend": [
+            {
+              "label": "Số tiền",
+              "value": "850.000₫"
+            },
+            {
+              "label": "Phí",
+              "value": "0₫"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

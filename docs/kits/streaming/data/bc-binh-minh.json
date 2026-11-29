@@ -1,0 +1,33 @@
+{
+  "app": "Bản Chiếu",
+  "blocks": [
+    {
+      "block": "me-detail",
+      "id": "phia-sau-binh-minh",
+      "title": "Phía sau bình minh",
+      "image": "ha-long/bay-04.webp",
+      "synopsis": "Một nhóm quay nhỏ đi theo những người chèo thuyền đầu tiên rời bến mỗi sáng, từ buổi Chạp đến con nước đầu mùa.",
+      "meta": "Tài liệu · 54 phút · 2025",
+      "category": "Tài liệu",
+      "facts": [
+        {
+          "label": "Đạo diễn",
+          "value": "Mai Nguyên"
+        },
+        {
+          "label": "Ngôn ngữ",
+          "value": "Tiếng Việt"
+        },
+        {
+          "label": "Phân loại",
+          "value": "P"
+        }
+      ],
+      "primary": {
+        "label": "Xem bộ sưu tập",
+        "href": "bc-kham-pha"
+      },
+      "save": true
+    }
+  ]
+}

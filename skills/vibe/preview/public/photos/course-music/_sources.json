@@ -1,0 +1,42 @@
+[
+ {
+  "file": "course-music/course-music-01.webp",
+  "set": "course-music",
+  "pexels": 30073781,
+  "url": "https://www.pexels.com/photo/30073781/",
+  "w": 1000,
+  "h": 666
+ },
+ {
+  "file": "course-music/course-music-02.webp",
+  "set": "course-music",
+  "pexels": 5311650,
+  "url": "https://www.pexels.com/photo/5311650/",
+  "w": 1000,
+  "h": 666
+ },
+ {
+  "file": "course-music/course-music-03.webp",
+  "set": "course-music",
+  "pexels": 8230927,
+  "url": "https://www.pexels.com/photo/8230927/",
+  "w": 1000,
+  "h": 666
+ },
+ {
+  "file": "course-music/course-music-04.webp",
+  "set": "course-music",
+  "pexels": 7570771,
+  "url": "https://www.pexels.com/photo/7570771/",
+  "w": 1000,
+  "h": 667
+ },
+ {
+  "file": "course-music/course-music-05.webp",
+  "set": "course-music",
+  "pexels": 9391639,
+  "url": "https://www.pexels.com/photo/9391639/",
+  "w": 1000,
+  "h": 1500
+ }
+]

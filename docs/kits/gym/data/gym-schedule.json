@@ -1,0 +1,38 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "block": "fitness-schedule",
+      "title": "Lịch lớp · Thứ Hai, 07/12",
+      "items": [
+        {
+          "time": "06:30",
+          "duration": "45 phút",
+          "title": "Sức mạnh nền tảng",
+          "discipline": "STRENGTH",
+          "coach": "HLV Gia Hân",
+          "availability": "Còn 4 chỗ",
+          "href": "gym-strength"
+        },
+        {
+          "time": "12:15",
+          "duration": "35 phút",
+          "title": "Cardio theo nhịp",
+          "discipline": "CONDITIONING",
+          "coach": "HLV Minh Quân",
+          "availability": "Còn 6 chỗ",
+          "href": "gym-cardio"
+        },
+        {
+          "time": "18:30",
+          "duration": "50 phút",
+          "title": "Giãn cơ và phục hồi",
+          "discipline": "MOBILITY",
+          "coach": "HLV Bảo Linh",
+          "availability": "Còn 3 chỗ",
+          "href": "gym-mobility"
+        }
+      ]
+    }
+  ]
+}

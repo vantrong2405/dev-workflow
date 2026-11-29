@@ -22,3 +22,6 @@ hosts/antigravity/skills
 hosts/antigravity/templates
 hosts/antigravity/bin
 hosts/antigravity/commands
+
+# Playwright MCP screenshots and logs
+.playwright-mcp/

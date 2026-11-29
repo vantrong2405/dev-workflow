@@ -1,0 +1,34 @@
+[
+ {
+  "file": "seoul/gyeongbokgung-02.webp",
+  "set": "seoul",
+  "pexels": 11870589,
+  "url": "https://www.pexels.com/photo/11870589/",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "file": "seoul/gyeongbokgung-03.webp",
+  "set": "seoul",
+  "pexels": 30711603,
+  "url": "https://www.pexels.com/photo/30711603/",
+  "w": 1200,
+  "h": 1500
+ },
+ {
+  "file": "seoul/n-tower-01.webp",
+  "set": "seoul",
+  "pexels": 2848492,
+  "url": "https://www.pexels.com/photo/2848492/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "seoul/n-tower-02.webp",
+  "set": "seoul",
+  "pexels": 31414675,
+  "url": "https://www.pexels.com/photo/31414675/",
+  "w": 1200,
+  "h": 800
+ }
+]

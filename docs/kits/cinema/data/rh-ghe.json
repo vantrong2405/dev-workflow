@@ -1,0 +1,141 @@
+{
+  "app": "Rạp Hừng",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Chọn ghế",
+      "description": "Hàng A gần màn chiếu nhất. Hàng D và E là ghế ưu tiên.",
+      "effect": {
+        "kind": "cinema-seats",
+        "config": {
+          "selected": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "block": "me-seats",
+      "venue": "Rạp Hừng",
+      "shows": [
+        {
+          "id": "sb-1930",
+          "title": "Tần số cuối cùng",
+          "date": "28/11/2026",
+          "time": "19:30",
+          "room": "Phòng Vòm",
+          "format": "2D · Tiếng Việt"
+        },
+        {
+          "id": "sb-1700",
+          "title": "Bờ sông tháng ba",
+          "date": "28/11/2026",
+          "time": "17:00",
+          "room": "Phòng Vòm",
+          "format": "2D · Tiếng Việt"
+        },
+        {
+          "id": "sb-2130",
+          "title": "Tần số cuối cùng",
+          "date": "28/11/2026",
+          "time": "21:30",
+          "room": "Phòng Vòm",
+          "format": "2D · Tiếng Việt",
+          "soldOut": true
+        },
+        {
+          "id": "cn-1530",
+          "title": "Sống dưới đèo sương",
+          "date": "29/11/2026",
+          "time": "15:30",
+          "room": "Phòng Vòm",
+          "format": "2D · Tiếng Việt"
+        },
+        {
+          "id": "cn-1830",
+          "title": "Tần số cuối cùng",
+          "date": "29/11/2026",
+          "time": "18:30",
+          "room": "Phòng Vòm",
+          "format": "2D · Tiếng Việt"
+        }
+      ],
+      "seatRows": [
+        {
+          "label": "A",
+          "count": 10,
+          "kind": "standard",
+          "unavailable": [
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "label": "B",
+          "count": 10,
+          "kind": "standard",
+          "unavailable": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "label": "C",
+          "count": 10,
+          "kind": "standard",
+          "unavailable": [
+            2,
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "label": "D",
+          "count": 10,
+          "kind": "plus",
+          "unavailable": [
+            2,
+            3,
+            7,
+            8
+          ]
+        },
+        {
+          "label": "E",
+          "count": 10,
+          "kind": "plus",
+          "unavailable": [
+            1,
+            7,
+            8
+          ]
+        },
+        {
+          "label": "F",
+          "count": 10,
+          "kind": "standard",
+          "unavailable": [
+            3,
+            4
+          ]
+        }
+      ],
+      "prices": {
+        "standard": 95000,
+        "plus": 125000
+      },
+      "next": "rh-ve"
+    }
+  ]
+}

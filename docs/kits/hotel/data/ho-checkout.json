@@ -1,0 +1,151 @@
+{
+  "app": "Mây Stay",
+  "blocks": [
+    {
+      "block": "steps",
+      "items": [
+        "Chọn phòng",
+        "Thông tin khách",
+        "Hoàn tất"
+      ],
+      "current": 1
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "fields",
+          "icon": "User",
+          "title": "Thông tin khách chính",
+          "description": "Chúng tôi gửi xác nhận đặt phòng đến email này.",
+          "columns": 2,
+          "fields": [
+            {
+              "label": "Họ và tên",
+              "kind": "input",
+              "value": "Nguyễn Lan Anh"
+            },
+            {
+              "label": "Quốc gia",
+              "kind": "select",
+              "value": "Việt Nam",
+              "options": [
+                "Việt Nam"
+              ]
+            },
+            {
+              "label": "Email",
+              "kind": "input",
+              "value": "lananh.nguyen@mail.vn"
+            },
+            {
+              "label": "Số điện thoại",
+              "kind": "input",
+              "value": "0903 456 789"
+            },
+            {
+              "label": "Giờ nhận phòng dự kiến",
+              "kind": "select",
+              "value": "14:00 - 16:00",
+              "options": [
+                "14:00 - 16:00",
+                "16:00 - 18:00",
+                "Sau 18:00"
+              ]
+            },
+            {
+              "label": "Thanh toán",
+              "kind": "select",
+              "value": "Thẻ tín dụng / ghi nợ",
+              "options": [
+                "Thẻ tín dụng / ghi nợ",
+                "Thanh toán tại chỗ",
+                "Ví Mây Pay"
+              ]
+            },
+            {
+              "label": "Yêu cầu đặc biệt",
+              "kind": "textarea",
+              "value": "Tầng cao, gần thang máy. Chuẩn bị thêm một chiếc chăn cho đêm lạnh.",
+              "hint": "Yêu cầu tùy tình trạng phòng, chỗ nghỉ sẽ cố gắng đáp ứng.",
+              "span": 2
+            },
+            {
+              "label": "Tôi đặt phòng cho người khác",
+              "kind": "check"
+            },
+            {
+              "label": "Nhận ưu đãi qua email",
+              "kind": "check"
+            }
+          ]
+        },
+        {
+          "block": "ho-recap",
+          "image": "pool/pool-05.webp",
+          "tone": "success",
+          "name": "Đồi Thông Retreat & Spa",
+          "stars": 4,
+          "location": "Phường 3, Đà Lạt",
+          "rating": "9,2",
+          "ratingLabel": "Tuyệt vời",
+          "stay": [
+            {
+              "label": "Nhận phòng",
+              "value": "T7, 05/12/2026 · từ 14:00"
+            },
+            {
+              "label": "Trả phòng",
+              "value": "T2, 07/12/2026 · trước 12:00"
+            },
+            {
+              "label": "Phòng",
+              "value": "Deluxe Giường Đôi x 1"
+            },
+            {
+              "label": "Khách",
+              "value": "2 người lớn · 2 đêm"
+            }
+          ],
+          "rows": [
+            {
+              "label": "Giá phòng (2 đêm)",
+              "value": "3.360.000₫"
+            },
+            {
+              "label": "Thuế và phí (10%)",
+              "value": "336.000₫"
+            },
+            {
+              "label": "Mã MAYSTAY10",
+              "value": "-150.000₫",
+              "tone": "success"
+            },
+            {
+              "label": "Tổng cộng",
+              "value": "3.546.000₫",
+              "strong": true
+            }
+          ],
+          "policy": {
+            "title": "Miễn phí hủy đến 23:59 ngày 03/12",
+            "text": "Sau thời điểm này, bạn mất tiền phòng đêm đầu tiên."
+          },
+          "cta": "Hoàn tất đặt phòng",
+          "note": "Bạn chưa bị trừ tiền. Nhấn hoàn tất là đồng ý với điều khoản đặt phòng của Mây Stay."
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "ShieldCheck",
+      "title": "Thông tin thẻ được mã hóa",
+      "description": "Mây Stay không lưu số thẻ. Giao dịch được xác thực trực tiếp với ngân hàng phát hành.",
+      "effect": {
+        "kind": "ui-lock"
+      }
+    }
+  ]
+}

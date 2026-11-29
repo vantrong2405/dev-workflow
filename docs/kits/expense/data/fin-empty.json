@@ -1,0 +1,15 @@
+{
+  "app": "Túi Tiền",
+  "blocks": [
+    {
+      "block": "empty",
+      "icon": "Target",
+      "title": "Bạn chưa đặt mục tiêu nào",
+      "description": "Chọn một mục tiêu như quỹ khẩn cấp hay chuyến du lịch, Túi Tiền sẽ gợi ý mức gửi hàng tháng phù hợp.",
+      "action": "Tạo mục tiêu đầu tiên",
+      "effect": {
+        "kind": "ui-empty-box"
+      }
+    }
+  ]
+}

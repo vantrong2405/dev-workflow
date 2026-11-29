@@ -1,0 +1,234 @@
+{
+  "app": "Khách Quý",
+  "blocks": [
+    {
+      "block": "banner",
+      "tone": "warning",
+      "icon": "Clock",
+      "title": "2 deal quá hạn chăm sóc hơn 48 giờ",
+      "description": "Logistics Gia Hưng và Phòng khám Tâm Đức chưa có hoạt động mới. Hãy gọi hoặc gửi email trong hôm nay.",
+      "action": "Xem deal"
+    },
+    {
+      "block": "cr-kanban",
+      "title": "Pipeline Quý 4",
+      "summary": "13 deal đang mở · 6.129.000.000₫ · dự báo có trọng số 3.120.000.000₫",
+      "filters": [
+        "Tất cả",
+        "Của tôi",
+        "Sắp đến hạn"
+      ],
+      "primary": "Thêm deal",
+      "columns": [
+        {
+          "label": "Mới",
+          "hue": "blue",
+          "total": "Tổng 749.000.000₫",
+          "cards": [
+            {
+              "company": "Nội thất Mộc An",
+              "deal": "Gói Business · 30 người dùng",
+              "value": "185.000.000₫",
+              "owner": "Trần Minh Châu",
+              "due": "Hôm nay",
+              "dueTone": "warning",
+              "prob": 10,
+              "tag": "Inbound"
+            },
+            {
+              "company": "Thủy sản Hải Phú",
+              "deal": "Quản lý kho lạnh",
+              "value": "420.000.000₫",
+              "owner": "Lê Hoàng Nam",
+              "due": "02/12",
+              "dueTone": "neutral",
+              "prob": 15,
+              "tag": "Giới thiệu"
+            },
+            {
+              "company": "Chuỗi Bánh Mì Bà Tư",
+              "deal": "POS + CRM cho 12 cửa hàng",
+              "value": "96.000.000₫",
+              "owner": "Phạm Thu Hà",
+              "due": "05/12",
+              "dueTone": "neutral",
+              "prob": 10,
+              "tag": "Facebook"
+            },
+            {
+              "company": "Du lịch Sao Biển",
+              "deal": "Gói Starter · 8 người dùng",
+              "value": "48.000.000₫",
+              "owner": "Nguyễn Bảo Ngọc",
+              "due": "07/12",
+              "dueTone": "neutral",
+              "prob": 10,
+              "tag": "Webinar"
+            }
+          ]
+        },
+        {
+          "label": "Liên hệ",
+          "hue": "violet",
+          "total": "Tổng 930.000.000₫",
+          "cards": [
+            {
+              "company": "Logistics Gia Hưng",
+              "deal": "Kết nối API vận đơn",
+              "value": "560.000.000₫",
+              "owner": "Lê Hoàng Nam",
+              "due": "Trễ 2 ngày",
+              "dueTone": "error",
+              "prob": 25,
+              "tag": "Hội thảo"
+            },
+            {
+              "company": "Phòng khám Tâm Đức",
+              "deal": "Hồ sơ bệnh nhân + lịch hẹn",
+              "value": "240.000.000₫",
+              "owner": "Võ Đức Anh",
+              "due": "Ngày mai",
+              "dueTone": "warning",
+              "prob": 30,
+              "tag": "Inbound"
+            },
+            {
+              "company": "Thời trang Linh Lan",
+              "deal": "Đồng bộ kho 5 chi nhánh",
+              "value": "130.000.000₫",
+              "owner": "Phạm Thu Hà",
+              "due": "04/12",
+              "dueTone": "neutral",
+              "prob": 25,
+              "tag": "Zalo"
+            }
+          ]
+        },
+        {
+          "label": "Báo giá",
+          "hue": "amber",
+          "total": "Tổng 2.050.000.000₫",
+          "cards": [
+            {
+              "company": "Trường Quốc tế Lạc Hồng",
+              "deal": "Quản lý học phí 1.200 học sinh",
+              "value": "780.000.000₫",
+              "owner": "Trần Minh Châu",
+              "due": "30/11",
+              "dueTone": "warning",
+              "prob": 50,
+              "tag": "Giới thiệu"
+            },
+            {
+              "company": "Xây dựng Thành Đạt",
+              "deal": "Gói Enterprise · 60 người dùng",
+              "value": "920.000.000₫",
+              "owner": "Lê Hoàng Nam",
+              "due": "03/12",
+              "dueTone": "neutral",
+              "prob": 45,
+              "tag": "Đối tác",
+              "lifted": true
+            },
+            {
+              "company": "Dược phẩm Nam Việt",
+              "deal": "Quản lý lô và hạn dùng",
+              "value": "350.000.000₫",
+              "owner": "Võ Đức Anh",
+              "due": "06/12",
+              "dueTone": "neutral",
+              "prob": 55,
+              "tag": "Hội thảo"
+            }
+          ]
+        },
+        {
+          "label": "Đàm phán",
+          "hue": "red",
+          "total": "Tổng 2.400.000.000₫",
+          "drop": "Thả deal vào đây",
+          "cards": [
+            {
+              "company": "Bất động sản An Khang",
+              "deal": "Gói Enterprise · 120 người dùng",
+              "value": "1.450.000.000₫",
+              "owner": "Lê Hoàng Nam",
+              "due": "29/11",
+              "dueTone": "warning",
+              "prob": 75,
+              "tag": "Đối tác",
+              "href": "cr-deal"
+            },
+            {
+              "company": "Công nghệ Sao Mai",
+              "deal": "Tích hợp ERP",
+              "value": "640.000.000₫",
+              "owner": "Trần Minh Châu",
+              "due": "01/12",
+              "dueTone": "neutral",
+              "prob": 70,
+              "tag": "Inbound"
+            },
+            {
+              "company": "Cà phê Rang Xay Sơn Ca",
+              "deal": "Chuỗi 24 quán",
+              "value": "310.000.000₫",
+              "owner": "Nguyễn Bảo Ngọc",
+              "due": "02/12",
+              "dueTone": "neutral",
+              "prob": 80,
+              "tag": "Giới thiệu"
+            }
+          ]
+        },
+        {
+          "label": "Thắng",
+          "hue": "green",
+          "total": "Tổng 720.000.000₫",
+          "cards": [
+            {
+              "company": "Vận tải Bắc Việt",
+              "deal": "Hệ thống điều phối TMS",
+              "value": "410.000.000₫",
+              "owner": "Trần Minh Châu",
+              "due": "25/11",
+              "dueTone": "success",
+              "prob": 100,
+              "tag": "Đối tác"
+            },
+            {
+              "company": "Nhà sách Phương Nam",
+              "deal": "Gói Business · 20 người dùng",
+              "value": "150.000.000₫",
+              "owner": "Phạm Thu Hà",
+              "due": "12/11",
+              "dueTone": "success",
+              "prob": 100,
+              "tag": "Inbound"
+            },
+            {
+              "company": "Gốm Bát Tràng Hưng Thịnh",
+              "deal": "POS + kho",
+              "value": "88.000.000₫",
+              "owner": "Lê Hoàng Nam",
+              "due": "18/11",
+              "dueTone": "success",
+              "prob": 100,
+              "tag": "Zalo"
+            },
+            {
+              "company": "Spa Lá Sen",
+              "deal": "Lịch hẹn + hội viên",
+              "value": "72.000.000₫",
+              "owner": "Nguyễn Bảo Ngọc",
+              "due": "21/11",
+              "dueTone": "success",
+              "prob": 100,
+              "tag": "Facebook"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

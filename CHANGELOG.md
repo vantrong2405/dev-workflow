@@ -8,8 +8,43 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Real pictures instead of emoji: a stock photo library (`public/photos`, about 600 Pexels photos with source ids), real OpenStreetMap maps, 32 face crops, and an `image` field on every block that showed an emoji; kits use photos, monogram tiles and icons, never emoji. Pages bind `<img>` to the data, so refilling swaps the photo. Tools: `tools/photo.py`, `tools/map.py`.
+- Original brand logos: `workspace.logo` with geometric marks (`logo-marks.mjs`) and a wordmark, replacing icon-in-a-square placeholders in every shell.
+- Eight new mockup kits as real HTML (10 in total): `flight` (Cánh Én: search, fare calendar, fares, passengers, seat map, payment, e-ticket with QR and barcode, my trips), `hotel` (Mây Stay), `food` (Ăn Là Mê: menu, dish options, tracking with map), `learn` (Học Hay: syllabus, lesson player, certificate), `crm` (Khách Quý: kanban pipeline, timeline), `helpdesk` (Hỗ Trợ Nhanh: SLA inbox, ticket thread), `project` (Nhịp: board, gantt roadmap, burndown) and `hr` (Nhân Hòa: directory, leave, timesheet, payroll, org chart). New block packs `travel`, `consumer`, `work`, `project`.
+- `remix-kit.mjs`: list the kits, pick one and export it with a new `--app` name, `--theme`, `--look`, `--mode`, `--font`, `--shell`, `--sidebar`, or write only the changed JSON (`--json`).
+- Every theme now has a dark mode: themes without a designed night set get one derived from the accent hue, contrast fitted to 4.5:1.
+- Market shell is configurable (logo icon, optional promo, search and cart, inline menu, custom header actions, footer blurb), so non-shop sites (travel, learning) reuse it. Sidebar items with `href` are real links in exported kits.
+- **Visualize** page (`docs/visualize.html`, replaces Kho Mockup): one large card per screen that opens the live HTML page; each kit's `index.html` is now a grid of live screens with a theme/look/dark toolbar that updates every screen; `?theme=&look=&mode=dark` URL parameters; Phong cách cards open live. `build-docs.mjs` (preview folder): one command rebuilds `docs/kits/`, every preview image and the Visualize, Kho bộ màu and Phong cách pages from the current kits, so the site never mixes old and new UI. Removed the old single-screen Kho Mộc samples and `gallery-config.mjs`.
+- Mockup kits (`skills/vibe/preview/kits/`): detailed screens by domain as **real HTML** (`export-kit.mjs`:
+  one page per screen, themes with dark mode, offline, no build step) built from a block library, with `shop` and
+  `expense` so far. Rebuilt in the product's own framework; never written into its `src`. The `expense` kit is an original
+  personal-finance app (icon rail, balance hero, budget jars, goals, spending heatmap, day-grouped transactions) that only borrows the
+  spirit of a compact finance dashboard; themes `fin-*` (11, each with a dark mode) and `workspace.style: dense`.
+- `shop` kit rebuilt as a 12-screen online marketplace with its own identity (`workspace.style: market`): 16 marketplace blocks,
+  emoji product pictures, indigo `market-indigo` theme, and `href` links between pages so the exported HTML is a clickable prototype.
+- Exported kit pages are data templates: `data-bind`, `data-each`/`data-item`, `data-progress`, `data-tone-from` mark every
+  text, row and bar that comes from the data; `data/<screen>.json` holds the sample data and `Kit.render(data)` refills
+  a page from any JSON of that shape.
+- Looks (`workspace.look`: classic, soft, glass, flat, neon, editorial) and seven more `fin-*` themes generated from one
+  main color in the reference app's token structure, each with a dark mode. Exported HTML kits switch theme, look and
+  dark mode live. Gallery: `docs/styles.html`.
+- `/ak:vibe` fullstack flow: `vibe-db` (database design), `vibe-core` (`frontend/` Next.js + Tailwind and
+  `backend/` NestJS + Prisma + PostgreSQL starters organized by layer, tests in a separate `test/` tree),
+  `vibe-poc` (real API and database with fixed data, user approval before logic) and `vibe-live`
+  (OpenSpec scenarios, test first, API contract unchanged). Conventions: `references/vibe-fullstack.md`,
+  `vibe-backend.md`, `vibe-frontend.md`.
+- `vibe-render`: contact sheets (several screens of one design direction in one image, plus a comparison
+  of 3-5 directions) and an image-model prompt format.
+- `workspace.shell` option for the menu layout (sidebar, icon rail, top nav). A setting only; no gallery.
+- Kho bộ màu (`docs/palettes.html`): 24 calm palettes, 9 curated from Happy Hues, Flexoki, Catppuccin,
+  Nord and Rosé Pine with designer-style notes, 12 from tweakcn, 3 from Radix. Contrast fixes change
+  lightness only and are logged.
+
 ### Changed
 
+- Docs catalog refactor: the workflow section is now a static diagram with seven stages (no autoplay, no sliding text). Skills open in place instead of stacked popups on `catalog.html`, `vibe.html` and `vibe-specs.html`; links to `#skill-…` open the skill where it is. G0–G9 and the UI-bug example are two tabs. Nav order matches page order and links Visualize/Phong cách.
 - UI bug intake prepares test data and a Unicode click-by-click reproduction for the user before G5.
 - Routine delivery verifies cited JUnit results, every declared UI case, and current Redteam inputs.
 - Added `:redteam` before build. G4 blocks on open findings or review evidence for a different plan revision.

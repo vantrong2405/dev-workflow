@@ -1,0 +1,181 @@
+{
+  "app": "Mây Stay",
+  "blocks": [
+    {
+      "block": "banner",
+      "tone": "success",
+      "icon": "Percent",
+      "title": "Tuần lễ ưu đãi cuối năm",
+      "description": "Giảm đến 40% tại hơn 2.000 chỗ nghỉ. Áp dụng đến hết 31/12/2026.",
+      "action": "Xem điều kiện",
+      "effect": {
+        "kind": "ui-waves"
+      }
+    },
+    {
+      "block": "vouchers",
+      "title": "Mã giảm giá của bạn",
+      "items": [
+        {
+          "value": "Giảm 150.000₫",
+          "condition": "Đơn từ 1.500.000₫, mọi chỗ nghỉ",
+          "expires": "HSD 31/12/2026",
+          "action": "Dùng ngay",
+          "tag": "MAYSTAY10"
+        },
+        {
+          "value": "Giảm 12%",
+          "condition": "Ở từ 3 đêm trở lên",
+          "expires": "HSD 15/01/2027",
+          "action": "Dùng ngay",
+          "tag": "DEMDAI"
+        },
+        {
+          "value": "Giảm 200.000₫",
+          "condition": "Nhận phòng thứ Sáu hoặc thứ Bảy",
+          "expires": "HSD 28/02/2027",
+          "action": "Dùng ngay",
+          "tag": "CUOITUAN"
+        }
+      ]
+    },
+    {
+      "block": "ho-stays",
+      "title": "Giá tốt nhất tuần này",
+      "link": "Xem tất cả",
+      "layout": "grid",
+      "columns": 3,
+      "items": [
+        {
+          "name": "Nhà Gỗ Cà Phê Homestay",
+          "type": "Homestay",
+          "stars": 3,
+          "rating": "9,5",
+          "ratingLabel": "Xuất sắc",
+          "reviews": "418 đánh giá",
+          "location": "Phường 9, Đà Lạt",
+          "distance": "Cách trung tâm 3,2 km",
+          "amenities": [
+            "Bếp chung",
+            "Sân vườn",
+            "Cà phê miễn phí"
+          ],
+          "freeCancel": "Miễn phí hủy phòng",
+          "left": "Còn 2 phòng",
+          "price": "720.000₫",
+          "oldPrice": "850.000₫",
+          "discount": "-15%",
+          "unit": "/ đêm",
+          "note": "Đã gồm thuế và phí",
+          "image": "homestay/homestay-03.webp",
+          "tone": "warning",
+          "href": "ho-property"
+        },
+        {
+          "name": "Đồi Thông Retreat & Spa",
+          "type": "Resort",
+          "stars": 4,
+          "rating": "9,2",
+          "ratingLabel": "Tuyệt vời",
+          "reviews": "1.284 đánh giá",
+          "location": "Phường 3, Đà Lạt",
+          "distance": "Cách chợ 1,8 km",
+          "amenities": [
+            "Hồ bơi nước nóng",
+            "Bữa sáng",
+            "Spa"
+          ],
+          "freeCancel": "Miễn phí hủy phòng",
+          "tag": "Ưu đãi cuối tuần",
+          "left": "Còn 3 phòng",
+          "price": "1.680.000₫",
+          "oldPrice": "1.950.000₫",
+          "discount": "-14%",
+          "unit": "/ đêm",
+          "note": "Đã gồm thuế và phí",
+          "image": "pool/pool-05.webp",
+          "tone": "success",
+          "href": "ho-property"
+        },
+        {
+          "name": "Biển Xanh Beach Resort",
+          "type": "Resort",
+          "stars": 4,
+          "rating": "8,8",
+          "ratingLabel": "Rất tốt",
+          "reviews": "1.102 đánh giá",
+          "location": "Bãi Dài, Phú Quốc",
+          "freeCancel": "Miễn phí hủy phòng",
+          "tag": "Giảm sâu",
+          "left": "Còn 4 phòng",
+          "price": "1.890.000₫",
+          "oldPrice": "2.650.000₫",
+          "discount": "-29%",
+          "unit": "/ đêm",
+          "note": "Đã gồm thuế và phí",
+          "image": "resort/resort-02.webp",
+          "tone": "chart",
+          "href": "ho-property"
+        },
+        {
+          "name": "Phố Cổ Homestay",
+          "type": "Homestay",
+          "stars": 3,
+          "rating": "9,3",
+          "ratingLabel": "Xuất sắc",
+          "reviews": "287 đánh giá",
+          "location": "Cẩm Phô, Hội An",
+          "freeCancel": "Miễn phí hủy phòng",
+          "price": "780.000₫",
+          "oldPrice": "980.000₫",
+          "discount": "-20%",
+          "unit": "/ đêm",
+          "note": "Đã gồm thuế và phí",
+          "image": "homestay/homestay-04.webp",
+          "tone": "warning",
+          "href": "ho-property"
+        },
+        {
+          "name": "Núi Mây Lodge",
+          "type": "Lodge",
+          "stars": 3,
+          "rating": "9,0",
+          "ratingLabel": "Tuyệt vời",
+          "reviews": "176 đánh giá",
+          "location": "Sa Pa, Lào Cai",
+          "freeCancel": "Miễn phí hủy phòng",
+          "price": "650.000₫",
+          "oldPrice": "820.000₫",
+          "discount": "-21%",
+          "unit": "/ đêm",
+          "note": "Đã gồm thuế và phí",
+          "image": "mountain-lodge/lodge-02.webp",
+          "tone": "neutral",
+          "href": "ho-property"
+        },
+        {
+          "name": "Thung Lũng Hoa Villa",
+          "type": "Villa",
+          "stars": 5,
+          "rating": "9,0",
+          "ratingLabel": "Tuyệt vời",
+          "reviews": "536 đánh giá",
+          "location": "Đường Hồ Tùng Mậu, Đà Lạt",
+          "distance": "Cách trung tâm 5 km",
+          "amenities": [
+            "Hồ bơi riêng",
+            "Bếp BBQ",
+            "View đồi"
+          ],
+          "freeCancel": "Miễn phí hủy phòng",
+          "price": "3.250.000₫",
+          "unit": "/ đêm",
+          "note": "Đã gồm thuế và phí",
+          "image": "mountain-lodge/lodge-01.webp",
+          "tone": "accent",
+          "href": "ho-property"
+        }
+      ]
+    }
+  ]
+}

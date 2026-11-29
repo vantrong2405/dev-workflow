@@ -1,0 +1,88 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "pj-toolbar",
+      "title": "Khảo sát khách hàng Q1",
+      "code": "KS",
+      "sprint": "Chưa có sprint",
+      "views": [
+        {
+          "label": "Tổng quan",
+          "icon": "LayoutDashboard",
+          "href": "nh-overview"
+        },
+        {
+          "label": "Bảng",
+          "icon": "SquareKanban",
+          "href": "nh-board",
+          "current": true
+        },
+        {
+          "label": "Backlog",
+          "icon": "ListTodo",
+          "href": "nh-backlog"
+        },
+        {
+          "label": "Lộ trình",
+          "icon": "Route",
+          "href": "nh-roadmap"
+        },
+        {
+          "label": "Báo cáo",
+          "icon": "ChartColumn",
+          "href": "nh-report"
+        }
+      ],
+      "people": [
+        {
+          "initials": "LA",
+          "hue": "violet"
+        }
+      ],
+      "action": {
+        "label": "Tạo công việc",
+        "icon": "Plus"
+      }
+    },
+    {
+      "block": "empty",
+      "icon": "Rocket",
+      "title": "Dự án này chưa có công việc nào",
+      "description": "Tạo công việc đầu tiên, nhập từ tệp CSV hoặc bắt đầu bằng mẫu sprint 2 tuần. Bảng sẽ tự chia cột Backlog, Đang làm, Review và Xong.",
+      "action": "Tạo công việc đầu tiên",
+      "effect": {
+        "kind": "ui-empty-box"
+      }
+    },
+    {
+      "block": "pj-board",
+      "columns": [
+        {
+          "title": "Backlog",
+          "empty": "Chưa có công việc. Thêm ý tưởng hoặc yêu cầu vào đây.",
+          "add": "Thêm công việc",
+          "cards": []
+        },
+        {
+          "title": "Đang làm",
+          "tone": "accent",
+          "empty": "Kéo công việc vào để bắt đầu.",
+          "cards": []
+        },
+        {
+          "title": "Review",
+          "tone": "warning",
+          "empty": "Công việc chờ duyệt sẽ xuất hiện ở đây.",
+          "cards": []
+        },
+        {
+          "title": "Xong",
+          "tone": "success",
+          "empty": "Chưa có công việc hoàn thành.",
+          "cards": []
+        }
+      ]
+    }
+  ]
+}

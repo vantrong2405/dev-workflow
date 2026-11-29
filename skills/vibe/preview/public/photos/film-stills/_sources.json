@@ -1,0 +1,20 @@
+[
+  {
+    "file": "film-stills/tan-so-cuoi-cung.webp",
+    "set": "film-stills",
+    "source": "OpenAI ImageGen (built-in)",
+    "description": "Original film still of a fictional Vietnamese coastal city at night, with a radio tower and a character on a balcony."
+  },
+  {
+    "file": "film-stills/rap-hung.webp",
+    "set": "film-stills",
+    "source": "OpenAI ImageGen (built-in)",
+    "description": "Original still of a fictional small cinema with red seats and amber aisle lights."
+  },
+  {
+    "file": "film-stills/tan-so-cuoi-cung.webm",
+    "set": "film-stills",
+    "source": "Original offline demo composed from the generated film still and synthesized audio.",
+    "description": "12-second excerpt for the Bản Chiếu prototype."
+  }
+]

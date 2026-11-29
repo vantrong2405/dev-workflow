@@ -1,0 +1,264 @@
+{
+  "app": "Học Hay",
+  "blocks": [
+    {
+      "block": "crumbs",
+      "items": [
+        "Học Hay",
+        "Khám phá",
+        "Lập trình"
+      ]
+    },
+    {
+      "block": "heading",
+      "title": "Khóa học Lập trình",
+      "description": "236 khóa học, cập nhật mỗi tuần"
+    },
+    {
+      "block": "chips",
+      "items": [
+        "Tất cả",
+        "Python",
+        "JavaScript",
+        "Web",
+        "Dữ liệu",
+        "Di động",
+        "Cơ sở dữ liệu",
+        "Game"
+      ],
+      "active": 1
+    },
+    {
+      "block": "sortbar",
+      "label": "Sắp xếp",
+      "items": [
+        "Phù hợp nhất",
+        "Phổ biến",
+        "Mới nhất",
+        "Học phí"
+      ],
+      "active": 0,
+      "page": "1/20"
+    },
+    {
+      "block": "row",
+      "widths": "1:3",
+      "children": [
+        {
+          "block": "facets",
+          "groups": [
+            {
+              "title": "Trình độ",
+              "options": [
+                {
+                  "label": "Cơ bản",
+                  "count": 112,
+                  "checked": true
+                },
+                {
+                  "label": "Trung cấp",
+                  "count": 84
+                },
+                {
+                  "label": "Nâng cao",
+                  "count": 40
+                }
+              ]
+            },
+            {
+              "title": "Thời lượng",
+              "options": [
+                {
+                  "label": "Dưới 5 giờ",
+                  "count": 38
+                },
+                {
+                  "label": "5 - 20 giờ",
+                  "count": 96,
+                  "checked": true
+                },
+                {
+                  "label": "Trên 20 giờ",
+                  "count": 102
+                }
+              ]
+            },
+            {
+              "title": "Đánh giá",
+              "options": [
+                {
+                  "label": "Từ 4,5 sao",
+                  "count": 180,
+                  "checked": true
+                },
+                {
+                  "label": "Từ 4,0 sao",
+                  "count": 224
+                }
+              ]
+            },
+            {
+              "title": "Ngôn ngữ",
+              "options": [
+                {
+                  "label": "Tiếng Việt",
+                  "count": 198
+                },
+                {
+                  "label": "Có phụ đề tiếng Việt",
+                  "count": 38
+                }
+              ]
+            }
+          ],
+          "price": {
+            "title": "Học phí",
+            "min": "₫ TỪ",
+            "max": "₫ ĐẾN",
+            "from": 5,
+            "to": 60
+          }
+        },
+        {
+          "block": "ln-courses",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Lập trình Python từ con số 0",
+              "instructor": "Nguyễn Thanh Hà",
+              "image": "course-coding/course-coding-01.webp",
+              "tone": "success",
+              "level": "Cơ bản",
+              "duration": "32 giờ",
+              "lessons": "148 bài",
+              "rating": 4.8,
+              "reviews": "(12,4k)",
+              "students": "58k học viên",
+              "price": "399.000₫",
+              "oldPrice": "799.000₫",
+              "tag": "Bán chạy",
+              "href": "ln-course"
+            },
+            {
+              "title": "Machine Learning cơ bản với Python",
+              "instructor": "Nguyễn Thanh Hà",
+              "image": "course-data/course-data-03.webp",
+              "tone": "chart",
+              "level": "Nâng cao",
+              "duration": "40 giờ",
+              "lessons": "160 bài",
+              "rating": 4.8,
+              "reviews": "(4,6k)",
+              "students": "19k học viên",
+              "price": "699.000₫",
+              "oldPrice": "1.290.000₫",
+              "href": "ln-course"
+            },
+            {
+              "title": "JavaScript hiện đại từ đầu",
+              "instructor": "Vũ Đức Thịnh",
+              "image": "course-coding/course-coding-03.webp",
+              "tone": "warning",
+              "level": "Cơ bản",
+              "duration": "28 giờ",
+              "lessons": "132 bài",
+              "rating": 4.7,
+              "reviews": "(8,2k)",
+              "students": "36k học viên",
+              "price": "379.000₫",
+              "oldPrice": "750.000₫",
+              "href": "ln-course"
+            },
+            {
+              "title": "Xây dựng web với Flask",
+              "instructor": "Nguyễn Thanh Hà",
+              "image": "course-coding/course-coding-02.webp",
+              "tone": "chart",
+              "level": "Trung cấp",
+              "duration": "14 giờ",
+              "lessons": "68 bài",
+              "rating": 4.7,
+              "reviews": "(3,1k)",
+              "students": "15k học viên",
+              "price": "329.000₫",
+              "href": "ln-course"
+            },
+            {
+              "title": "SQL cho người mới bắt đầu",
+              "instructor": "Phạm Thu Trang",
+              "image": "course-data/course-data-01.webp",
+              "tone": "accent",
+              "level": "Cơ bản",
+              "duration": "12 giờ",
+              "lessons": "58 bài",
+              "rating": 4.8,
+              "reviews": "(5,7k)",
+              "students": "26k học viên",
+              "price": "249.000₫",
+              "oldPrice": "490.000₫",
+              "href": "ln-course"
+            },
+            {
+              "title": "Git và GitHub trong 1 ngày",
+              "instructor": "Vũ Đức Thịnh",
+              "image": "course-coding/course-coding-04.webp",
+              "tone": "success",
+              "level": "Cơ bản",
+              "duration": "4 giờ",
+              "lessons": "22 bài",
+              "rating": 4.6,
+              "reviews": "(2,4k)",
+              "students": "14k học viên",
+              "price": "99.000₫",
+              "tag": "Mới",
+              "href": "ln-course"
+            },
+            {
+              "title": "Cấu trúc dữ liệu và giải thuật",
+              "instructor": "Lê Hải Đăng",
+              "image": "course-coding/course-coding-05.webp",
+              "tone": "chart",
+              "level": "Nâng cao",
+              "duration": "36 giờ",
+              "lessons": "150 bài",
+              "rating": 4.9,
+              "reviews": "(3,3k)",
+              "students": "11k học viên",
+              "price": "599.000₫",
+              "oldPrice": "990.000₫",
+              "href": "ln-course"
+            },
+            {
+              "title": "Lập trình ứng dụng di động Flutter",
+              "instructor": "Trương Gia Bảo",
+              "image": "course-data/course-data-04.webp",
+              "tone": "accent",
+              "level": "Trung cấp",
+              "duration": "26 giờ",
+              "lessons": "118 bài",
+              "rating": 4.6,
+              "reviews": "(2,0k)",
+              "students": "9k học viên",
+              "price": "459.000₫",
+              "href": "ln-course"
+            },
+            {
+              "title": "Kiểm thử phần mềm căn bản",
+              "instructor": "Hoàng Ngọc Mai",
+              "image": "course-data/course-data-05.webp",
+              "tone": "success",
+              "level": "Cơ bản",
+              "duration": "10 giờ",
+              "lessons": "50 bài",
+              "rating": 4.5,
+              "reviews": "(1,2k)",
+              "students": "6k học viên",
+              "price": "199.000₫",
+              "href": "ln-course"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

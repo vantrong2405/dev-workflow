@@ -1,0 +1,42 @@
+[
+ {
+  "file": "breakfast-buffet/buffet-01.webp",
+  "set": "breakfast-buffet",
+  "pexels": 20661407,
+  "url": "https://www.pexels.com/photo/20661407/",
+  "w": 1200,
+  "h": 1600
+ },
+ {
+  "file": "breakfast-buffet/buffet-02.webp",
+  "set": "breakfast-buffet",
+  "pexels": 29086305,
+  "url": "https://www.pexels.com/photo/29086305/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "breakfast-buffet/buffet-06.webp",
+  "set": "breakfast-buffet",
+  "pexels": 13871284,
+  "url": "https://www.pexels.com/photo/13871284/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "breakfast-buffet/buffet-07.webp",
+  "set": "breakfast-buffet",
+  "pexels": 29410671,
+  "url": "https://www.pexels.com/photo/29410671/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "breakfast-buffet/buffet-08.webp",
+  "set": "breakfast-buffet",
+  "pexels": 17598964,
+  "url": "https://www.pexels.com/photo/17598964/",
+  "w": 1200,
+  "h": 795
+ }
+]

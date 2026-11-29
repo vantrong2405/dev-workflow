@@ -1,0 +1,81 @@
+{
+  "theme": "violet-bloom",
+  "mode": "light",
+  "font": "Lexend",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "ln-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "file": "ln-home.html"
+    },
+    {
+      "id": "ln-catalog",
+      "label": "Danh sách khóa học",
+      "acceptance": [
+        "AC-02"
+      ],
+      "file": "ln-catalog.html"
+    },
+    {
+      "id": "ln-course",
+      "label": "Chi tiết khóa học",
+      "acceptance": [
+        "AC-03"
+      ],
+      "file": "ln-course.html"
+    },
+    {
+      "id": "ln-lesson",
+      "label": "Học bài",
+      "acceptance": [
+        "AC-04"
+      ],
+      "file": "ln-lesson.html"
+    },
+    {
+      "id": "ln-my",
+      "label": "Học tập của tôi",
+      "acceptance": [
+        "AC-05"
+      ],
+      "file": "ln-my.html"
+    },
+    {
+      "id": "ln-checkout",
+      "label": "Thanh toán",
+      "acceptance": [
+        "AC-06"
+      ],
+      "file": "ln-checkout.html"
+    },
+    {
+      "id": "ln-certificate",
+      "label": "Chứng chỉ",
+      "acceptance": [
+        "AC-07"
+      ],
+      "file": "ln-certificate.html"
+    },
+    {
+      "id": "ln-instructor",
+      "label": "Giảng viên",
+      "acceptance": [
+        "AC-08"
+      ],
+      "file": "ln-instructor.html"
+    },
+    {
+      "id": "ln-empty",
+      "label": "Chưa có khóa học",
+      "acceptance": [
+        "AC-09"
+      ],
+      "file": "ln-empty.html"
+    }
+  ]
+}

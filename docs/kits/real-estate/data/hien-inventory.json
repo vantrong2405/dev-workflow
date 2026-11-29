@@ -1,0 +1,100 @@
+{
+  "app": "Hiên Nhà",
+  "blocks": [
+    {
+      "block": "lst-inventory",
+      "style": "property",
+      "title": "Nhà đang mở bán",
+      "description": "Xem hình ảnh, diện tích và mức giá của từng căn trước khi hẹn tham quan.",
+      "lead": true,
+      "items": [
+        {
+          "title": "Biệt thự An Viên",
+          "subtitle": "Hòa Hải, Ngũ Hành Sơn",
+          "tag": "Biệt thự",
+          "image": "hien-homes/villa.webp",
+          "price": "12,8 tỷ ₫",
+          "facts": [
+            {
+              "label": "Diện tích",
+              "value": "240 m²",
+              "icon": "Layers"
+            },
+            {
+              "label": "Phòng ngủ",
+              "value": "4",
+              "icon": "BedDouble"
+            },
+            {
+              "label": "Hướng",
+              "value": "Đông Nam",
+              "icon": "Compass"
+            }
+          ],
+          "href": "hien-an-vien"
+        },
+        {
+          "title": "Căn hộ Sông Hàn",
+          "subtitle": "An Hải, Sơn Trà",
+          "tag": "Căn hộ",
+          "image": "hien-homes/apartment.webp",
+          "price": "4,65 tỷ ₫",
+          "facts": [
+            {
+              "label": "Diện tích",
+              "value": "86 m²",
+              "icon": "Layers"
+            },
+            {
+              "label": "Phòng ngủ",
+              "value": "2",
+              "icon": "BedDouble"
+            },
+            {
+              "label": "Hướng",
+              "value": "Đông",
+              "icon": "Compass"
+            }
+          ],
+          "href": "hien-song-han"
+        },
+        {
+          "title": "Nhà phố Gạch Nung",
+          "subtitle": "Hòa Cường, Hải Châu",
+          "tag": "Nhà phố",
+          "image": "hien-homes/townhouse.webp",
+          "price": "6,9 tỷ ₫",
+          "facts": [
+            {
+              "label": "Diện tích",
+              "value": "105 m²",
+              "icon": "Layers"
+            },
+            {
+              "label": "Phòng ngủ",
+              "value": "3",
+              "icon": "BedDouble"
+            },
+            {
+              "label": "Hướng",
+              "value": "Nam",
+              "icon": "Compass"
+            }
+          ],
+          "href": "hien-gach-nung"
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "CalendarDays",
+      "title": "Muốn xem tận nơi?",
+      "description": "Chọn căn nhà và khung giờ, chúng tôi đưa bạn đi xem không gian và khu vực xung quanh.",
+      "action": "Đặt lịch xem",
+      "effect": {
+        "kind": "ui-waves"
+      }
+    }
+  ]
+}

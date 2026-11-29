@@ -1,0 +1,19 @@
+{
+  "app": "Mạch Phố",
+  "blocks": [
+    {
+      "block": "press-list",
+      "title": "Đời sống",
+      "items": [
+        {
+          "title": "Từ hạt đến ly ở một xưởng rang nhỏ",
+          "desk": "Đời sống",
+          "summary": "Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.",
+          "time": "26/11/2026 · 5 phút đọc",
+          "image": "coffee/coffee-06.webp",
+          "href": "news-coffee"
+        }
+      ]
+    }
+  ]
+}

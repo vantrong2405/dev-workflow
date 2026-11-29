@@ -1,0 +1,57 @@
+{
+  "theme": "fin-orange",
+  "mode": "light",
+  "font": "Be Vietnam Pro",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "rh-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "file": "rh-home.html"
+    },
+    {
+      "id": "rh-lich",
+      "label": "Lịch chiếu",
+      "acceptance": [
+        "AC-02"
+      ],
+      "file": "rh-lich.html"
+    },
+    {
+      "id": "rh-ghe",
+      "label": "Chọn ghế",
+      "acceptance": [
+        "AC-03"
+      ],
+      "file": "rh-ghe.html"
+    },
+    {
+      "id": "rh-ve",
+      "label": "Xem vé mẫu",
+      "acceptance": [
+        "AC-04"
+      ],
+      "file": "rh-ve.html"
+    },
+    {
+      "id": "rh-rap",
+      "label": "Về rạp",
+      "acceptance": [
+        "AC-05"
+      ],
+      "file": "rh-rap.html"
+    },
+    {
+      "id": "rh-het-ve",
+      "label": "Suất đã hết vé",
+      "acceptance": [
+        "AC-06"
+      ],
+      "file": "rh-het-ve.html"
+    }
+  ]
+}

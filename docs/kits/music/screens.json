@@ -1,0 +1,63 @@
+{
+  "theme": "fin-teal",
+  "mode": "dark",
+  "font": "Inter",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "mu-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Trang chủ",
+      "file": "mu-home.html"
+    },
+    {
+      "id": "mu-discover",
+      "label": "Khám phá",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Khám phá",
+      "file": "mu-discover.html"
+    },
+    {
+      "id": "mu-playlist",
+      "label": "Sài Gòn sau 10 giờ",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Danh sách phát",
+      "file": "mu-playlist.html"
+    },
+    {
+      "id": "mu-album",
+      "label": "Chạm vào sương",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Khám phá",
+      "file": "mu-album.html"
+    },
+    {
+      "id": "mu-player",
+      "label": "Qua ô cửa sổ",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Khám phá",
+      "file": "mu-player.html"
+    },
+    {
+      "id": "mu-library",
+      "label": "Thư viện trống",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Thư viện",
+      "file": "mu-library.html"
+    }
+  ]
+}

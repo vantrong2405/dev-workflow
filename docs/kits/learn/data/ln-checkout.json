@@ -1,0 +1,154 @@
+{
+  "app": "Học Hay",
+  "blocks": [
+    {
+      "block": "steps",
+      "items": [
+        "Giỏ hàng",
+        "Thanh toán",
+        "Hoàn tất"
+      ],
+      "current": 1
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "fields",
+          "title": "Thông tin thanh toán",
+          "description": "Hóa đơn sẽ được gửi tới email này.",
+          "columns": 2,
+          "fields": [
+            {
+              "label": "Họ và tên",
+              "kind": "input",
+              "value": "Nguyễn Minh An"
+            },
+            {
+              "label": "Email",
+              "kind": "input",
+              "value": "minh.an@example.com"
+            },
+            {
+              "label": "Số điện thoại",
+              "kind": "input",
+              "value": "0903 123 456"
+            },
+            {
+              "label": "Quốc gia",
+              "kind": "select",
+              "value": "Việt Nam",
+              "options": [
+                "Việt Nam",
+                "Singapore",
+                "Hoa Kỳ"
+              ]
+            },
+            {
+              "label": "Mã giảm giá",
+              "kind": "input",
+              "value": "HOCHAY20",
+              "hint": "Đã áp dụng giảm 20.000₫",
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": "summary",
+          "title": "Tóm tắt đơn hàng",
+          "rows": [
+            {
+              "label": "Python từ con số 0",
+              "value": "399.000₫"
+            },
+            {
+              "label": "Giảm giá HOCHAY20",
+              "value": "-20.000₫",
+              "tone": "success"
+            },
+            {
+              "label": "Thuế VAT (đã gồm)",
+              "value": "0₫"
+            },
+            {
+              "label": "Tổng cộng",
+              "value": "379.000₫",
+              "strong": true
+            }
+          ],
+          "coupon": "HOCHAY20",
+          "note": "Hoàn tiền trong 14 ngày nếu chưa hài lòng.",
+          "cta": "Thanh toán 379.000₫"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "payment",
+          "title": "Phương thức thanh toán",
+          "items": [
+            {
+              "label": "Thẻ quốc tế",
+              "hint": "Visa, Mastercard, JCB",
+              "icon": "CreditCard",
+              "selected": true
+            },
+            {
+              "label": "Ví điện tử",
+              "hint": "MeoPay, ZaloPay",
+              "icon": "Wallet"
+            },
+            {
+              "label": "Chuyển khoản QR",
+              "hint": "Xác nhận trong 2 phút",
+              "icon": "QrCode"
+            },
+            {
+              "label": "Mua trả góp 0%",
+              "hint": "Thẻ tín dụng, từ 3 tháng",
+              "icon": "CalendarClock"
+            }
+          ]
+        },
+        {
+          "block": "banner",
+          "tone": "success",
+          "icon": "ShieldCheck",
+          "title": "Thanh toán an toàn",
+          "description": "Thông tin thẻ được mã hóa và không lưu trên hệ thống Học Hay.",
+          "effect": {
+            "kind": "ui-lock"
+          }
+        }
+      ]
+    },
+    {
+      "block": "ln-courses",
+      "title": "Khóa học trong đơn",
+      "layout": "list",
+      "columns": 2,
+      "items": [
+        {
+          "title": "Lập trình Python từ con số 0",
+          "instructor": "Nguyễn Thanh Hà",
+          "image": "course-coding/course-coding-01.webp",
+          "tone": "success",
+          "level": "Cơ bản",
+          "duration": "32 giờ",
+          "lessons": "148 bài",
+          "rating": 4.8,
+          "reviews": "(12,4k)",
+          "students": "58k học viên",
+          "price": "399.000₫",
+          "oldPrice": "799.000₫",
+          "tag": "Bán chạy",
+          "href": "ln-course"
+        }
+      ]
+    }
+  ]
+}

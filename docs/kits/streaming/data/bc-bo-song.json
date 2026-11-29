@@ -1,0 +1,33 @@
+{
+  "app": "Bản Chiếu",
+  "blocks": [
+    {
+      "block": "me-detail",
+      "id": "be-song-thang-ba",
+      "title": "Bờ sông tháng ba",
+      "image": "hoi-an/river-01.webp",
+      "synopsis": "Sau nhiều năm xa nhà, An trở về mở lại tiệm ảnh ven sông và tìm thấy một cuộn phim chưa tráng mang tên mẹ.",
+      "meta": "Tâm lý · 88 phút · 2026",
+      "category": "Tâm lý",
+      "facts": [
+        {
+          "label": "Đạo diễn",
+          "value": "Đỗ Cẩm Tú"
+        },
+        {
+          "label": "Ngôn ngữ",
+          "value": "Tiếng Việt"
+        },
+        {
+          "label": "Phân loại",
+          "value": "T13"
+        }
+      ],
+      "primary": {
+        "label": "Xem bộ sưu tập",
+        "href": "bc-kham-pha"
+      },
+      "save": true
+    }
+  ]
+}

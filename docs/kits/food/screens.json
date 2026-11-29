@@ -1,0 +1,81 @@
+{
+  "theme": "flexoki-orange",
+  "mode": "light",
+  "font": "Nunito",
+  "shell": "top-nav",
+  "style": "market",
+  "screens": [
+    {
+      "id": "fd-home",
+      "label": "Trang chủ",
+      "acceptance": [
+        "AC-01"
+      ],
+      "file": "fd-home.html"
+    },
+    {
+      "id": "fd-restaurant",
+      "label": "Trang quán",
+      "acceptance": [
+        "AC-02"
+      ],
+      "file": "fd-restaurant.html"
+    },
+    {
+      "id": "fd-dish",
+      "label": "Tùy chọn món",
+      "acceptance": [
+        "AC-03"
+      ],
+      "file": "fd-dish.html"
+    },
+    {
+      "id": "fd-checkout",
+      "label": "Giỏ hàng & thanh toán",
+      "acceptance": [
+        "AC-04"
+      ],
+      "file": "fd-checkout.html"
+    },
+    {
+      "id": "fd-tracking",
+      "label": "Theo dõi đơn",
+      "acceptance": [
+        "AC-05"
+      ],
+      "file": "fd-tracking.html"
+    },
+    {
+      "id": "fd-orders",
+      "label": "Lịch sử đơn",
+      "acceptance": [
+        "AC-06"
+      ],
+      "file": "fd-orders.html"
+    },
+    {
+      "id": "fd-promos",
+      "label": "Ưu đãi",
+      "acceptance": [
+        "AC-07"
+      ],
+      "file": "fd-promos.html"
+    },
+    {
+      "id": "fd-search",
+      "label": "Kết quả tìm kiếm",
+      "acceptance": [
+        "AC-08"
+      ],
+      "file": "fd-search.html"
+    },
+    {
+      "id": "fd-cart-empty",
+      "label": "Giỏ hàng trống",
+      "acceptance": [
+        "AC-09"
+      ],
+      "file": "fd-cart-empty.html"
+    }
+  ]
+}

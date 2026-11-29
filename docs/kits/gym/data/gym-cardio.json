@@ -1,0 +1,42 @@
+{
+  "app": "Lực Studio",
+  "blocks": [
+    {
+      "block": "heading",
+      "title": "Cardio theo nhịp",
+      "description": "Lớp cardio theo trạm với các khoảng nghỉ ngắn giữa lượt."
+    },
+    {
+      "block": "kv",
+      "title": "Chi tiết buổi tập",
+      "items": [
+        {
+          "label": "Giờ tập",
+          "value": "07/12 · 12:15 · 35 phút"
+        },
+        {
+          "label": "Địa điểm",
+          "value": "Studio 2 · Tầng 1"
+        },
+        {
+          "label": "Huấn luyện viên",
+          "value": "HLV Minh Quân"
+        },
+        {
+          "label": "Cấp độ",
+          "value": "Từ cơ bản"
+        }
+      ]
+    },
+    {
+      "block": "care-notice",
+      "title": "Giữ chỗ buổi tập",
+      "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
+      "icon": "CalendarDays",
+      "action": {
+        "label": "Xem xác nhận",
+        "href": "gym-cardio-confirmed"
+      }
+    }
+  ]
+}

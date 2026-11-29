@@ -1,0 +1,140 @@
+{
+  "app": "Ăn Là Mê",
+  "blocks": [
+    {
+      "block": "empty",
+      "icon": "ShoppingBag",
+      "title": "Giỏ hàng đang trống",
+      "description": "Bạn chưa chọn món nào. Khám phá quán ngon gần bạn và đặt một bữa thật ngon.",
+      "action": "Khám phá quán ngon",
+      "effect": {
+        "kind": "ui-empty-box"
+      }
+    },
+    {
+      "block": "fd-restaurants",
+      "title": "Gợi ý cho bữa này",
+      "link": "Xem tất cả",
+      "columns": 4,
+      "items": [
+        {
+          "name": "Bánh Mì Lò Củi Hẻm 21",
+          "cuisine": "Bánh mì · Xôi",
+          "image": "banh-mi/banh-mi-04.webp",
+          "tone": "warning",
+          "rating": 4.9,
+          "reviews": "(5,2k)",
+          "eta": "10 phút",
+          "distance": "0,5 km",
+          "fee": "Miễn phí",
+          "tags": [
+            "Giòn nóng"
+          ],
+          "href": "fd-restaurant"
+        },
+        {
+          "name": "Phở Gánh Bà Tư",
+          "cuisine": "Phở bò · Phở gà",
+          "image": "pho/pho-01.webp",
+          "tone": "warning",
+          "rating": 4.8,
+          "reviews": "(2,3k)",
+          "eta": "15 phút",
+          "distance": "0,8 km",
+          "fee": "Miễn phí",
+          "promo": "Giảm 20k đơn từ 99k",
+          "tags": [
+            "Giao nhanh"
+          ],
+          "href": "fd-restaurant"
+        },
+        {
+          "name": "Gà Rán Giòn Tan",
+          "cuisine": "Gà rán · Burger",
+          "image": "fried-chicken/fried-chicken-03.webp",
+          "tone": "warning",
+          "rating": 4.4,
+          "reviews": "(2,6k)",
+          "eta": "25 phút",
+          "distance": "2,0 km",
+          "fee": "15.000₫",
+          "promo": "Combo 99k",
+          "href": "fd-restaurant"
+        },
+        {
+          "name": "Cà Phê Muối Hẻm Xanh",
+          "cuisine": "Cà phê · Bánh ngọt",
+          "image": "coffee/coffee-02.webp",
+          "tone": "neutral",
+          "rating": 4.7,
+          "reviews": "(3,4k)",
+          "eta": "9 phút",
+          "distance": "0,4 km",
+          "fee": "8.000₫",
+          "tags": [
+            "Yên tĩnh"
+          ],
+          "href": "fd-restaurant"
+        }
+      ]
+    },
+    {
+      "block": "fd-popular",
+      "title": "Món bạn từng đặt",
+      "items": [
+        {
+          "name": "Phở bò đặc biệt",
+          "restaurant": "Phở Gánh Bà Tư",
+          "price": "79.000₫",
+          "image": "pho/pho-01.webp",
+          "tone": "warning",
+          "sold": "Đã bán 1,2k",
+          "rating": 4.9,
+          "href": "fd-dish"
+        },
+        {
+          "name": "Bún chả nướng than",
+          "restaurant": "Bún Chả Hàng Than",
+          "price": "65.000₫",
+          "oldPrice": "75.000₫",
+          "image": "bun-cha/bun-cha-01.webp",
+          "tone": "accent",
+          "sold": "Đã bán 980",
+          "rating": 4.8,
+          "href": "fd-dish"
+        },
+        {
+          "name": "Cơm tấm sườn nướng",
+          "restaurant": "Cơm Tấm Sườn Cây Me",
+          "price": "59.000₫",
+          "image": "com-tam/com-tam-03.webp",
+          "tone": "warning",
+          "sold": "Đã bán 2,1k",
+          "rating": 4.7,
+          "href": "fd-dish"
+        },
+        {
+          "name": "Bánh mì thịt nướng",
+          "restaurant": "Bánh Mì Lò Củi Hẻm 21",
+          "price": "25.000₫",
+          "image": "banh-mi/banh-mi-01.webp",
+          "tone": "warning",
+          "sold": "Đã bán 5,4k",
+          "rating": 4.9,
+          "href": "fd-dish"
+        },
+        {
+          "name": "Trà sữa trân châu đường đen",
+          "restaurant": "Trà Sữa Mây Chiều",
+          "price": "45.000₫",
+          "oldPrice": "55.000₫",
+          "image": "bubble-tea/bubble-tea-07.webp",
+          "tone": "chart",
+          "sold": "Đã bán 3,3k",
+          "rating": 4.6,
+          "href": "fd-dish"
+        }
+      ]
+    }
+  ]
+}

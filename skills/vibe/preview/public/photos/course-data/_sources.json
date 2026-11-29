@@ -1,0 +1,42 @@
+[
+ {
+  "file": "course-data/course-data-01.webp",
+  "set": "course-data",
+  "pexels": 34804005,
+  "url": "https://www.pexels.com/photo/34804005/",
+  "w": 1000,
+  "h": 666
+ },
+ {
+  "file": "course-data/course-data-02.webp",
+  "set": "course-data",
+  "pexels": 577195,
+  "url": "https://www.pexels.com/photo/577195/",
+  "w": 1000,
+  "h": 662
+ },
+ {
+  "file": "course-data/course-data-03.webp",
+  "set": "course-data",
+  "pexels": 12969403,
+  "url": "https://www.pexels.com/photo/12969403/",
+  "w": 1000,
+  "h": 666
+ },
+ {
+  "file": "course-data/course-data-04.webp",
+  "set": "course-data",
+  "pexels": 577210,
+  "url": "https://www.pexels.com/photo/577210/",
+  "w": 1000,
+  "h": 662
+ },
+ {
+  "file": "course-data/course-data-05.webp",
+  "set": "course-data",
+  "pexels": 5466250,
+  "url": "https://www.pexels.com/photo/5466250/",
+  "w": 1000,
+  "h": 1500
+ }
+]

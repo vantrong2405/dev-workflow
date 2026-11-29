@@ -1,0 +1,150 @@
+{
+  "app": "Hỗ Trợ Nhanh",
+  "blocks": [
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Tổng khách hàng",
+          "value": "2.418",
+          "badge": "+64 trong tháng",
+          "icon": "Users",
+          "hue": "blue"
+        },
+        {
+          "label": "Khách gói Business",
+          "value": "186",
+          "badge": "Chiếm 41% doanh thu",
+          "icon": "Crown",
+          "hue": "violet"
+        },
+        {
+          "label": "Đang có ticket mở",
+          "value": "97",
+          "badge": "12 khách có từ 2 ticket",
+          "icon": "Inbox",
+          "hue": "amber"
+        },
+        {
+          "label": "Nguy cơ rời bỏ",
+          "value": "14",
+          "badge": "CSAT dưới 3 trong 30 ngày",
+          "icon": "TrendingDown",
+          "hue": "red"
+        }
+      ]
+    },
+    {
+      "block": "hd-customers",
+      "search": "Tìm tên, email, tổ chức",
+      "filters": [
+        "Gói dịch vụ",
+        "CSAT",
+        "Có ticket mở"
+      ],
+      "primary": "Thêm khách hàng",
+      "columns": [
+        "Khách hàng",
+        "Tổ chức",
+        "Gói",
+        "Ticket mở",
+        "CSAT",
+        "Liên hệ gần nhất"
+      ],
+      "rows": [
+        {
+          "name": "Đỗ Mai Anh",
+          "email": "maianh.do@thienlongphat.vn",
+          "org": "Thiên Long Phát",
+          "plan": "Business",
+          "planTone": "accent",
+          "open": "1 / 14",
+          "csat": "4,6",
+          "last": "Hôm nay · email",
+          "href": "hd-ticket"
+        },
+        {
+          "name": "Vũ Hoài Nam",
+          "email": "nam.vu@gomviet.vn",
+          "org": "Gốm Việt",
+          "plan": "Business",
+          "planTone": "accent",
+          "open": "1 / 9",
+          "csat": "3,8",
+          "last": "Hôm nay · điện thoại"
+        },
+        {
+          "name": "Ngô Bảo Châu",
+          "email": "chau.ngo@noithatancu.vn",
+          "org": "Nội thất An Cư",
+          "plan": "Chuẩn",
+          "planTone": "neutral",
+          "open": "1 / 6",
+          "csat": "4,8",
+          "last": "Hôm nay · chat"
+        },
+        {
+          "name": "Hoàng Gia Huy",
+          "email": "huy.hoang@rongviet.tech",
+          "org": "Công nghệ Rồng Việt",
+          "plan": "Dùng thử",
+          "planTone": "warning",
+          "open": "1 / 2",
+          "csat": "—",
+          "last": "Hôm nay · biểu mẫu"
+        },
+        {
+          "name": "Trịnh Phương Linh",
+          "email": "linh.trinh@phuonglinh.vn",
+          "org": "Nhà thuốc Phương Linh",
+          "plan": "Chuẩn",
+          "planTone": "neutral",
+          "open": "1 / 11",
+          "csat": "4,4",
+          "last": "Hôm nay · Zalo"
+        },
+        {
+          "name": "Lâm Quốc Việt",
+          "email": "viet.lam@gacnho.cafe",
+          "org": "Cà phê Gác Nhỏ",
+          "plan": "Chuẩn",
+          "planTone": "neutral",
+          "open": "1 / 5",
+          "csat": "4,9",
+          "last": "Hôm qua · điện thoại"
+        },
+        {
+          "name": "Mai Thanh Tùng",
+          "email": "tung.mai@tanphat.vn",
+          "org": "Vận tải Tân Phát",
+          "plan": "Business",
+          "planTone": "accent",
+          "open": "2 / 21",
+          "csat": "4,1",
+          "last": "Hôm qua · email"
+        },
+        {
+          "name": "Phan Ngọc Hân",
+          "email": "han.phan@studiomoc.vn",
+          "org": "Studio Mộc",
+          "plan": "Dùng thử",
+          "planTone": "warning",
+          "open": "0 / 1",
+          "csat": "5,0",
+          "last": "24/11 · chat"
+        },
+        {
+          "name": "Đinh Thế Anh",
+          "email": "anh.dinh@bachhoaxanh24.vn",
+          "org": "Bách hóa Xanh 24",
+          "plan": "Business",
+          "planTone": "accent",
+          "open": "0 / 17",
+          "csat": "2,6",
+          "last": "19/11 · email"
+        }
+      ]
+    }
+  ]
+}

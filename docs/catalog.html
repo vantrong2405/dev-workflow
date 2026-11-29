@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#fffaf5">
   <title>ak — Một lệnh từ yêu cầu đến bàn giao</title>
   <link rel="icon" href="../assets/logo/favicon.svg?v=orange" type="image/svg+xml">
-  <link rel="stylesheet" href="catalog.css?v=vibe-pages">
-  <script src="catalog.js?v=vibe-pages" defer></script>
+  <link rel="stylesheet" href="catalog.css?v=refactor-1">
+  <script src="catalog.js?v=refactor-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Đến nội dung chính</a>
@@ -19,8 +19,8 @@
         <span>ak<span class="brand-dot">.</span></span>
       </a>
       <nav aria-label="Điều hướng chính">
-        <a href="#workflow">Luồng làm việc</a>
         <a href="#vibe">Vibe code</a>
+        <a href="#workflow">Luồng làm việc</a>
         <a href="#skills">Bản đồ skill</a>
         <a href="#install">Cài đặt</a>
         <a href="#faq">Hỏi đáp</a>
@@ -74,11 +74,13 @@
         <p class="eyebrow"><code>/ak:vibe</code> React · Next.js · Tailwind</p>
         <h2 id="vibe-title">Vibe code</h2>
       </div>
-      <p>Từ yêu cầu thô đến quy tắc nghiệp vụ, ảnh mockup và bản demo đã kiểm chứng.</p>
+      <p>Từ yêu cầu thô đến quy tắc nghiệp vụ, giao diện xem trước và bản demo đã kiểm chứng.</p>
     </header>
     <div class="vibe-destinations">
       <a class="vibe-destination" href="vibe.html"><strong>Luồng Vibe <span aria-hidden="true">↗</span></strong><small>Từ làm rõ nghiệp vụ đến Redteam và bàn giao.</small></a>
-      <a class="vibe-destination" href="mockups.html"><strong>Kho Mockup <span aria-hidden="true">↗</span></strong><small>Các mẫu danh sách, chi tiết và biểu mẫu đã render.</small></a>
+      <a class="vibe-destination" href="visualize.html"><strong>Visualize <span aria-hidden="true">↗</span></strong><small>10 mẫu giao diện HTML thật: vé máy bay, khách sạn, giao đồ ăn, khóa học, CRM, dự án, nhân sự, chợ… Mở và đổi màu live.</small></a>
+      <a class="vibe-destination" href="styles.html"><strong>Phong cách <span aria-hidden="true">↗</span></strong><small>6 cách vẽ và 11 bảng màu trên cùng một màn.</small></a>
+      <a class="vibe-destination" href="palettes.html"><strong>Kho bộ màu <span aria-hidden="true">↗</span></strong><small>Bộ màu từ các designer, xem ngay trên màn mẫu.</small></a>
       <a class="vibe-destination" id="vibe-specs" href="vibe-specs.html"><strong>Kho spec nghiệp vụ <span aria-hidden="true">↗</span></strong><small>Spec đang áp dụng, checklist và lịch sử kiểm chứng.</small></a>
     </div>
   </section>
@@ -91,98 +93,95 @@
         <a href="#moc-kiem-tra">Tra cứu các mốc G0–G9</a>
       </div>
     </div>
-    <div class="flow-map" id="workflow-player">
-      <figure class="flow-figure">
-        <iframe src="ak-workflow.html?v=gate-guide" title="Sơ đồ luồng ak"></iframe>
+    <div class="workflow-layout">
+      <figure class="workflow-figure">
+        <iframe src="ak-workflow.html?v=static" title="Sơ đồ luồng ak" loading="lazy"></iframe>
+        <figcaption>Bấm một khối trong sơ đồ để xem skill tương ứng.</figcaption>
       </figure>
-      <div class="flow-panel">
-        <header class="flow-panel-header">
-          <h3>Ví dụ chạy một task</h3>
-          <span class="flow-count" data-flow-count hidden></span>
-        </header>
-        <div class="flow-slides" id="flow-slides">
-          <article class="flow-slide" data-node="start">
-            <h4>Giao việc cho ak</h4>
-            <p><code>/ak Sửa nút “Học dự án” để mở popup</code></p>
-            <p>Ví dụ đi qua một repo mới, một lần kiểm tra chưa đạt và yêu cầu chuẩn bị phát hành sau khi bàn giao.</p>
-            <a href="#skill-start"><code>/ak</code></a>
-          </article>
-          <article class="flow-slide" data-node="learning" data-edge="start-learning">
-            <h4>Học dự án lần đầu</h4>
-            <p>Agent tìm cách chạy app, test và hỏi quy ước bạn muốn giữ. Task sau dùng lại form đã lưu.</p>
-            <a href="#skill-learning"><code>:learning</code></a>
-          </article>
-          <article class="flow-slide" data-node="understand" data-edge="learning-understand">
-            <h4>Hiểu việc và tái hiện lỗi</h4>
-            <p>Agent chuẩn bị dữ liệu test và vẽ đường đi từng cú bấm. Bạn chạy lại trên trình duyệt và gửi kết quả. Khi có bằng chứng lỗi mới bắt đầu sửa (<code>G5</code>).</p>
-            <a href="#skill-spec"><code>:spec</code></a>
-            <a href="#skill-clarify"><code>:clarify</code></a>
-            <a href="#skill-flow-diagram"><code>:flow-diagram</code></a>
-            <a href="#skill-plan"><code>:plan</code></a>
-          </article>
-          <article class="flow-slide" data-node="redteam" data-edge="understand-redteam">
-            <h4>Phản biện kế hoạch</h4>
-            <p>Nếu chặn click trên mọi link của sơ đồ, popup có thể mở đúng nhưng các link khác mất hành vi mở tab mới. Thu hẹp phần xử lý và bổ sung ca kiểm tra.</p>
-            <p>Còn phát hiện chưa xử lý thì chỉnh kế hoạch rồi phản biện lại. Chỉ sang sửa code khi bản kế hoạch hiện tại đã qua phản biện (<code>G4</code>).</p>
-            <a href="#skill-redteam"><code>:redteam</code></a>
-            <a href="#skill-plan"><code>:plan</code></a>
-          </article>
-          <article class="flow-slide" data-node="build" data-edge="redteam-build">
-            <h4>Sửa code</h4>
-            <p>Sửa xử lý khi bấm nút. Chạy ca hồi quy để thấy lỗi trước khi sửa và kết quả đạt sau khi sửa, nếu repo hỗ trợ ca test đó.</p>
-            <a href="#skill-build"><code>:build</code></a>
-          </article>
-          <article class="flow-slide" data-node="verify" data-edge="build-verify">
-            <h4>Kiểm chứng bản sửa</h4>
-            <p>Review diff, bấm lại trên trình duyệt và kiểm tra hành vi. Đổi kiểu hiển thị thì chạy thêm golden test so với ảnh mẫu đã duyệt.</p>
-            <a href="#skill-review"><code>:review</code></a>
-            <a href="#skill-test"><code>:test</code></a>
-            <a href="#skill-check"><code>:check</code></a>
-          </article>
-          <article class="flow-slide" data-node="decision" data-edge="verify-decision">
-            <h4>Chưa đạt</h4>
-            <p>Popup mở bằng chuột, nhưng bàn phím chưa mở được. Kết quả này dẫn sang bước xử lý lỗi.</p>
-          </article>
-          <article class="flow-slide" data-node="fix" data-edge="decision-fix">
-            <h4>Xử lý lỗi được phát hiện</h4>
-            <p>Tái hiện bằng bàn phím, sửa phần xử lý và quay lại kiểm chứng.</p>
-            <a href="#skill-fix"><code>:fix</code></a>
-          </article>
-          <article class="flow-slide" data-node="verify" data-edge="fix-verify">
-            <h4>Kiểm chứng lại</h4>
-            <p>Chạy lại ca bị ảnh hưởng trên code hiện tại. Xác nhận popup mở bằng cả chuột lẫn bàn phím, trang giữ nguyên vị trí cuộn.</p>
-            <a href="#skill-test"><code>:test</code></a>
-            <a href="#skill-check"><code>:check</code></a>
-          </article>
-          <article class="flow-slide" data-node="decision" data-edge="verify-decision">
-            <h4>Đã đạt</h4>
-            <p>Test bắt buộc đã qua và bằng chứng thuộc đúng bản code hiện tại. Đây là mốc đủ bằng chứng để bàn giao (<code>G8</code>).</p>
-          </article>
-          <article class="flow-slide" data-node="handoff" data-edge="decision-handoff">
-            <h4>Bàn giao để review</h4>
-            <p>Bạn nhận phần đã sửa, các test đã chạy và bằng chứng. Đây là điểm kết thúc mặc định.</p>
-            <a href="#skills-release">Các skill bàn giao</a>
-          </article>
-          <article class="flow-slide" data-node="ship" data-edge="handoff-ship">
-            <h4>Chuẩn bị phát hành với <code>--ship</code></h4>
-            <p>Khi bạn yêu cầu, agent xác nhận phạm vi và kiểm tra kế hoạch triển khai, theo dõi, quay lui (<code>G9</code>). Nếu cần, agent rà lại hồ sơ và xin ký duyệt.</p>
-            <a href="#skill-ship"><code>:ship</code></a>
-            <a href="#skill-audit"><code>:audit</code></a>
-          </article>
-        </div>
-        <div class="flow-controls" hidden>
-          <progress data-flow-progress aria-label="Tiến độ luồng làm việc"></progress>
-          <div class="flow-actions">
-            <button type="button" data-flow-prev>Bước trước</button>
-            <button type="button" data-flow-play class="flow-play">Phát</button>
-            <button type="button" data-flow-next>Bước sau</button>
-            <button type="button" data-flow-replay>Phát lại</button>
+      <ol class="stages">
+        <li>
+          <span class="stage-n" aria-hidden="true">1</span>
+          <div class="stage-body">
+            <h3>Giao việc</h3>
+            <p>Gõ <code>/ak</code> kèm việc cần làm. Lần đầu, ak học repo của bạn và lưu quy ước để lần sau dùng lại.</p>
+            <div class="stage-skills"><a href="#skill-start"><code>/ak</code></a><a href="#skill-learning"><code>:learning</code></a></div>
           </div>
-        </div>
-        <span class="visually-hidden" data-flow-status role="status"></span>
-      </div>
+        </li>
+        <li>
+          <span class="stage-n" aria-hidden="true">2</span>
+          <div class="stage-body">
+            <h3>Hiểu việc<a class="stage-gate" href="#moc-kiem-tra" title="Mốc kiểm tra">G1–G5</a></h3>
+            <p>Ghi kết quả mong đợi, hỏi lại chỗ còn mơ hồ, vẽ từng cú bấm để tái hiện lỗi rồi lập kế hoạch. Có bằng chứng lỗi mới được sửa.</p>
+            <div class="stage-skills"><a href="#skill-spec"><code>:spec</code></a><a href="#skill-clarify"><code>:clarify</code></a><a href="#skill-flow-diagram"><code>:flow-diagram</code></a><a href="#skill-plan"><code>:plan</code></a></div>
+          </div>
+        </li>
+        <li>
+          <span class="stage-n" aria-hidden="true">3</span>
+          <div class="stage-body">
+            <h3>Phản biện kế hoạch<a class="stage-gate" href="#moc-kiem-tra" title="Mốc kiểm tra">G4</a></h3>
+            <p>Tìm giả định sai, ảnh hưởng phụ và ca bị bỏ sót. Còn phát hiện chưa xử lý thì sửa kế hoạch rồi phản biện lại.</p>
+            <div class="stage-skills"><a href="#skill-redteam"><code>:redteam</code></a></div>
+          </div>
+        </li>
+        <li>
+          <span class="stage-n" aria-hidden="true">4</span>
+          <div class="stage-body">
+            <h3>Sửa code<a class="stage-gate" href="#moc-kiem-tra" title="Mốc kiểm tra">G6</a></h3>
+            <p>Chạy test hồi quy để thấy lỗi, sửa, rồi chạy lại cho đạt.</p>
+            <div class="stage-skills"><a href="#skill-build"><code>:build</code></a></div>
+          </div>
+        </li>
+        <li>
+          <span class="stage-n" aria-hidden="true">5</span>
+          <div class="stage-body">
+            <h3>Kiểm chứng<a class="stage-gate" href="#moc-kiem-tra" title="Mốc kiểm tra">G7–G8</a></h3>
+            <p>Review diff, bấm lại trên trình duyệt, chạy test. Chưa đạt thì <a href="#skill-fix"><code>:fix</code></a> rồi kiểm chứng lại, lặp đến khi đạt.</p>
+            <div class="stage-skills"><a href="#skill-review"><code>:review</code></a><a href="#skill-test"><code>:test</code></a><a href="#skill-check"><code>:check</code></a><a href="#skill-fix"><code>:fix</code></a></div>
+          </div>
+        </li>
+        <li>
+          <span class="stage-n" aria-hidden="true">6</span>
+          <div class="stage-body">
+            <h3>Bàn giao<a class="stage-gate" href="#moc-kiem-tra" title="Mốc kiểm tra">G8</a></h3>
+            <p>Bạn nhận phần đã sửa, các test đã chạy và bằng chứng. Đây là điểm kết thúc mặc định.</p>
+            <div class="stage-skills"><a href="#skills-release">Skill bàn giao</a></div>
+          </div>
+        </li>
+        <li>
+          <span class="stage-n" aria-hidden="true">7</span>
+          <div class="stage-body">
+            <h3>Phát hành <small>(tuỳ chọn, <code>--ship</code>)</small><a class="stage-gate" href="#moc-kiem-tra" title="Mốc kiểm tra">G9</a></h3>
+            <p>Khi bạn yêu cầu: kiểm tra kế hoạch triển khai, theo dõi, quay lui và xin ký duyệt.</p>
+            <div class="stage-skills"><a href="#skill-ship"><code>:ship</code></a><a href="#skill-audit"><code>:audit</code></a></div>
+          </div>
+        </li>
+      </ol>
     </div>
-    <section class="verification-guide" id="verification" aria-labelledby="verification-title">
+    <div class="check-tabs">
+      <div class="tabs" role="tablist" aria-label="Kiểm chứng">
+        <button type="button" role="tab" id="tab-gates" aria-selected="true" aria-controls="moc-kiem-tra">Mốc kiểm tra G0–G9</button>
+        <button type="button" role="tab" id="tab-verify" aria-selected="false" aria-controls="verification" tabindex="-1">Ví dụ: kiểm chứng một lỗi giao diện</button>
+      </div>
+    <section class="gate-guide" id="moc-kiem-tra" role="tabpanel" aria-labelledby="tab-gates">
+      <header>
+        <h3 id="gate-guide-title">Mỗi mốc kiểm tra điều gì?</h3>
+        <p>G0–G9 là mã các mốc kiểm tra của ak. Khi hiện <strong>PASS</strong>, mốc đã đạt. Khi hiện <strong>FAIL</strong>, ak báo điều kiện còn thiếu. Mỗi việc áp dụng các kiểm tra tương ứng với thay đổi và mức rủi ro.</p>
+      </header>
+      <dl class="gate-list">
+        <div><dt><code>G0</code> Có thông tin dự án</dt><dd>Xác định đúng repo và có thông tin thiết lập để làm việc, như cách chạy app, test và quy ước đã ghi.</dd></div>
+        <div><dt><code>G1</code> Yêu cầu đủ rõ để kiểm tra</dt><dd>Ghi loại việc, mức rủi ro và tiêu chí nghiệm thu có căn cứ. Ví dụ, bấm nút phải mở popup và giữ nguyên vị trí cuộn.</dd></div>
+        <div><dt><code>G2</code> Đối chiếu với hành vi hiện tại</dt><dd>Đọc code hoặc chạy app để tìm chỗ yêu cầu khác với cách hệ thống đang hoạt động và làm rõ các điểm mâu thuẫn.</dd></div>
+        <div><dt><code>G3</code> Có xác nhận khi cần</dt><dd>Ghi ai duyệt, duyệt nội dung gì và khi nào. Việc rủi ro cao như tiền hoặc phân quyền cần thêm xác nhận của quản lý dự án (PM).</dd></div>
+        <div><dt><code>G4</code> Kế hoạch qua phản biện</dt><dd>Biết sửa ở đâu, chạy kiểm tra nào. Redteam đã phản biện bản kế hoạch hiện tại và các phát hiện đã được xử lý.</dd></div>
+        <div><dt><code>G5</code> Đủ căn cứ trước khi sửa</dt><dd>Các câu hỏi có thể đổi cách sửa đã được giải quyết. Bug UI cần sơ đồ từng cú bấm, dữ liệu test và bằng chứng lỗi đã xảy ra khi chạy trên trình duyệt.</dd></div>
+        <div><dt><code>G6</code> Có bản sửa theo kế hoạch</dt><dd>Ghi rõ đã sửa file nào, đáp ứng tiêu chí nào và đã chạy kiểm tra gì khi sửa.</dd></div>
+        <div><dt><code>G7</code> Bản sửa qua review</dt><dd>Đã đọc thay đổi code, đối chiếu tiêu chí và xử lý các phát hiện nghiêm trọng. Agent kiểm tra cả luồng có thể bị ảnh hưởng.</dd></div>
+        <div><dt><code>G8</code> Đủ bằng chứng để bàn giao</dt><dd>Các test phù hợp đã đạt trên bản code hiện tại. Task UI cần kết quả kiểm tra hành vi trên trình duyệt. Đổi hình ảnh cần thêm so sánh với ảnh mẫu đã duyệt.</dd></div>
+        <div><dt><code>G9</code> Sẵn sàng phát hành</dt><dd>Khi yêu cầu phát hành, kiểm tra cách triển khai, tín hiệu theo dõi và cách quay về bản cũ nếu có sự cố.</dd></div>
+        <div><dt><code>AUDIT</code> Rà soát hồ sơ trước khi chốt</dt><dd>Khi áp dụng, đối chiếu yêu cầu, quyết định, kết quả test và kế hoạch phát hành. Người có thẩm quyền xác nhận kết quả rà soát.</dd></div>
+      </dl>
+    </section>
+    <section class="verification-guide" id="verification" role="tabpanel" aria-labelledby="tab-verify" hidden>
       <header>
         <h3 id="verification-title">Một lỗi giao diện được kiểm tra thế nào?</h3>
         <p>Ví dụ: bấm “Học dự án” làm trang cuộn. Kết quả mong đợi là popup mở và vị trí cuộn giữ nguyên.</p>
@@ -236,25 +235,7 @@
                   └───────────────────────────────────────────┘</code></pre>
       </details>
     </section>
-    <section class="gate-guide" id="moc-kiem-tra" aria-labelledby="gate-guide-title">
-      <header>
-        <h3 id="gate-guide-title">Mỗi mốc kiểm tra điều gì?</h3>
-        <p>G0–G9 là mã các mốc kiểm tra của ak. Khi hiện <strong>PASS</strong>, mốc đã đạt. Khi hiện <strong>FAIL</strong>, ak báo điều kiện còn thiếu. Mỗi việc áp dụng các kiểm tra tương ứng với thay đổi và mức rủi ro.</p>
-      </header>
-      <dl class="gate-list">
-        <div><dt><code>G0</code> Có thông tin dự án</dt><dd>Xác định đúng repo và có thông tin thiết lập để làm việc, như cách chạy app, test và quy ước đã ghi.</dd></div>
-        <div><dt><code>G1</code> Yêu cầu đủ rõ để kiểm tra</dt><dd>Ghi loại việc, mức rủi ro và tiêu chí nghiệm thu có căn cứ. Ví dụ, bấm nút phải mở popup và giữ nguyên vị trí cuộn.</dd></div>
-        <div><dt><code>G2</code> Đối chiếu với hành vi hiện tại</dt><dd>Đọc code hoặc chạy app để tìm chỗ yêu cầu khác với cách hệ thống đang hoạt động và làm rõ các điểm mâu thuẫn.</dd></div>
-        <div><dt><code>G3</code> Có xác nhận khi cần</dt><dd>Ghi ai duyệt, duyệt nội dung gì và khi nào. Việc rủi ro cao như tiền hoặc phân quyền cần thêm xác nhận của quản lý dự án (PM).</dd></div>
-        <div><dt><code>G4</code> Kế hoạch qua phản biện</dt><dd>Biết sửa ở đâu, chạy kiểm tra nào. Redteam đã phản biện bản kế hoạch hiện tại và các phát hiện đã được xử lý.</dd></div>
-        <div><dt><code>G5</code> Đủ căn cứ trước khi sửa</dt><dd>Các câu hỏi có thể đổi cách sửa đã được giải quyết. Bug UI cần sơ đồ từng cú bấm, dữ liệu test và bằng chứng lỗi đã xảy ra khi chạy trên trình duyệt.</dd></div>
-        <div><dt><code>G6</code> Có bản sửa theo kế hoạch</dt><dd>Ghi rõ đã sửa file nào, đáp ứng tiêu chí nào và đã chạy kiểm tra gì khi sửa.</dd></div>
-        <div><dt><code>G7</code> Bản sửa qua review</dt><dd>Đã đọc thay đổi code, đối chiếu tiêu chí và xử lý các phát hiện nghiêm trọng. Agent kiểm tra cả luồng có thể bị ảnh hưởng.</dd></div>
-        <div><dt><code>G8</code> Đủ bằng chứng để bàn giao</dt><dd>Các test phù hợp đã đạt trên bản code hiện tại. Task UI cần kết quả kiểm tra hành vi trên trình duyệt. Đổi hình ảnh cần thêm so sánh với ảnh mẫu đã duyệt.</dd></div>
-        <div><dt><code>G9</code> Sẵn sàng phát hành</dt><dd>Khi yêu cầu phát hành, kiểm tra cách triển khai, tín hiệu theo dõi và cách quay về bản cũ nếu có sự cố.</dd></div>
-        <div><dt><code>AUDIT</code> Rà soát hồ sơ trước khi chốt</dt><dd>Khi áp dụng, đối chiếu yêu cầu, quyết định, kết quả test và kế hoạch phát hành. Người có thẩm quyền xác nhận kết quả rà soát.</dd></div>
-      </dl>
-    </section>
+    </div>
   </section>
 
   <section class="profile" aria-labelledby="profile-title">
@@ -277,7 +258,7 @@
   <section class="shell section skill-map" id="skills" aria-labelledby="skills-title">
     <div class="section-heading">
       <h2 id="skills-title">Từng skill làm gì?</h2>
-      <p>Mở từng skill để xem khi nào dùng, thứ tự các bước và kết quả cần đạt.</p>
+      <p>Bấm một skill để xem ngay bên dưới: khi nào dùng, các bước và kết quả cần đạt.</p>
     </div>
     <div class="skill-layout">
       <nav class="skill-nav" aria-label="Nhóm skill">
@@ -334,15 +315,16 @@
               </div>
             </details>
             <details class="skill" id="skill-vibe" name="ak-skills">
-              <summary><code>/ak:vibe</code> <span>Vẽ luồng, duyệt mockup và xây app React hoặc Next.js</span></summary>
+              <summary><code>/ak:vibe</code> <span>Vẽ luồng, chọn thiết kế, chạy thử POC rồi xây app Next.js + NestJS</span></summary>
               <div class="skill-body">
                 <p class="skill-context"><strong>Đầu vào</strong> Ý tưởng tính năng hoặc một task Vibe đang làm dở.</p>
                 <ol class="skill-steps">
                   <li><a href="vibe.html#skill-vibe-business">Làm rõ nghiệp vụ</a> và <a href="vibe.html#skill-vibe-plan">vẽ luồng cùng kế hoạch</a>.</li>
-                  <li><a href="vibe.html#skill-vibe-render">Render ảnh từ mẫu có sẵn</a> và lấy xác nhận đúng phiên bản ảnh.</li>
-                  <li><a href="vibe.html#skill-vibe-redteam">Phản biện kế hoạch</a>, rồi <a href="vibe.html#skill-vibe-build">triển khai và kiểm chứng</a> sau khi bạn đồng ý.</li>
+                  <li><a href="vibe.html#skill-vibe-render">Chọn hướng thiết kế và duyệt mockup</a> từ <a href="palettes.html">Kho bộ màu</a>.</li>
+                  <li><a href="vibe.html#skill-vibe-redteam">Phản biện kế hoạch</a>, rồi <a href="vibe.html#skill-vibe-db">thiết kế database</a> sau khi bạn chốt kế hoạch.</li>
+                  <li><a href="vibe.html#skill-vibe-poc">Dựng khung và chạy thử POC</a> với DB thật, bạn bấm thử rồi mới <a href="vibe.html#skill-vibe-build">viết logic thật</a>.</li>
                 </ol>
-                <p class="skill-outcome"><strong>Kết quả</strong> Bản demo, ảnh đã duyệt và bằng chứng test nối với từng luồng nghiệp vụ.</p>
+                <p class="skill-outcome"><strong>Kết quả</strong> Bản demo, ảnh đã duyệt, thiết kế DB và bằng chứng test nối với từng luồng nghiệp vụ.</p>
               </div>
             </details>
             <details class="skill" id="skill-learning" name="ak-skills">
@@ -693,21 +675,6 @@ bash install.sh --codex</code></pre>
   </section>
 
   </main>
-  <dialog class="skill-dialog" id="skill-dialog" aria-labelledby="skill-dialog-title">
-    <header class="skill-dialog-header">
-      <div>
-        <code id="skill-dialog-command" hidden></code>
-        <h2 id="skill-dialog-title" tabindex="-1">Chi tiết skill</h2>
-      </div>
-      <form method="dialog">
-        <button type="submit" class="skill-dialog-close" aria-label="Đóng popup">×</button>
-      </form>
-    </header>
-    <div class="skill-dialog-content">
-      <button type="button" id="skill-dialog-back" class="skill-dialog-back" hidden>← Quay lại</button>
-      <div id="skill-dialog-body"></div>
-    </div>
-  </dialog>
   <footer class="footer">
     <div class="shell footer-inner">
       <a class="brand" href="#" aria-label="ak, về đầu trang"><span>ak<span class="brand-dot">.</span></span></a>

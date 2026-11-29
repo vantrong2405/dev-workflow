@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi-VN" data-theme="violet-bloom" data-style="dense" data-look="glass">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nhịp · tất cả màn</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+body { margin: 0; padding: 2rem 1.25rem 5rem; color: var(--ink); font-family: var(--font-family), system-ui, sans-serif; }
+main { max-width: 84rem; margin: 0 auto; }
+h1 { margin: 0; font-size: 1.75rem; } main > p { max-width: 46rem; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.card { display: block; overflow: hidden; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--panel); color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+.card:hover, .card:focus-visible { border-color: var(--accent); box-shadow: 0 6px 24px color-mix(in oklab, var(--accent) 22%, transparent); outline: none; }
+.thumb { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--canvas); border-bottom: 1px solid var(--rule); }
+.thumb iframe { position: absolute; top: 0; left: 0; width: 1440px; height: 900px; border: 0; transform-origin: 0 0; transform: scale(var(--s, .25)); pointer-events: none; }
+.meta { display: grid; gap: .15rem; padding: .7rem .9rem; } .meta small { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Nhịp</h1>
+<p>9 màn là trang HTML thật. Bấm một màn để mở; đổi theme, phong cách và chế độ sáng/tối ở thanh dưới, mọi màn đổi theo ngay. Màu nằm trong <code>assets/kit.css</code> (<code>--accent</code>, <code>--canvas</code>, ...).</p>
+<div class="grid">
+<a class="card" href="nh-overview.html"><span class="thumb"><iframe src="nh-overview.html" title="Tổng quan dự án" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>1. Tổng quan dự án</b><small>nh-overview · AC-01</small></span></a>
+<a class="card" href="nh-board.html"><span class="thumb"><iframe src="nh-board.html" title="Bảng công việc" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>2. Bảng công việc</b><small>nh-board · AC-02</small></span></a>
+<a class="card" href="nh-backlog.html"><span class="thumb"><iframe src="nh-backlog.html" title="Backlog và sprint" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>3. Backlog và sprint</b><small>nh-backlog · AC-03</small></span></a>
+<a class="card" href="nh-task.html"><span class="thumb"><iframe src="nh-task.html" title="Chi tiết công việc" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>4. Chi tiết công việc</b><small>nh-task · AC-04</small></span></a>
+<a class="card" href="nh-roadmap.html"><span class="thumb"><iframe src="nh-roadmap.html" title="Lộ trình" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>5. Lộ trình</b><small>nh-roadmap · AC-05</small></span></a>
+<a class="card" href="nh-report.html"><span class="thumb"><iframe src="nh-report.html" title="Báo cáo sprint" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>6. Báo cáo sprint</b><small>nh-report · AC-06</small></span></a>
+<a class="card" href="nh-team.html"><span class="thumb"><iframe src="nh-team.html" title="Nhóm và khối lượng" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>7. Nhóm và khối lượng</b><small>nh-team · AC-07</small></span></a>
+<a class="card" href="nh-projects.html"><span class="thumb"><iframe src="nh-projects.html" title="Danh sách dự án" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>8. Danh sách dự án</b><small>nh-projects · AC-08</small></span></a>
+<a class="card" href="nh-empty.html"><span class="thumb"><iframe src="nh-empty.html" title="Dự án trống" loading="lazy" tabindex="-1" scrolling="no"></iframe></span><span class="meta"><b>9. Dự án trống</b><small>nh-empty · AC-09</small></span></a>
+</div>
+</main>
+<div class="kit-toolbar" data-kit="toolbar"><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom" selected>Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass" selected>Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script src="assets/kit.js"></script>
+<script>
+const fit = () => document.querySelectorAll('.thumb').forEach(thumb => thumb.style.setProperty('--s', thumb.clientWidth / 1440));
+fit(); addEventListener('resize', fit);
+</script>
+</body>
+</html>

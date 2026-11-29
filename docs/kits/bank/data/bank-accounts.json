@@ -1,0 +1,62 @@
+{
+  "app": "Hải Đăng",
+  "blocks": [
+    {
+      "block": "bank-accounts",
+      "title": "Tài khoản của bạn",
+      "description": "Số dư minh họa",
+      "action": {
+        "label": "Chuyển tiền mẫu",
+        "href": "bank-transfer"
+      },
+      "items": [
+        {
+          "title": "Tài khoản thanh toán",
+          "number": "•••• 0864",
+          "balance": "24.380.500₫",
+          "detail": "Khả dụng · VND"
+        },
+        {
+          "title": "Tiết kiệm 6 tháng",
+          "number": "•••• 6123",
+          "balance": "60.000.000₫",
+          "detail": "Đáo hạn 15/02/2027"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "kv",
+          "title": "Thẻ ghi nợ",
+          "items": [
+            {
+              "label": "Số thẻ",
+              "value": "•••• •••• •••• 0864"
+            },
+            {
+              "label": "Loại thẻ",
+              "value": "Thẻ ghi nợ nội địa"
+            },
+            {
+              "label": "Trạng thái mẫu",
+              "value": "Đang hoạt động"
+            }
+          ]
+        },
+        {
+          "kind": "bank-card",
+          "config": {
+            "centered": true
+          },
+          "block": "fx-panel",
+          "title": "Thẻ ghi nợ Hải Đăng",
+          "description": "Thẻ nội địa gắn với tài khoản •••• 0864.",
+          "height": 170
+        }
+      ]
+    }
+  ]
+}

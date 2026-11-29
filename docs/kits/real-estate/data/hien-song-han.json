@@ -1,0 +1,55 @@
+{
+  "app": "Hiên Nhà",
+  "blocks": [
+    {
+      "block": "lst-detail",
+      "style": "property",
+      "title": "Căn hộ Sông Hàn",
+      "subtitle": "An Hải, Sơn Trà",
+      "tag": "Căn hộ",
+      "price": "4,65 tỷ ₫",
+      "description": "Căn góc với hai mặt thoáng. Phòng khách nhìn về sông Hàn và bếp mở nối với loggia có chỗ cho máy giặt.",
+      "image": "hien-homes/apartment.webp",
+      "facts": [
+        {
+          "label": "Diện tích",
+          "value": "86 m²",
+          "icon": "Layers"
+        },
+        {
+          "label": "Phòng ngủ",
+          "value": "2",
+          "icon": "BedDouble"
+        },
+        {
+          "label": "Hướng",
+          "value": "Đông",
+          "icon": "Compass"
+        },
+        {
+          "label": "Tầng",
+          "value": "12 / 18",
+          "icon": "Building"
+        },
+        {
+          "label": "Phòng tắm",
+          "value": "2",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Bàn giao",
+          "value": "Nội thất cơ bản",
+          "icon": "Key"
+        }
+      ],
+      "primary": {
+        "label": "Đặt lịch xem",
+        "href": "hien-visit"
+      },
+      "back": {
+        "label": "Nhà đang mở bán",
+        "href": "hien-inventory"
+      }
+    }
+  ]
+}

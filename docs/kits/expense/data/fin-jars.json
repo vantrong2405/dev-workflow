@@ -1,0 +1,111 @@
+{
+  "app": "Túi Tiền",
+  "blocks": [
+    {
+      "block": "banner",
+      "tone": "warning",
+      "icon": "Lightbulb",
+      "title": "Hũ Giải trí đã vượt 150.000₫",
+      "description": "Gợi ý: chuyển 150k từ hũ Học tập (còn dư 1,2 tr) để cân đối lại.",
+      "action": "Chuyển giúp tôi"
+    },
+    {
+      "block": "jars",
+      "columns": 3,
+      "items": [
+        {
+          "label": "Nhà ở",
+          "icon": "House",
+          "spent": 9740000,
+          "limit": 10000000,
+          "display": "9,74 / 10 tr",
+          "hint": "Đã đóng tiền nhà",
+          "hue": "blue"
+        },
+        {
+          "label": "Ăn uống",
+          "icon": "Utensils",
+          "spent": 6200000,
+          "limit": 7000000,
+          "display": "6,2 / 7 tr",
+          "hint": "Còn 800k, 3 ngày",
+          "hue": "amber"
+        },
+        {
+          "label": "Di chuyển",
+          "icon": "Car",
+          "spent": 2100000,
+          "limit": 3000000,
+          "display": "2,1 / 3 tr",
+          "hue": "violet"
+        },
+        {
+          "label": "Giải trí",
+          "icon": "Film",
+          "spent": 2650000,
+          "limit": 2500000,
+          "display": "2,65 / 2,5 tr",
+          "hint": "Vượt 150k",
+          "hue": "red"
+        },
+        {
+          "label": "Sức khỏe",
+          "icon": "HeartPulse",
+          "spent": 500000,
+          "limit": 1500000,
+          "display": "0,5 / 1,5 tr",
+          "hue": "green"
+        },
+        {
+          "label": "Học tập",
+          "icon": "GraduationCap",
+          "spent": 800000,
+          "limit": 2000000,
+          "display": "0,8 / 2 tr",
+          "hue": "blue"
+        }
+      ]
+    },
+    {
+      "block": "table",
+      "icon": "Repeat",
+      "hue": "violet",
+      "title": "Quy tắc tự động",
+      "primary": {
+        "label": "Thêm quy tắc",
+        "icon": "Plus"
+      },
+      "columns": [
+        "Khi",
+        "Thì",
+        "Áp dụng cho",
+        "Trạng thái"
+      ],
+      "rows": [
+        [
+          "Nhận lương",
+          "Chia 50% Nhà ở, 20% Tiết kiệm, 30% Chi tiêu",
+          "Techcombank",
+          "Đang chạy"
+        ],
+        [
+          "Hũ vượt 90%",
+          "Báo cho tôi qua thông báo",
+          "Tất cả hũ",
+          "Đang chạy"
+        ],
+        [
+          "Cuối tháng còn dư",
+          "Chuyển phần dư vào Quỹ khẩn cấp",
+          "Ăn uống, Giải trí",
+          "Tạm dừng"
+        ]
+      ],
+      "statusColumn": 3,
+      "statusTones": {
+        "Đang chạy": "success",
+        "Tạm dừng": "neutral"
+      }
+    }
+  ]
+}

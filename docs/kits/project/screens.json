@@ -1,0 +1,90 @@
+{
+  "theme": "violet-bloom",
+  "mode": "light",
+  "font": "Be Vietnam Pro",
+  "shell": "grouped",
+  "style": "dense",
+  "screens": [
+    {
+      "id": "nh-overview",
+      "label": "Tổng quan dự án",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Tổng quan",
+      "file": "nh-overview.html"
+    },
+    {
+      "id": "nh-board",
+      "label": "Bảng công việc",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Bảng công việc",
+      "file": "nh-board.html"
+    },
+    {
+      "id": "nh-backlog",
+      "label": "Backlog và sprint",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Backlog & Sprint",
+      "file": "nh-backlog.html"
+    },
+    {
+      "id": "nh-task",
+      "label": "Chi tiết công việc",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Bảng công việc",
+      "file": "nh-task.html"
+    },
+    {
+      "id": "nh-roadmap",
+      "label": "Lộ trình",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Lộ trình",
+      "file": "nh-roadmap.html"
+    },
+    {
+      "id": "nh-report",
+      "label": "Báo cáo sprint",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Báo cáo sprint",
+      "file": "nh-report.html"
+    },
+    {
+      "id": "nh-team",
+      "label": "Nhóm và khối lượng",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Thành viên",
+      "file": "nh-team.html"
+    },
+    {
+      "id": "nh-projects",
+      "label": "Danh sách dự án",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Tất cả dự án",
+      "file": "nh-projects.html"
+    },
+    {
+      "id": "nh-empty",
+      "label": "Dự án trống",
+      "acceptance": [
+        "AC-09"
+      ],
+      "currentNavigation": "Tất cả dự án",
+      "file": "nh-empty.html"
+    }
+  ]
+}

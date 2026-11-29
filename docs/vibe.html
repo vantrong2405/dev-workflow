@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Luồng Vibe — ak</title>
   <link rel="icon" href="../assets/logo/favicon.svg?v=orange" type="image/svg+xml">
-  <link rel="stylesheet" href="catalog.css?v=vibe-pages">
-  <script src="catalog.js?v=vibe-pages" defer></script>
+  <link rel="stylesheet" href="catalog.css?v=refactor-1">
+  <script src="catalog.js?v=refactor-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Đến nội dung chính</a>
@@ -16,7 +16,9 @@
       <nav aria-label="Điều hướng Vibe">
         <a href="catalog.html">Catalog</a>
         <a href="vibe.html" aria-current="page">Luồng Vibe</a>
-        <a href="mockups.html">Kho Mockup</a>
+        <a href="visualize.html">Visualize</a>
+        <a href="palettes.html">Kho bộ màu</a>
+        <a href="styles.html">Phong cách</a>
         <a href="vibe-specs.html">Kho spec</a>
       </nav>
       <a class="source-link" href="https://github.com/vantrong2405/dev-workflow">GitHub</a>
@@ -26,11 +28,11 @@
     <header class="vibe-page-heading">
       <p class="eyebrow"><code>/ak:vibe</code> React · Next.js · Tailwind</p>
       <h1>Từ ý tưởng đến bản demo</h1>
-      <p>Làm rõ nghiệp vụ, duyệt ảnh và phản biện kế hoạch trước khi code.</p>
+      <p>Làm rõ nghiệp vụ, duyệt ảnh, thiết kế DB và chạy thử POC trước khi viết logic.</p>
     </header>
     <div class="vibe-page-flow" id="vibe">
       <div class="vibe-process">
-        <h3>Một lệnh, năm bước</h3>
+        <h3>Một lệnh, bảy bước</h3>
         <p class="vibe-prompt"><code>/ak:vibe</code> Cho nhân viên sửa và hủy đơn hàng</p>
         <ol class="vibe-steps">
           <li>
@@ -63,10 +65,10 @@
           </li>
           <li>
             <details class="skill" id="skill-vibe-render">
-              <summary><code>03</code> <span>Chọn bảng màu và duyệt mockup</span></summary>
+              <summary><code>03</code> <span>Chọn hướng thiết kế và duyệt mockup</span></summary>
               <div class="skill-body">
-                <p>Skill thiết kế xem nhận diện dự án và nguồn tham khảo, rồi ghi cách phối màu và bố cục. Agent kiểm tra tương phản, nạp dữ liệu vào mẫu danh sách, chi tiết hoặc form và chụp PNG bằng Playwright.</p>
-                <p class="skill-context"><strong>Bạn duyệt ảnh</strong> Phiên bản được duyệt mới chuyển sang Stitch nếu dự án đã kết nối Stitch.</p>
+                <p>Skill render chọn 3–5 hướng khác nhau rõ (bộ màu, font, khung trang) từ <a href="palettes.html">Kho bộ màu</a>. Mỗi hướng ra một ảnh gồm nhiều màn cùng bộ màu, thêm một ảnh so sánh các hướng để bạn chọn mã. Agent kiểm tra tương phản, nạp dữ liệu vào mẫu và chụp PNG bằng Playwright.</p>
+                <p class="skill-context"><strong>Bạn duyệt ảnh</strong> Chọn một hướng, sau đó duyệt phiên bản ảnh. Phiên bản được duyệt mới chuyển sang Stitch nếu dự án đã kết nối Stitch.</p>
                 <p class="skill-outcome"><strong>Đầu ra</strong> Ảnh cùng phiên bản cấu hình và mã kiểm tra từng ảnh.</p>
               </div>
             </details>
@@ -82,10 +84,30 @@
             </details>
           </li>
           <li>
-            <details class="skill" id="skill-vibe-build">
-              <summary><code>05</code> <span>Triển khai, test và demo</span></summary>
+            <details class="skill" id="skill-vibe-db">
+              <summary><code>05</code> <span>Thiết kế database</span></summary>
               <div class="skill-body">
-                <p>Sau khi bạn đồng ý bắt đầu, agent xây theo kế hoạch đã qua phản biện. Agent review thay đổi, mở app thật và kiểm tra các luồng đã chốt bằng Playwright hoặc công cụ trình duyệt của repo.</p>
+                <p>Sau khi bạn chốt kế hoạch, <code>vibe-db</code> lấy các bảng, khóa, quan hệ và chỉ mục từ luồng nghiệp vụ, viết <code>schema.prisma</code> và vẽ sơ đồ ERD. Chỉ thiết kế phần POC cần, phần còn lại ghi vào danh sách hoãn.</p>
+                <p class="skill-context"><strong>Ví dụ cần bạn quyết</strong> Một đơn hàng có nhiều người nhận không? Câu trả lời quyết định có thêm bảng nối hay không.</p>
+                <p class="skill-outcome"><strong>Đầu ra</strong> Bản thiết kế DB để bạn duyệt trước khi có code backend.</p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="skill" id="skill-vibe-poc">
+              <summary><code>06</code> <span>Dựng khung và chạy thử POC</span></summary>
+              <div class="skill-body">
+                <p><code>vibe-core</code> tạo hai dự án tách riêng: <code>frontend/</code> (Next.js, Tailwind) và <code>backend/</code> (NestJS, Prisma, PostgreSQL), chia thư mục theo lớp, test nằm riêng, đã áp màu và khung trang. Sau đó <code>vibe-poc</code> nối màn hình với API thật: bấm Tạo thì backend ghi một dòng thật vào DB bằng dữ liệu cứng (Đơn hàng 1, rồi Đơn hàng 2…) và trả đúng dòng đó. Chưa có quy tắc nghiệp vụ.</p>
+                <p class="skill-context"><strong>Bạn bấm thử</strong> Chỉ khi bạn đồng ý, bước tiếp theo mới bắt đầu. Cần đổi màn hình hay API thì quay lại kế hoạch.</p>
+                <p class="skill-outcome"><strong>Đầu ra</strong> App chạy được, danh sách đoạn code tạm <code>POC-HARDCODE</code> và biên bản duyệt POC.</p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="skill" id="skill-vibe-build">
+              <summary><code>07</code> <span>Viết logic thật, test và demo</span></summary>
+              <div class="skill-body">
+                <p><code>vibe-live</code> làm rõ quy tắc còn mở bằng OpenSpec, rồi viết từng tình huống theo kiểu test trước. Hợp đồng API giữ nguyên nên frontend không phải sửa. Agent review thay đổi, mở app thật và kiểm tra các luồng đã chốt bằng Playwright hoặc công cụ trình duyệt của repo.</p>
                 <p class="skill-outcome"><strong>Đầu ra</strong> Link demo, kết quả kiểm tra và <a href="vibe-specs.html#skill-vibe-spec-archive">lịch sử thay đổi đã xác minh</a> trong kho spec.</p>
               </div>
             </details>
@@ -93,25 +115,11 @@
         </ol>
       </div>
       <aside class="vibe-page-links" aria-label="Tài liệu Vibe">
-        <a class="vibe-destination" href="mockups.html"><strong>Kho Mockup <span aria-hidden="true">↗</span></strong><small>Xem các mẫu UI đã render từ bộ component.</small></a>
+        <a class="vibe-destination" href="visualize.html"><strong>Visualize <span aria-hidden="true">↗</span></strong><small>Kit HTML mở offline theo lĩnh vực, từ học tiếng Anh và xem phim đến phòng khám và ngân hàng.</small></a>
+        <a class="vibe-destination" href="palettes.html"><strong>Kho bộ màu <span aria-hidden="true">↗</span></strong><small>Chọn bộ màu từ các designer, xem ngay trên màn mẫu.</small></a>
         <a class="vibe-destination" href="vibe-specs.html"><strong>Kho spec nghiệp vụ <span aria-hidden="true">↗</span></strong><small>Xem quy tắc hiện tại, checklist và lịch sử.</small></a>
       </aside>
     </div>
   </main>
-  <dialog class="skill-dialog" id="skill-dialog" aria-labelledby="skill-dialog-title">
-    <header class="skill-dialog-header">
-      <div>
-        <code id="skill-dialog-command" hidden></code>
-        <h2 id="skill-dialog-title" tabindex="-1">Chi tiết skill</h2>
-      </div>
-      <form method="dialog">
-        <button type="submit" class="skill-dialog-close" aria-label="Đóng popup">×</button>
-      </form>
-    </header>
-    <div class="skill-dialog-content">
-      <button type="button" id="skill-dialog-back" class="skill-dialog-back" hidden>← Quay lại</button>
-      <div id="skill-dialog-body"></div>
-    </div>
-  </dialog>
 </body>
 </html>

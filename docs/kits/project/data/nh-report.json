@@ -1,0 +1,274 @@
+{
+  "app": "Nhịp",
+  "blocks": [
+    {
+      "block": "pj-toolbar",
+      "title": "Mây v2.0",
+      "code": "NH",
+      "sprint": "Sprint 13",
+      "views": [
+        {
+          "label": "Tổng quan",
+          "icon": "LayoutDashboard",
+          "href": "nh-overview"
+        },
+        {
+          "label": "Bảng",
+          "icon": "SquareKanban",
+          "href": "nh-board"
+        },
+        {
+          "label": "Backlog",
+          "icon": "ListTodo",
+          "href": "nh-backlog"
+        },
+        {
+          "label": "Lộ trình",
+          "icon": "Route",
+          "href": "nh-roadmap"
+        },
+        {
+          "label": "Báo cáo",
+          "icon": "ChartColumn",
+          "href": "nh-report",
+          "current": true
+        }
+      ],
+      "people": [
+        {
+          "initials": "LA",
+          "hue": "violet"
+        },
+        {
+          "initials": "MQ",
+          "hue": "blue"
+        },
+        {
+          "initials": "TH",
+          "hue": "green"
+        },
+        {
+          "initials": "ĐA",
+          "hue": "amber"
+        },
+        {
+          "initials": "BC",
+          "hue": "red"
+        }
+      ],
+      "more": "+2"
+    },
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Velocity",
+          "value": "41 điểm",
+          "badge": "+3 so với TB",
+          "icon": "Gauge",
+          "hue": "violet",
+          "effect": {
+            "kind": "ui-bars",
+            "config": {
+              "values": [
+                34,
+                37,
+                36,
+                40,
+                38,
+                41
+              ],
+              "labels": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "highlight": 5
+            }
+          }
+        },
+        {
+          "label": "Hoàn thành cam kết",
+          "value": "89%",
+          "badge": "41 / 46 điểm",
+          "icon": "Target",
+          "hue": "green"
+        },
+        {
+          "label": "Thay đổi phạm vi",
+          "value": "+3 điểm",
+          "badge": "+6 thêm · 3 bỏ",
+          "icon": "ArrowUpDown",
+          "hue": "amber"
+        },
+        {
+          "label": "Chuyển sang sprint sau",
+          "value": "5 điểm",
+          "badge": "2 công việc",
+          "icon": "Repeat",
+          "hue": "red"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "chart",
+          "title": "Velocity 6 sprint gần nhất",
+          "icon": "ChartColumn",
+          "hue": "violet",
+          "legend": [
+            {
+              "label": "Cam kết",
+              "hue": "blue"
+            },
+            {
+              "label": "Hoàn thành",
+              "hue": "violet"
+            }
+          ],
+          "kind": "bar",
+          "series": [
+            {
+              "key": "camket",
+              "label": "Cam kết",
+              "hue": "blue"
+            },
+            {
+              "key": "xong",
+              "label": "Hoàn thành",
+              "hue": "violet"
+            }
+          ],
+          "data": [
+            {
+              "sprint": "S8",
+              "camket": 38,
+              "xong": 34
+            },
+            {
+              "sprint": "S9",
+              "camket": 40,
+              "xong": 37
+            },
+            {
+              "sprint": "S10",
+              "camket": 42,
+              "xong": 36
+            },
+            {
+              "sprint": "S11",
+              "camket": 44,
+              "xong": 40
+            },
+            {
+              "sprint": "S12",
+              "camket": 44,
+              "xong": 38
+            },
+            {
+              "sprint": "S13",
+              "camket": 46,
+              "xong": 41
+            }
+          ]
+        },
+        {
+          "block": "pj-split",
+          "title": "Kết quả sprint 13",
+          "description": "46 điểm cam kết, thêm 6 và bỏ 3 giữa sprint",
+          "icon": "ChartPie",
+          "total": "49 điểm",
+          "segments": [
+            {
+              "label": "Hoàn thành",
+              "value": 41,
+              "display": "41 điểm",
+              "hue": "green"
+            },
+            {
+              "label": "Chuyển sang sprint sau",
+              "value": 5,
+              "display": "5 điểm",
+              "hue": "amber"
+            },
+            {
+              "label": "Đã loại bỏ",
+              "value": 3,
+              "display": "3 điểm",
+              "hue": "red"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "1:1",
+      "children": [
+        {
+          "block": "activity",
+          "icon": "ArrowUpDown",
+          "hue": "amber",
+          "title": "Thay đổi phạm vi",
+          "items": [
+            {
+              "title": "Thêm NH-150 Sửa lỗi thanh toán thất bại",
+              "meta": "Ngày 4 · Lan Anh",
+              "amount": "+3",
+              "amountTone": "warning",
+              "icon": "Plus",
+              "tone": "warning"
+            },
+            {
+              "title": "Thêm NH-152 Banner khuyến mãi Black Friday",
+              "meta": "Ngày 6 · Lan Anh",
+              "amount": "+3",
+              "amountTone": "warning",
+              "icon": "Plus",
+              "tone": "warning"
+            },
+            {
+              "title": "Bỏ NH-147 Hiệu ứng xác nhận đơn",
+              "meta": "Ngày 7 · Bảo Châu",
+              "amount": "-3",
+              "amountTone": "success",
+              "icon": "Minus",
+              "tone": "success"
+            }
+          ]
+        },
+        {
+          "block": "table",
+          "icon": "Repeat",
+          "hue": "red",
+          "title": "Chuyển sang Sprint 14",
+          "columns": [
+            "Công việc",
+            "Điểm",
+            "Lý do"
+          ],
+          "rows": [
+            [
+              "NH-142 Gộp đơn nhiều cửa hàng",
+              "3",
+              "Chờ API vận chuyển"
+            ],
+            [
+              "NH-149 Thanh toán một chạm",
+              "2",
+              "Thiết kế lại bước vân tay"
+            ]
+          ],
+          "amountColumn": 1
+        }
+      ]
+    }
+  ]
+}

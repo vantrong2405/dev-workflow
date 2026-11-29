@@ -1,0 +1,178 @@
+{
+  "app": "Cánh Én",
+  "blocks": [
+    {
+      "block": "steps",
+      "items": [
+        "Chọn chuyến",
+        "Chọn hạng vé",
+        "Thông tin",
+        "Chọn ghế",
+        "Thanh toán"
+      ],
+      "current": 1
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "fl-itinerary",
+          "title": "Chuyến bay bạn chọn",
+          "tag": "Bay thẳng · 2g 10p",
+          "legs": [
+            {
+              "airline": "Sao Việt Air",
+              "flight": "SV 215",
+              "cabin": "Phổ thông",
+              "aircraft": "Airbus A321neo",
+              "date": "T7, 05/12/2026",
+              "depart": {
+                "code": "SGN",
+                "city": "Hồ Chí Minh",
+                "time": "06:00",
+                "airport": "Sân bay Tân Sơn Nhất · Nhà ga T1"
+              },
+              "arrive": {
+                "code": "HAN",
+                "city": "Hà Nội",
+                "time": "08:10",
+                "airport": "Sân bay Nội Bài · Nhà ga T1"
+              },
+              "duration": "Bay thẳng · 2g 10p"
+            }
+          ]
+        },
+        {
+          "block": "kv",
+          "icon": "Info",
+          "title": "Cần biết trước khi bay",
+          "items": [
+            {
+              "label": "Đến sân bay trước",
+              "value": "90 phút"
+            },
+            {
+              "label": "Quầy làm thủ tục đóng",
+              "value": "45 phút trước giờ bay"
+            },
+            {
+              "label": "Cổng lên máy bay đóng",
+              "value": "20 phút trước giờ bay"
+            },
+            {
+              "label": "Giấy tờ",
+              "value": "CCCD hoặc hộ chiếu"
+            },
+            {
+              "label": "Điều kiện giá",
+              "value": "Đã gồm thuế, phí"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "fl-fares",
+      "title": "Chọn hạng vé phù hợp",
+      "description": "Giá cho 1 người lớn, đã gồm thuế và phí. Có thể nâng hạng ở bước sau.",
+      "columns": [
+        {
+          "name": "Phổ thông Tiết kiệm",
+          "subtitle": "Cho chuyến đi gọn nhẹ",
+          "price": "1.290.000₫",
+          "unit": "/ khách",
+          "tone": "neutral",
+          "features": [
+            {
+              "label": "Xách tay 7kg",
+              "on": true
+            },
+            {
+              "label": "Ký gửi 20kg",
+              "on": false
+            },
+            {
+              "label": "Chọn ghế miễn phí",
+              "on": false
+            },
+            {
+              "label": "Đổi giờ bay (phí 350.000₫)",
+              "on": false
+            },
+            {
+              "label": "Hoàn vé",
+              "on": false
+            }
+          ],
+          "cta": "Chọn Tiết kiệm",
+          "href": "fl-passengers"
+        },
+        {
+          "name": "Phổ thông Linh hoạt",
+          "subtitle": "Được chọn nhiều nhất",
+          "price": "1.690.000₫",
+          "unit": "/ khách",
+          "tone": "accent",
+          "featured": true,
+          "tag": "Phổ biến nhất",
+          "features": [
+            {
+              "label": "Xách tay 10kg",
+              "on": true
+            },
+            {
+              "label": "Ký gửi 20kg",
+              "on": true
+            },
+            {
+              "label": "Chọn ghế miễn phí",
+              "on": true
+            },
+            {
+              "label": "Đổi giờ bay miễn phí",
+              "on": true
+            },
+            {
+              "label": "Hoàn vé (phí 10%)",
+              "on": true
+            }
+          ],
+          "cta": "Chọn Linh hoạt",
+          "href": "fl-passengers"
+        },
+        {
+          "name": "Thương gia",
+          "subtitle": "Thoải mái từ cửa đến cửa",
+          "price": "3.890.000₫",
+          "unit": "/ khách",
+          "tone": "warning",
+          "features": [
+            {
+              "label": "Xách tay 14kg + ký gửi 40kg",
+              "on": true
+            },
+            {
+              "label": "Ghế ngả 150°, hàng đầu",
+              "on": true
+            },
+            {
+              "label": "Phòng chờ và ưu tiên làm thủ tục",
+              "on": true
+            },
+            {
+              "label": "Suất ăn nóng",
+              "on": true
+            },
+            {
+              "label": "Đổi và hoàn vé miễn phí",
+              "on": true
+            }
+          ],
+          "cta": "Chọn Thương gia",
+          "href": "fl-passengers"
+        }
+      ]
+    }
+  ]
+}

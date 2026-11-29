@@ -1,0 +1,81 @@
+{
+  "theme": "fin-emerald",
+  "mode": "light",
+  "font": "Nunito",
+  "shell": "collapsible",
+  "style": "dense",
+  "screens": [
+    {
+      "id": "hd-inbox",
+      "label": "Hộp thư",
+      "acceptance": [
+        "AC-01"
+      ],
+      "currentNavigation": "Hộp thư",
+      "file": "hd-inbox.html"
+    },
+    {
+      "id": "hd-ticket",
+      "label": "Hộp thư / #HT-2041",
+      "acceptance": [
+        "AC-02"
+      ],
+      "currentNavigation": "Hộp thư",
+      "file": "hd-ticket.html"
+    },
+    {
+      "id": "hd-dashboard",
+      "label": "Tổng quan",
+      "acceptance": [
+        "AC-03"
+      ],
+      "currentNavigation": "Tổng quan",
+      "file": "hd-dashboard.html"
+    },
+    {
+      "id": "hd-kb",
+      "label": "Trung tâm trợ giúp",
+      "acceptance": [
+        "AC-04"
+      ],
+      "currentNavigation": "Trung tâm trợ giúp",
+      "file": "hd-kb.html"
+    },
+    {
+      "id": "hd-article",
+      "label": "Trung tâm trợ giúp / Đổi số điện thoại",
+      "acceptance": [
+        "AC-05"
+      ],
+      "currentNavigation": "Trung tâm trợ giúp",
+      "file": "hd-article.html"
+    },
+    {
+      "id": "hd-customers",
+      "label": "Khách hàng",
+      "acceptance": [
+        "AC-06"
+      ],
+      "currentNavigation": "Khách hàng",
+      "file": "hd-customers.html"
+    },
+    {
+      "id": "hd-rules",
+      "label": "Quy tắc và macro",
+      "acceptance": [
+        "AC-07"
+      ],
+      "currentNavigation": "Quy tắc và macro",
+      "file": "hd-rules.html"
+    },
+    {
+      "id": "hd-empty",
+      "label": "Hộp thư / Hết ticket",
+      "acceptance": [
+        "AC-08"
+      ],
+      "currentNavigation": "Hộp thư",
+      "file": "hd-empty.html"
+    }
+  ]
+}

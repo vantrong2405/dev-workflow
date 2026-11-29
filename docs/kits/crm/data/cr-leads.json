@@ -1,0 +1,149 @@
+{
+  "app": "Khách Quý",
+  "blocks": [
+    {
+      "block": "stats",
+      "variant": "tile",
+      "items": [
+        {
+          "label": "Lead mới tuần này",
+          "value": "58",
+          "badge": "+12 so với tuần trước",
+          "icon": "UserPlus",
+          "hue": "blue"
+        },
+        {
+          "label": "Điểm trung bình",
+          "value": "61/100",
+          "badge": "7 lead nóng",
+          "icon": "Flame",
+          "hue": "red"
+        },
+        {
+          "label": "Thời gian phản hồi",
+          "value": "38 phút",
+          "badge": "-9 phút",
+          "icon": "Timer",
+          "hue": "green"
+        },
+        {
+          "label": "Lead sang deal",
+          "value": "19%",
+          "badge": "Mục tiêu 22%",
+          "icon": "Target",
+          "hue": "violet"
+        }
+      ]
+    },
+    {
+      "block": "banner",
+      "tone": "success",
+      "icon": "Sparkles",
+      "title": "5 lead nóng chưa được liên hệ",
+      "description": "Điểm từ 75 trở lên và đã xem bảng giá. Phản hồi trong 2 giờ giúp tăng gấp đôi khả năng chuyển thành deal.",
+      "action": "Phân công",
+      "effect": {
+        "kind": "ui-waves"
+      }
+    },
+    {
+      "block": "cr-leads",
+      "tabs": [
+        {
+          "label": "Tất cả",
+          "count": 24
+        },
+        {
+          "label": "Nóng",
+          "count": 7
+        },
+        {
+          "label": "Mới hôm nay",
+          "count": 5
+        },
+        {
+          "label": "Chưa phân công",
+          "count": 12
+        }
+      ],
+      "active": 0,
+      "search": "Tìm lead, công ty, nguồn",
+      "primary": "Thêm lead",
+      "convert": "Tạo deal",
+      "dismiss": "Bỏ qua",
+      "rows": [
+        {
+          "name": "Đặng Thùy Dương",
+          "company": "Chuỗi Nhà hàng Hoa Sen",
+          "source": "Biểu mẫu website",
+          "sourceIcon": "Globe",
+          "signal": "Xem bảng giá 3 lần · tải tài liệu Enterprise",
+          "score": 92,
+          "band": "Nóng",
+          "time": "10 phút",
+          "href": "cr-contact"
+        },
+        {
+          "name": "Mai Quốc Hùng",
+          "company": "Cơ khí Hùng Phát",
+          "source": "Giới thiệu",
+          "sourceIcon": "Handshake",
+          "signal": "Được Thành Đạt giới thiệu · hỏi tích hợp kế toán",
+          "score": 84,
+          "band": "Nóng",
+          "time": "1 giờ"
+        },
+        {
+          "name": "Phan Khánh Vy",
+          "company": "Du lịch Sao Biển",
+          "source": "Webinar",
+          "sourceIcon": "Video",
+          "signal": "Tham dự 52 phút · đặt câu hỏi về giá",
+          "score": 71,
+          "band": "Ấm",
+          "time": "2 giờ"
+        },
+        {
+          "name": "Tạ Minh Triết",
+          "company": "Nhà thuốc An Tâm",
+          "source": "Facebook",
+          "sourceIcon": "MessageCircle",
+          "signal": "Nhắn tin hỏi gói cho 6 chi nhánh",
+          "score": 66,
+          "band": "Ấm",
+          "time": "3 giờ"
+        },
+        {
+          "name": "Ngô Lan Anh",
+          "company": "Studio Ảnh Hoa Mai",
+          "source": "Zalo OA",
+          "sourceIcon": "MessageSquare",
+          "signal": "Mở 2 email giới thiệu",
+          "score": 48,
+          "band": "Lạnh",
+          "time": "Hôm qua"
+        },
+        {
+          "name": "Lương Văn Sơn",
+          "company": "Vật liệu Xanh Việt",
+          "source": "Hội thảo",
+          "sourceIcon": "Presentation",
+          "signal": "Để lại danh thiếp tại gian hàng",
+          "score": 42,
+          "band": "Lạnh",
+          "time": "Hôm qua"
+        },
+        {
+          "name": "Chu Bảo Trâm",
+          "company": "Mầm Non Hoa Hướng Dương",
+          "source": "Quảng cáo Google",
+          "sourceIcon": "Search",
+          "signal": "Nhấp quảng cáo · chưa để lại số điện thoại",
+          "score": 28,
+          "band": "Lạnh",
+          "time": "2 ngày"
+        }
+      ]
+    }
+  ]
+}
