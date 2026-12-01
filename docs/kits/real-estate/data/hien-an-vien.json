@@ -10,6 +10,13 @@
       "price": "12,8 tỷ ₫",
       "description": "Nếp nhà hai tầng ôm lấy khoảng sân trong. Mái hiên sâu che nắng buổi trưa, cửa kính lớn đón gió từ khu vườn, phòng khách nối liền bếp và bàn ăn.",
       "image": "hien-homes/villa.webp",
+      "effect": {
+        "kind": "real-estate-model",
+        "config": {
+          "scale": 1.48,
+          "y": -0.84
+        }
+      },
       "gallery": [
         {
           "image": "hien-homes/villa-living.webp",
@@ -59,31 +66,6 @@
       "back": {
         "label": "Nhà đang mở bán",
         "href": "hien-inventory"
-      }
-    },
-    {
-      "kind": "real-estate-model",
-      "block": "fx-panel",
-      "title": "Mô hình Biệt thự An Viên",
-      "description": "Nếp nhà hai tầng ôm lấy sân trong. Kéo để xoay và nhìn mái hiên từ mọi phía.",
-      "height": 360,
-      "legend": [
-        {
-          "label": "Diện tích",
-          "value": "240 m²"
-        },
-        {
-          "label": "Sân vườn",
-          "value": "68 m²"
-        },
-        {
-          "label": "Phòng ngủ",
-          "value": "4"
-        }
-      ],
-      "action": {
-        "label": "Đặt lịch xem",
-        "href": "hien-visit"
       }
     },
     {

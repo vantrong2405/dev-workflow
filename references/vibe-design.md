@@ -35,6 +35,15 @@ Keep references and the reasons for choosing them in the design record. The mock
 message contains the generated images. The design record and approved image manifest travel
 with the implementation plan and Redteam review.
 
+## Place 3D in the user flow
+
+Name the decision the image supports and place it where the user makes it. On a vehicle detail page,
+put the rotatable model next to the specifications and test-drive action. In a lesson preview,
+let the character introduce a line the learner will actually say. Give the subject room in the
+composition on desktop and a place in reading order on mobile. Keep the next action reachable.
+Check the page with motion reduced and WebGL unavailable. The product facts, state and action
+must still be legible. Omit art that repeats a status, graph or control elsewhere on the screen.
+
 ## Describe a palette the way designers do
 
 Record each candidate with the fields used in `palettes-curated.mjs` and shown in Kho bộ màu:

@@ -59,13 +59,12 @@
         "app": "Bản Chiếu",
         "blocks": [
           {
-            "block": "photo-hero",
+            "block": "fx-stage",
             "image": "film-stills/tan-so-cuoi-cung.webp",
-            "align": "bottom",
-            "height": 720,
-            "eyebrow": "Phim Việt độc quyền · Ra mắt 05/12",
+            "height": 575,
+            "eyebrow": "Phim nổi bật · 96 phút · T13",
             "title": "Tần số cuối cùng",
-            "description": "Kỹ thuật viên trực ca đêm bắt được một tín hiệu lạ. Người ở đầu dây bên kia có giọng giống hệt cô. Khoa học viễn tưởng · 96 phút · T13.",
+            "description": "Một kỹ thuật viên trực ca đêm bắt được tín hiệu lạ. Giọng nói ở đầu dây bên kia giống hệt cô.",
             "actions": [
               {
                 "label": "Xem trailer",
@@ -76,13 +75,14 @@
                 "label": "Chi tiết phim",
                 "href": "bc-tan-so"
               }
-            ]
+            ],
+            "kind": "film-prism"
           },
           {
             "block": "me-shelf",
             "title": "Mới trên Bản Chiếu",
             "description": "Sáu phim lên kệ trong tháng 12.",
-            "layout": "poster",
+            "layout": "featured",
             "items": [
               {
                 "id": "anh-den-cho-lon",
@@ -146,7 +146,7 @@
           },
           {
             "block": "me-shelf",
-            "title": "Tuyển tập phim Việt độc lập",
+            "title": "Phim Việt độc lập",
             "description": "Phim truyện và tài liệu do ban biên tập chọn.",
             "items": [
               {
@@ -308,18 +308,6 @@
             ]
           },
           {
-            "block": "logo-strip",
-            "title": "Phim từ các hãng độc lập",
-            "items": [
-              "Mây Trắng Pictures",
-              "Xưởng Phim Mười Ba",
-              "Đèn Lồng Films",
-              "Hạt Cát Studio",
-              "Bãi Bồi Media",
-              "Nhà Phim Gác Mái"
-            ]
-          },
-          {
             "block": "faq",
             "title": "Câu hỏi thường gặp",
             "description": "Không tìm thấy câu trả lời? Nhắn cho chúng tôi trong mục Hỗ trợ.",
@@ -339,24 +327,6 @@
               {
                 "q": "Hủy gói như thế nào?",
                 "a": "Vào Tài khoản, chọn Gói xem rồi Hủy gói. Bạn vẫn xem được đến hết kỳ đã thanh toán."
-              }
-            ]
-          },
-          {
-            "block": "cta-band",
-            "image": "streaming-stills/fog-road.webp",
-            "eyebrow": "Xem thử 7 ngày",
-            "title": "Tối nay xem phim gì?",
-            "text": "Bắt đầu với Tuyển tập tháng 12, mười hai phim đã chọn sẵn cho những tối cuối năm.",
-            "actions": [
-              {
-                "label": "Khám phá phim",
-                "href": "bc-kham-pha",
-                "primary": true
-              },
-              {
-                "label": "Phim đã lưu",
-                "href": "bc-da-luu"
               }
             ]
           }
@@ -559,53 +529,36 @@
             "playable": true
           },
           {
-            "block": "row",
-            "widths": "2:1",
-            "children": [
+            "block": "me-shelf",
+            "title": "Xem thêm",
+            "items": [
               {
-                "block": "me-shelf",
-                "title": "Xem thêm",
-                "items": [
-                  {
-                    "id": "song-duoi-deo-suong",
-                    "title": "Sống dưới đèo sương",
-                    "image": "da-lat/mist-01.webp",
-                    "category": "Tài liệu",
-                    "meta": "Tài liệu · 64 phút · 2025",
-                    "rating": "P",
-                    "href": "bc-deo-suong",
-                    "saved": true
-                  },
-                  {
-                    "id": "be-song-thang-ba",
-                    "title": "Bờ sông tháng ba",
-                    "image": "hoi-an/river-01.webp",
-                    "category": "Tâm lý",
-                    "meta": "Tâm lý · 88 phút · 2026",
-                    "rating": "T13",
-                    "href": "bc-bo-song"
-                  },
-                  {
-                    "id": "phia-sau-binh-minh",
-                    "title": "Phía sau bình minh",
-                    "image": "ha-long/bay-04.webp",
-                    "category": "Tài liệu",
-                    "meta": "Tài liệu · 54 phút · 2025",
-                    "rating": "P",
-                    "href": "bc-binh-minh"
-                  }
-                ]
+                "id": "song-duoi-deo-suong",
+                "title": "Sống dưới đèo sương",
+                "image": "da-lat/mist-01.webp",
+                "category": "Tài liệu",
+                "meta": "Tài liệu · 64 phút · 2025",
+                "rating": "P",
+                "href": "bc-deo-suong",
+                "saved": true
               },
               {
-                "block": "fx-panel",
-                "kind": "streaming-reel",
-                "title": "Trailer mẫu · 12 giây",
-                "description": "Một đêm ở đài phát thanh ven biển, trước khi tín hiệu lạ xuất hiện.",
-                "height": 280,
-                "action": {
-                  "label": "Phát trailer mẫu",
-                  "href": "bc-trailer"
-                }
+                "id": "be-song-thang-ba",
+                "title": "Bờ sông tháng ba",
+                "image": "hoi-an/river-01.webp",
+                "category": "Tâm lý",
+                "meta": "Tâm lý · 88 phút · 2026",
+                "rating": "T13",
+                "href": "bc-bo-song"
+              },
+              {
+                "id": "phia-sau-binh-minh",
+                "title": "Phía sau bình minh",
+                "image": "ha-long/bay-04.webp",
+                "category": "Tài liệu",
+                "meta": "Tài liệu · 54 phút · 2025",
+                "rating": "P",
+                "href": "bc-binh-minh"
               }
             ]
           }

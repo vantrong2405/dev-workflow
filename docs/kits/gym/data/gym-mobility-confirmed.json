@@ -2,13 +2,6 @@
   "app": "Lực Studio",
   "blocks": [
     {
-      "kind": "ui-success",
-      "block": "fx-panel",
-      "title": "Đã giữ chỗ",
-      "description": "Giãn cơ và phục hồi · 07/12",
-      "height": 260
-    },
-    {
       "block": "fitness-class",
       "image": "gym-class/mobility-02.webp",
       "discipline": "MOBILITY",

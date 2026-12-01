@@ -1,5 +1,6 @@
 // Residential and vehicle listing blocks. All links point to screens in the current kit.
 import { z } from "zod";
+import { fxBackdropSchema } from "./fx.mjs";
 import { iconNames } from "./shells.mjs";
 
 const text = z.string().trim().min(1);
@@ -43,6 +44,7 @@ export const listingBlocks = [
     price: text,
     description: text,
     image: text,
+    effect: fxBackdropSchema.optional(),
     gallery: z.array(z.strictObject({ image: text, caption: text })).min(2).max(4).optional(),
     facts: z.array(fact).min(2).max(8),
     primary: action,

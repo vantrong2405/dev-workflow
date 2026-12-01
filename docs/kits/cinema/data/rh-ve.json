@@ -4,10 +4,7 @@
     {
       "block": "heading",
       "title": "Vé xem phim mẫu",
-      "description": "Kiểm tra suất chiếu, ghế và giá trước khi đặt.",
-      "effect": {
-        "kind": "ui-success"
-      }
+      "description": "Kiểm tra suất chiếu, ghế và giá trước khi đặt."
     },
     {
       "block": "me-ticket",

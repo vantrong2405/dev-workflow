@@ -31,15 +31,15 @@ nothing is written into the product's `src`, so the same kit can be rebuilt in R
 | `helpdesk` | Hỗ Trợ Nhanh | Support desk: inbox with SLA, ticket thread, knowledge base, rules | 8 | dense · `fin-emerald` · glass | `hd-thread`, `hd-tickets`, `hd-sla` |
 | `project` | Nhịp | Project management: board, backlog, task, roadmap, sprint report | 9 | dense · `violet-bloom` · glass | `pj-board`, `pj-gantt`, `pj-burndown` |
 | `hr` | Nhân Hòa | People ops: directory, leave, timesheet, payroll, recruiting, org chart | 10 | dense · `sage-garden` · editorial | `hr-orgchart`, `hr-timesheet`, `hr-pipeline` |
-| `english` | Nói Mỗi Ngày | English lessons, speaking practice, vocabulary and review | 6 | market · `violet-bloom` | rotating phrase sphere |
+| `english` | Nói Mỗi Ngày | English lessons, speaking practice, vocabulary and review | 6 | market · `violet-bloom` | lesson dialogue with Be |
 | `streaming` | Bản Chiếu | Film catalog, film detail, original sample trailer and watchlist | 8 | market · `fin-teal` · dark | animated 3D viewfinder |
 | `cinema` | Rạp Hừng | Showtimes, seat selection and sample ticket | 6 | market · `fin-orange` | illuminated 3D ticket |
 | `music` | Sóng Âm | Playlists, album, queue and offline sample audio | 6 | market · `fin-teal` · dark | spinning vinyl deck |
 | `real-estate` | Hiên Nhà | Listings, photo gallery and sample viewing appointment | 8 | market · `hh-kraft` | architectural model |
 | `cars` | Vạch Đỏ | Car inventory, details, comparison and sample test drive | 9 | market · `fin-rose` · dark | 3D showroom |
 | `gym` | Lực Studio | Class schedule, booking preview and membership passes | 13 | market · `fin-emerald` · dark | rotating weight plates |
-| `clinic` | An Mạch | Specialties, clinicians, available slots and sample confirmation | 10 | market · `fin-teal` | 3D heart with a moving signal |
-| `news` | Mạch Phố | Front page, news desks, articles and saved-article state | 9 | market · `fin-rose` | folded newspaper |
+| `clinic` | An Mạch | Specialties, clinicians, available slots and sample confirmation | 10 | market · `fin-teal` | clinician profile and available appointment times |
+| `news` | Mạch Phố | Front page, news desks, articles and saved-article state | 9 | market · `fin-rose` | lead story and issue navigation |
 | `bank` | Hải Đăng | Accounts, sample transfer review, receipt and transaction history | 7 | market · `fin-blue` | floating debit card |
 
 Every kit has its own brand, vocabulary and layout; they keep familiar flows, never a real brand's identity. Screens link to each other
@@ -89,8 +89,8 @@ Rules that keep a kit from looking machine-made:
 - Each kit has its own hero style and rhythm; do not reuse one template (dark card + object + three icon cards) across kits.
 - Use photos wherever a picture is expected. Never use an icon in a tinted square as the picture of a card;
   line icons are only small UI affordances (buttons, fields, meta rows).
-- Use 3D only when it is the product or the data (a card, a car, a house model, seats, a route globe, a chart in a report):
-  at most one 3D hero and one or two other 3D spots per kit.
+- Place product models where someone inspects the product and charts where someone reads the data.
+  Use the screen's primary action and reading order to choose the position. See [3D placement](vibe-design.md#place-3d-in-the-user-flow).
 - A home screen has the sections real sites in that industry have; app and admin screens stay dense and functional.
 - Write concrete copy with real numbers, names and times. Do not invent legal, security or certification claims.
 
@@ -101,11 +101,15 @@ The `kind` names a module in `src/fx/kinds/`. Implement `setup(ctx)` with local 
 The renderer takes a still frame for screenshots and users who prefer reduced motion. On other visits it pauses offscreen.
 An `image` on `fx-stage` can provide a static fallback when WebGL is unavailable.
 
-3D beyond the hero:
-- `effect` also works on the generic `heading` (small accent on the right), `hero`, `banner` (scene on the right) and `empty`
-  (3D illustration in place of the icon). On phones the heading and banner scenes hide or fade.
-- `fx-panel` is a card with a 3D scene, an optional title, `legend` and `action`; put it in a `row` next to tables and charts.
-- Generic effects that take their colors from the theme, for any kit:
+For a vehicle or property, set `effect` on `lst-detail` to show the model in the main photo slot.
+The reader can switch back to the product photo. With WebGL unavailable, the photo stays visible.
+For a selected flight, `fl-itinerary.effect` can show the route beside the airports and times.
+
+Outside the hero, use an `fx-panel` when the model or chart is itself the content of the section.
+Give it a meaningful title, keep product facts or chart values in HTML, and put the relevant action alongside it.
+In a seat picker, keep the interactive seat map as the single source of seat availability.
+A receipt, report heading, KPI tile or appointment notice already communicates its state through text.
+Existing templates also support optional `effect` backdrops.
 
 | `kind` | Use | `config` |
 |---|---|---|
@@ -113,8 +117,8 @@ An `image` on `fx-stage` can provide a static fallback when WebGL is unavailable
 | `ui-donut` | 3D donut for shares; pair with `legend` in the same order | `values`, `center`, `caption` |
 | `ui-empty-box` | Empty states: an open empty parcel | none |
 | `ui-success` | Confirmation: check badge with confetti | none |
-| `ui-waves` | Banners and section intros: a rolling dot field | `rows`, `cols`, `amplitude` |
-| `ui-orbit` | Headings, sign-in, settings: a glossy sphere with a ring | none |
+| `ui-waves` | Rolling dot field | `rows`, `cols`, `amplitude` |
+| `ui-orbit` | Glossy sphere with a ring | none |
 | `ui-lock` | Security and payment safety: a padlock with a halo | none |
 
 Use the same numbers as the rest of the screen in chart configs. Keep one 3D element per region of a screen, so it looks intentional.

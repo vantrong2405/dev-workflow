@@ -84,3 +84,56 @@ a.mu-card:hover .mu-card-play { transform: translateY(-3px); }
   .mu-card-play { transition: none; }
   a.mu-card:hover .mu-card-play { transform: none; }
 }
+
+/* Sóng Âm: turntable first, then the actual listening queue. */
+.fx-stage[data-fx="vinyl-deck"] {
+  background: radial-gradient(ellipse at 23% 39%, #285366, transparent 62%), #101a2c;
+}
+.fx-stage[data-fx="vinyl-deck"] .fx-poster {
+  opacity: .32;
+  object-position: 50% 45%;
+}
+.fx-stage[data-fx="vinyl-deck"] .fx-content h1 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  line-height: .98;
+}
+.fx-stage[data-fx="vinyl-deck"] .fx-eyebrow {
+  padding-inline: 0;
+  background: transparent;
+  border: 0;
+  backdrop-filter: none;
+  color: #b7e3d2;
+}
+.fx-stage[data-fx="vinyl-deck"] .fx-content { gap: .8rem; }
+.mu-collection[data-layout="editorial"] {
+  grid-template-columns: minmax(0, 1.7fr) repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+.mu-collection[data-layout="editorial"] .mu-card:first-child { grid-row: span 2; }
+.mu-collection[data-layout="editorial"] .mu-card:first-child .mu-cover { aspect-ratio: 1.15; }
+.mu-collection[data-layout="editorial"] .mu-card {
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
+}
+.mu-collection[data-layout="editorial"] .mu-card-copy { padding-inline: 0; }
+.mu-tracks li > :is(a, div) {
+  border-width: 0 0 1px;
+  border-radius: 0;
+  background: transparent;
+}
+.mu-player > .mu-cover { max-width: 23rem; }
+@media (min-width: 721px) {
+  .fx-stage[data-fx="vinyl-deck"] .fx-content { margin-left: auto; width: min(48%, 36rem); }
+  .fx-stage[data-fx="vinyl-deck"]::after {
+    background: linear-gradient(270deg, #101a2cda, transparent 65%);
+  }
+}
+@media (max-width: 720px) {
+  .fx-stage[data-fx="vinyl-deck"] .fx-content { padding-top: 12rem; }
+  .mu-collection[data-layout="editorial"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mu-collection[data-layout="editorial"] .mu-card:first-child { grid-row: auto; grid-column: 1 / -1; }
+  .mu-collection[data-layout="editorial"] .mu-card:first-child .mu-cover { aspect-ratio: 1.7; }
+}

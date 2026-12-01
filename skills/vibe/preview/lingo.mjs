@@ -19,7 +19,7 @@ export const lingoBlocks = [
   // Numbered "how a lesson works": one phone screen per step, built from the lesson's own data.
   z.strictObject({
     block: z.literal('li-steps'), title: text, description: text.optional(), action: link.optional(),
-    items: z.array(z.strictObject({ title: text, text, screen })).min(2).max(4),
+    items: z.array(z.strictObject({ title: text, text, screen, action: link.optional() })).min(2).max(4),
   }),
   z.strictObject({
     block: z.literal('li-path'),

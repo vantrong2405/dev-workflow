@@ -27,7 +27,7 @@ const booking = {
 export const mediaBlocks = [
   z.strictObject({
     block: z.literal('me-shelf'), title: text, description: text.optional(),
-    layout: z.enum(['wide', 'poster']).optional(), action: action.optional(),
+    layout: z.enum(['wide', 'poster', 'featured']).optional(), action: action.optional(),
     filters: z.array(text).min(1).optional(), watchlist: z.boolean().optional(), pageTitle: z.boolean().optional(),
     items: z.array(film).min(1),
   }),

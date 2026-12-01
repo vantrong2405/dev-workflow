@@ -13,39 +13,26 @@
       }
     },
     {
-      "block": "row",
-      "widths": "2:1",
-      "children": [
+      "block": "mu-tracks",
+      "title": "Cùng tuyển tập Sài Gòn sau 10 giờ",
+      "items": [
         {
-          "block": "mu-tracks",
-          "title": "Cùng tuyển tập Sài Gòn sau 10 giờ",
-          "items": [
-            {
-              "title": "Đèn vàng cuối phố",
-              "artist": "Mộc Linh",
-              "duration": "03:12",
-              "image": "music-art/headphones-night.webp"
-            },
-            {
-              "title": "Tách trà thứ hai",
-              "artist": "Hạ Mộc",
-              "duration": "02:36",
-              "image": "music-art/guitar-hat.webp"
-            },
-            {
-              "title": "Khoảng lặng",
-              "artist": "Vũ An",
-              "duration": "04:05",
-              "image": "music-art/studio-man.webp"
-            }
-          ]
+          "title": "Đèn vàng cuối phố",
+          "artist": "Mộc Linh",
+          "duration": "03:12",
+          "image": "music-art/headphones-night.webp"
         },
         {
-          "kind": "music-equalizer",
-          "block": "fx-panel",
-          "title": "Đang phát",
-          "description": "Qua ô cửa sổ · Lam Vũ",
-          "height": 260
+          "title": "Tách trà thứ hai",
+          "artist": "Hạ Mộc",
+          "duration": "02:36",
+          "image": "music-art/guitar-hat.webp"
+        },
+        {
+          "title": "Khoảng lặng",
+          "artist": "Vũ An",
+          "duration": "04:05",
+          "image": "music-art/studio-man.webp"
         }
       ]
     }

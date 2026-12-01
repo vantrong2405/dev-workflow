@@ -159,3 +159,13 @@
   .bk-feature-media[data-mode="both"] .pic-img { width: 100%; }
   .bk-feature-media[data-mode="both"] .bk-phone { width: 11rem; font-size: .66rem; right: .75rem; }
 }
+
+/* The card image and its account terms share one product section. */
+.fx-panel:has([data-fx="bank-card"]) .fx-legend { display: grid; align-content: center; }
+.fx-panel:has([data-fx="bank-card"]) .fx-legend li { justify-content: space-between; gap: 1rem; padding: .65rem 0; border-bottom: 1px solid var(--rule); }
+.fx-panel:has([data-fx="bank-card"]) .fx-legend i { display: none; }
+.fx-panel:has([data-fx="bank-card"]) .fx-panel-scene[data-fx-ready="fallback"] { display: none; }
+@media (min-width: 720px) {
+  .fx-panel:has([data-fx="bank-card"][data-fx-ready="1"]) { grid-template-columns: 1fr 1fr; align-items: center; column-gap: clamp(1rem, 4vw, 4rem); }
+  .fx-panel:has([data-fx="bank-card"][data-fx-ready="1"]) header { grid-column: 1 / -1; }
+}

@@ -41,7 +41,38 @@
               },
               "duration": "Bay thẳng · 2g 10p"
             }
-          ]
+          ],
+          "effect": {
+            "kind": "globe",
+            "config": {
+              "offsetX": 0,
+              "scale": 1.72,
+              "pins": [
+                {
+                  "lat": 10.82,
+                  "lon": 106.66,
+                  "label": "SGN"
+                },
+                {
+                  "lat": 21.03,
+                  "lon": 105.85,
+                  "label": "HAN"
+                }
+              ],
+              "arcs": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "focus": {
+                "lat": 16,
+                "lon": 107
+              },
+              "speed": 0,
+              "surface": "atlas"
+            }
+          }
         },
         {
           "block": "kv",

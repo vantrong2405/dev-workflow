@@ -2,11 +2,11 @@
   "app": "Bản Chiếu",
   "blocks": [
     {
-      "block": "photo-hero",
-      "image": "film-stills/tan-so-cuoi-cung.webp",
-      "eyebrow": "Phim Việt độc quyền · Ra mắt 05/12",
+      "kind": "film-prism",
+      "block": "fx-stage",
+      "eyebrow": "Phim nổi bật · 96 phút · T13",
       "title": "Tần số cuối cùng",
-      "description": "Kỹ thuật viên trực ca đêm bắt được một tín hiệu lạ. Người ở đầu dây bên kia có giọng giống hệt cô. Khoa học viễn tưởng · 96 phút · T13.",
+      "description": "Một kỹ thuật viên trực ca đêm bắt được tín hiệu lạ. Giọng nói ở đầu dây bên kia giống hệt cô.",
       "actions": [
         {
           "label": "Xem trailer",
@@ -18,14 +18,14 @@
           "href": "bc-tan-so"
         }
       ],
-      "align": "bottom",
-      "height": 720
+      "height": 575,
+      "image": "film-stills/tan-so-cuoi-cung.webp"
     },
     {
       "block": "me-shelf",
       "title": "Mới trên Bản Chiếu",
       "description": "Sáu phim lên kệ trong tháng 12.",
-      "layout": "poster",
+      "layout": "featured",
       "action": {
         "label": "Xem tất cả",
         "href": "bc-kham-pha"
@@ -89,7 +89,7 @@
     },
     {
       "block": "me-shelf",
-      "title": "Tuyển tập phim Việt độc lập",
+      "title": "Phim Việt độc lập",
       "description": "Phim truyện và tài liệu do ban biên tập chọn.",
       "action": {
         "label": "Khám phá phim",
@@ -251,18 +251,6 @@
       ]
     },
     {
-      "block": "logo-strip",
-      "title": "Phim từ các hãng độc lập",
-      "items": [
-        "Mây Trắng Pictures",
-        "Xưởng Phim Mười Ba",
-        "Đèn Lồng Films",
-        "Hạt Cát Studio",
-        "Bãi Bồi Media",
-        "Nhà Phim Gác Mái"
-      ]
-    },
-    {
       "block": "faq",
       "title": "Câu hỏi thường gặp",
       "description": "Không tìm thấy câu trả lời? Nhắn cho chúng tôi trong mục Hỗ trợ.",
@@ -282,24 +270,6 @@
         {
           "q": "Hủy gói như thế nào?",
           "a": "Vào Tài khoản, chọn Gói xem rồi Hủy gói. Bạn vẫn xem được đến hết kỳ đã thanh toán."
-        }
-      ]
-    },
-    {
-      "block": "cta-band",
-      "image": "streaming-stills/fog-road.webp",
-      "eyebrow": "Xem thử 7 ngày",
-      "title": "Tối nay xem phim gì?",
-      "text": "Bắt đầu với Tuyển tập tháng 12, mười hai phim đã chọn sẵn cho những tối cuối năm.",
-      "actions": [
-        {
-          "label": "Khám phá phim",
-          "href": "bc-kham-pha",
-          "primary": true
-        },
-        {
-          "label": "Phim đã lưu",
-          "href": "bc-da-luu"
         }
       ]
     }

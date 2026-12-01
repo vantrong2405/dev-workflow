@@ -25,40 +25,30 @@
       ]
     },
     {
-      "block": "row",
-      "widths": "1:1",
-      "children": [
+      "kind": "bank-card",
+      "config": {
+        "centered": true
+      },
+      "block": "fx-panel",
+      "title": "Thẻ ghi nợ Hải Đăng",
+      "description": "Thẻ nội địa gắn với tài khoản •••• 0864.",
+      "height": 265,
+      "legend": [
         {
-          "block": "kv",
-          "title": "Thẻ ghi nợ",
-          "items": [
-            {
-              "label": "Số thẻ",
-              "value": "•••• •••• •••• 0864"
-            },
-            {
-              "label": "Loại thẻ",
-              "value": "Thẻ ghi nợ nội địa"
-            },
-            {
-              "label": "Trạng thái",
-              "value": "Đang hoạt động"
-            },
-            {
-              "label": "Hạn mức chi tiêu ngày",
-              "value": "50.000.000₫"
-            }
-          ]
+          "label": "Số thẻ",
+          "value": "•••• •••• •••• 0864"
         },
         {
-          "kind": "bank-card",
-          "config": {
-            "centered": true
-          },
-          "block": "fx-panel",
-          "title": "Thẻ ghi nợ Hải Đăng",
-          "description": "Thẻ nội địa gắn với tài khoản •••• 0864.",
-          "height": 170
+          "label": "Loại thẻ",
+          "value": "Thẻ ghi nợ nội địa"
+        },
+        {
+          "label": "Trạng thái",
+          "value": "Đang hoạt động"
+        },
+        {
+          "label": "Hạn mức chi tiêu ngày",
+          "value": "50.000.000₫"
         }
       ]
     },

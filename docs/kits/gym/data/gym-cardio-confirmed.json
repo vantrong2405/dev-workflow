@@ -2,13 +2,6 @@
   "app": "Lực Studio",
   "blocks": [
     {
-      "kind": "ui-success",
-      "block": "fx-panel",
-      "title": "Đã giữ chỗ",
-      "description": "Cardio theo nhịp · 07/12",
-      "height": 260
-    },
-    {
       "block": "fitness-class",
       "image": "gym-coach/c9.webp",
       "discipline": "CONDITIONING",

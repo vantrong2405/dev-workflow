@@ -551,13 +551,6 @@
         "app": "Lực Studio",
         "blocks": [
           {
-            "block": "fx-panel",
-            "kind": "ui-success",
-            "title": "Đã giữ chỗ",
-            "description": "Sức mạnh nền tảng · 07/12",
-            "height": 260
-          },
-          {
             "block": "fitness-class",
             "image": "gym-class/coach-02.webp",
             "discipline": "STRENGTH",
@@ -687,13 +680,6 @@
         "app": "Lực Studio",
         "blocks": [
           {
-            "block": "fx-panel",
-            "kind": "ui-success",
-            "title": "Đã giữ chỗ",
-            "description": "Cardio theo nhịp · 07/12",
-            "height": 260
-          },
-          {
             "block": "fitness-class",
             "image": "gym-coach/c9.webp",
             "discipline": "CONDITIONING",
@@ -822,13 +808,6 @@
       "data": {
         "app": "Lực Studio",
         "blocks": [
-          {
-            "block": "fx-panel",
-            "kind": "ui-success",
-            "title": "Đã giữ chỗ",
-            "description": "Giãn cơ và phục hồi · 07/12",
-            "height": 260
-          },
           {
             "block": "fitness-class",
             "image": "gym-class/mobility-02.webp",

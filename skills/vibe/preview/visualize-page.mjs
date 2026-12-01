@@ -17,15 +17,15 @@ const info = {
   helpdesk: { group: 'Quản trị', tab: 'Chăm sóc khách hàng', title: 'Hỗ Trợ Nhanh', blurb: 'Bàn hỗ trợ: hộp thư ticket có SLA, cuộc hội thoại kèm ghi chú nội bộ, báo cáo, kho kiến thức, quy tắc tự động.' },
   project: { group: 'Quản trị', tab: 'Quản lý dự án', title: 'Nhịp', blurb: 'Quản lý dự án: tổng quan, bảng kanban, backlog và sprint, chi tiết công việc, lộ trình dạng gantt, báo cáo sprint, tải công việc.' },
   hr: { group: 'Quản trị', tab: 'Nhân sự', title: 'Nhân Hòa', blurb: 'Cổng nhân sự: danh bạ nhân viên, hồ sơ, đơn nghỉ phép, chấm công, bảng lương, tuyển dụng, sơ đồ tổ chức.' },
-  english: { group: 'Học tập', tab: 'Học tiếng Anh', title: 'Nói Mỗi Ngày', blurb: 'Luyện tiếng Anh qua hội thoại, mục tiêu học theo ngày và thẻ từ. Các cụm từ xoay quanh quả cầu 3D ở trang chủ.' },
+  english: { group: 'Học tập', tab: 'Học tiếng Anh', title: 'Nói Mỗi Ngày', blurb: 'Luyện tiếng Anh qua hội thoại, mục tiêu học theo ngày và thẻ từ. Thử hội thoại gọi món cùng Be trước khi vào bài.' },
   streaming: { group: 'Giải trí', tab: 'Xem phim', title: 'Bản Chiếu', blurb: 'Duyệt phim, phát trailer mẫu và lưu phim để xem sau. Trang chủ mở đầu bằng khung ngắm điện ảnh 3D.' },
   cinema: { group: 'Giải trí', tab: 'Rạp chiếu phim', title: 'Rạp Hừng', blurb: 'Chọn suất chiếu, ghế và xem vé mẫu. Trang chủ có vé rạp 3D trong khung đèn.' },
   music: { group: 'Giải trí', tab: 'Nghe nhạc', title: 'Sóng Âm', blurb: 'Khám phá playlist, xem album và nghe bản demo. Đĩa vinyl quay trên mâm xoay 3D ở trang chủ.' },
   'real-estate': { group: 'Bất động sản', tab: 'Tìm nhà', title: 'Hiên Nhà', blurb: 'Duyệt bất động sản, xem thư viện ảnh và chọn lịch xem nhà. Mô hình kiến trúc 3D mở đầu trang.' },
   cars: { group: 'Ô tô', tab: 'Chọn ô tô', title: 'Vạch Đỏ', blurb: 'Khám phá xe, đọc thông số và đặt lịch lái thử mẫu. Trang chủ có mô hình xe trong showroom 3D.' },
-  clinic: { group: 'Sức khỏe', tab: 'Phòng khám', title: 'An Mạch', blurb: 'Xem chuyên khoa, đội ngũ và chọn giờ khám mẫu. Trái tim 3D hiển thị đường nhịp ngay khi mở trang.' },
+  clinic: { group: 'Sức khỏe', tab: 'Phòng khám', title: 'An Mạch', blurb: 'Xem chuyên khoa, đội ngũ và chọn giờ khám mẫu. Trang đặt lịch hiển thị bác sĩ, ngày và khung giờ khám.' },
   gym: { group: 'Sức khỏe', tab: 'Gym & fitness', title: 'Lực Studio', blurb: 'Xem lịch lớp tập, gói hội viên và luồng giữ chỗ. Đĩa tạ 3D mở đầu trang chủ.' },
-  news: { group: 'Tin tức', tab: 'Báo & tạp chí', title: 'Mạch Phố', blurb: 'Bố cục báo điện tử với ấn bản, chuyên mục và bài dài. Tờ báo 3D chuyển động trên trang chủ.' },
+  news: { group: 'Tin tức', tab: 'Báo & tạp chí', title: 'Mạch Phố', blurb: 'Bố cục báo điện tử với ấn bản, chuyên mục và bài dài. Chọn bài từ ảnh bìa và các tiêu đề của ấn bản.' },
   bank: { group: 'Tài chính', tab: 'Ngân hàng số', title: 'Hải Đăng', blurb: 'Xem tài khoản, thẻ và luồng chuyển tiền mẫu đến biên nhận. Thẻ ngân hàng 3D xuất hiện trên trang tổng quan.' },
 };
 const order = ['Học tập', 'Giải trí', 'Bất động sản', 'Ô tô', 'Sức khỏe', 'Tin tức', 'Tài chính', 'Bán hàng', 'Du lịch', 'Ăn uống', 'Quản trị', 'Khác'];

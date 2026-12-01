@@ -602,35 +602,13 @@
                 "image": "va-life/charging-street.webp",
                 "caption": "Cổng sạc DC tối đa 200 kW"
               }
-            ]
-          },
-          {
-            "block": "fx-panel",
-            "kind": "cars-turntable",
-            "title": "Quartz GT trên bệ xoay",
-            "description": "Kéo để xoay quanh thân xe, nhìn rõ mui kính và bộ mâm bảy chấu.",
-            "height": 360,
-            "legend": [
-              {
-                "label": "Tầm hoạt động",
-                "value": "520 km"
-              },
-              {
-                "label": "0–100 km/h",
-                "value": "4,2 giây"
-              },
-              {
-                "label": "Công suất",
-                "value": "340 kW"
-              }
             ],
-            "action": {
-              "label": "Đăng ký lái thử",
-              "href": "va-visit"
-            },
-            "config": {
-              "scale": 1.3,
-              "y": -0.35
+            "effect": {
+              "kind": "cars-turntable",
+              "config": {
+                "scale": 1.55,
+                "y": -0.58
+              }
             }
           },
           {
@@ -1205,29 +1183,14 @@
         "app": "Vạch Đỏ",
         "blocks": [
           {
-            "block": "row",
-            "widths": "1:2",
-            "children": [
-              {
-                "block": "fx-panel",
-                "kind": "cars-turntable",
-                "height": 420,
-                "config": {
-                  "scale": 1.6,
-                  "y": -1
-                }
-              },
-              {
-                "block": "lst-status",
-                "title": "Bạn chưa có lịch lái thử",
-                "description": "Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.",
-                "icon": "CalendarDays",
-                "action": {
-                  "label": "Lái thử",
-                  "href": "va-visit"
-                }
-              }
-            ]
+            "block": "lst-status",
+            "title": "Bạn chưa có lịch lái thử",
+            "description": "Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.",
+            "icon": "CalendarDays",
+            "action": {
+              "label": "Lái thử",
+              "href": "va-visit"
+            }
           },
           {
             "block": "photo-cards",

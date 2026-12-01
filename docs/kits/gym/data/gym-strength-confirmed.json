@@ -2,13 +2,6 @@
   "app": "Lực Studio",
   "blocks": [
     {
-      "kind": "ui-success",
-      "block": "fx-panel",
-      "title": "Đã giữ chỗ",
-      "description": "Sức mạnh nền tảng · 07/12",
-      "height": 260
-    },
-    {
       "block": "fitness-class",
       "image": "gym-class/coach-02.webp",
       "discipline": "STRENGTH",

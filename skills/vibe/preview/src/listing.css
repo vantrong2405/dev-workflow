@@ -249,6 +249,17 @@
   aspect-ratio: 16 / 12;
   border-radius: var(--lst-radius);
 }
+.lst-model-heading { display: grid; gap: .65rem; align-content: start; }
+.lst-detail-layout[data-model] .lst-gallery-strip img { width: 100%; height: auto; }
+.lst-model-media { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 3 / 2; border-radius: var(--lst-radius); }
+.lst-model-media > img { width: 100%; height: 100%; object-fit: cover; }
+.lst-model-media details, .lst-model-view { position: absolute; inset: 0; }
+.lst-model-media details:not([open]) { inset: auto 0 0; }
+.lst-model-view[data-fx-ready="1"] { background: radial-gradient(ellipse at center, var(--accent-soft), var(--panel) 78%); pointer-events: auto; }
+.lst-model-media summary { display: none; position: absolute; z-index: 1; left: .75rem; bottom: .75rem; padding: .55rem .85rem; border-radius: 2rem; background: var(--panel); color: var(--ink); border: 1px solid var(--rule); font-size: .85rem; font-weight: 650; cursor: pointer; }
+.lst-model-media details:has([data-fx-ready="1"]) summary { display: block; }
+.lst-model-media summary::-webkit-details-marker { display: none; }
+.lst-model-media details[open] summary span:last-child, .lst-model-media details:not([open]) summary span:first-child { display: none; }
 .lst-gallery-strip { display: flex; gap: .65rem; margin-top: .65rem; }
 .lst-gallery-strip figure { flex: 1; min-width: 0; margin: 0; }
 .lst-gallery-strip img { aspect-ratio: 16 / 9; border-radius: var(--lst-radius); }
@@ -346,6 +357,12 @@
 .lst-booking-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.4rem; margin-top: .4rem; }
 .lst-booking-note { color: var(--muted); font-size: .8rem; line-height: 1.5; }
 
+@media (min-width: 721px) {
+  .lst-detail-layout[data-model] { grid-template-areas: "media heading" "media facts"; grid-template-rows: auto 1fr; row-gap: .8rem; }
+  .lst-detail-layout[data-model] > .lst-gallery { grid-area: media; }
+  .lst-model-heading { grid-area: heading; }
+  .lst-detail-layout[data-model] > .lst-detail-copy { grid-area: facts; }
+}
 @media (max-width: 58rem) {
   .lst-collections ul, .lst-results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shell-market:has(.mk-logo :is([data-mark="house"], [data-mark="gauge"])) .mk-menu-inline { gap: .9rem; }
