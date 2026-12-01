@@ -61,3 +61,21 @@
 .fx-legend b { color: var(--ink); font-weight: 650; }
 .fx-panel-action { justify-self: start; color: var(--accent-ink); font-size: .85rem; font-weight: 650; text-decoration: none; }
 @media (max-width: 720px) { .screen-heading[data-effect] { padding-right: 0; } .heading-fx { display: none; } .banner[data-effect] { padding-right: 1rem; } .banner-fx { opacity: .35; } .hero-fx { width: 100%; opacity: .35; } }
+
+
+/* Place the product and its copy independently for each hero. */
+@media (min-width: 721px) {
+  .fx-stage[data-fx="bank-card"] .fx-content,
+  .fx-stage[data-fx="cinema-marquee"] .fx-content { margin-left: auto; }
+  .fx-stage[data-fx="bank-card"]::after,
+  .fx-stage[data-fx="cinema-marquee"]::after {
+    background: linear-gradient(270deg, color-mix(in oklab, var(--fx-base) 80%, transparent), transparent 65%);
+  }
+  .fx-stage[data-fx="showroom"] .fx-content { justify-content: flex-start; padding-top: 3rem; }
+}
+
+@media (max-width: 720px) {
+  .fx-stage[data-fx="bank-card"] { min-height: 690px; }
+  .fx-stage[data-fx="bank-card"] .fx-host { transform: translateY(-6.5rem); }
+  .fx-stage[data-fx="bank-card"] .fx-content { padding-top: 15rem; }
+}

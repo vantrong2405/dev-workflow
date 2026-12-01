@@ -4,28 +4,62 @@
     {
       "block": "care-team",
       "title": "Đội ngũ bác sĩ",
-      "description": "Hồ sơ và ảnh minh họa dùng trong prototype.",
+      "description": "4 bác sĩ khám cố định theo lịch tuần. Chọn một bác sĩ để xem giờ còn trống.",
       "items": [
         {
           "name": "BS. Lê Minh Dung",
           "specialty": "Nội tổng quát",
           "schedule": "Thứ 2, 4, 6 · 08:00–11:30",
-          "image": "portrait-woman/portrait-woman-05.webp",
-          "href": "clinic-general"
+          "image": "clinic-doc/doc-03.webp",
+          "href": "clinic-general",
+          "degree": "Bác sĩ chuyên khoa I Nội · 12 năm",
+          "bio": "Theo dõi bệnh mạn tính cho người đi làm, khám sức khỏe định kỳ."
         },
         {
           "name": "BS. Nguyễn Trần An",
           "specialty": "Tim mạch",
           "schedule": "Thứ 3, 5 · 13:30–17:00",
-          "image": "portrait-man/portrait-man-04.webp",
-          "href": "clinic-cardiology"
+          "image": "clinic-doc/doc-06.webp",
+          "href": "clinic-cardiology",
+          "degree": "Thạc sĩ, Bác sĩ Tim mạch · 14 năm",
+          "bio": "Tăng huyết áp, rối loạn nhịp tim, đọc điện tim và siêu âm tim."
         },
         {
           "name": "BS. Trần Bảo Nhi",
           "specialty": "Nhi khoa",
           "schedule": "Thứ 3, 5, 7 · 08:00–11:30",
-          "image": "portrait-woman/portrait-woman-10.webp",
-          "href": "clinic-pediatrics"
+          "image": "clinic-doc/doc-04.webp",
+          "href": "clinic-pediatrics",
+          "degree": "Bác sĩ chuyên khoa I Nhi · 9 năm",
+          "bio": "Khám trẻ sơ sinh, theo dõi tăng trưởng, tư vấn dinh dưỡng cho bé."
+        },
+        {
+          "name": "BS. Đỗ Thanh Hương",
+          "specialty": "Nội tổng quát",
+          "schedule": "Thứ 2 đến thứ 6 · 17:00–20:00",
+          "image": "clinic-doc/doc-02.webp",
+          "href": "clinic-general",
+          "degree": "Bác sĩ chuyên khoa I Nội · 8 năm",
+          "bio": "Khám ngoài giờ hành chính cho người bận rộn, tư vấn xét nghiệm."
+        }
+      ]
+    },
+    {
+      "block": "split",
+      "image": "clinic-place/room-02.webp",
+      "eyebrow": "Cách chúng tôi khám",
+      "title": "Mỗi lượt khám 20 đến 30 phút, không vội",
+      "text": "Lịch được giãn đủ để bác sĩ hỏi bệnh, khám và giải thích kết quả. Hồ sơ của bạn được lưu lại, lần tái khám bác sĩ đã nắm tiền sử.",
+      "bullets": [
+        "Một bác sĩ theo dõi bạn qua các lần tái khám",
+        "Đơn thuốc và kết quả gửi qua tin nhắn, xem lại bất cứ lúc nào",
+        "Xét nghiệm chỉ làm khi cần, báo giá trước"
+      ],
+      "actions": [
+        {
+          "label": "Tìm lịch khám",
+          "href": "clinic-specialties",
+          "primary": true
         }
       ]
     }

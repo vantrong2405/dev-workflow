@@ -2,14 +2,12 @@
   "app": "Lực Studio",
   "blocks": [
     {
-      "block": "heading",
+      "block": "fitness-class",
+      "image": "gym-coach/c9.webp",
+      "discipline": "CONDITIONING",
       "title": "Cardio theo nhịp",
-      "description": "Lớp cardio theo trạm với các khoảng nghỉ ngắn giữa lượt."
-    },
-    {
-      "block": "kv",
-      "title": "Chi tiết buổi tập",
-      "items": [
+      "description": "Lớp cardio theo trạm với các khoảng nghỉ ngắn giữa lượt. Năm trạm, mỗi trạm 4 phút, nhịp tim giữ ở mức nói chuyện được.",
+      "facts": [
         {
           "label": "Giờ tập",
           "value": "07/12 · 12:15 · 35 phút"
@@ -25,17 +23,30 @@
         {
           "label": "Cấp độ",
           "value": "Từ cơ bản"
+        },
+        {
+          "label": "Chỗ trống",
+          "value": "6 / 16"
+        },
+        {
+          "label": "Mang theo",
+          "value": "Bình nước, khăn"
         }
-      ]
-    },
-    {
-      "block": "care-notice",
-      "title": "Giữ chỗ buổi tập",
-      "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
-      "icon": "CalendarDays",
-      "action": {
-        "label": "Xem xác nhận",
+      ],
+      "coach": {
+        "name": "HLV Minh Quân",
+        "role": "Conditioning",
+        "image": "gym-coach/c2.webp",
+        "bio": "Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt."
+      },
+      "note": "Không cần kinh nghiệm. Mỗi trạm có mức dễ và mức khó.",
+      "primary": {
+        "label": "Giữ chỗ buổi này",
         "href": "gym-cardio-confirmed"
+      },
+      "secondary": {
+        "label": "Lịch cả tuần",
+        "href": "gym-schedule"
       }
     }
   ]

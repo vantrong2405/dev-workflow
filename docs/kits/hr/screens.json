@@ -16,7 +16,7 @@
     },
     {
       "id": "hr-directory",
-      "label": "Danh bạ nhân sự",
+      "label": "Con người / Danh bạ nhân sự",
       "acceptance": [
         "AC-02"
       ],
@@ -25,7 +25,7 @@
     },
     {
       "id": "hr-grid",
-      "label": "Danh bạ dạng lưới",
+      "label": "Con người / Danh bạ nhân sự",
       "acceptance": [
         "AC-03"
       ],
@@ -43,7 +43,7 @@
     },
     {
       "id": "hr-leave",
-      "label": "Nghỉ phép",
+      "label": "Vận hành / Nghỉ phép",
       "acceptance": [
         "AC-05"
       ],
@@ -52,7 +52,7 @@
     },
     {
       "id": "hr-attendance",
-      "label": "Chấm công",
+      "label": "Vận hành / Chấm công",
       "acceptance": [
         "AC-06"
       ],
@@ -61,7 +61,7 @@
     },
     {
       "id": "hr-payroll",
-      "label": "Kỳ lương",
+      "label": "Lương / Kỳ lương tháng 11/2026",
       "acceptance": [
         "AC-07"
       ],
@@ -70,7 +70,7 @@
     },
     {
       "id": "hr-recruiting",
-      "label": "Tuyển dụng",
+      "label": "Con người / Tuyển dụng",
       "acceptance": [
         "AC-08"
       ],
@@ -79,7 +79,7 @@
     },
     {
       "id": "hr-org",
-      "label": "Sơ đồ tổ chức",
+      "label": "Con người / Sơ đồ tổ chức",
       "acceptance": [
         "AC-09"
       ],
@@ -88,7 +88,7 @@
     },
     {
       "id": "hr-empty",
-      "label": "Hộp duyệt trống",
+      "label": "Vận hành / Nghỉ phép",
       "acceptance": [
         "AC-10"
       ],

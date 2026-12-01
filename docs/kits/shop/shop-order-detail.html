@@ -290,6 +290,24 @@
 </div>
 </div>
 <div data-block="blocks.1" style="display: contents;">
+  <div class="banner" data-tone="success">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check lucide-check-circle-2" aria-hidden="true">
+      <circle cx="12" cy="12" r="10">
+    </circle>
+    <path d="m16 9-5.5 5.5L8 12">
+  </path>
+</svg>
+<div>
+  <b data-bind="$.blocks.1.title">Đơn hàng đã giao thành công
+  </b>
+  <p data-bind="$.blocks.1.description">Giao đến Nguyễn Minh An lúc 09:12 ngày 28/11/2026. Kiểm tra hàng và đánh giá để giúp người mua khác.
+  </p>
+</div>
+<button data-slot="button" data-variant="outline" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5" data-bind="$.blocks.1.action">Đánh giá
+</button>
+</div>
+</div>
+<div data-block="blocks.2" style="display: contents;">
   <section class="mk-card mk-address">
     <h2>
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true">
@@ -298,53 +316,53 @@
       <circle cx="12" cy="10" r="3">
     </circle>
   </svg>
-  <span data-bind="$.blocks.1.title">Địa chỉ nhận hàng
+  <span data-bind="$.blocks.2.title">Địa chỉ nhận hàng
   </span>
 </h2>
 <div>
   <b>
-    <span data-bind="$.blocks.1.name">Nguyễn Minh An
+    <span data-bind="$.blocks.2.name">Nguyễn Minh An
     </span>
-    <span data-bind="$.blocks.1.phone">(+84) 901 234 567
+    <span data-bind="$.blocks.2.phone">(+84) 901 234 567
     </span>
   </b>
-  <span data-bind="$.blocks.1.address">25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh
+  <span data-bind="$.blocks.2.address">25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh
   </span>
 </div>
 </section>
 </div>
-<div data-block="blocks.2" style="display: contents;">
+<div data-block="blocks.3" style="display: contents;">
   <div class="mk-orders">
     <section class="mk-card mk-order">
       <header>
         <span class="mk-order-shop">
           <i class="mk-pick">Chọn lọc
           </i>
-          <b data-bind="$.blocks.2.orders.0.shop">Áo Thun Store Official
+          <b data-bind="$.blocks.3.orders.0.shop">Áo Thun Store Official
           </b>
         </span>
-        <span class="mk-order-status" data-tone="success" data-bind="$.blocks.2.orders.0.status">Hoàn thành
+        <span class="mk-order-status" data-tone="success" data-bind="$.blocks.3.orders.0.status">Hoàn thành
         </span>
       </header>
       <a class="mk-order-line" href="shop-product.html">
         <div class="mk-art pic mk-thumb">
-          <img class="pic-img " data-photo="tshirt/tshirt-01.webp" alt="Áo thun nam cotton cổ tròn basic form rộng unisex" loading="eager" decoding="sync" src="assets/photos/tshirt/tshirt-01.webp" data-bind="$.blocks.2.orders.0.lines.0.image">
+          <img class="pic-img " data-photo="tshirt/tshirt-01.webp" alt="Áo thun nam cotton cổ tròn basic form rộng unisex" loading="eager" decoding="sync" src="assets/photos/tshirt/tshirt-01.webp" data-bind="$.blocks.3.orders.0.lines.0.image">
         </div>
         <div>
-          <b data-bind="$.blocks.2.orders.0.lines.0.name">Áo thun nam cotton cổ tròn basic form rộng unisex
+          <b data-bind="$.blocks.3.orders.0.lines.0.name">Áo thun nam cotton cổ tròn basic form rộng unisex
           </b>
-          <small data-bind="$.blocks.2.orders.0.lines.0.variant">Trắng, M
+          <small data-bind="$.blocks.3.orders.0.lines.0.variant">Trắng, M
           </small>
           <small>x
-            <span data-bind="$.blocks.2.orders.0.lines.0.qty">2
+            <span data-bind="$.blocks.3.orders.0.lines.0.qty">2
             </span>
           </small>
         </div>
         <span class="mk-unit">
-          <s data-bind="$.blocks.2.orders.0.lines.0.oldPrice">249.000
+          <s data-bind="$.blocks.3.orders.0.lines.0.oldPrice">249.000
           </s>
           <span class="mk-price" data-big="false">
-            <span data-bind="$.blocks.2.orders.0.lines.0.price">189.000
+            <span data-bind="$.blocks.3.orders.0.lines.0.price">189.000
             </span>
             <small>₫
             </small>
@@ -353,23 +371,23 @@
       </a>
       <a class="mk-order-line" href="shop-product.html">
         <div class="mk-art pic mk-thumb">
-          <img class="pic-img " data-photo="cap/cap-04.webp" alt="Nón lưỡi trai thêu chữ unisex phong cách" loading="eager" decoding="sync" src="assets/photos/cap/cap-04.webp" data-bind="$.blocks.2.orders.0.lines.1.image">
+          <img class="pic-img " data-photo="cap/cap-04.webp" alt="Nón lưỡi trai thêu chữ unisex phong cách" loading="eager" decoding="sync" src="assets/photos/cap/cap-04.webp" data-bind="$.blocks.3.orders.0.lines.1.image">
         </div>
         <div>
-          <b data-bind="$.blocks.2.orders.0.lines.1.name">Nón lưỡi trai thêu chữ unisex phong cách
+          <b data-bind="$.blocks.3.orders.0.lines.1.name">Nón lưỡi trai thêu chữ unisex phong cách
           </b>
-          <small data-bind="$.blocks.2.orders.0.lines.1.variant">Đen
+          <small data-bind="$.blocks.3.orders.0.lines.1.variant">Đen
           </small>
           <small>x
-            <span data-bind="$.blocks.2.orders.0.lines.1.qty">1
+            <span data-bind="$.blocks.3.orders.0.lines.1.qty">1
             </span>
           </small>
         </div>
         <span class="mk-unit">
-          <s data-bind="$.blocks.2.orders.0.lines.1.oldPrice">99.000
+          <s data-bind="$.blocks.3.orders.0.lines.1.oldPrice">99.000
           </s>
           <span class="mk-price" data-big="false">
-            <span data-bind="$.blocks.2.orders.0.lines.1.price">59.000
+            <span data-bind="$.blocks.3.orders.0.lines.1.price">59.000
             </span>
             <small>₫
             </small>
@@ -380,15 +398,15 @@
         <div class="mk-order-total">
           <span>Thành tiền:
           </span>
-          <b data-bind="$.blocks.2.orders.0.total">₫437.000
+          <b data-bind="$.blocks.3.orders.0.total">₫437.000
           </b>
         </div>
-        <small data-bind="$.blocks.2.orders.0.caption">Đánh giá sản phẩm trước 05/12/2026 để nhận 200 điểm
+        <small data-bind="$.blocks.3.orders.0.caption">Đánh giá sản phẩm trước 05/12/2026 để nhận 200 điểm
         </small>
         <div class="mk-order-actions">
-          <a class="mk-btn" href="shop-order-detail.html" data-primary="true" data-bind="$.blocks.2.orders.0.actions.0.label">Đánh giá
+          <a class="mk-btn" href="shop-order-detail.html" data-primary="true" data-bind="$.blocks.3.orders.0.actions.0.label">Đánh giá
           </a>
-          <a class="mk-btn" href="shop-product.html" data-primary="false" data-bind="$.blocks.2.orders.0.actions.1.label">Mua lại
+          <a class="mk-btn" href="shop-product.html" data-primary="false" data-bind="$.blocks.3.orders.0.actions.1.label">Mua lại
           </a>
         </div>
       </footer>
@@ -701,8 +719,8 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Chợ Xinh","blocks":[{"block":"row","widths":"1:5","children":[{"block":"account-menu","user":{"name":"minh.an","sub":"Sửa hồ sơ","image":"portrait-man/portrait-man-04.webp"},"items":[{"label":"Tài khoản của tôi","icon":"User","active":false,"href":"shop-account"},{"label":"Đơn mua","icon":"Receipt","active":true,"href":"shop-orders"},{"label":"Thông báo","icon":"Bell","badge":"5"},{"label":"Kho voucher","icon":"Ticket","active":false,"href":"shop-vouchers"},{"label":"Điểm thưởng","icon":"Banknote"}]},{"block":"tracking","title":"Đơn 2611A8F3K9 · Đã hoàn thành","steps":[{"title":"Giao hàng thành công","time":"28/11/2026 09:12","note":"Đơn hàng đã được giao đến Nguyễn Minh An.","done":true,"current":true},{"title":"Đang giao hàng","time":"28/11/2026 07:40","note":"Shipper Trần Văn B đang giao: 0912 345 678","done":true},{"title":"Đã đến bưu cục Quận 1","time":"27/11/2026 21:05","done":true},{"title":"Đã rời kho phân loại TP. Hồ Chí Minh","time":"27/11/2026 14:30","done":true},{"title":"Người bán đã gửi hàng","time":"26/11/2026 16:20","done":true},{"title":"Đã đặt hàng","time":"26/11/2026 10:02","done":true}]}]},{"block":"address","title":"Địa chỉ nhận hàng","name":"Nguyễn Minh An","phone":"(+84) 901 234 567","address":"25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh"},{"block":"order-cards","orders":[{"shop":"Áo Thun Store Official","favorite":true,"status":"Hoàn thành","statusTone":"success","lines":[{"name":"Áo thun nam cotton cổ tròn basic form rộng unisex","variant":"Trắng, M","price":"189.000","oldPrice":"249.000","qty":2,"image":"tshirt/tshirt-01.webp","tone":"accent","href":"shop-product"},{"name":"Nón lưỡi trai thêu chữ unisex phong cách","variant":"Đen","price":"59.000","oldPrice":"99.000","qty":1,"image":"cap/cap-04.webp","tone":"neutral","href":"shop-product"}],"total":"₫437.000","caption":"Đánh giá sản phẩm trước 05/12/2026 để nhận 200 điểm","actions":[{"label":"Đánh giá","primary":true,"href":"shop-order-detail"},{"label":"Mua lại","href":"shop-product"}]}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo" selected>Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Chợ Xinh","blocks":[{"block":"row","widths":"1:5","children":[{"block":"account-menu","user":{"name":"minh.an","sub":"Sửa hồ sơ","image":"portrait-man/portrait-man-04.webp"},"items":[{"label":"Tài khoản của tôi","icon":"User","active":false,"href":"shop-account"},{"label":"Đơn mua","icon":"Receipt","active":true,"href":"shop-orders"},{"label":"Thông báo","icon":"Bell","badge":"5"},{"label":"Kho voucher","icon":"Ticket","active":false,"href":"shop-vouchers"},{"label":"Điểm thưởng","icon":"Banknote"}]},{"block":"tracking","title":"Đơn 2611A8F3K9 · Đã hoàn thành","steps":[{"title":"Giao hàng thành công","time":"28/11/2026 09:12","note":"Đơn hàng đã được giao đến Nguyễn Minh An.","done":true,"current":true},{"title":"Đang giao hàng","time":"28/11/2026 07:40","note":"Shipper Trần Văn B đang giao: 0912 345 678","done":true},{"title":"Đã đến bưu cục Quận 1","time":"27/11/2026 21:05","done":true},{"title":"Đã rời kho phân loại TP. Hồ Chí Minh","time":"27/11/2026 14:30","done":true},{"title":"Người bán đã gửi hàng","time":"26/11/2026 16:20","done":true},{"title":"Đã đặt hàng","time":"26/11/2026 10:02","done":true}]}]},{"block":"banner","tone":"success","icon":"CircleCheck","title":"Đơn hàng đã giao thành công","description":"Giao đến Nguyễn Minh An lúc 09:12 ngày 28/11/2026. Kiểm tra hàng và đánh giá để giúp người mua khác.","action":"Đánh giá"},{"block":"address","title":"Địa chỉ nhận hàng","name":"Nguyễn Minh An","phone":"(+84) 901 234 567","address":"25 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh"},{"block":"order-cards","orders":[{"shop":"Áo Thun Store Official","favorite":true,"status":"Hoàn thành","statusTone":"success","lines":[{"name":"Áo thun nam cotton cổ tròn basic form rộng unisex","variant":"Trắng, M","price":"189.000","oldPrice":"249.000","qty":2,"image":"tshirt/tshirt-01.webp","tone":"accent","href":"shop-product"},{"name":"Nón lưỡi trai thêu chữ unisex phong cách","variant":"Đen","price":"59.000","oldPrice":"99.000","qty":1,"image":"cap/cap-04.webp","tone":"neutral","href":"shop-product"}],"total":"₫437.000","caption":"Đánh giá sản phẩm trước 05/12/2026 để nhận 200 điểm","actions":[{"label":"Đánh giá","primary":true,"href":"shop-order-detail"},{"label":"Mua lại","href":"shop-product"}]}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo" selected>Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
 </body>

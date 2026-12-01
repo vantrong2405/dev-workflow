@@ -4,6 +4,7 @@ set -euo pipefail
 
 PLUGIN_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$PLUGIN_DIR/bin/lib/stages.sh"
+source "$PLUGIN_DIR/bin/lib/install-ownership.sh"
 TARGET_HOST="claude"
 TARGET_EXPLICIT=0
 PROJECT_CLAUDE_CMDS="${AK_PROJECT_CLAUDE_COMMANDS:-}"
@@ -89,35 +90,19 @@ if [[ "$TARGET_HOST" == "antigravity" || "$TARGET_HOST" == "all" ]]; then
   }
 fi
 
-remove_owned_path() {
-  local path="$1" label="$2"
-  if [[ -e "$path" || -L "$path" ]]; then
-    rm -rf "$path"
-    echo "  [$label] removed $path"
-  fi
-}
-
 remove_colon_commands() {
   local dest="$1" label="$2" f
   [[ -d "$dest" ]] || return 0
-  shopt -s nullglob
-  for f in "$dest"/ak.md "$dest"/ak:*.md "$dest"/ak-*.md \
-           "$dest"/dev-workflow.md "$dest"/dev-workflow:*.md "$dest"/dev-workflow-*.md; do
-    remove_owned_path "$f" "$label"
+  for f in "$PLUGIN_DIR"/commands/ak.md "$PLUGIN_DIR"/commands/ak:*.md; do
+    remove_command "$dest/${f##*/}" "$f"
   done
-  shopt -u nullglob
 }
 
 remove_stage_entries() {
   local dest_root="$1" label="$2" s
   for s in "${ALL_STAGES[@]}"; do
-    remove_owned_path "$dest_root/ak-$s" "$label"
-    remove_owned_path "$dest_root/dev-workflow-$s" "$label"
+    remove_link "$dest_root/ak-$s" "$PLUGIN_DIR/skills/$s"
   done
-  remove_owned_path "$dest_root/ak" "$label"
-  remove_owned_path "$dest_root/ak-qa" "$label"
-  remove_owned_path "$dest_root/dev-workflow" "$label"
-  remove_owned_path "$dest_root/dev-workflow-qa" "$label"
 }
 
 codex_marketplace_seed() {
@@ -139,10 +124,10 @@ EOF
 
 uninstall_claude() {
   echo "==> Claude Code"
-  remove_owned_path "$HOME/.claude/skills/ak-plugin" "claude-skill"
-  remove_owned_path "$HOME/.claude/plugins/ak" "claude-plugin"
-  remove_owned_path "$HOME/.claude/skills/dev-workflow-plugin" "claude-skill"
-  remove_owned_path "$HOME/.claude/plugins/dev-workflow" "claude-plugin"
+  remove_link "$HOME/.claude/skills/dev-workflow-plugin" "$PLUGIN_DIR"
+  remove_link "$HOME/.claude/plugins/dev-workflow" "$PLUGIN_DIR"
+  remove_link "$HOME/.claude/skills/ak-plugin" "$PLUGIN_DIR"
+  remove_link "$HOME/.claude/plugins/ak" "$PLUGIN_DIR"
   remove_colon_commands "$HOME/.claude/commands" "claude-command"
   if [[ -n "$PROJECT_CLAUDE_CMDS" ]]; then
     remove_colon_commands "$PROJECT_CLAUDE_CMDS" "project-claude-command"
@@ -151,6 +136,7 @@ uninstall_claude() {
 
 uninstall_cursor() {
   echo "==> Cursor"
+  remove_legacy_stage_links "$HOME/.cursor/skills"
   remove_stage_entries "$HOME/.cursor/skills" "cursor-skill"
   remove_colon_commands "$HOME/.cursor/commands" "cursor-command"
 }
@@ -158,14 +144,15 @@ uninstall_cursor() {
 uninstall_codex() {
   local marketplace="$HOME/.agents/plugins/marketplace.json"
   echo "==> Codex"
+  remove_link "$HOME/.agents/plugins/plugins/dev-workflow" "$PLUGIN_DIR"
+  remove_legacy_stage_links "$HOME/.codex/skills"
+  remove_link "$HOME/.codex/plugins/dev-workflow" "$PLUGIN_DIR"
   remove_stage_entries "$HOME/.codex/skills" "codex-skill"
-  remove_owned_path "$HOME/.codex/plugins/ak" "codex-plugin"
-  remove_owned_path "$HOME/.agents/plugins/plugins/ak" "codex-marketplace-link"
-  remove_owned_path "$HOME/.codex/plugins/dev-workflow" "codex-plugin"
-  remove_owned_path "$HOME/.agents/plugins/plugins/dev-workflow" "codex-marketplace-link"
-  if [[ -f "$marketplace" ]]; then
+  remove_link "$HOME/.codex/plugins/ak" "$PLUGIN_DIR"
+  remove_link "$HOME/.agents/plugins/plugins/ak" "$PLUGIN_DIR"
+  if [[ -f "$marketplace" && ! -L "$marketplace" ]]; then
     if cmp -s "$marketplace" <(codex_marketplace_seed); then
-      remove_owned_path "$marketplace" "codex-marketplace"
+      rm -f "$marketplace"
     else
       echo "  [codex-marketplace] preserved modified Codex marketplace: $marketplace"
     fi

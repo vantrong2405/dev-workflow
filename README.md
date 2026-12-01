@@ -10,6 +10,8 @@ repo setup and asks how you like to work. Future tasks reuse the same project fo
 
 **[See the workflow demo and install commands](docs/catalog.html)** (Vietnamese)
 
+Use `/ak --quick` for a bounded edit with a focused check, `--standard` for a formal ticket, or `--strict` for hard gates and separate review. P0 and release preparation require Strict. [Ten-task Quick benchmark](docs/pilot/README.md)
+
 ## Get started
 
 ```bash
@@ -42,11 +44,7 @@ a host that uses a skill picker.
 Named commands, including `/ak:learning` for a targeted refresh and `/ak:status` for progress,
 are also available. The checker and worklogs support manual operation and CI.
 
-Use `/ak:vibe` for Next.js features that need a business diagram, a mockup, and
-a reviewed plan before implementation. With a backend it then designs the database, builds `frontend/` and
-`backend/` starters, runs a proof of concept on a real API and database with fixed data, and writes the
-business logic only after you approve it. It uses the installed `diagram-design` skill and
-renders PNGs from the included React/Tailwind templates. [Vibe conventions](references/vibe.md)
+Use `/ak:vibe` for a design handoff, an existing feature or a new app. Reuse the project theme, preview unresolved UI decisions and review implementation plans. For data changes, settle schema and contracts before building. Use a POC when a trial will change a decision. [Vibe conventions](references/vibe.md)
 
 [Daily guide](docs/USER-GUIDE.md) · [Install and update](docs/INSTALL.md) · [Repository layout](STRUCTURE.md) · [Stage contract](references/stage-contract.md)
 

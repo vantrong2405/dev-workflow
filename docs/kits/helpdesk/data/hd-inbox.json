@@ -173,9 +173,6 @@
         },
         {
           "block": "hd-thread",
-          "effect": {
-            "kind": "ticket-envelope"
-          },
           "id": "#HT-2041",
           "subject": "Không đăng nhập được sau khi đổi số điện thoại",
           "status": "Đang xử lý",

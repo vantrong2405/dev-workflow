@@ -1,8 +1,35 @@
 import { ArrowRight, BookOpen, Check, Clock, Flame, Languages, RotateCcw, Sparkles } from 'lucide-react';
 import { Img } from './pic.jsx';
+import { FxBackdrop } from './fx.jsx';
 
 function LingoLink({ href, label, primary = false }) {
   return <a className="li-link" data-primary={primary} href={href + '.html'}>{label}<ArrowRight aria-hidden="true" /></a>;
+}
+
+function Welcome({ eyebrow, title, description, mascot, mascotWave, image, prompt, reply, action, secondary }) {
+  return (
+    <section className="li-welcome">
+      <div className="li-welcome-copy">
+        <p className="li-welcome-kicker">{eyebrow}</p>
+        <h1>{title}</h1>
+        <p className="li-welcome-description">{description}</p>
+        <div className="li-welcome-actions"><LingoLink {...action} primary /><LingoLink {...secondary} /></div>
+        <p className="li-welcome-note">Bài đầu tiên · 8 phút · Không cần đăng ký</p>
+      </div>
+      <div className="li-welcome-scene">
+        <div className="li-scene-photo"><Img image={image} alt="" /><FxBackdrop kind="lingo-dialogue" className="li-welcome-fx" /></div>
+        <div className="li-conversation" aria-label="Ví dụ hội thoại">
+          <small>THỬ MỘT CÂU NHÉ</small>
+          <p lang="en">{prompt}</p>
+          <p lang="en">{reply}</p>
+        </div>
+        <div className="li-be-portrait">
+          <Img image={mascot} alt="Be, bạn dê đồng hành học tiếng Anh" className="li-be-still" />
+          {mascotWave && <Img image={mascotWave} alt="" className="li-be-wave" />}
+        </div>
+      </div>
+    </section>
+  );
 }
 
 function Path({ title, description, action, items }) {
@@ -80,10 +107,11 @@ function Flashcards({ title, description, items, empty, action }) {
   );
 }
 
-function Quiz({ title, prompt, sentence, options, action }) {
+function Quiz({ title, prompt, sentence, options, action, mascot }) {
   return (
     <section className="li-quiz">
       <header className="li-section-head"><div><h2>{title}</h2><p>{prompt}</p></div><Sparkles aria-hidden="true" /></header>
+      {mascot && <div className="li-mascot-tip"><Img image={mascot} alt="" /><p><b>Be nhắc nhỏ</b><span>Đọc câu hỏi rồi chọn câu trả lời phù hợp nhé.</span></p></div>}
       <p className="li-question" lang="en">{sentence}</p>
       <div className="li-options">
         {options.map(({ choice, feedback, correct }) => (
@@ -98,10 +126,11 @@ function Quiz({ title, prompt, sentence, options, action }) {
   );
 }
 
-function Week({ title, description, days, action }) {
+function Week({ title, description, days, action, mascot }) {
   return (
     <section className="li-week">
       <header className="li-section-head"><div><h2>{title}</h2><p>{description}</p></div><Flame aria-hidden="true" /></header>
+      {mascot && <div className="li-mascot-tip"><Img image={mascot} alt="" /><p><b>Cùng Be luyện mỗi ngày</b><span>Mỗi buổi học ngắn đều giúp bạn tiến bộ.</span></p></div>}
       <ol>{days.map(({ label, completed, today }) => (
         <li key={label} aria-current={today ? 'date' : undefined} data-completed={completed}>
           <span>{label}</span>
@@ -114,7 +143,28 @@ function Week({ title, description, days, action }) {
   );
 }
 
+function Steps({ title, description, action, items }) {
+  return (
+    <section className="li-section">
+      <header className="li-section-head"><div><h2>{title}</h2>{description && <p>{description}</p>}</div>{action && <LingoLink {...action} />}</header>
+      <ol className="li-steps">{items.map(({ title: label, text, screen }, index) => (
+        <li key={label}>
+          <div className="li-phone" aria-hidden="true">
+            <header><b>{screen.title}</b>{screen.sub && <small>{screen.sub}</small>}</header>
+            <ul>{screen.rows.map(row => <li key={row.text} data-side={row.side} data-state={row.state}><span lang="en">{row.text}</span>{row.sub && <small>{row.sub}</small>}</li>)}</ul>
+            {screen.button && <span className="li-phone-button">{screen.button}</span>}
+          </div>
+          <span className="li-step-n">{String(index + 1).padStart(2, '0')}</span>
+          <h3>{label}</h3><p>{text}</p>
+        </li>
+      ))}</ol>
+    </section>
+  );
+}
+
 export const lingoRenderers = {
+  'li-welcome': Welcome,
+  'li-steps': Steps,
   'li-path': Path,
   'li-dialogue': Dialogue,
   'li-flashcards': Flashcards,

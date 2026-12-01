@@ -22,6 +22,62 @@
         "label": "Xác nhận lịch",
         "href": "va-confirmed"
       }
+    },
+    {
+      "block": "photo-cards",
+      "eyebrow": "Lái thử",
+      "title": "Ba bước từ màn hình đến sau tay lái",
+      "link": {
+        "label": "Đặt lịch lái thử",
+        "href": "va-visit"
+      },
+      "columns": 3,
+      "items": [
+        {
+          "image": "va-cars/suv.webp",
+          "title": "Chọn mẫu xe và khung giờ",
+          "text": "Ba mẫu xe, ba khung giờ mỗi cuối tuần. Chỉ cần tên và số điện thoại.",
+          "meta": "Bước 1 · 2 phút",
+          "href": "va-visit"
+        },
+        {
+          "image": "va-life/showroom-couple.webp",
+          "title": "Gặp tư vấn viên tại Hải Châu",
+          "text": "Ngồi thử cả hai hàng ghế, hỏi về pin, sạc tại nhà và giá lăn bánh.",
+          "meta": "Bước 2 · 15 phút",
+          "href": "va-visit"
+        },
+        {
+          "image": "va-life/interior-moody.webp",
+          "title": "Cầm lái trên đường Võ Nguyên Giáp",
+          "text": "Cung đường ven biển có đoạn tăng tốc và đoạn phố đông để thử camera đỗ xe.",
+          "meta": "Bước 3 · 30 phút",
+          "href": "va-visit"
+        }
+      ]
+    },
+    {
+      "block": "faq",
+      "title": "Câu hỏi trước khi lái thử",
+      "description": "Chưa thấy câu trả lời? Gọi 0236 3 888 120 trong giờ tiếp khách.",
+      "items": [
+        {
+          "q": "Tôi cần mang gì khi đến lái thử?",
+          "a": "Bằng lái hạng B còn hiệu lực và căn cước công dân. Tư vấn viên sẽ chụp lại bằng lái trước khi giao chìa khóa."
+        },
+        {
+          "q": "Một buổi lái thử kéo dài bao lâu?",
+          "a": "Khoảng 45 phút: 15 phút làm quen với xe trong showroom và 30 phút trên đường, luôn có tư vấn viên ngồi cùng."
+        },
+        {
+          "q": "Giá niêm yết đã gồm những gì?",
+          "a": "Giá tham khảo chưa gồm lệ phí trước bạ, biển số và bảo hiểm. Sau buổi lái thử, tư vấn viên gửi bảng giá lăn bánh theo nơi bạn đăng ký xe."
+        },
+        {
+          "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
+          "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
+        }
+      ]
     }
   ]
 }

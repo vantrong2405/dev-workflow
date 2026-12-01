@@ -1,0 +1,98 @@
+[
+ {
+  "file": "bank-life/qr-01.webp",
+  "set": "bank-life",
+  "pexels": 12935064,
+  "url": "https://www.pexels.com/photo/12935064/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "bank-life/cafe-01.webp",
+  "set": "bank-life",
+  "pexels": 6684796,
+  "url": "https://www.pexels.com/photo/6684796/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "bank-life/couple-01.webp",
+  "set": "bank-life",
+  "pexels": 6964363,
+  "url": "https://www.pexels.com/photo/6964363/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "bank-life/phone-02.webp",
+  "set": "bank-life",
+  "pexels": 6969615,
+  "url": "https://www.pexels.com/photo/6969615/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "bank-life/couple-02.webp",
+  "set": "bank-life",
+  "pexels": 6963033,
+  "url": "https://www.pexels.com/photo/6963033/",
+  "w": 1200,
+  "h": 875
+ },
+ {
+  "file": "bank-life/phone-01.webp",
+  "set": "bank-life",
+  "pexels": 8788832,
+  "url": "https://www.pexels.com/photo/8788832/",
+  "w": 1200,
+  "h": 1800
+ },
+ {
+  "file": "bank-life/branch-02.webp",
+  "set": "bank-life",
+  "pexels": 32674962,
+  "url": "https://www.pexels.com/photo/32674962/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "bank-life/owner-01.webp",
+  "set": "bank-life",
+  "pexels": 4473399,
+  "url": "https://www.pexels.com/photo/4473399/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "bank-life/owner-03.webp",
+  "set": "bank-life",
+  "pexels": 5490917,
+  "url": "https://www.pexels.com/photo/5490917/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "bank-life/owner-02.webp",
+  "set": "bank-life",
+  "pexels": 34164499,
+  "url": "https://www.pexels.com/photo/34164499/",
+  "w": 1200,
+  "h": 1797
+ },
+ {
+  "file": "bank-life/branch-01.webp",
+  "set": "bank-life",
+  "pexels": 36631639,
+  "url": "https://www.pexels.com/photo/36631639/",
+  "w": 1200,
+  "h": 1835
+ },
+ {
+  "file": "bank-life/branches-map.webp",
+  "set": "bank-life",
+  "source": "Natural Earth, public domain. City locations shown at national scale.",
+  "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
+  "w": 700,
+  "h": 900
+ }
+]

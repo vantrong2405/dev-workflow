@@ -59,48 +59,83 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <div class="block-row" style="--tracks: minmax(0, 1fr) minmax(0, 2fr);">
-          <div data-block="blocks.0.children.0" style="display: contents;">
-            <section class="fx-panel">
-              <div data-fx="ui-success" data-fx-config="{}" class="fx-panel-scene" aria-hidden="true" style="height: 486px;">
-                <div class="fx-host">
-                </div>
-              </div>
-            </section>
+        <section class="lst-booking" data-listing="property">
+          <img class="pic-img lst-booking-image" data-photo="hien-homes/villa.webp" alt="Xem Biệt thự An Viên" loading="eager" decoding="async" src="assets/photos/hien-homes/villa.webp" data-bind="$.blocks.0.image">
+          <div class="lst-booking-copy">
+            <p class="lst-booking-status">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check lucide-check-circle-2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10">
+              </circle>
+              <path d="m16 9-5.5 5.5L8 12">
+            </path>
+          </svg>
+          <span data-bind="$.blocks.0.status">Đã xác nhận lịch xem nhà
+          </span>
+        </p>
+        <h1 data-bind="$.blocks.0.title">Xem Biệt thự An Viên
+        </h1>
+        <p class="lst-subtitle" data-bind="$.blocks.0.subtitle">Hòa Hải, Ngũ Hành Sơn · 240 m² · 4 phòng ngủ
+        </p>
+        <dl class="lst-booking-rows" data-each="$.blocks.0.rows">
+          <div data-item="">
+            <dt data-bind="label">Thời gian
+            </dt>
+            <dd data-bind="value">Thứ Sáu · 04/12 · 09:30
+            </dd>
           </div>
-          <div data-block="blocks.0.children.1" style="display: contents;">
-            <section class="lst-status">
-              <div class="lst-status-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-check" aria-hidden="true">
-                  <path d="M8 2v3">
-                </path>
-                <path d="M16 2v3">
-              </path>
-              <rect x="3" y="3" width="18" height="18" rx="2">
-            </rect>
-            <path d="M3 9h18">
+          <div data-item="">
+            <dt data-bind="label">Điểm hẹn
+            </dt>
+            <dd data-bind="value">Cổng Biệt thự An Viên
+            </dd>
+          </div>
+          <div data-item="">
+            <dt data-bind="label">Thời lượng
+            </dt>
+            <dd data-bind="value">Khoảng 60 phút
+            </dd>
+          </div>
+          <div data-item="">
+            <dt data-bind="label">Mã lịch hẹn
+            </dt>
+            <dd data-bind="value">HH-0412-0930
+            </dd>
+          </div>
+        </dl>
+        <ol class="lst-booking-notes" data-each="$.blocks.0.notes">
+          <li data-bind="." data-item="">Chuyên viên gửi giấy tờ pháp lý và bản vẽ hiện trạng qua tin nhắn trước buổi xem.
+          </li>
+          <li data-bind="." data-item="">Mang theo thước dây nếu bạn muốn đo lại phòng.
+          </li>
+          <li data-bind="." data-item="">Cần đổi giờ? Mở Lịch hẹn của tôi hoặc gọi 0236 3 777 268.
+          </li>
+        </ol>
+        <div class="lst-booking-actions" data-each="$.blocks.0.actions">
+          <a class="lst-button" href="hien-appointments.html" data-item="">
+            <span data-bind="label">Lịch hẹn của tôi
+            </span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true">
+              <path d="M7 7h10v10">
+            </path>
+            <path d="M7 17 17 7">
           </path>
-          <path d="m9 15 2 2 4-4">
+        </svg>
+      </a>
+      <a class="lst-link" href="hien-home.html" data-item="">
+        <span data-bind="label">Về trang chủ
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true">
+          <path d="M7 7h10v10">
         </path>
-      </svg>
-    </div>
-    <h1 data-bind="$.blocks.0.children.1.title">Đã hoàn tất đặt lịch xem nhà
-    </h1>
-    <p data-bind="$.blocks.0.children.1.description">Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.
-    </p>
-    <a class="lst-button" href="hien-home.html">
-      <span data-bind="$.blocks.0.children.1.action.label">Về trang chủ
-      </span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true">
-        <path d="M7 7h10v10">
+        <path d="M7 17 17 7">
       </path>
-      <path d="M7 17 17 7">
-    </path>
-  </svg>
-</a>
+    </svg>
+  </a>
+</div>
+<small class="lst-booking-note" data-bind="$.blocks.0.note">Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.
+</small>
+</div>
 </section>
-</div>
-</div>
 </div>
 </div>
 </div>
@@ -124,17 +159,33 @@
 </p>
 </div>
 <div>
-  <h4>Địa điểm
+  <h4>Nhà đang mở bán
   </h4>
-  <span>Ngũ Hành Sơn, Đà Nẵng
+  <span>Biệt thự An Viên · Hòa Hải
+  </span>
+  <span>Căn hộ Sông Hàn · An Hải
+  </span>
+  <span>Nhà phố Gạch Nung · Hòa Cường
   </span>
 </div>
 <div>
-  <h4>Giờ tiếp khách
+  <h4>Văn phòng
   </h4>
+  <span>Ngũ Hành Sơn, Đà Nẵng
+  </span>
   <span>Thứ Hai – Chủ Nhật
   </span>
   <span>09:00 – 18:00
+  </span>
+</div>
+<div>
+  <h4>Liên hệ
+  </h4>
+  <span>Hotline 0236 3 777 268
+  </span>
+  <span>Đặt lịch xem nhà
+  </span>
+  <span>Lịch hẹn của tôi
   </span>
 </div>
 </div>
@@ -386,10 +437,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Hiên Nhà","blocks":[{"block":"row","widths":"1:2","children":[{"kind":"ui-success","block":"fx-panel","height":486},{"block":"lst-status","title":"Đã hoàn tất đặt lịch xem nhà","description":"Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.","icon":"CalendarCheck","action":{"label":"Về trang chủ","href":"hien-home"}}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft" selected>Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Hiên Nhà","blocks":[{"block":"lst-booking","style":"property","status":"Đã xác nhận lịch xem nhà","title":"Xem Biệt thự An Viên","subtitle":"Hòa Hải, Ngũ Hành Sơn · 240 m² · 4 phòng ngủ","image":"hien-homes/villa.webp","rows":[{"label":"Thời gian","value":"Thứ Sáu · 04/12 · 09:30"},{"label":"Điểm hẹn","value":"Cổng Biệt thự An Viên"},{"label":"Thời lượng","value":"Khoảng 60 phút"},{"label":"Mã lịch hẹn","value":"HH-0412-0930"}],"notes":["Chuyên viên gửi giấy tờ pháp lý và bản vẽ hiện trạng qua tin nhắn trước buổi xem.","Mang theo thước dây nếu bạn muốn đo lại phòng.","Cần đổi giờ? Mở Lịch hẹn của tôi hoặc gọi 0236 3 777 268."],"note":"Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.","actions":[{"label":"Lịch hẹn của tôi","href":"hien-appointments"},{"label":"Về trang chủ","href":"hien-home"}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft" selected>Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

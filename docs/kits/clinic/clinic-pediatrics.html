@@ -43,18 +43,39 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <header class="screen-heading" data-effect="true">
-          <div>
-            <h1 data-bind="$.blocks.0.title">Nhi khoa
-            </h1>
-            <p data-bind="$.blocks.0.description">Lịch khám mẫu với BS. Trần Bảo Nhi. Chọn một khung giờ để xem bước xác nhận.
-            </p>
-          </div>
-          <div data-fx="clinic-calendar" data-fx-config="{&quot;year&quot;:2026,&quot;month&quot;:12,&quot;day&quot;:10,&quot;time&quot;:&quot;09:00&quot;}" class="fx-backdrop heading-fx" aria-hidden="true">
-            <div class="fx-host">
+        <section class="st-hero" data-align="left" style="--st-h: 380px;">
+          <img class="pic-img st-hero-bg" data-photo="clinic-care/peds-5.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-care/peds-5.webp" data-bind="$.blocks.0.image">
+          <div class="st-hero-inner">
+            <div class="st-hero-copy">
+              <p class="st-eyebrow" data-bind="$.blocks.0.eyebrow">Chuyên khoa
+              </p>
+              <h1 data-bind="$.blocks.0.title">Nhi khoa
+              </h1>
+              <p class="st-lead" data-bind="$.blocks.0.description">Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng. Lịch sáng thứ 3, 5, 7 với BS. Trần Bảo Nhi.
+              </p>
+              <dl class="st-hero-stats" data-each="$.blocks.0.stats">
+                <div data-item="">
+                  <dt data-bind="value">300.000 ₫
+                  </dt>
+                  <dd data-bind="label">phí khám
+                  </dd>
+                </div>
+                <div data-item="">
+                  <dt data-bind="value">20–30 phút
+                  </dt>
+                  <dd data-bind="label">mỗi lượt khám
+                  </dd>
+                </div>
+                <div data-item="">
+                  <dt data-bind="value">Phòng 204
+                  </dt>
+                  <dd data-bind="label">tầng 2 hoặc 3
+                  </dd>
+                </div>
+              </dl>
             </div>
           </div>
-        </header>
+        </section>
       </div>
       <div data-block="blocks.1" style="display: contents;">
         <ol class="steps" data-each="$.blocks.1.items">
@@ -83,56 +104,179 @@
       </ol>
     </div>
     <div data-block="blocks.2" style="display: contents;">
-      <section class="care-section">
-        <div class="care-section-head">
+      <section class="cx-slots">
+        <header>
+          <h2 data-bind="$.blocks.2.title">Chọn ngày và giờ khám
+          </h2>
+          <p data-bind="$.blocks.2.description">BS. Trần Bảo Nhi · Phòng 204 · 250.000₫/lượt
+          </p>
+        </header>
+        <ol class="cx-days" data-each="$.blocks.2.days">
+          <li data-item="">
+            <small data-bind="day">Thứ 3
+            </small>
+            <b data-bind="date">08/12
+            </b>
+            <span data-bind="open">Đã kín
+            </span>
+          </li>
+          <li data-on="true" data-item="">
+            <small data-bind="day">Thứ 5
+            </small>
+            <b data-bind="date">10/12
+            </b>
+            <span data-bind="open">4 giờ trống
+            </span>
+          </li>
+          <li data-item="">
+            <small data-bind="day">Thứ 7
+            </small>
+            <b data-bind="date">12/12
+            </b>
+            <span data-bind="open">1 giờ trống
+            </span>
+          </li>
+          <li data-item="">
+            <small data-bind="day">Thứ 3
+            </small>
+            <b data-bind="date">15/12
+            </b>
+            <span data-bind="open">5 giờ trống
+            </span>
+          </li>
+        </ol>
+        <div class="cx-times">
+          <h3 data-bind="$.blocks.2.groups.0.label">Buổi sáng
+          </h3>
           <div>
-            <h2 data-bind="$.blocks.2.title">Khung giờ có thể chọn
-            </h2>
+            <span data-state="full" data-bind="$.blocks.2.groups.0.times.0.time">08:00
+            </span>
+            <span data-state="full" data-bind="$.blocks.2.groups.0.times.1.time">08:30
+            </span>
+            <a href="clinic-pediatrics-confirmed.html" data-state="picked" data-bind="$.blocks.2.groups.0.times.2.time">09:00
+            </a>
+            <a href="clinic-pediatrics-confirmed.html" data-state="open" data-bind="$.blocks.2.groups.0.times.3.time">09:30
+            </a>
+            <a href="clinic-pediatrics-confirmed.html" data-state="open" data-bind="$.blocks.2.groups.0.times.4.time">10:00
+            </a>
+            <span data-state="full" data-bind="$.blocks.2.groups.0.times.5.time">10:30
+            </span>
+            <a href="clinic-pediatrics-confirmed.html" data-state="open" data-bind="$.blocks.2.groups.0.times.6.time">11:00
+            </a>
           </div>
         </div>
-        <ul class="care-appointments">
-          <li>
-            <span class="care-date">
-              <small data-bind="$.blocks.2.items.0.day">Thứ 5
-              </small>
-              <strong data-bind="$.blocks.2.items.0.date">10/12
-              </strong>
+        <footer>
+          <p data-bind="$.blocks.2.note">Đã chọn: Thứ 5, 10/12 lúc 09:00. Lịch được giữ 10 phút.
+          </p>
+          <a class="care-action" href="clinic-pediatrics-confirmed.html">
+            <span data-bind="$.blocks.2.action.label">Tiếp tục xác nhận
             </span>
-            <div>
-              <h3 data-bind="$.blocks.2.items.0.title">Khám nhi khoa
-              </h3>
-              <p data-bind="$.blocks.2.items.0.detail">BS. Trần Bảo Nhi · Phòng 204
-              </p>
-            </div>
-            <span class="care-time">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true">
-                <circle cx="12" cy="12" r="10">
-              </circle>
-              <path d="M12 6v6l4 2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+              <path d="M5 12h14">
             </path>
-          </svg>
-          <span data-bind="$.blocks.2.items.0.time">09:00
-          </span>
-        </span>
-        <span class="care-status" data-bind="$.blocks.2.items.0.status">Còn lịch
-        </span>
-        <a class="care-action" href="clinic-pediatrics-confirmed.html">
-          <span data-bind="$.blocks.2.items.0.action.label">Chọn giờ này
-          </span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
-            <path d="M5 12h14">
+            <path d="m12 5 7 7-7 7">
           </path>
-          <path d="m12 5 7 7-7 7">
-        </path>
-      </svg>
-    </a>
-  </li>
-</ul>
-</section>
+        </svg>
+      </a>
+    </footer>
+  </section>
+</div>
+<div data-block="blocks.3" style="display: contents;">
+  <section class="cx-doctor">
+    <img class="pic-img " data-photo="clinic-doc/doc-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-doc/doc-04.webp" data-bind="$.blocks.3.image">
+    <div>
+      <p class="cx-kicker" data-bind="$.blocks.3.specialty">Nhi khoa
+      </p>
+      <h2 data-bind="$.blocks.3.name">BS. Trần Bảo Nhi
+      </h2>
+      <em data-bind="$.blocks.3.degree">Bác sĩ chuyên khoa I Nhi · 9 năm kinh nghiệm
+      </em>
+      <p data-bind="$.blocks.3.bio">Bác sĩ Nhi khám cho trẻ sơ sinh đến 15 tuổi: sốt, ho, tiêu hóa, theo dõi cân nặng và chiều cao. Phòng 204 có góc chơi để bé làm quen trước khi khám.
+      </p>
+      <dl data-each="$.blocks.3.facts">
+        <div data-item="">
+          <dt data-bind="label">Lịch khám
+          </dt>
+          <dd data-bind="value">Thứ 3, 5, 7 · 08:00–11:30
+          </dd>
+        </div>
+        <div data-item="">
+          <dt data-bind="label">Phòng
+          </dt>
+          <dd data-bind="value">Phòng 204, tầng 2
+          </dd>
+        </div>
+        <div data-item="">
+          <dt data-bind="label">Phí khám
+          </dt>
+          <dd data-bind="value">250.000₫
+          </dd>
+        </div>
+        <div data-item="">
+          <dt data-bind="label">Mang theo
+          </dt>
+          <dd data-bind="value">Sổ tiêm chủng của bé
+          </dd>
+        </div>
+      </dl>
+      <blockquote data-bind="$.blocks.3.quote">Bố mẹ cứ hỏi hết những gì lo lắng, không có câu hỏi nào là thừa.
+      </blockquote>
+    </div>
+  </section>
 </div>
 </div>
 </div>
 </main>
+<footer class="mk-footer">
+  <div class="mk-wrap">
+    <div class="mk-footer-brand">
+      <span class="logo logo-md " data-mark="pulse">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect class="l2" x="1" y="3" width="30" height="26" rx="8">
+        </rect>
+        <path d="M3 17h7l3-8 5 15 3.500-10 1.500 3H29" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      </path>
+    </svg>
+    <b class="logo-word">An Mạch
+    </b>
+  </span>
+  <p>Phòng khám đa khoa An Mạch · 45 Nguyễn Văn Trỗi, Phú Nhuận, TP.HCM · Hotline 1900 2468
+  </p>
+</div>
+<div>
+  <h4>Chuyên khoa
+  </h4>
+  <span>Nội tổng quát
+  </span>
+  <span>Tim mạch
+  </span>
+  <span>Nhi khoa
+  </span>
+  <span>Gói khám sức khỏe
+  </span>
+</div>
+<div>
+  <h4>Bệnh nhân
+  </h4>
+  <span>Đặt lịch khám
+  </span>
+  <span>Lịch của tôi
+  </span>
+  <span>Bảng giá
+  </span>
+  <span>Câu hỏi thường gặp
+  </span>
+</div>
+<div>
+  <h4>Giờ mở cửa
+  </h4>
+  <span>Thứ 2 – Thứ 7: 07:00–20:00
+  </span>
+  <span>Chủ nhật: 07:00–12:00
+  </span>
+</div>
+</div>
+</footer>
 </div>
 </div>
 </div>
@@ -380,10 +524,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"An Mạch","blocks":[{"block":"heading","title":"Nhi khoa","description":"Lịch khám mẫu với BS. Trần Bảo Nhi. Chọn một khung giờ để xem bước xác nhận.","effect":{"kind":"clinic-calendar","config":{"year":2026,"month":12,"day":10,"time":"09:00"}}},{"block":"steps","items":["Chọn chuyên khoa","Chọn giờ","Xác nhận"],"current":1},{"block":"care-appointments","title":"Khung giờ có thể chọn","items":[{"day":"Thứ 5","date":"10/12","time":"09:00","title":"Khám nhi khoa","detail":"BS. Trần Bảo Nhi · Phòng 204","status":"Còn lịch","action":{"label":"Chọn giờ này","href":"clinic-pediatrics-confirmed"}}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"An Mạch","blocks":[{"block":"photo-hero","image":"clinic-care/peds-5.webp","eyebrow":"Chuyên khoa","title":"Nhi khoa","description":"Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng. Lịch sáng thứ 3, 5, 7 với BS. Trần Bảo Nhi.","stats":[{"value":"300.000 ₫","label":"phí khám"},{"value":"20–30 phút","label":"mỗi lượt khám"},{"value":"Phòng 204","label":"tầng 2 hoặc 3"}],"height":380},{"block":"steps","items":["Chọn chuyên khoa","Chọn giờ","Xác nhận"],"current":1},{"block":"cx-slots","title":"Chọn ngày và giờ khám","description":"BS. Trần Bảo Nhi · Phòng 204 · 250.000₫/lượt","days":[{"day":"Thứ 3","date":"08/12","open":"Đã kín"},{"day":"Thứ 5","date":"10/12","open":"4 giờ trống","current":true},{"day":"Thứ 7","date":"12/12","open":"1 giờ trống"},{"day":"Thứ 3","date":"15/12","open":"5 giờ trống"}],"groups":[{"label":"Buổi sáng","times":[{"time":"08:00","state":"full"},{"time":"08:30","state":"full"},{"time":"09:00","state":"picked","href":"clinic-pediatrics-confirmed"},{"time":"09:30","state":"open","href":"clinic-pediatrics-confirmed"},{"time":"10:00","state":"open","href":"clinic-pediatrics-confirmed"},{"time":"10:30","state":"full"},{"time":"11:00","state":"open","href":"clinic-pediatrics-confirmed"}]}],"note":"Đã chọn: Thứ 5, 10/12 lúc 09:00. Lịch được giữ 10 phút.","action":{"label":"Tiếp tục xác nhận","href":"clinic-pediatrics-confirmed"}},{"block":"cx-doctor","image":"clinic-doc/doc-04.webp","name":"BS. Trần Bảo Nhi","degree":"Bác sĩ chuyên khoa I Nhi · 9 năm kinh nghiệm","specialty":"Nhi khoa","bio":"Bác sĩ Nhi khám cho trẻ sơ sinh đến 15 tuổi: sốt, ho, tiêu hóa, theo dõi cân nặng và chiều cao. Phòng 204 có góc chơi để bé làm quen trước khi khám.","facts":[{"label":"Lịch khám","value":"Thứ 3, 5, 7 · 08:00–11:30"},{"label":"Phòng","value":"Phòng 204, tầng 2"},{"label":"Phí khám","value":"250.000₫"},{"label":"Mang theo","value":"Sổ tiêm chủng của bé"}],"quote":"Bố mẹ cứ hỏi hết những gì lo lắng, không có câu hỏi nào là thừa."}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

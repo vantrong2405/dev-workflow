@@ -12,6 +12,13 @@ repo does not establish ownership. Ask only if competing mappings cannot be reso
 - Identify the active repo and the modules relevant to the first task. Read its instructions
   (including the applicable `AGENTS.md` or `CLAUDE.md`), manifest, scripts, CI and entry points
   as needed. Stop once you can work on the current task.
+- For Rails (`config/application.rb` plus a Gemfile), run `python3 <plugin>/bin/lib/rails-checks.py <app-root>` to list local candidates. Inspect the nearest app's Gemfile.lock,
+  binstubs and CI. Detect RSpec, RuboCop and Brakeman from their resolved gems or project
+  wrappers. Prefer CI commands and their working directory, then checked-in binstubs,
+  otherwise `bundle exec rspec`, `bundle exec rubocop` or `bundle exec brakeman` for
+  declared or locked tools. Confirm availability by running the selected project command. With Minitest use the repo's Rails test command. Record unavailable tools
+  and check results separately. Inspect adjacent specs, job retry/idempotency conventions
+  and migration safety guidance when the touched Rails surface calls for them.
 - Record commonly reused facts such as the command and working directory for tests, build
   or lint, module entry points, documented conventions and release profile. Add the
   repo/module, source location and date for each known value. Mark unavailable values

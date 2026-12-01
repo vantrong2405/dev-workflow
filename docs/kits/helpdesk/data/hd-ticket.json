@@ -7,10 +7,7 @@
       "icon": "Timer",
       "title": "SLA phản hồi sắp hết hạn: còn 12 phút",
       "description": "Ticket Khẩn của khách gói Business. Gửi phản hồi trước 09:30 để giữ đúng cam kết.",
-      "action": "Trả lời ngay",
-      "effect": {
-        "kind": "ui-waves"
-      }
+      "action": "Trả lời ngay"
     },
     {
       "block": "row",

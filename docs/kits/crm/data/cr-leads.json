@@ -40,11 +40,8 @@
       "tone": "success",
       "icon": "Sparkles",
       "title": "5 lead nóng chưa được liên hệ",
-      "description": "Điểm từ 75 trở lên và đã xem bảng giá. Phản hồi trong 2 giờ giúp tăng gấp đôi khả năng chuyển thành deal.",
-      "action": "Phân công",
-      "effect": {
-        "kind": "ui-waves"
-      }
+      "description": "Điểm từ 75 trở lên và đã xem bảng giá. Liên hệ sớm trong hôm nay.",
+      "action": "Phân công"
     },
     {
       "block": "cr-leads",

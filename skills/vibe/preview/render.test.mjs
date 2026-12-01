@@ -10,6 +10,8 @@ import { mockupSchema } from './config.mjs';
 import { palettes } from './palettes.mjs';
 
 const example = JSON.parse(await readFile(new URL('./mockup.example.json', import.meta.url)));
+// Includes cold Vite startup, screenshot capture and browser shutdown.
+const renderTimeout = 240000;
 const renderer = fileURLToPath(new URL('./render.mjs', import.meta.url));
 
 test('the configuration rejects duplicate IDs, invalid data and unknown layouts', () => {
@@ -71,7 +73,7 @@ test('the installed renderer captures all templates and preserves the approved i
     );
     const bytes = JSON.stringify(config);
     await writeFile(input, bytes);
-    const run = spawnSync(process.execPath, [renderer, input, output], { encoding: 'utf8', timeout: 60000 });
+    const run = spawnSync(process.execPath, [renderer, input, output], { encoding: 'utf8', timeout: renderTimeout });
     assert.equal(run.status, 0, run.stderr || run.error?.message);
     const manifestPath = join(output, 'manifest.json');
     const manifestBytes = await readFile(manifestPath, 'utf8');
@@ -97,7 +99,7 @@ test('the installed renderer captures all templates and preserves the approved i
     const mobileInput = join(directory, 'mobile.json');
     const mobileOutput = join(directory, 'mobile-images');
     await writeFile(mobileInput, JSON.stringify(mobile));
-    const mobileRun = spawnSync(process.execPath, [renderer, mobileInput, mobileOutput], { encoding: 'utf8', timeout: 60000 });
+    const mobileRun = spawnSync(process.execPath, [renderer, mobileInput, mobileOutput], { encoding: 'utf8', timeout: renderTimeout });
     assert.equal(mobileRun.status, 0, mobileRun.stderr || mobileRun.error?.message);
     const formImage = await readFile(join(mobileOutput, `${form.id}.png`));
     assert.equal(formImage.readUInt32BE(20), mobile.viewport.height);
@@ -123,7 +125,7 @@ test('directions render one contact sheet each plus a comparison sheet', async (
     const input = join(directory, 'mockup.json');
     const output = join(directory, 'images');
     await writeFile(input, JSON.stringify(config));
-    const run = spawnSync(process.execPath, [renderer, input, output], { encoding: 'utf8', timeout: 120000 });
+    const run = spawnSync(process.execPath, [renderer, input, output], { encoding: 'utf8', timeout: renderTimeout });
     assert.equal(run.status, 0, run.stderr || run.error?.message);
     const manifest = JSON.parse(await readFile(join(output, 'manifest.json'), 'utf8'));
     assert.deepEqual(manifest.directions.map(item => [item.id, item.font, item.shell]), [['warm', 'Be Vietnam Pro', 'icon-hover'], ['clean', 'Inter', 'top-nav']]);
@@ -156,7 +158,7 @@ test('domain kits validate and their page screens render', async () => {
     kit.screens = kit.screens.slice(0, 2);
     const input = join(directory, 'kit.json');
     await writeFile(input, JSON.stringify(kit));
-    const run = spawnSync(process.execPath, [renderer, input, join(directory, 'out')], { encoding: 'utf8', timeout: 120000 });
+    const run = spawnSync(process.execPath, [renderer, input, join(directory, 'out')], { encoding: 'utf8', timeout: renderTimeout });
     assert.equal(run.status, 0, run.stderr || run.error?.message);
     const manifest = JSON.parse(await readFile(join(directory, 'out', 'manifest.json'), 'utf8'));
     assert.equal(manifest.screens.length, 2);
@@ -172,10 +174,13 @@ test('a kit exports as real, offline HTML with themes, dark mode and fonts', asy
   try {
     const kit = JSON.parse(await readFile(new URL('./kits/expense.json', import.meta.url)));
     kit.screens = kit.screens.filter(screen => ['fin-home', 'fin-debts'].includes(screen.id));
+    // Exercise optional WebGL export even when the sample dashboard uses a plain balance chart.
+    const balance = kit.screens[0].data.blocks.flatMap(block => block.children ?? [block]).find(block => block.block === 'hero-balance');
+    balance.effect = { kind: 'savings-coins' };
     kit.mode = 'dark';
     const input = join(directory, 'kit.json');
     await writeFile(input, JSON.stringify(kit));
-    const run = spawnSync(process.execPath, [exporter, input, join(directory, 'out')], { encoding: 'utf8', timeout: 120000 });
+    const run = spawnSync(process.execPath, [exporter, input, join(directory, 'out')], { encoding: 'utf8', timeout: renderTimeout });
     assert.equal(run.status, 0, run.stderr || run.error?.message);
     const html = await readFile(join(directory, 'out', `${kit.screens[0].id}.html`), 'utf8');
     assert.match(html, /<link rel="stylesheet" href="assets\/kit\.css">/);
@@ -243,7 +248,7 @@ test('the icon rail opens on hover over the page, pins from the menu button, and
     kit.screens = kit.screens.filter(screen => screen.id === 'fin-home');
     const input = join(directory, 'kit.json');
     await writeFile(input, JSON.stringify(kit));
-    const run = spawnSync(process.execPath, [exporter, input, join(directory, 'out')], { encoding: 'utf8', timeout: 120000 });
+    const run = spawnSync(process.execPath, [exporter, input, join(directory, 'out')], { encoding: 'utf8', timeout: renderTimeout });
     assert.equal(run.status, 0, run.stderr || run.error?.message);
 
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });

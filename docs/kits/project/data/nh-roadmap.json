@@ -252,10 +252,7 @@
           "tone": "success",
           "icon": "CircleCheck",
           "title": "Đăng nhập & hồ sơ đã hoàn thành",
-          "description": "Hoàn thành sớm 3 ngày so với kế hoạch.",
-          "effect": {
-            "kind": "ui-success"
-          }
+          "description": "Hoàn thành sớm 3 ngày so với kế hoạch."
         }
       ]
     }

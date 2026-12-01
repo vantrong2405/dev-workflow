@@ -21,8 +21,9 @@ async function renderScreen(context, url, config, look, screen, directory) {
     const { palette, workspace, font, radius, mode } = look;
     const background = config.screens.find(item => item.id === screen.background);
     await page.addInitScript(input => { window.vibePreview = input; }, { locale, palette, workspace, screen, background, font, radius, mode });
-    await page.goto(url, { waitUntil: 'load' });
-    await page.locator(`[data-vibe-ready="${screen.id}"]`).waitFor({ timeout: 30000 });
+    // Cold Vite transforms can take over 30s when several WebGL kits are built together.
+    await page.goto(url, { waitUntil: 'load', timeout: 120000 });
+    await page.locator(`[data-vibe-ready="${screen.id}"]`).waitFor({ timeout: 60000 });
     const overlay = ['dialog', 'panel'].includes(screen.variant);
     if (overlay) {
       await page.getByRole('dialog').waitFor({ timeout: 10000 });
@@ -45,7 +46,7 @@ async function renderScreen(context, url, config, look, screen, directory) {
     // Photos are loading="lazy": after the viewport grew to the full page, wait until every one has decoded.
     await page.evaluate(() => Promise.all([...document.images].map(img => { img.loading = 'eager'; return img.decode().catch(() => {}); })));
     const name = `${screen.id}.png`;
-    const png = await page.screenshot({ path: join(directory, name), fullPage: !overlay, animations: 'disabled', caret: 'hide' });
+    const png = await page.screenshot({ path: join(directory, name), fullPage: !overlay, animations: 'disabled', caret: 'hide', timeout: 120000 });
     if (pageError) throw pageError;
     return { id: screen.id, label: screen.label, template: screen.template, variant: screen.variant, scene: screen.scene, acceptance: screen.acceptance, file: name, sha256: sha256(png), png };
   } catch (error) {

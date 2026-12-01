@@ -422,175 +422,235 @@
       <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground record-list gap-0 py-0 shadow-none">
         <div class="panel-head px-3 pt-3">
           <div class="panel-title">
-            <span class="hue-chip " data-hue="blue">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallet" aria-hidden="true">
-                <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+            <div>
+              <h3 data-bind="$.blocks.1.children.0.title">Nguồn tiền
+              </h3>
+            </div>
+          </div>
+        </div>
+        <div class="record-toolbar">
+          <div class="record-filters">
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true">
+                <path d="M5 12h14">
               </path>
-              <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4">
+              <path d="M12 5v14">
             </path>
           </svg>
-        </span>
+          <span data-bind="$.blocks.1.children.0.primary.label">Thêm ví
+          </span>
+        </button>
+      </div>
+    </div>
+    <div data-slot="table-container" class="relative w-full overflow-x-auto">
+      <table data-slot="table" class="w-full caption-bottom text-sm record-table">
+        <thead data-slot="table-header" class="[&amp;_tr]:border-b">
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-each="$.blocks.1.children.0.columns">
+            <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Tên
+            </th>
+            <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Loại
+            </th>
+            <th data-slot="table-head" class="h-10 px-2 align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right" scope="col" data-bind="." data-item="">Số dư
+            </th>
+            <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Đồng bộ lần cuối
+            </th>
+            <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Trạng thái
+            </th>
+          </tr>
+        </thead>
+        <tbody data-slot="table-body" class="[&amp;_tr:last-child]:border-0" data-each="$.blocks.1.children.0.rows">
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Techcombank
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Ngân hàng
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">52.400.000₫
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Hôm nay 08:15
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+              <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="success" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Đã kết nối
+              </span>
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Ví MoMo
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Ví điện tử
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">8.100.000₫
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Hôm nay 07:50
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+              <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="success" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Đã kết nối
+              </span>
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Tiền mặt
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Tiền mặt
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">3.200.000₫
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">24/11
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+              <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="neutral" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Thủ công
+              </span>
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Thẻ Visa
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Thẻ tín dụng
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">-4.760.000₫
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">22/11
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+              <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="warning" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Cần xác thực
+              </span>
+            </td>
+          </tr>
+          <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Tiết kiệm VPBank
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Tiết kiệm
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">64.900.000₫
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Hôm nay 06:00
+            </td>
+            <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
+              <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="success" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Đã kết nối
+              </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<div data-block="blocks.1.children.1" style="display: contents;">
+  <section data-slot="card" class="fin-panel ">
+    <div class="panel-head px-4">
+      <div class="panel-title">
         <div>
-          <h3 data-bind="$.blocks.1.children.0.title">Nguồn tiền
+          <h3 data-bind="$.blocks.1.children.1.title">Cơ cấu tài sản
           </h3>
         </div>
       </div>
-    </div>
-    <div class="record-toolbar">
-      <div class="record-filters">
-      </div>
-      <div class="flex flex-wrap gap-2">
-        <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true">
-            <path d="M5 12h14">
-          </path>
-          <path d="M12 5v14">
-        </path>
-      </svg>
-      <span data-bind="$.blocks.1.children.0.primary.label">Thêm ví
+      <span class="range-select" data-bind="$.blocks.1.children.1.range">128,6 tr
       </span>
-    </button>
+    </div>
+    <ol class="fin-rank px-4" data-each="$.blocks.1.children.1.items">
+      <li data-hue="green" data-item="" data-hue-from="hue">
+        <span class="hue-chip small">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-piggy-bank" aria-hidden="true" data-icon-from="icon">
+            <path d="M11 17h3v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a3.16 3.16 0 0 0 2-2h1a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-1a5 5 0 0 0-2-4V3a4 4 0 0 0-3.2 1.6l-.3.4H11a6 6 0 0 0-6 6v1a5 5 0 0 0 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1z">
+          </path>
+          <path d="M16 10h.01">
+        </path>
+        <path d="M2 8v1a2 2 0 0 0 2 2h1">
+      </path>
+    </svg>
+  </span>
+  <div>
+    <p>
+      <b data-bind="label">Tiết kiệm VPBank
+      </b>
+      <span data-bind="amount">64,9 tr
+      </span>
+    </p>
+    <div class="fin-bar">
+      <i style="width: 50%;">
+      </i>
+    </div>
+  </div>
+</li>
+<li data-hue="red" data-item="" data-hue-from="hue">
+  <span class="hue-chip small">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-landmark" aria-hidden="true" data-icon-from="icon">
+      <path d="M10 18v-7">
+    </path>
+    <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z">
+  </path>
+  <path d="M14 18v-7">
+</path>
+<path d="M18 18v-7">
+</path>
+<path d="M3 22h18">
+</path>
+<path d="M6 18v-7">
+</path>
+</svg>
+</span>
+<div>
+  <p>
+    <b data-bind="label">Techcombank
+    </b>
+    <span data-bind="amount">52,4 tr
+    </span>
+  </p>
+  <div class="fin-bar">
+    <i style="width: 41%;">
+    </i>
   </div>
 </div>
-<div data-slot="table-container" class="relative w-full overflow-x-auto">
-  <table data-slot="table" class="w-full caption-bottom text-sm record-table">
-    <thead data-slot="table-header" class="[&amp;_tr]:border-b">
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-each="$.blocks.1.children.0.columns">
-        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Tên
-        </th>
-        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Loại
-        </th>
-        <th data-slot="table-head" class="h-10 px-2 align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right" scope="col" data-bind="." data-item="">Số dư
-        </th>
-        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Đồng bộ lần cuối
-        </th>
-        <th data-slot="table-head" class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" scope="col" data-bind="." data-item="">Trạng thái
-        </th>
-      </tr>
-    </thead>
-    <tbody data-slot="table-body" class="[&amp;_tr:last-child]:border-0" data-each="$.blocks.1.children.0.rows">
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Techcombank
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Ngân hàng
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">52.400.000₫
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Hôm nay 08:15
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
-          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="success" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Đã kết nối
-          </span>
-        </td>
-      </tr>
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Ví MoMo
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Ví điện tử
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">8.100.000₫
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Hôm nay 07:50
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
-          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="success" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Đã kết nối
-          </span>
-        </td>
-      </tr>
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Tiền mặt
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Tiền mặt
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">3.200.000₫
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">24/11
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
-          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="neutral" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Thủ công
-          </span>
-        </td>
-      </tr>
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Thẻ Visa
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Thẻ tín dụng
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">-4.760.000₫
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">22/11
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
-          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="warning" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Cần xác thực
-          </span>
-        </td>
-      </tr>
-      <tr data-slot="table-row" class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted" data-item="">
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="0">Tiết kiệm VPBank
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="1">Tiết kiệm
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px] text-right tabular-nums font-medium" data-bind="2">64.900.000₫
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]" data-bind="3">Hôm nay 06:00
-        </td>
-        <td data-slot="table-cell" class="p-2 align-middle whitespace-nowrap [&amp;:has([role=checkbox])]:pr-0 [&amp;&gt;[role=checkbox]]:translate-y-[2px]">
-          <span data-slot="badge" data-variant="secondary" class="inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:size-3 bg-secondary text-secondary-foreground [a&amp;]:hover:bg-secondary/90 status" data-tone="success" data-bind="4" data-tone-from="$.blocks.1.children.0.statusTones">Đã kết nối
-          </span>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+</li>
+<li data-hue="violet" data-item="" data-hue-from="hue">
+  <span class="hue-chip small">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone" aria-hidden="true" data-icon-from="icon">
+      <rect x="6" y="2" width="12" height="20" rx="2" ry="2">
+    </rect>
+    <path d="M12 18h.01">
+  </path>
+</svg>
+</span>
+<div>
+  <p>
+    <b data-bind="label">Ví MoMo
+    </b>
+    <span data-bind="amount">8,1 tr
+    </span>
+  </p>
+  <div class="fin-bar">
+    <i style="width: 6%;">
+    </i>
+  </div>
 </div>
+</li>
+<li data-hue="amber" data-item="" data-hue-from="hue">
+  <span class="hue-chip small">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-banknote" aria-hidden="true" data-icon-from="icon">
+      <rect width="20" height="12" x="2" y="6" rx="2">
+    </rect>
+    <circle cx="12" cy="12" r="2">
+  </circle>
+  <path d="M6 12h.01M18 12h.01">
+</path>
+</svg>
+</span>
+<div>
+  <p>
+    <b data-bind="label">Tiền mặt
+    </b>
+    <span data-bind="amount">3,2 tr
+    </span>
+  </p>
+  <div class="fin-bar">
+    <i style="width: 3%;">
+    </i>
+  </div>
 </div>
-</div>
-<div data-block="blocks.1.children.1" style="display: contents;">
-  <section class="fx-panel">
-    <header>
-      <h3 data-bind="$.blocks.1.children.1.title">Cơ cấu tài sản
-      </h3>
-      <p data-bind="$.blocks.1.children.1.description">Tỉ trọng theo nguồn tiền
-      </p>
-    </header>
-    <div data-fx="ui-donut" data-fx-config="{&quot;values&quot;:[50,41,6,3],&quot;center&quot;:&quot;128,6 tr&quot;,&quot;caption&quot;:&quot;tổng tài sản&quot;}" class="fx-panel-scene" aria-hidden="true" style="height: 230px;">
-      <div class="fx-host">
-      </div>
-    </div>
-    <ul class="fx-legend" data-each="$.blocks.1.children.1.legend">
-      <li data-item="">
-        <i data-n="0">
-        </i>
-        <span data-bind="label">Tiết kiệm
-        </span>
-        <b data-bind="value">50%
-        </b>
-      </li>
-      <li data-item="">
-        <i data-n="1">
-        </i>
-        <span data-bind="label">Techcombank
-        </span>
-        <b data-bind="value">41%
-        </b>
-      </li>
-      <li data-item="">
-        <i data-n="2">
-        </i>
-        <span data-bind="label">Ví MoMo
-        </span>
-        <b data-bind="value">6%
-        </b>
-      </li>
-      <li data-item="">
-        <i data-n="3">
-        </i>
-        <span data-bind="label">Tiền mặt
-        </span>
-        <b data-bind="value">3%
-        </b>
-      </li>
-    </ul>
-  </section>
+</li>
+</ol>
+</section>
 </div>
 </div>
 </div>
@@ -844,10 +904,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Túi Tiền","blocks":[{"block":"stats","variant":"tile","items":[{"label":"Techcombank","value":"52.400.000₫","badge":"Đã đồng bộ 08:15","icon":"Landmark","hue":"red"},{"label":"Ví MoMo","value":"8.100.000₫","badge":"Đã đồng bộ 07:50","icon":"Smartphone","hue":"violet"},{"label":"Tiền mặt","value":"3.200.000₫","badge":"Cập nhật tay 24/11","icon":"Banknote","hue":"green"},{"label":"Thẻ Visa","value":"-4.760.000₫","badge":"Dư nợ thẻ","icon":"CreditCard","hue":"amber"}]},{"block":"row","widths":"2:1","children":[{"block":"table","icon":"Wallet","hue":"blue","title":"Nguồn tiền","primary":{"label":"Thêm ví","icon":"Plus"},"columns":["Tên","Loại","Số dư","Đồng bộ lần cuối","Trạng thái"],"rows":[["Techcombank","Ngân hàng","52.400.000₫","Hôm nay 08:15","Đã kết nối"],["Ví MoMo","Ví điện tử","8.100.000₫","Hôm nay 07:50","Đã kết nối"],["Tiền mặt","Tiền mặt","3.200.000₫","24/11","Thủ công"],["Thẻ Visa","Thẻ tín dụng","-4.760.000₫","22/11","Cần xác thực"],["Tiết kiệm VPBank","Tiết kiệm","64.900.000₫","Hôm nay 06:00","Đã kết nối"]],"statusColumn":4,"statusTones":{"Đã kết nối":"success","Thủ công":"neutral","Cần xác thực":"warning"},"amountColumn":2},{"kind":"ui-donut","config":{"values":[50,41,6,3],"center":"128,6 tr","caption":"tổng tài sản"},"block":"fx-panel","title":"Cơ cấu tài sản","description":"Tỉ trọng theo nguồn tiền","height":230,"legend":[{"label":"Tiết kiệm","value":"50%"},{"label":"Techcombank","value":"41%"},{"label":"Ví MoMo","value":"6%"},{"label":"Tiền mặt","value":"3%"}]}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft" selected>Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Túi Tiền","blocks":[{"block":"stats","variant":"tile","items":[{"label":"Techcombank","value":"52.400.000₫","badge":"Đã đồng bộ 08:15","icon":"Landmark","hue":"red"},{"label":"Ví MoMo","value":"8.100.000₫","badge":"Đã đồng bộ 07:50","icon":"Smartphone","hue":"violet"},{"label":"Tiền mặt","value":"3.200.000₫","badge":"Cập nhật tay 24/11","icon":"Banknote","hue":"green"},{"label":"Thẻ Visa","value":"-4.760.000₫","badge":"Dư nợ thẻ","icon":"CreditCard","hue":"amber"}]},{"block":"row","widths":"2:1","children":[{"block":"table","title":"Nguồn tiền","primary":{"label":"Thêm ví","icon":"Plus"},"columns":["Tên","Loại","Số dư","Đồng bộ lần cuối","Trạng thái"],"rows":[["Techcombank","Ngân hàng","52.400.000₫","Hôm nay 08:15","Đã kết nối"],["Ví MoMo","Ví điện tử","8.100.000₫","Hôm nay 07:50","Đã kết nối"],["Tiền mặt","Tiền mặt","3.200.000₫","24/11","Thủ công"],["Thẻ Visa","Thẻ tín dụng","-4.760.000₫","22/11","Cần xác thực"],["Tiết kiệm VPBank","Tiết kiệm","64.900.000₫","Hôm nay 06:00","Đã kết nối"]],"statusColumn":4,"statusTones":{"Đã kết nối":"success","Thủ công":"neutral","Cần xác thực":"warning"},"amountColumn":2},{"block":"rank-bars","title":"Cơ cấu tài sản","range":"128,6 tr","items":[{"label":"Tiết kiệm VPBank","icon":"PiggyBank","amount":"64,9 tr","share":50,"hue":"green"},{"label":"Techcombank","icon":"Landmark","amount":"52,4 tr","share":41,"hue":"red"},{"label":"Ví MoMo","icon":"Smartphone","amount":"8,1 tr","share":6,"hue":"violet"},{"label":"Tiền mặt","icon":"Banknote","amount":"3,2 tr","share":3,"hue":"amber"}]}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft" selected>Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

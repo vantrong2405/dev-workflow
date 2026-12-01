@@ -2,6 +2,29 @@
   "app": "Hải Đăng",
   "blocks": [
     {
+      "block": "stats",
+      "variant": "plain",
+      "items": [
+        {
+          "label": "Tiền vào tháng 11",
+          "value": "+18.500.000₫",
+          "tone": "success"
+        },
+        {
+          "label": "Tiền ra tháng 11",
+          "value": "−4.866.000₫"
+        },
+        {
+          "label": "Số dư hiện tại",
+          "value": "24.380.500₫"
+        },
+        {
+          "label": "Giao dịch",
+          "value": "9"
+        }
+      ]
+    },
+    {
       "block": "row",
       "widths": "2:1",
       "children": [
@@ -17,19 +40,19 @@
           "rows": [
             [
               "27/11/2026",
-              "Chia tiền bữa tối",
+              "Chia tiền bữa tối · Nguyễn Minh An",
               "−850.000₫",
               "Hoàn tất"
             ],
             [
               "25/11/2026",
-              "Lương tháng 11",
+              "Lương tháng 11 · Công ty Sao Mai",
               "+18.500.000₫",
               "Hoàn tất"
             ],
             [
               "24/11/2026",
-              "Cà phê Cây Me",
+              "Cà phê Cây Me · Quét QR",
               "−72.000₫",
               "Hoàn tất"
             ],
@@ -37,6 +60,36 @@
               "22/11/2026",
               "Cước Internet tháng 11",
               "−255.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "20/11/2026",
+              "Siêu thị Co.op Xtra · Thẻ •••• 0864",
+              "−1.284.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "18/11/2026",
+              "Tiền điện tháng 10",
+              "−612.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "15/11/2026",
+              "Chuyển cho mẹ · Trần Thị Hạnh",
+              "−1.500.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "12/11/2026",
+              "Grab · Thẻ •••• 0864",
+              "−143.000₫",
+              "Hoàn tất"
+            ],
+            [
+              "08/11/2026",
+              "Nhà thuốc Long Châu · Quét QR",
+              "−150.000₫",
               "Hoàn tất"
             ]
           ],

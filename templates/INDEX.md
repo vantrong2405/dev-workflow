@@ -5,6 +5,8 @@ of every `/ak:*` run (`project=… home=… worklog=…`) — do not re-copy the
 locale lives once at `domain-knowledge/INDEX.md` (per workspace, not per ticket); do not duplicate
 it here either.
 
+- **Delivery mode:** [Standard or Strict]
+- **Independent review required:** [Yes if explicitly requested, otherwise No]
 - **Ticket:** [url]
 - **Feature alias:** [name]
 - **Touches UI?** ☐ Yes ☐ No

@@ -4,10 +4,7 @@
     {
       "block": "heading",
       "title": "Bài đã lưu",
-      "description": "Lưu bài viết để đọc lại khi bạn có thời gian.",
-      "effect": {
-        "kind": "ui-empty-box"
-      }
+      "description": "Lưu bài viết để đọc lại khi bạn có thời gian."
     },
     {
       "block": "press-notice",
@@ -18,6 +15,36 @@
         "label": "Xem ấn bản cuối tuần",
         "href": "news-home"
       }
+    },
+    {
+      "block": "press-list",
+      "title": "Gợi ý để bắt đầu",
+      "items": [
+        {
+          "title": "Thành phố gần hơn từ lối đi ven sông",
+          "desk": "Đô thị",
+          "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
+          "time": "27/11/2026 · 6 phút đọc",
+          "image": "news-photos/saigon-riverside.webp",
+          "href": "news-river"
+        },
+        {
+          "title": "Một buổi sáng cùng những người giữ phố cũ",
+          "desk": "Văn hóa",
+          "summary": "Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.",
+          "time": "27/11/2026 · 4 phút đọc",
+          "image": "ha-noi/old-quarter-01.webp",
+          "href": "news-old-town"
+        },
+        {
+          "title": "Từ hạt đến ly ở một xưởng rang nhỏ",
+          "desk": "Đời sống",
+          "summary": "Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.",
+          "time": "26/11/2026 · 5 phút đọc",
+          "image": "coffee/coffee-06.webp",
+          "href": "news-coffee"
+        }
+      ]
     }
   ]
 }

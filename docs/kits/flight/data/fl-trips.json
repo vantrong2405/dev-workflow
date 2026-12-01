@@ -11,10 +11,7 @@
           "icon": "Plus",
           "variant": "primary"
         }
-      ],
-      "effect": {
-        "kind": "ui-orbit"
-      }
+      ]
     },
     {
       "block": "fl-trips",

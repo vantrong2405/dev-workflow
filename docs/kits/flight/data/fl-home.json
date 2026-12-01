@@ -110,6 +110,17 @@
       }
     },
     {
+      "block": "logo-strip",
+      "title": "So sánh giá vé của 5 hãng bay nội địa",
+      "items": [
+        "Sao Việt Air",
+        "Nam Phong Air",
+        "Hải Âu Air",
+        "Hoa Sen Airlines",
+        "Trường Sơn Air"
+      ]
+    },
+    {
       "block": "fl-routes",
       "title": "Đường bay được yêu thích",
       "link": "Xem tất cả",
@@ -235,28 +246,129 @@
       ]
     },
     {
-      "block": "fl-perks",
-      "title": "Vì sao chọn Cánh Én",
+      "block": "photo-cards",
+      "eyebrow": "Trước ngày bay",
+      "title": "Chuẩn bị chuyến đi ngay khi đặt vé",
+      "link": {
+        "label": "Quản lý chuyến bay",
+        "href": "fl-trips"
+      },
+      "columns": 3,
+      "variant": "card",
       "items": [
         {
-          "icon": "ShieldCheck",
-          "title": "Giá minh bạch",
-          "text": "Thuế, phí và hành lý hiện rõ trước khi thanh toán. Không có phí ẩn."
+          "image": "airplane-window/window-04.webp",
+          "title": "Chọn ghế trước",
+          "text": "Ghế cửa sổ, lối đi hoặc hàng đầu có chỗ để chân rộng hơn.",
+          "meta": "Từ 60.000₫ / ghế",
+          "href": "fl-seats"
         },
         {
-          "icon": "Zap",
-          "title": "Xuất vé trong 5 phút",
-          "text": "Vé điện tử gửi qua email và ứng dụng ngay sau khi thanh toán."
+          "image": "luggage/luggage-02.webp",
+          "title": "Thêm hành lý ký gửi",
+          "text": "Mua trước khi bay rẻ hơn mua tại quầy sân bay khoảng 40%.",
+          "meta": "20 kg từ 180.000₫",
+          "href": "fl-passengers"
         },
         {
-          "icon": "RotateCcw",
-          "title": "Đổi, hoàn linh hoạt",
-          "text": "Đổi giờ bay hoặc hoàn vé chỉ với vài thao tác, hoàn tiền về ví hoặc thẻ."
+          "image": "airport/terminal-04.webp",
+          "title": "Làm thủ tục trực tuyến",
+          "text": "Nhận thẻ lên máy bay trên điện thoại, chỉ ra quầy khi gửi hành lý.",
+          "meta": "Mở trước giờ bay 24 giờ",
+          "href": "fl-trips"
+        }
+      ]
+    },
+    {
+      "block": "split",
+      "image": "airplane-sky/plane-1-03.webp",
+      "images": [
+        "boarding/boarding-02.webp"
+      ],
+      "eyebrow": "Đặt vé với Cánh Én",
+      "title": "Giá bạn thấy là giá bạn trả",
+      "text": "Thuế, phí sân bay và hành lý xách tay đã nằm trong giá ở trang kết quả. Bạn chỉ trả thêm khi tự chọn ghế hoặc hành lý ký gửi.",
+      "bullets": [
+        "Vé điện tử gửi qua email ngay sau khi thanh toán",
+        "Đổi giờ bay hoặc hoàn vé trong mục Chuyến của tôi",
+        "Nhắc giờ làm thủ tục trước 24 giờ",
+        "Tổng đài 1900 6886 trả lời cả khi chuyến bay bị hoãn"
+      ],
+      "actions": [
+        {
+          "label": "Tìm chuyến bay",
+          "href": "fl-results",
+          "primary": true
+        }
+      ],
+      "stat": {
+        "value": "5 phút",
+        "label": "thời gian xuất vé trung bình"
+      }
+    },
+    {
+      "block": "testimonials",
+      "title": "Hành khách nói gì",
+      "description": "Đánh giá sau chuyến bay, tháng 11/2026.",
+      "items": [
+        {
+          "quote": "Đặt vé SGN – HAN cho hai người lúc 11 giờ đêm, năm phút sau vé đã vào email. Giá đúng như trang kết quả.",
+          "name": "Lan Anh",
+          "role": "Đi công tác · SGN – HAN",
+          "image": "face/woman-08.webp",
+          "rating": 5
         },
         {
-          "icon": "Headset",
-          "title": "Hỗ trợ 24/7",
-          "text": "Tổng đài và chat luôn sẵn sàng, kể cả khi chuyến bay bị hoãn."
+          "quote": "Chuyến về Đà Nẵng bị đổi giờ, Cánh Én nhắn tin báo trước và cho đổi sang chuyến sớm hơn không mất phí.",
+          "name": "Minh Khôi",
+          "role": "Về quê · SGN – DAD",
+          "image": "face/man-08.webp",
+          "rating": 5
+        },
+        {
+          "quote": "Chọn được ghế cửa sổ cho cả nhà từ lúc đặt vé, bé nhà mình ngắm mây suốt chuyến.",
+          "name": "Thanh Hà",
+          "role": "Gia đình · HAN – PQC",
+          "image": "face/woman-06.webp",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "block": "faq",
+      "title": "Câu hỏi thường gặp",
+      "description": "Cần hỗ trợ ngay? Gọi 1900 6886, mở cả ngày.",
+      "open": 0,
+      "items": [
+        {
+          "q": "Giá vé đã gồm thuế và phí chưa?",
+          "a": "Đã gồm thuế, phí sân bay và 7 kg hành lý xách tay. Ghế chọn trước và hành lý ký gửi được cộng riêng, hiện rõ trước khi thanh toán."
+        },
+        {
+          "q": "Bao lâu thì tôi nhận được vé?",
+          "a": "Vé điện tử thường được xuất trong 5 phút sau khi thanh toán và gửi đến email cùng mục Chuyến của tôi."
+        },
+        {
+          "q": "Tôi muốn đổi giờ bay thì làm thế nào?",
+          "a": "Vào Chuyến của tôi, chọn chuyến cần đổi và giờ bay mới. Phí đổi tùy hạng vé, hiện trước khi bạn xác nhận."
+        },
+        {
+          "q": "Trẻ em đi máy bay cần giấy tờ gì?",
+          "a": "Trẻ dưới 14 tuổi mang giấy khai sinh bản chính hoặc bản sao có chứng thực. Trẻ dưới 2 tuổi ngồi cùng ghế người lớn."
+        }
+      ]
+    },
+    {
+      "block": "cta-band",
+      "image": "airplane-window/wing-04.webp",
+      "eyebrow": "Săn vé Tết 2027",
+      "title": "Nhận báo giá khi vé SGN – HAN xuống dưới 1.000.000₫",
+      "text": "Bật thông báo giá cho đường bay bạn quan tâm, Cánh Én nhắn khi có giá tốt hơn.",
+      "actions": [
+        {
+          "label": "Xem ngày bay rẻ",
+          "href": "fl-results",
+          "primary": true
         }
       ]
     }

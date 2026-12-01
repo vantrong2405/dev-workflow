@@ -10,6 +10,20 @@
       "price": "4,65 tỷ ₫",
       "description": "Căn góc với hai mặt thoáng. Phòng khách nhìn về sông Hàn và bếp mở nối với loggia có chỗ cho máy giặt.",
       "image": "hien-homes/apartment.webp",
+      "gallery": [
+        {
+          "image": "hien-life/kitchen-white.webp",
+          "caption": "Bếp mở nối với loggia"
+        },
+        {
+          "image": "hien-life/bathroom-wood.webp",
+          "caption": "Phòng tắm chính"
+        },
+        {
+          "image": "da-nang/dragon-bridge-01.webp",
+          "caption": "Sông Hàn, cách 5 phút đi bộ"
+        }
+      ],
       "facts": [
         {
           "label": "Diện tích",
@@ -50,6 +64,44 @@
         "label": "Nhà đang mở bán",
         "href": "hien-inventory"
       }
+    },
+    {
+      "block": "split",
+      "image": "da-nang/dragon-bridge-03.webp",
+      "eyebrow": "An Hải, Sơn Trà",
+      "title": "Tối đi bộ ra cầu Rồng, sáng ra biển Mỹ Khê",
+      "text": "Căn góc tầng 12 nhìn về phía sông Hàn. Quanh tòa nhà có chợ An Hải, siêu thị và nhiều quán ăn mở đến khuya.",
+      "bullets": [
+        "Tầng 12 / 18, căn góc hai mặt thoáng",
+        "2 phòng ngủ, 2 phòng tắm, 86 m²",
+        "Bàn giao nội thất cơ bản"
+      ],
+      "actions": [
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit",
+          "primary": true
+        }
+      ],
+      "reverse": true
+    },
+    {
+      "block": "cta-band",
+      "image": "hien-homes/apartment.webp",
+      "eyebrow": "Xem nhà cuối tuần",
+      "title": "Xem Căn hộ Sông Hàn cuối tuần này",
+      "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
+      "actions": [
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit",
+          "primary": true
+        },
+        {
+          "label": "Nhà đang mở bán",
+          "href": "hien-inventory"
+        }
+      ]
     }
   ]
 }

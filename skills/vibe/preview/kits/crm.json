@@ -94,10 +94,7 @@
                 "value": "6.129.000.000₫",
                 "badge": "13 deal đang mở",
                 "icon": "Briefcase",
-                "hue": "violet",
-                "effect": {
-                  "kind": "pipeline-flow"
-                }
+                "hue": "violet"
               },
               {
                 "label": "Thắng tháng này",
@@ -1126,10 +1123,7 @@
                 "icon": "Trophy",
                 "variant": "primary"
               }
-            ],
-            "effect": {
-              "kind": "pipeline-flow"
-            }
+            ]
           },
           {
             "block": "cr-stage-bar",
@@ -1418,10 +1412,7 @@
             "icon": "Sparkles",
             "title": "5 lead nóng chưa được liên hệ",
             "description": "Điểm từ 75 trở lên và đã xem bảng giá. Liên hệ sớm trong hôm nay.",
-            "action": "Phân công",
-            "effect": {
-              "kind": "ui-waves"
-            }
+            "action": "Phân công"
           },
           {
             "block": "cr-leads",
@@ -2115,10 +2106,7 @@
             "icon": "Contact",
             "title": "Chưa có liên hệ nào trong chiến dịch",
             "description": "Nhập danh sách từ Excel hoặc chọn từ 1.284 liên hệ hiện có để bắt đầu chăm sóc.",
-            "action": "Nhập liên hệ từ Excel",
-            "effect": {
-              "kind": "ui-empty-box"
-            }
+            "action": "Nhập liên hệ từ Excel"
           }
         ]
       }

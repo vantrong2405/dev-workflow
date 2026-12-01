@@ -2,23 +2,44 @@
   "app": "Hiên Nhà",
   "blocks": [
     {
-      "block": "row",
-      "widths": "1:2",
-      "children": [
+      "block": "lst-booking",
+      "style": "property",
+      "status": "Đã xác nhận lịch xem nhà",
+      "title": "Xem Biệt thự An Viên",
+      "subtitle": "Hòa Hải, Ngũ Hành Sơn · 240 m² · 4 phòng ngủ",
+      "image": "hien-homes/villa.webp",
+      "rows": [
         {
-          "kind": "ui-success",
-          "block": "fx-panel",
-          "height": 486
+          "label": "Thời gian",
+          "value": "Thứ Sáu · 04/12 · 09:30"
         },
         {
-          "block": "lst-status",
-          "title": "Đã hoàn tất đặt lịch xem nhà",
-          "description": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
-          "icon": "CalendarCheck",
-          "action": {
-            "label": "Về trang chủ",
-            "href": "hien-home"
-          }
+          "label": "Điểm hẹn",
+          "value": "Cổng Biệt thự An Viên"
+        },
+        {
+          "label": "Thời lượng",
+          "value": "Khoảng 60 phút"
+        },
+        {
+          "label": "Mã lịch hẹn",
+          "value": "HH-0412-0930"
+        }
+      ],
+      "notes": [
+        "Chuyên viên gửi giấy tờ pháp lý và bản vẽ hiện trạng qua tin nhắn trước buổi xem.",
+        "Mang theo thước dây nếu bạn muốn đo lại phòng.",
+        "Cần đổi giờ? Mở Lịch hẹn của tôi hoặc gọi 0236 3 777 268."
+      ],
+      "note": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
+      "actions": [
+        {
+          "label": "Lịch hẹn của tôi",
+          "href": "hien-appointments"
+        },
+        {
+          "label": "Về trang chủ",
+          "href": "hien-home"
         }
       ]
     }

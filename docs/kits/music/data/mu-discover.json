@@ -13,7 +13,7 @@
         {
           "title": "Sài Gòn sau 10 giờ",
           "detail": "4 bài · Nhạc cho đường về muộn",
-          "image": "ho-chi-minh/skyline-03.webp",
+          "image": "music-art/headphones-night.webp",
           "genre": "Lo-fi",
           "href": "mu-playlist"
         },
@@ -27,26 +27,67 @@
         {
           "title": "Đèn qua hiên",
           "detail": "Guitar và tiếng phố nhỏ",
-          "image": "hoi-an/lanterns-02.webp",
+          "image": "music-art/guitar-hat.webp",
           "genre": "Acoustic"
         },
         {
           "title": "Gió đổi chiều",
           "detail": "Không lời cho giờ tập trung",
-          "image": "ha-long/bay-04.webp",
+          "image": "music-art/piano-keys.webp",
           "genre": "Chillhop"
+        },
+        {
+          "title": "Sân khấu nhỏ",
+          "detail": "Thu trực tiếp tại các phiên live thứ Sáu",
+          "image": "music-art/stage-smoke.webp",
+          "genre": "Live",
+          "href": "mu-discover"
+        },
+        {
+          "title": "Giọng hát phòng thu",
+          "detail": "Vocal mộc, ít nhạc cụ",
+          "image": "music-art/studio-singer.webp",
+          "genre": "Indie pop",
+          "href": "mu-discover"
         }
       ]
     },
     {
-      "block": "banner",
-      "tone": "accent",
-      "icon": "Headphones",
-      "title": "Phát hành mới mỗi thứ Sáu",
-      "description": "Nghệ sĩ độc lập gửi bản thu mới vào cuối tuần. Lưu tuyển tập để nghe lại khi bạn cần chậm lại.",
-      "effect": {
-        "kind": "ui-waves"
-      }
+      "block": "photo-cards",
+      "eyebrow": "Phát hành thứ Sáu",
+      "title": "Mới tuần này",
+      "description": "Bản thu mới từ nghệ sĩ độc lập, lên ứng dụng lúc 9 giờ sáng thứ Sáu.",
+      "columns": 4,
+      "items": [
+        {
+          "image": "music-art/studio-man.webp",
+          "title": "Khoảng lặng",
+          "text": "9 bài piano không lời, thu trong một buổi chiều.",
+          "meta": "Vũ An · Album · 04/12",
+          "href": "mu-player"
+        },
+        {
+          "image": "music-art/studio-singer.webp",
+          "title": "Đèn vàng cuối phố",
+          "text": "Bản phối mới với kèn và tiếng mưa.",
+          "meta": "Mộc Linh · Đĩa đơn · 27/11",
+          "href": "mu-playlist"
+        },
+        {
+          "image": "music-art/guitar-hat.webp",
+          "title": "Tách trà thứ hai",
+          "text": "Guitar mộc, thu tại nhà ở Huế.",
+          "meta": "Hạ Mộc · Đĩa đơn · 27/11",
+          "href": "mu-playlist"
+        },
+        {
+          "image": "music-art/singer-red.webp",
+          "title": "Sân khấu nhỏ · Tập 12",
+          "text": "Bản thu trực tiếp từ đêm diễn thứ Sáu.",
+          "meta": "Live · 20/11",
+          "href": "mu-player"
+        }
+      ]
     },
     {
       "block": "mu-tracks",
@@ -58,6 +99,34 @@
           "duration": "02:48",
           "image": "da-lat/mist-01.webp",
           "href": "mu-player"
+        },
+        {
+          "title": "Đèn vàng cuối phố",
+          "artist": "Mộc Linh",
+          "duration": "03:12",
+          "image": "music-art/headphones-night.webp",
+          "href": "mu-playlist"
+        },
+        {
+          "title": "Tách trà thứ hai",
+          "artist": "Hạ Mộc",
+          "duration": "02:36",
+          "image": "music-art/guitar-hat.webp",
+          "href": "mu-playlist"
+        },
+        {
+          "title": "Khoảng lặng",
+          "artist": "Vũ An",
+          "duration": "04:05",
+          "image": "music-art/studio-man.webp",
+          "href": "mu-playlist"
+        },
+        {
+          "title": "Bên sườn đồi",
+          "artist": "Lam Vũ",
+          "duration": "03:28",
+          "image": "da-lat/mist-01.webp",
+          "href": "mu-album"
         }
       ]
     }

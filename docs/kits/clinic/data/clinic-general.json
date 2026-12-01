@@ -2,18 +2,26 @@
   "app": "An Mạch",
   "blocks": [
     {
-      "block": "heading",
+      "block": "photo-hero",
+      "image": "clinic-care/cardio-4.webp",
+      "eyebrow": "Chuyên khoa",
       "title": "Nội tổng quát",
-      "description": "Lịch khám mẫu với BS. Lê Minh Dung. Chọn một khung giờ để xem bước xác nhận.",
-      "effect": {
-        "kind": "clinic-calendar",
-        "config": {
-          "year": 2026,
-          "month": 12,
-          "day": 7,
-          "time": "08:30"
+      "description": "Khám định kỳ, theo dõi huyết áp, tiểu đường và mỡ máu cho người lớn. Lịch sáng thứ 2, 4, 6 với BS. Lê Minh Dung.",
+      "stats": [
+        {
+          "value": "350.000 ₫",
+          "label": "phí khám"
+        },
+        {
+          "value": "20–30 phút",
+          "label": "mỗi lượt khám"
+        },
+        {
+          "value": "Phòng 202",
+          "label": "tầng 2 hoặc 3"
         }
-      }
+      ],
+      "height": 380
     },
     {
       "block": "steps",
@@ -25,22 +33,109 @@
       "current": 1
     },
     {
-      "block": "care-appointments",
-      "title": "Khung giờ có thể chọn",
-      "items": [
+      "block": "cx-slots",
+      "title": "Chọn ngày và giờ khám",
+      "description": "BS. Lê Minh Dung · Phòng 202 · 250.000₫/lượt",
+      "days": [
         {
           "day": "Thứ 2",
           "date": "07/12",
-          "time": "08:30",
-          "title": "Khám nội tổng quát",
-          "detail": "BS. Lê Minh Dung · Phòng 202",
-          "status": "Còn lịch",
-          "action": {
-            "label": "Chọn giờ này",
-            "href": "clinic-confirmed"
-          }
+          "open": "5 giờ trống",
+          "current": true
+        },
+        {
+          "day": "Thứ 4",
+          "date": "09/12",
+          "open": "3 giờ trống"
+        },
+        {
+          "day": "Thứ 6",
+          "date": "11/12",
+          "open": "6 giờ trống"
+        },
+        {
+          "day": "Thứ 2",
+          "date": "14/12",
+          "open": "7 giờ trống"
+        },
+        {
+          "day": "Thứ 4",
+          "date": "16/12",
+          "open": "7 giờ trống"
         }
-      ]
+      ],
+      "groups": [
+        {
+          "label": "Buổi sáng",
+          "times": [
+            {
+              "time": "08:00",
+              "state": "full"
+            },
+            {
+              "time": "08:30",
+              "state": "picked",
+              "href": "clinic-confirmed"
+            },
+            {
+              "time": "09:00",
+              "state": "open",
+              "href": "clinic-confirmed"
+            },
+            {
+              "time": "09:30",
+              "state": "full"
+            },
+            {
+              "time": "10:00",
+              "state": "open",
+              "href": "clinic-confirmed"
+            },
+            {
+              "time": "10:30",
+              "state": "open",
+              "href": "clinic-confirmed"
+            },
+            {
+              "time": "11:00",
+              "state": "open",
+              "href": "clinic-confirmed"
+            }
+          ]
+        }
+      ],
+      "note": "Đã chọn: Thứ 2, 07/12 lúc 08:30. Lịch được giữ 10 phút.",
+      "action": {
+        "label": "Tiếp tục xác nhận",
+        "href": "clinic-confirmed"
+      }
+    },
+    {
+      "block": "cx-doctor",
+      "image": "clinic-doc/doc-03.webp",
+      "name": "BS. Lê Minh Dung",
+      "degree": "Bác sĩ chuyên khoa I Nội · 12 năm kinh nghiệm",
+      "specialty": "Nội tổng quát",
+      "bio": "Bác sĩ Dung theo dõi bệnh mạn tính cho người đi làm: tăng huyết áp, tiểu đường type 2, rối loạn mỡ máu. Mỗi lần khám chị ghi lại chỉ số để so sánh qua các lần tái khám.",
+      "facts": [
+        {
+          "label": "Lịch khám",
+          "value": "Thứ 2, 4, 6 · 08:00–11:30"
+        },
+        {
+          "label": "Phòng",
+          "value": "Phòng 202, tầng 2"
+        },
+        {
+          "label": "Phí khám",
+          "value": "250.000₫"
+        },
+        {
+          "label": "Ngôn ngữ",
+          "value": "Tiếng Việt, tiếng Anh"
+        }
+      ],
+      "quote": "Phần lớn bệnh mạn tính kiểm soát được nếu đo đều và tái khám đúng hẹn."
     }
   ]
 }

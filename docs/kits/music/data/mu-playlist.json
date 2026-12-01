@@ -7,7 +7,7 @@
       "eyebrow": "Danh sách phát",
       "artist": "Sóng Âm tuyển chọn",
       "description": "Một chuyến về nhà qua những con đường còn sáng đèn. Piano, tiếng mưa và nhịp trống thưa.",
-      "image": "ho-chi-minh/skyline-03.webp",
+      "image": "music-art/headphones-night.webp",
       "meta": "Lo-fi · 4 bài · 12 phút 41 giây",
       "action": {
         "label": "Nghe thử bài mở đầu",
@@ -29,19 +29,19 @@
           "title": "Đèn vàng cuối phố",
           "artist": "Mộc Linh",
           "duration": "03:12",
-          "image": "ho-chi-minh/skyline-03.webp"
+          "image": "music-art/headphones-night.webp"
         },
         {
           "title": "Tách trà thứ hai",
           "artist": "Hạ Mộc",
           "duration": "02:36",
-          "image": "hoi-an/lanterns-02.webp"
+          "image": "music-art/guitar-hat.webp"
         },
         {
           "title": "Khoảng lặng",
           "artist": "Vũ An",
           "duration": "04:05",
-          "image": "course-music/course-music-04.webp"
+          "image": "music-art/studio-man.webp"
         }
       ]
     }

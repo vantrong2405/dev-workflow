@@ -67,9 +67,6 @@
       "code": "NH",
       "title": "Ra mắt ứng dụng Mây v2.0",
       "description": "Làm lại trải nghiệm mua sắm trên di động: giỏ hàng nhanh, thanh toán một chạm và thông báo đẩy cá nhân hóa. Mục tiêu phát hành chính thức trước 15/02/2027.",
-      "effect": {
-        "kind": "sprint-path"
-      },
       "status": "Đúng tiến độ",
       "statusTone": "success",
       "percent": 64,

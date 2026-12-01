@@ -85,6 +85,44 @@
         "label": "Đặt lịch xem",
         "href": "hien-visit"
       }
+    },
+    {
+      "block": "split",
+      "image": "hien-life/terrace.webp",
+      "eyebrow": "Hòa Hải, Ngũ Hành Sơn",
+      "title": "Đường nội khu rợp cây, biển cách khoảng 1 km",
+      "text": "Biệt thự nằm cuối một con đường nội khu ít xe. Buổi sáng có thể đi bộ ra biển Non Nước, cuối tuần lên Ngũ Hành Sơn chỉ mất vài phút.",
+      "bullets": [
+        "Sân vườn 68 m² và hai chỗ đỗ ô tô",
+        "Hướng Đông Nam, đón gió biển buổi chiều",
+        "Bàn giao hoàn thiện nội thất"
+      ],
+      "actions": [
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit",
+          "primary": true
+        }
+      ],
+      "reverse": true
+    },
+    {
+      "block": "cta-band",
+      "image": "hien-homes/villa.webp",
+      "eyebrow": "Xem nhà cuối tuần",
+      "title": "Xem Biệt thự An Viên cuối tuần này",
+      "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
+      "actions": [
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit",
+          "primary": true
+        },
+        {
+          "label": "Nhà đang mở bán",
+          "href": "hien-inventory"
+        }
+      ]
     }
   ]
 }

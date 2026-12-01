@@ -17,6 +17,8 @@ A tracker ID is optional. When worklog persistence is needed, ak can derive an
 If a task needs a decision, reply in the same conversation. When work spans independently
 deliverable pieces, ak presents a split for approval and works through child tasks in order.
 
+Quick delivery (`--quick`) runs a focused check and reports in chat. An isolated P2 edit selects Quick automatically. For Standard (`--standard`) and Strict (`--strict`), follow the formal workflow below. P0 and release requests require Strict and a separate reviewer.
+
 ## First use in a project
 
 ak reads relevant repo instructions, manifests, scripts, CI and entry points. It fills

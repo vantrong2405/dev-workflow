@@ -5,7 +5,7 @@ import { Img } from './pic.jsx';
 const to = href => (href ? `${href}.html` : '#');
 const Btn = ({ label, href, primary }) => <a className="st-btn" data-primary={Boolean(primary)} href={to(href)}>{label}</a>;
 
-export const PhotoHero = ({ image, eyebrow, title, description, actions = [], fields = [], cta, stats = [], align = 'left', height = 600, inset }) => (
+export const PhotoHero = ({ image, eyebrow, title, description, actions = [], fields = [], cta, stats = [], align = 'left', height = 600, inset, mascot }) => (
   <section className="st-hero" data-align={align} style={{ '--st-h': `${height}px` }}>
     <Img image={image} alt="" className="st-hero-bg" />
     <div className="st-hero-inner">
@@ -16,7 +16,8 @@ export const PhotoHero = ({ image, eyebrow, title, description, actions = [], fi
         {actions.length > 0 && <div className="st-actions">{actions.map(item => <Btn key={item.label} {...item} />)}</div>}
         {stats.length > 0 && <dl className="st-hero-stats">{stats.map(item => <div key={item.label}><dt>{item.value}</dt><dd>{item.label}</dd></div>)}</dl>}
       </div>
-      {inset && <figure className="st-hero-inset"><Img image={inset} alt="" /></figure>}
+      {mascot && <div className="st-hero-mascot"><Img image={mascot} alt="" /><span>Chào bạn, mình là Be!</span></div>}
+      {inset && !mascot && <figure className="st-hero-inset"><Img image={inset} alt="" /></figure>}
     </div>
     {fields.length > 0 && (
       <div className="st-search">

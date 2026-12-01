@@ -4,6 +4,7 @@
     {
       "block": "fitness-passes",
       "title": "Gói hội viên theo tháng",
+      "description": "Thanh toán theo tháng, không phí gia nhập. Kiểm tra gói, ngày bắt đầu và tổng tiền trước khi thanh toán.",
       "items": [
         {
           "name": "Tập tự do",
@@ -49,14 +50,89 @@
       ]
     },
     {
-      "block": "banner",
-      "tone": "accent",
-      "icon": "ShieldCheck",
-      "title": "Thanh toán bảo mật",
-      "description": "Thông tin thẻ được mã hóa khi bạn đăng ký gói hội viên.",
-      "effect": {
-        "kind": "ui-lock"
-      }
+      "block": "table",
+      "title": "So sánh quyền lợi",
+      "columns": [
+        "Quyền lợi",
+        "Tập tự do",
+        "Studio",
+        "Studio Plus"
+      ],
+      "rows": [
+        [
+          "Khu tạ và cardio",
+          "Có",
+          "Có",
+          "Có"
+        ],
+        [
+          "Tủ khóa trong ngày",
+          "Có",
+          "Có",
+          "Có"
+        ],
+        [
+          "Lớp nhóm theo lịch",
+          "—",
+          "Không giới hạn",
+          "Không giới hạn"
+        ],
+        [
+          "Buổi định hướng với HLV",
+          "—",
+          "1 buổi",
+          "1 buổi"
+        ],
+        [
+          "Huấn luyện cá nhân",
+          "—",
+          "—",
+          "2 buổi / tháng"
+        ],
+        [
+          "Giá mỗi tháng",
+          "490.000₫",
+          "790.000₫",
+          "1.290.000₫"
+        ]
+      ]
+    },
+    {
+      "block": "testimonials",
+      "title": "Vì sao hội viên chọn gói Studio",
+      "description": "Ba hội viên tập ở Lực từ năm ngoái.",
+      "items": [
+        {
+          "quote": "Mình bắt đầu với thanh đòn rỗng 20 kg. Sau bốn tháng lớp Sức mạnh nền tảng, deadlift được 70 kg mà lưng không còn đau như trước.",
+          "name": "Thu Trang",
+          "role": "Hội viên Studio · từ 03/2025",
+          "image": "face/woman-06.webp"
+        },
+        {
+          "quote": "Lớp 12:15 vừa đúng giờ nghỉ trưa. 35 phút, tắm xong vẫn kịp về văn phòng trước 13:30.",
+          "name": "Hoàng Nam",
+          "role": "Hội viên Studio · từ 08/2025",
+          "image": "face/man-02.webp"
+        }
+      ]
+    },
+    {
+      "block": "faq",
+      "title": "Thanh toán và gia hạn",
+      "items": [
+        {
+          "q": "Thanh toán bằng cách nào?",
+          "a": "Thẻ nội địa, thẻ quốc tế, ví điện tử hoặc tiền mặt tại quầy. Hóa đơn gửi qua email."
+        },
+        {
+          "q": "Gói có tự gia hạn không?",
+          "a": "Không. Lực nhắc bạn qua tin nhắn 5 ngày trước khi gói hết hạn."
+        },
+        {
+          "q": "Tạm dừng gói khi đi công tác?",
+          "a": "Được tạm dừng tối đa 30 ngày mỗi năm, báo trước ít nhất 1 ngày."
+        }
+      ]
     }
   ]
 }

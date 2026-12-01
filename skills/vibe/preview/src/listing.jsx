@@ -1,5 +1,5 @@
 // Listing block renderers. Links and forms work on static offline pages.
-import { ArrowLeft, ArrowRight, ArrowUpRight, icons } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, CircleCheck, icons } from "lucide-react";
 import { Img } from "./pic.jsx";
 
 const Icon = ({ name }) => {
@@ -123,6 +123,21 @@ const Visit = ({ style, title, description, contextTitle, image, locations, slot
   </section>
 );
 
+const Booking = ({ style, status, title, subtitle, image, rows, notes = [], note, actions }) => (
+  <section className="lst-booking" data-listing={style}>
+    <Img className="lst-booking-image" image={image} alt={title} loading="eager" />
+    <div className="lst-booking-copy">
+      <p className="lst-booking-status"><CircleCheck aria-hidden="true" />{status}</p>
+      <h1>{title}</h1>
+      {subtitle && <p className="lst-subtitle">{subtitle}</p>}
+      <dl className="lst-booking-rows">{rows.map(row => <div key={row.label}><dt>{row.label}</dt><dd>{row.value}</dd></div>)}</dl>
+      {notes.length > 0 && <ol className="lst-booking-notes">{notes.map(item => <li key={item}>{item}</li>)}</ol>}
+      <div className="lst-booking-actions">{actions.map((item, index) => <Action key={item.href} action={item} className={index === 0 ? "lst-button" : "lst-link"} />)}</div>
+      {note && <small className="lst-booking-note">{note}</small>}
+    </div>
+  </section>
+);
+
 const Status = ({ title, description, icon, action }) => (
   <section className="lst-status">
     <div className="lst-status-icon"><Icon name={icon} /></div>
@@ -138,5 +153,6 @@ export const listingRenderers = {
   "lst-detail": ListingDetail,
   "lst-compare": Compare,
   "lst-visit": Visit,
+  "lst-booking": Booking,
   "lst-status": Status,
 };

@@ -112,7 +112,7 @@
             </div>
           </div>
         </div>
-        <div data-slot="card-content" class="field-grid px-4" style="--cols: 2;" data-each="$.blocks.1.children.0.fields">
+        <div data-slot="card-content" class="field-grid px-4" data-each="$.blocks.1.children.0.fields" style="--cols: 2;">
           <div class="field-item" data-invalid="false" data-item="">
             <label data-bind="label">Họ và tên
             </label>
@@ -167,7 +167,7 @@
         </svg>
       </div>
     </div>
-    <div class="field-item" data-invalid="false" style="grid-column: 1 / -1;" data-item="">
+    <div class="field-item" data-invalid="false" data-item="" style="grid-column: 1 / -1;">
       <label data-bind="label">Yêu cầu đặc biệt
       </label>
       <div class="fake-input tall" data-bind="value">Tầng cao, gần thang máy. Chuẩn bị thêm một chiếc chăn cho đêm lạnh.
@@ -324,21 +324,19 @@
 </div>
 </div>
 <div data-block="blocks.2" style="display: contents;">
-  <div class="banner" data-tone="accent" data-effect="true">
-    <div data-fx="ui-lock" data-fx-config="{}" class="fx-backdrop banner-fx" aria-hidden="true">
-      <div class="fx-host">
-      </div>
-    </div>
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check" aria-hidden="true">
-      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
-    </path>
-    <path d="m9 12 2 2 4-4">
+  <div class="banner" data-tone="accent">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info" aria-hidden="true">
+      <circle cx="12" cy="12" r="10">
+    </circle>
+    <path d="M12 16v-4">
   </path>
+  <path d="M12 8h.01">
+</path>
 </svg>
 <div>
-  <b data-bind="$.blocks.2.title">Thông tin thẻ được mã hóa
+  <b data-bind="$.blocks.2.title">Kiểm tra lại trước khi thanh toán
   </b>
-  <p data-bind="$.blocks.2.description">Mây Stay không lưu số thẻ. Giao dịch được xác thực trực tiếp với ngân hàng phát hành.
+  <p data-bind="$.blocks.2.description">Kiểm tra ngày nhận phòng, trả phòng và chính sách hủy trước khi thanh toán.
   </p>
 </div>
 </div>
@@ -651,10 +649,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Mây Stay","blocks":[{"block":"steps","items":["Chọn phòng","Thông tin khách","Hoàn tất"],"current":1},{"block":"row","widths":"2:1","children":[{"block":"fields","icon":"User","title":"Thông tin khách chính","description":"Chúng tôi gửi xác nhận đặt phòng đến email này.","columns":2,"fields":[{"label":"Họ và tên","kind":"input","value":"Nguyễn Lan Anh"},{"label":"Quốc gia","kind":"select","value":"Việt Nam","options":["Việt Nam"]},{"label":"Email","kind":"input","value":"lananh.nguyen@mail.vn"},{"label":"Số điện thoại","kind":"input","value":"0903 456 789"},{"label":"Giờ nhận phòng dự kiến","kind":"select","value":"14:00 - 16:00","options":["14:00 - 16:00","16:00 - 18:00","Sau 18:00"]},{"label":"Thanh toán","kind":"select","value":"Thẻ tín dụng / ghi nợ","options":["Thẻ tín dụng / ghi nợ","Thanh toán tại chỗ","Ví Mây Pay"]},{"label":"Yêu cầu đặc biệt","kind":"textarea","value":"Tầng cao, gần thang máy. Chuẩn bị thêm một chiếc chăn cho đêm lạnh.","hint":"Yêu cầu tùy tình trạng phòng, chỗ nghỉ sẽ cố gắng đáp ứng.","span":2},{"label":"Tôi đặt phòng cho người khác","kind":"check"},{"label":"Nhận ưu đãi qua email","kind":"check"}]},{"block":"ho-recap","image":"pool/pool-05.webp","tone":"success","name":"Đồi Thông Retreat & Spa","stars":4,"location":"Phường 3, Đà Lạt","rating":"9,2","ratingLabel":"Tuyệt vời","stay":[{"label":"Nhận phòng","value":"T7, 05/12/2026 · từ 14:00"},{"label":"Trả phòng","value":"T2, 07/12/2026 · trước 12:00"},{"label":"Phòng","value":"Deluxe Giường Đôi x 1"},{"label":"Khách","value":"2 người lớn · 2 đêm"}],"rows":[{"label":"Giá phòng (2 đêm)","value":"3.360.000₫"},{"label":"Thuế và phí (10%)","value":"336.000₫"},{"label":"Mã MAYSTAY10","value":"-150.000₫","tone":"success"},{"label":"Tổng cộng","value":"3.546.000₫","strong":true}],"policy":{"title":"Miễn phí hủy đến 23:59 ngày 03/12","text":"Sau thời điểm này, bạn mất tiền phòng đêm đầu tiên."},"cta":"Hoàn tất đặt phòng","note":"Bạn chưa bị trừ tiền. Nhấn hoàn tất là đồng ý với điều khoản đặt phòng của Mây Stay."}]},{"block":"banner","tone":"accent","icon":"ShieldCheck","title":"Thông tin thẻ được mã hóa","description":"Mây Stay không lưu số thẻ. Giao dịch được xác thực trực tiếp với ngân hàng phát hành.","effect":{"kind":"ui-lock"}}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Mây Stay","blocks":[{"block":"steps","items":["Chọn phòng","Thông tin khách","Hoàn tất"],"current":1},{"block":"row","widths":"2:1","children":[{"block":"fields","icon":"User","title":"Thông tin khách chính","description":"Chúng tôi gửi xác nhận đặt phòng đến email này.","columns":2,"fields":[{"label":"Họ và tên","kind":"input","value":"Nguyễn Lan Anh"},{"label":"Quốc gia","kind":"select","value":"Việt Nam","options":["Việt Nam"]},{"label":"Email","kind":"input","value":"lananh.nguyen@mail.vn"},{"label":"Số điện thoại","kind":"input","value":"0903 456 789"},{"label":"Giờ nhận phòng dự kiến","kind":"select","value":"14:00 - 16:00","options":["14:00 - 16:00","16:00 - 18:00","Sau 18:00"]},{"label":"Thanh toán","kind":"select","value":"Thẻ tín dụng / ghi nợ","options":["Thẻ tín dụng / ghi nợ","Thanh toán tại chỗ","Ví Mây Pay"]},{"label":"Yêu cầu đặc biệt","kind":"textarea","value":"Tầng cao, gần thang máy. Chuẩn bị thêm một chiếc chăn cho đêm lạnh.","hint":"Yêu cầu tùy tình trạng phòng, chỗ nghỉ sẽ cố gắng đáp ứng.","span":2},{"label":"Tôi đặt phòng cho người khác","kind":"check"},{"label":"Nhận ưu đãi qua email","kind":"check"}]},{"block":"ho-recap","image":"pool/pool-05.webp","tone":"success","name":"Đồi Thông Retreat & Spa","stars":4,"location":"Phường 3, Đà Lạt","rating":"9,2","ratingLabel":"Tuyệt vời","stay":[{"label":"Nhận phòng","value":"T7, 05/12/2026 · từ 14:00"},{"label":"Trả phòng","value":"T2, 07/12/2026 · trước 12:00"},{"label":"Phòng","value":"Deluxe Giường Đôi x 1"},{"label":"Khách","value":"2 người lớn · 2 đêm"}],"rows":[{"label":"Giá phòng (2 đêm)","value":"3.360.000₫"},{"label":"Thuế và phí (10%)","value":"336.000₫"},{"label":"Mã MAYSTAY10","value":"-150.000₫","tone":"success"},{"label":"Tổng cộng","value":"3.546.000₫","strong":true}],"policy":{"title":"Miễn phí hủy đến 23:59 ngày 03/12","text":"Sau thời điểm này, bạn mất tiền phòng đêm đầu tiên."},"cta":"Hoàn tất đặt phòng","note":"Bạn chưa bị trừ tiền. Nhấn hoàn tất là đồng ý với điều khoản đặt phòng của Mây Stay."}]},{"block":"banner","tone":"accent","icon":"Info","title":"Kiểm tra lại trước khi thanh toán","description":"Kiểm tra ngày nhận phòng, trả phòng và chính sách hủy trước khi thanh toán."}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

@@ -171,11 +171,11 @@ export default {
       resize(width, height) {
         const compact = width <= 720;
         display.scale.setScalar(compact ? Math.min(.74, width / height * 1.08) : Math.min(.95, width / height * .49));
-        display.position.set(compact ? 0 : width / height * 1.24, compact ? 1.04 : -.3, 0);
-        display.rotation.x = .22;
+        display.position.set(compact ? 0 : width / height * 1.03, compact ? 1.04 : -.72, 0);
+        display.rotation.x = .12;
       },
       update(time, _delta, { pointer }) {
-        car.rotation.y = -1.01 + Math.sin(time * .39) * .25 + (reduced ? 0 : pointer.x * .32);
+        car.rotation.y = -1.01 + (reduced ? 0 : pointer.x * .07);
         ringMaterial.opacity = .55 + Math.sin(time * .9) * .11;
       },
       onTheme(next) {

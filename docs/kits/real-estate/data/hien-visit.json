@@ -22,6 +22,62 @@
         "label": "Xác nhận lịch",
         "href": "hien-confirmed"
       }
+    },
+    {
+      "block": "photo-cards",
+      "eyebrow": "Xem nhà",
+      "title": "Từ lịch hẹn đến chìa khóa",
+      "link": {
+        "label": "Đặt lịch xem",
+        "href": "hien-visit"
+      },
+      "columns": 3,
+      "items": [
+        {
+          "image": "hien-homes/apartment.webp",
+          "title": "Chọn căn và khung giờ",
+          "text": "Ba khung giờ mỗi cuối tuần. Chỉ cần tên và số điện thoại.",
+          "meta": "Bước 1",
+          "href": "hien-visit"
+        },
+        {
+          "image": "hien-life/living-set.webp",
+          "title": "Đi xem cùng chuyên viên khu vực",
+          "text": "Xem nhà, đi một vòng quanh khu và hỏi về pháp lý, phí quản lý, tiến độ thanh toán.",
+          "meta": "Bước 2 · khoảng 60 phút",
+          "href": "hien-visit"
+        },
+        {
+          "image": "hien-life/key-handover.webp",
+          "title": "Đặt cọc và nhận bàn giao",
+          "text": "Chuyên viên đi cùng bạn qua hợp đồng đặt cọc, công chứng và ngày nhận chìa khóa.",
+          "meta": "Bước 3",
+          "href": "hien-visit"
+        }
+      ]
+    },
+    {
+      "block": "faq",
+      "title": "Câu hỏi thường gặp",
+      "description": "Cần hỏi thêm? Gọi 0236 3 777 268 trong giờ làm việc.",
+      "items": [
+        {
+          "q": "Tôi có được xem giấy tờ pháp lý trước khi đi xem nhà không?",
+          "a": "Có. Sau khi đặt lịch, chuyên viên gửi bản chụp giấy chứng nhận và bản vẽ hiện trạng của căn bạn chọn để bạn đọc trước."
+        },
+        {
+          "q": "Mức giá trên trang đã gồm những gì?",
+          "a": "Giá là giá chào bán của chủ nhà, chưa gồm phí công chứng, thuế trước bạ và phí sang tên. Chuyên viên sẽ tính giúp bạn tổng chi phí khi đi xem."
+        },
+        {
+          "q": "Một buổi xem nhà kéo dài bao lâu?",
+          "a": "Khoảng 60 phút: 30–40 phút trong nhà và thời gian còn lại đi quanh khu để xem đường, chợ, trường học gần đó."
+        },
+        {
+          "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
+          "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
+        }
+      ]
     }
   ]
 }

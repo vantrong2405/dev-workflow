@@ -25,7 +25,7 @@
           "description": "Tìm ga tàu và xác nhận xem bạn cần rẽ ở đâu.",
           "level": "A1 · Tình huống 02",
           "duration": "10 phút",
-          "image": "london/tower-bridge-02.webp",
+          "image": "english-people/lady-direction.webp",
           "status": "Sắp mở"
         },
         {
@@ -33,13 +33,14 @@
           "description": "Giới thiệu bản thân và bắt đầu cuộc trò chuyện.",
           "level": "A2 · Tình huống 03",
           "duration": "12 phút",
-          "image": "office/office-02.webp",
+          "image": "english-people/cafeteria-talk.webp",
           "status": "Sắp mở"
         }
       ]
     },
     {
       "block": "li-week",
+      "mascot": "be-mascot/be-lo-trinh.png",
       "title": "Nhịp học tuần này",
       "description": "Bạn đã luyện tập 3 ngày. Dành 8 phút hôm nay để nối lại chuỗi.",
       "days": [

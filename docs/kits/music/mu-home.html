@@ -61,22 +61,42 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <section data-fx="vinyl-deck" data-fx-config="{&quot;label&quot;:&quot;SÓNG ÂM&quot;}" class="fx-stage" data-align="left" data-tone="dark" style="--fx-h: 480px;">
-          <img class="pic-img fx-poster" data-photo="ho-chi-minh/skyline-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/ho-chi-minh/skyline-03.webp" data-bind="$.blocks.0.image">
-          <div class="fx-host" aria-hidden="true">
-          </div>
-          <div class="fx-content">
-            <p class="fx-eyebrow" data-bind="$.blocks.0.eyebrow">Tuyển tập tháng 11
-            </p>
-            <h1 data-bind="$.blocks.0.title">Thành phố chậm lại.
-            </h1>
-            <p class="fx-desc" data-bind="$.blocks.0.description">Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ.
-            </p>
-            <div class="fx-actions" data-each="$.blocks.0.actions">
-              <a class="fx-btn" data-primary="true" href="mu-playlist.html" data-bind="label" data-item="">Mở tuyển tập
-              </a>
-              <a class="fx-btn" data-primary="false" href="mu-discover.html" data-bind="label" data-item="">Khám phá
-              </a>
+        <section class="st-hero" data-align="left" style="--st-h: 620px;">
+          <img class="pic-img st-hero-bg" data-photo="music-art/balcony-listen.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/balcony-listen.webp" data-bind="$.blocks.0.image">
+          <div class="st-hero-inner">
+            <div class="st-hero-copy">
+              <p class="st-eyebrow" data-bind="$.blocks.0.eyebrow">Tuyển tập tháng 12
+              </p>
+              <h1 data-bind="$.blocks.0.title">Thành phố chậm lại.
+              </h1>
+              <p class="st-lead" data-bind="$.blocks.0.description">Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ, 4 bài, 12 phút 41 giây.
+              </p>
+              <div class="st-actions" data-each="$.blocks.0.actions">
+                <a class="st-btn" data-primary="true" href="mu-playlist.html" data-bind="label" data-item="">Mở tuyển tập
+                </a>
+                <a class="st-btn" data-primary="false" href="mu-discover.html" data-bind="label" data-item="">Khám phá
+                </a>
+              </div>
+              <dl class="st-hero-stats" data-each="$.blocks.0.stats">
+                <div data-item="">
+                  <dt data-bind="value">3.200+
+                  </dt>
+                  <dd data-bind="label">nghệ sĩ độc lập
+                  </dd>
+                </div>
+                <div data-item="">
+                  <dt data-bind="value">48.000
+                  </dt>
+                  <dd data-bind="label">bản thu
+                  </dd>
+                </div>
+                <div data-item="">
+                  <dt data-bind="value">Thứ Sáu
+                  </dt>
+                  <dd data-bind="label">phát hành mới
+                  </dd>
+                </div>
+              </dl>
             </div>
           </div>
         </section>
@@ -103,7 +123,7 @@
         <a class="mu-card" href="mu-playlist.html" data-item="">
           <div class="mu-card-art">
             <div class="mu-cover ">
-              <img class="pic-img " data-photo="ho-chi-minh/skyline-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/ho-chi-minh/skyline-03.webp" data-bind="image">
+              <img class="pic-img " data-photo="music-art/headphones-night.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/headphones-night.webp" data-bind="image">
             </div>
             <span class="mu-genre" data-bind="genre">Lo-fi
             </span>
@@ -145,7 +165,7 @@
     <article class="mu-card" data-item="">
       <div class="mu-card-art">
         <div class="mu-cover ">
-          <img class="pic-img " data-photo="hoi-an/lanterns-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/hoi-an/lanterns-02.webp" data-bind="image">
+          <img class="pic-img " data-photo="music-art/guitar-hat.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/guitar-hat.webp" data-bind="image">
         </div>
         <span class="mu-genre" data-bind="genre">Acoustic
         </span>
@@ -160,7 +180,7 @@
     <article class="mu-card" data-item="">
       <div class="mu-card-art">
         <div class="mu-cover ">
-          <img class="pic-img " data-photo="ha-long/bay-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/ha-long/bay-04.webp" data-bind="image">
+          <img class="pic-img " data-photo="music-art/piano-keys.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/piano-keys.webp" data-bind="image">
         </div>
         <span class="mu-genre" data-bind="genre">Chillhop
         </span>
@@ -172,8 +192,461 @@
         </p>
       </div>
     </article>
+    <a class="mu-card" href="mu-discover.html" data-item="">
+      <div class="mu-card-art">
+        <div class="mu-cover ">
+          <img class="pic-img " data-photo="music-art/stage-smoke.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/stage-smoke.webp" data-bind="image">
+        </div>
+        <span class="mu-genre" data-bind="genre">Live
+        </span>
+        <span class="mu-card-play">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true">
+            <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z">
+          </path>
+        </svg>
+      </span>
+    </div>
+    <div class="mu-card-copy">
+      <h3 data-bind="title">Sân khấu nhỏ
+      </h3>
+      <p data-bind="detail">Thu trực tiếp tại các phiên live thứ Sáu
+      </p>
+    </div>
+  </a>
+  <a class="mu-card" href="mu-discover.html" data-item="">
+    <div class="mu-card-art">
+      <div class="mu-cover ">
+        <img class="pic-img " data-photo="music-art/studio-singer.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/studio-singer.webp" data-bind="image">
+      </div>
+      <span class="mu-genre" data-bind="genre">Indie pop
+      </span>
+      <span class="mu-card-play">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true">
+          <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z">
+        </path>
+      </svg>
+    </span>
   </div>
+  <div class="mu-card-copy">
+    <h3 data-bind="title">Giọng hát phòng thu
+    </h3>
+    <p data-bind="detail">Vocal mộc, ít nhạc cụ
+    </p>
+  </div>
+</a>
+</div>
 </section>
+</div>
+<div data-block="blocks.2" style="display: contents;">
+  <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
+    <div data-block="blocks.2.children.0" style="display: contents;">
+      <section class="mu-section">
+        <header class="mu-section-head">
+          <h2 data-bind="$.blocks.2.children.0.title">Nghe nhiều trong tuần
+          </h2>
+        </header>
+        <ol class="mu-tracks" data-each="$.blocks.2.children.0.items">
+          <li data-item="">
+            <a href="mu-player.html">
+              <div class="mu-cover ">
+                <img class="pic-img " data-photo="da-lat/mist-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/da-lat/mist-01.webp" data-bind="image">
+              </div>
+              <div>
+                <strong data-bind="title">Qua ô cửa sổ
+                </strong>
+                <small data-bind="artist">Lam Vũ
+                </small>
+              </div>
+              <time data-bind="duration">02:48
+              </time>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true">
+                <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z">
+              </path>
+            </svg>
+          </a>
+        </li>
+        <li data-item="">
+          <a href="mu-playlist.html">
+            <div class="mu-cover ">
+              <img class="pic-img " data-photo="music-art/headphones-night.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/headphones-night.webp" data-bind="image">
+            </div>
+            <div>
+              <strong data-bind="title">Đèn vàng cuối phố
+              </strong>
+              <small data-bind="artist">Mộc Linh
+              </small>
+            </div>
+            <time data-bind="duration">03:12
+            </time>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true">
+              <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z">
+            </path>
+          </svg>
+        </a>
+      </li>
+      <li data-item="">
+        <a href="mu-playlist.html">
+          <div class="mu-cover ">
+            <img class="pic-img " data-photo="music-art/guitar-hat.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/guitar-hat.webp" data-bind="image">
+          </div>
+          <div>
+            <strong data-bind="title">Tách trà thứ hai
+            </strong>
+            <small data-bind="artist">Hạ Mộc
+            </small>
+          </div>
+          <time data-bind="duration">02:36
+          </time>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true">
+            <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z">
+          </path>
+        </svg>
+      </a>
+    </li>
+    <li data-item="">
+      <a href="mu-playlist.html">
+        <div class="mu-cover ">
+          <img class="pic-img " data-photo="music-art/studio-man.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/studio-man.webp" data-bind="image">
+        </div>
+        <div>
+          <strong data-bind="title">Khoảng lặng
+          </strong>
+          <small data-bind="artist">Vũ An
+          </small>
+        </div>
+        <time data-bind="duration">04:05
+        </time>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true">
+          <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z">
+        </path>
+      </svg>
+    </a>
+  </li>
+  <li data-item="">
+    <a href="mu-album.html">
+      <div class="mu-cover ">
+        <img class="pic-img " data-photo="da-lat/mist-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/da-lat/mist-01.webp" data-bind="image">
+      </div>
+      <div>
+        <strong data-bind="title">Bên sườn đồi
+        </strong>
+        <small data-bind="artist">Lam Vũ
+        </small>
+      </div>
+      <time data-bind="duration">03:28
+      </time>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true">
+        <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z">
+      </path>
+    </svg>
+  </a>
+</li>
+</ol>
+</section>
+</div>
+<div data-block="blocks.2.children.1" style="display: contents;">
+  <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-2 py-4 shadow-none">
+    <div class="panel-head px-4">
+      <div class="panel-title">
+        <div>
+          <h3 data-bind="$.blocks.2.children.1.title">Bảng tuần 48 · 23 đến 29/11
+          </h3>
+        </div>
+      </div>
+    </div>
+    <dl class="detail-fields px-4" data-each="$.blocks.2.children.1.items">
+      <div data-item="">
+        <dt data-bind="label">Bài nghe nhiều nhất
+        </dt>
+        <dd data-bind="value">Qua ô cửa sổ
+        </dd>
+      </div>
+      <div data-item="">
+        <dt data-bind="label">Lượt nghe
+        </dt>
+        <dd data-bind="value">18.400
+        </dd>
+      </div>
+      <div data-item="">
+        <dt data-bind="label">Nghệ sĩ mới vào bảng
+        </dt>
+        <dd data-bind="value">Vũ An
+        </dd>
+      </div>
+      <div data-item="">
+        <dt data-bind="label">Thể loại tăng nhanh
+        </dt>
+        <dd data-bind="value">Piano không lời
+        </dd>
+      </div>
+    </dl>
+  </div>
+</div>
+</div>
+</div>
+<div data-block="blocks.3" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <p class="st-kicker" data-bind="$.blocks.3.eyebrow">Nghệ sĩ độc lập
+        </p>
+        <h2 data-bind="$.blocks.3.title">Những giọng nghe nhiều tuần này
+        </h2>
+      </div>
+      <a class="st-link" href="mu-discover.html">
+        <span data-bind="$.blocks.3.link.label">Khám phá thêm
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+          <path d="M5 12h14">
+        </path>
+        <path d="m12 5 7 7-7 7">
+      </path>
+    </svg>
+  </a>
+</header>
+<div class="st-cards" data-variant="tall" data-each="$.blocks.3.items" style="--st-cols: 4;">
+  <a class="st-card" href="mu-album.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="music-art/guitar-dark.webp" alt="Lam Vũ" loading="lazy" decoding="async" src="assets/photos/music-art/guitar-dark.webp" data-bind="image">
+    </span>
+    <span class="st-card-body">
+      <small data-bind="meta">Ambient · Đà Lạt
+      </small>
+      <b data-bind="title">Lam Vũ
+      </b>
+      <span data-bind="text">EP Chạm vào sương, 18.400 lượt nghe tháng này.
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="mu-playlist.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="music-art/studio-singer.webp" alt="Mộc Linh" loading="lazy" decoding="async" src="assets/photos/music-art/studio-singer.webp" data-bind="image">
+    </span>
+    <span class="st-card-body">
+      <small data-bind="meta">Indie pop · Hà Nội
+      </small>
+      <b data-bind="title">Mộc Linh
+      </b>
+      <span data-bind="text">Đèn vàng cuối phố đang dẫn đầu danh sách Lo-fi.
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="mu-discover.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="music-art/singer-woman-stage.webp" alt="Hạ Mộc" loading="lazy" decoding="async" src="assets/photos/music-art/singer-woman-stage.webp" data-bind="image">
+    </span>
+    <span class="st-card-body">
+      <small data-bind="meta">Acoustic · Huế
+      </small>
+      <b data-bind="title">Hạ Mộc
+      </b>
+      <span data-bind="text">Hai đêm live ở Sài Gòn ngày 11 và 12/12.
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="mu-discover.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="music-art/studio-man.webp" alt="Vũ An" loading="lazy" decoding="async" src="assets/photos/music-art/studio-man.webp" data-bind="image">
+    </span>
+    <span class="st-card-body">
+      <small data-bind="meta">Piano không lời · TP.HCM
+      </small>
+      <b data-bind="title">Vũ An
+      </b>
+      <span data-bind="text">Album mới Khoảng lặng phát hành 04/12.
+      </span>
+    </span>
+  </a>
+</div>
+</section>
+</div>
+<div data-block="blocks.4" style="display: contents;">
+  <section class="st-split" data-reverse="false">
+    <div class="st-split-media" data-count="2">
+      <img class="pic-img " data-photo="music-art/stage-smoke.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/stage-smoke.webp" data-bind="$.blocks.4.image">
+      <img class="pic-img " data-photo="music-art/crowd-watch.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/crowd-watch.webp" data-bind="$.blocks.4.images.0">
+      <div class="st-split-stat">
+        <b data-bind="$.blocks.4.stat.value">120
+        </b>
+        <span data-bind="$.blocks.4.stat.label">chỗ mỗi đêm
+        </span>
+      </div>
+    </div>
+    <div class="st-split-copy">
+      <p class="st-kicker" data-bind="$.blocks.4.eyebrow">Sóng Âm Live
+      </p>
+      <h2 data-bind="$.blocks.4.title">Mỗi thứ Sáu, một sân khấu nhỏ
+      </h2>
+      <p data-bind="$.blocks.4.text">Mỗi tuần một nghệ sĩ chơi trực tiếp trước khoảng 120 khán giả. Bản thu live lên ứng dụng vào sáng thứ Hai, kèm ghi chú của người hòa âm.
+      </p>
+      <ul data-each="$.blocks.4.bullets">
+        <li data-bind="." data-item="">04/12 · Vũ An · piano và dây
+        </li>
+        <li data-bind="." data-item="">11/12 · Hạ Mộc · acoustic
+        </li>
+        <li data-bind="." data-item="">18/12 · Lam Vũ · ambient với Mộc Linh
+        </li>
+      </ul>
+      <div class="st-actions">
+        <a class="st-btn" data-primary="true" href="mu-discover.html" data-bind="$.blocks.4.actions.0.label">Xem lịch diễn
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.5" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <h2 data-bind="$.blocks.5.title">Người nghe kể
+        </h2>
+      </div>
+    </header>
+    <div class="st-quotes" data-each="$.blocks.5.items">
+      <figure class="st-quote" data-item="">
+        <span class="st-stars" aria-label="5 / 5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+          <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+        </path>
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+        <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+      </path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+</span>
+<blockquote data-bind="quote">Tôi mở Sài Gòn sau 10 giờ mỗi lần chạy xe về từ chỗ làm. Mười hai phút, đúng bằng quãng đường từ quận 3 về Bình Thạnh.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="portrait-woman/portrait-woman-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/portrait-woman/portrait-woman-03.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Phạm Thảo
+    </b>
+    <small data-bind="role">Nhân viên thiết kế, TP.HCM
+    </small>
+  </span>
+</figcaption>
+</figure>
+<figure class="st-quote" data-item="">
+  <span class="st-stars" aria-label="5 / 5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+</span>
+<blockquote data-bind="quote">Tìm được Lam Vũ nhờ tuyển tập Chạm vào sương. Giờ tôi nghe EP đó khi viết code buổi sáng.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="portrait-man/portrait-man-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/portrait-man/portrait-man-04.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Trần Quân
+    </b>
+    <small data-bind="role">Lập trình viên, Đà Nẵng
+    </small>
+  </span>
+</figcaption>
+</figure>
+<figure class="st-quote" data-item="">
+  <span class="st-stars" aria-label="4 / 5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="false">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+</span>
+<blockquote data-bind="quote">Thích nhất là ghi chú dưới mỗi bản live, đọc xong nghe lại thấy khác hẳn.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="portrait-woman/portrait-woman-05.webp" alt="" loading="lazy" decoding="async" src="assets/photos/portrait-woman/portrait-woman-05.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Lê Minh Hằng
+    </b>
+    <small data-bind="role">Giáo viên, Hà Nội
+    </small>
+  </span>
+</figcaption>
+</figure>
+</div>
+</section>
+</div>
+<div data-block="blocks.6" style="display: contents;">
+  <section class="st-logos">
+    <p data-bind="$.blocks.6.title">Phát hành cùng các hãng đĩa độc lập
+    </p>
+    <ul data-each="$.blocks.6.items">
+      <li data-style="0" data-bind="." data-item="">Gác Xép Records
+      </li>
+      <li data-style="1" data-bind="." data-item="">Nhà Thu Âm Sương
+      </li>
+      <li data-style="2" data-bind="." data-item="">Đĩa Than Mộc
+      </li>
+      <li data-style="3" data-bind="." data-item="">Hẻm Nhỏ Music
+      </li>
+      <li data-style="0" data-bind="." data-item="">Phòng 302
+      </li>
+    </ul>
+  </section>
+</div>
+<div data-block="blocks.7" style="display: contents;">
+  <section class="st-cta" data-photo="yes">
+    <img class="pic-img st-cta-bg" data-photo="music-art/crowd-wide.webp" alt="" loading="lazy" decoding="async" src="assets/photos/music-art/crowd-wide.webp" data-bind="$.blocks.7.image">
+    <div>
+      <p class="st-eyebrow" data-bind="$.blocks.7.eyebrow">Nghe thử miễn phí
+      </p>
+      <h2 data-bind="$.blocks.7.title">Lưu một tuyển tập, mở lại khi cần chậm lại
+      </h2>
+      <p data-bind="$.blocks.7.text">Thư viện của bạn đang trống. Bắt đầu với một nhịp bạn thích.
+      </p>
+      <div class="st-actions" data-each="$.blocks.7.actions">
+        <a class="st-btn" data-primary="true" href="mu-discover.html" data-bind="label" data-item="">Khám phá âm nhạc
+        </a>
+        <a class="st-btn" data-primary="false" href="mu-library.html" data-bind="label" data-item="">Thư viện
+        </a>
+      </div>
+    </div>
+  </section>
 </div>
 </div>
 </div>
@@ -425,10 +898,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Sóng Âm","blocks":[{"kind":"vinyl-deck","config":{"label":"SÓNG ÂM"},"block":"fx-stage","eyebrow":"Tuyển tập tháng 11","title":"Thành phố chậm lại.","description":"Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ.","actions":[{"label":"Mở tuyển tập","href":"mu-playlist","primary":true},{"label":"Khám phá","href":"mu-discover"}],"height":480,"tone":"dark","image":"ho-chi-minh/skyline-03.webp"},{"block":"mu-collection","title":"Chọn một nhịp để nghe","action":{"label":"Xem bộ sưu tập","href":"mu-discover"},"items":[{"title":"Sài Gòn sau 10 giờ","detail":"4 bài · Nhạc cho đường về muộn","image":"ho-chi-minh/skyline-03.webp","genre":"Lo-fi","href":"mu-playlist"},{"title":"Chạm vào sương","detail":"Lam Vũ · EP","image":"da-lat/mist-01.webp","genre":"Ambient","href":"mu-album"},{"title":"Đèn qua hiên","detail":"Guitar và tiếng phố nhỏ","image":"hoi-an/lanterns-02.webp","genre":"Acoustic"},{"title":"Gió đổi chiều","detail":"Không lời cho giờ tập trung","image":"ha-long/bay-04.webp","genre":"Chillhop"}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Sóng Âm","blocks":[{"block":"photo-hero","image":"music-art/balcony-listen.webp","eyebrow":"Tuyển tập tháng 12","title":"Thành phố chậm lại.","description":"Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ, 4 bài, 12 phút 41 giây.","actions":[{"label":"Mở tuyển tập","href":"mu-playlist","primary":true},{"label":"Khám phá","href":"mu-discover"}],"stats":[{"value":"3.200+","label":"nghệ sĩ độc lập"},{"value":"48.000","label":"bản thu"},{"value":"Thứ Sáu","label":"phát hành mới"}],"align":"left","height":620},{"block":"mu-collection","title":"Chọn một nhịp để nghe","action":{"label":"Xem bộ sưu tập","href":"mu-discover"},"items":[{"title":"Sài Gòn sau 10 giờ","detail":"4 bài · Nhạc cho đường về muộn","image":"music-art/headphones-night.webp","genre":"Lo-fi","href":"mu-playlist"},{"title":"Chạm vào sương","detail":"Lam Vũ · EP","image":"da-lat/mist-01.webp","genre":"Ambient","href":"mu-album"},{"title":"Đèn qua hiên","detail":"Guitar và tiếng phố nhỏ","image":"music-art/guitar-hat.webp","genre":"Acoustic"},{"title":"Gió đổi chiều","detail":"Không lời cho giờ tập trung","image":"music-art/piano-keys.webp","genre":"Chillhop"},{"title":"Sân khấu nhỏ","detail":"Thu trực tiếp tại các phiên live thứ Sáu","image":"music-art/stage-smoke.webp","genre":"Live","href":"mu-discover"},{"title":"Giọng hát phòng thu","detail":"Vocal mộc, ít nhạc cụ","image":"music-art/studio-singer.webp","genre":"Indie pop","href":"mu-discover"}]},{"block":"row","widths":"2:1","children":[{"block":"mu-tracks","title":"Nghe nhiều trong tuần","items":[{"title":"Qua ô cửa sổ","artist":"Lam Vũ","duration":"02:48","image":"da-lat/mist-01.webp","href":"mu-player"},{"title":"Đèn vàng cuối phố","artist":"Mộc Linh","duration":"03:12","image":"music-art/headphones-night.webp","href":"mu-playlist"},{"title":"Tách trà thứ hai","artist":"Hạ Mộc","duration":"02:36","image":"music-art/guitar-hat.webp","href":"mu-playlist"},{"title":"Khoảng lặng","artist":"Vũ An","duration":"04:05","image":"music-art/studio-man.webp","href":"mu-playlist"},{"title":"Bên sườn đồi","artist":"Lam Vũ","duration":"03:28","image":"da-lat/mist-01.webp","href":"mu-album"}]},{"block":"kv","title":"Bảng tuần 48 · 23 đến 29/11","items":[{"label":"Bài nghe nhiều nhất","value":"Qua ô cửa sổ"},{"label":"Lượt nghe","value":"18.400"},{"label":"Nghệ sĩ mới vào bảng","value":"Vũ An"},{"label":"Thể loại tăng nhanh","value":"Piano không lời"}]}]},{"block":"photo-cards","eyebrow":"Nghệ sĩ độc lập","title":"Những giọng nghe nhiều tuần này","link":{"label":"Khám phá thêm","href":"mu-discover"},"columns":4,"variant":"tall","items":[{"image":"music-art/guitar-dark.webp","title":"Lam Vũ","text":"EP Chạm vào sương, 18.400 lượt nghe tháng này.","meta":"Ambient · Đà Lạt","href":"mu-album"},{"image":"music-art/studio-singer.webp","title":"Mộc Linh","text":"Đèn vàng cuối phố đang dẫn đầu danh sách Lo-fi.","meta":"Indie pop · Hà Nội","href":"mu-playlist"},{"image":"music-art/singer-woman-stage.webp","title":"Hạ Mộc","text":"Hai đêm live ở Sài Gòn ngày 11 và 12/12.","meta":"Acoustic · Huế","href":"mu-discover"},{"image":"music-art/studio-man.webp","title":"Vũ An","text":"Album mới Khoảng lặng phát hành 04/12.","meta":"Piano không lời · TP.HCM","href":"mu-discover"}]},{"block":"split","image":"music-art/stage-smoke.webp","images":["music-art/crowd-watch.webp"],"eyebrow":"Sóng Âm Live","title":"Mỗi thứ Sáu, một sân khấu nhỏ","text":"Mỗi tuần một nghệ sĩ chơi trực tiếp trước khoảng 120 khán giả. Bản thu live lên ứng dụng vào sáng thứ Hai, kèm ghi chú của người hòa âm.","bullets":["04/12 · Vũ An · piano và dây","11/12 · Hạ Mộc · acoustic","18/12 · Lam Vũ · ambient với Mộc Linh"],"actions":[{"label":"Xem lịch diễn","href":"mu-discover","primary":true}],"stat":{"value":"120","label":"chỗ mỗi đêm"}},{"block":"testimonials","title":"Người nghe kể","items":[{"quote":"Tôi mở Sài Gòn sau 10 giờ mỗi lần chạy xe về từ chỗ làm. Mười hai phút, đúng bằng quãng đường từ quận 3 về Bình Thạnh.","name":"Phạm Thảo","role":"Nhân viên thiết kế, TP.HCM","image":"portrait-woman/portrait-woman-03.webp","rating":5},{"quote":"Tìm được Lam Vũ nhờ tuyển tập Chạm vào sương. Giờ tôi nghe EP đó khi viết code buổi sáng.","name":"Trần Quân","role":"Lập trình viên, Đà Nẵng","image":"portrait-man/portrait-man-04.webp","rating":5},{"quote":"Thích nhất là ghi chú dưới mỗi bản live, đọc xong nghe lại thấy khác hẳn.","name":"Lê Minh Hằng","role":"Giáo viên, Hà Nội","image":"portrait-woman/portrait-woman-05.webp","rating":4}]},{"block":"logo-strip","title":"Phát hành cùng các hãng đĩa độc lập","items":["Gác Xép Records","Nhà Thu Âm Sương","Đĩa Than Mộc","Hẻm Nhỏ Music","Phòng 302"]},{"block":"cta-band","image":"music-art/crowd-wide.webp","eyebrow":"Nghe thử miễn phí","title":"Lưu một tuyển tập, mở lại khi cần chậm lại","text":"Thư viện của bạn đang trống. Bắt đầu với một nhịp bạn thích.","actions":[{"label":"Khám phá âm nhạc","href":"mu-discover","primary":true},{"label":"Thư viện","href":"mu-library"}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

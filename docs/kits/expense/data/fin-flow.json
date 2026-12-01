@@ -18,9 +18,7 @@
       "children": [
         {
           "block": "chart",
-          "title": "Thu chi theo tuần",
-          "icon": "ChartPie",
-          "hue": "blue",
+          "title": "Thu và chi theo tuần (triệu ₫)",
           "range": "Tháng 11",
           "legend": [
             {
@@ -33,7 +31,7 @@
             }
           ],
           "kind": "bar",
-          "stacked": true,
+          "stacked": false,
           "series": [
             {
               "key": "thu",
@@ -48,58 +46,56 @@
           ],
           "data": [
             {
-              "tuan": "Tuần 1",
+              "tuan": "1–8/11",
+              "thu": 0.6,
+              "chi": 3.9
+            },
+            {
+              "tuan": "9–15/11",
+              "thu": 2,
+              "chi": 4.6
+            },
+            {
+              "tuan": "16–22/11",
+              "thu": 2.2,
+              "chi": 10.3
+            },
+            {
+              "tuan": "23–29/11",
               "thu": 31,
-              "chi": 6.2
+              "chi": 2.8
             },
             {
-              "tuan": "Tuần 2",
-              "thu": 1.5,
-              "chi": 8.4
-            },
-            {
-              "tuan": "Tuần 3",
-              "thu": 2.8,
-              "chi": 7.1
-            },
-            {
-              "tuan": "Tuần 4",
-              "thu": 3.4,
-              "chi": 5.9
-            },
-            {
-              "tuan": "Tuần 5",
-              "thu": 0.9,
-              "chi": 3.7
+              "tuan": "30/11",
+              "thu": 0,
+              "chi": 0.4
             }
           ]
         },
         {
           "block": "rank-bars",
           "title": "Nguồn thu",
-          "icon": "TrendingUp",
-          "hue": "green",
-          "range": "Tháng 11",
+          "range": "Tháng 11 · 35,8 tr",
           "items": [
             {
               "label": "Lương",
               "icon": "Banknote",
-              "amount": "31 tr",
-              "share": 90,
+              "amount": "31 tr · 87%",
+              "share": 87,
               "hue": "green"
             },
             {
               "label": "Freelance",
               "icon": "Laptop",
-              "amount": "4,2 tr",
-              "share": 28,
+              "amount": "4,2 tr · 12%",
+              "share": 12,
               "hue": "blue"
             },
             {
               "label": "Hoàn tiền & lãi",
               "icon": "Coins",
-              "amount": "0,6 tr",
-              "share": 10,
+              "amount": "0,6 tr · 1%",
+              "share": 1,
               "hue": "amber"
             }
           ]
@@ -112,53 +108,49 @@
       "children": [
         {
           "block": "rank-bars",
-          "title": "Chi nhiều nhất tháng này",
-          "icon": "ChartPie",
-          "hue": "red",
-          "range": "Tháng 11",
+          "title": "Chi tiêu theo nhóm",
+          "range": "Tháng 11 · 22 tr",
           "items": [
             {
               "label": "Nhà ở",
               "icon": "House",
-              "amount": "9,7 tr",
-              "share": 88,
+              "amount": "9,74 tr · 44%",
+              "share": 44,
               "hue": "blue"
             },
             {
               "label": "Ăn uống",
               "icon": "Utensils",
-              "amount": "6,2 tr",
-              "share": 62,
+              "amount": "6,2 tr · 28%",
+              "share": 28,
               "hue": "amber"
-            },
-            {
-              "label": "Di chuyển",
-              "icon": "Car",
-              "amount": "2,1 tr",
-              "share": 30,
-              "hue": "violet"
             },
             {
               "label": "Giải trí",
               "icon": "Film",
-              "amount": "2,65 tr",
-              "share": 34,
+              "amount": "2,65 tr · 12%",
+              "share": 12,
               "hue": "red"
             },
             {
-              "label": "Sức khỏe",
-              "icon": "HeartPulse",
-              "amount": "0,5 tr",
-              "share": 12,
-              "hue": "green"
+              "label": "Di chuyển",
+              "icon": "Car",
+              "amount": "2,1 tr · 10%",
+              "share": 10,
+              "hue": "violet"
+            },
+            {
+              "label": "Học tập",
+              "icon": "GraduationCap",
+              "amount": "0,8 tr · 4%",
+              "share": 4,
+              "hue": "blue"
             }
           ]
         },
         {
           "block": "day-groups",
           "title": "Giao dịch gần đây",
-          "icon": "Receipt",
-          "hue": "blue",
           "range": "3 ngày",
           "groups": [
             {

@@ -12,6 +12,22 @@
           "time": "26/11/2026 · 5 phút đọc",
           "image": "coffee/coffee-06.webp",
           "href": "news-coffee"
+        },
+        {
+          "title": "Chợ sớm và giá rau tuần cuối tháng 11",
+          "desk": "Đời sống",
+          "summary": "Giá rau ăn lá tăng 10 đến 15% sau đợt mưa, trong khi củ quả giữ ổn định ở các chợ đầu mối.",
+          "time": "26/11/2026 · 3 phút đọc",
+          "image": "news-photos/hanoi-market.webp",
+          "href": "news-life"
+        },
+        {
+          "title": "Gánh hàng rong và chuyện giữ vỉa hè",
+          "desk": "Đời sống",
+          "summary": "Người bán, người đi bộ và cửa hàng mặt phố cùng chia nhau vài mét vỉa hè mỗi sáng.",
+          "time": "24/11/2026 · 7 phút đọc",
+          "image": "news-photos/street-market.webp",
+          "href": "news-life"
         }
       ]
     }

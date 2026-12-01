@@ -1,0 +1,42 @@
+[
+ {
+  "file": "helpdesk-kb/printer-a.webp",
+  "set": "helpdesk-kb",
+  "pexels": 3570238,
+  "url": "https://www.pexels.com/photo/3570238/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "helpdesk-kb/printer-b.webp",
+  "set": "helpdesk-kb",
+  "pexels": 12935074,
+  "url": "https://www.pexels.com/photo/12935074/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "helpdesk-kb/stock-a.webp",
+  "set": "helpdesk-kb",
+  "pexels": 4483610,
+  "url": "https://www.pexels.com/photo/4483610/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "helpdesk-kb/mobile-a.webp",
+  "set": "helpdesk-kb",
+  "pexels": 12935064,
+  "url": "https://www.pexels.com/photo/12935064/",
+  "w": 640,
+  "h": 427
+ },
+ {
+  "file": "helpdesk-kb/mobile-b.webp",
+  "set": "helpdesk-kb",
+  "pexels": 7363196,
+  "url": "https://www.pexels.com/photo/7363196/",
+  "w": 640,
+  "h": 427
+ }
+]

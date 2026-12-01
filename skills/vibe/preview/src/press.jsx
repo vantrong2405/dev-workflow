@@ -1,4 +1,4 @@
-import { ArrowRight, icons } from 'lucide-react';
+import { ArrowRight, Check, icons } from 'lucide-react';
 import { Img } from './pic.jsx';
 
 function Action({ label, href, primary = false }) {
@@ -85,7 +85,79 @@ function Notice({ title, description, icon, action }) {
   return <section className="press-notice"><span className="bank-icon"><Icon aria-hidden="true" /></span><h2>{title}</h2><p>{description}</p><Action {...action} /></section>;
 }
 
+// ---------- bk-: bank marketing sections ----------
+const QR_CELLS = Array.from({ length: 81 }, (_, i) => ((i * 37 + (i % 9) * 11 + Math.floor(i / 9) * 7) % 5 < 2));
+
+export function Phone({ title, sub, card, actions = [], rows = [], fields = [], qr, code, button }) {
+  return <div className="bk-phone" aria-hidden="true">
+    <div className="bk-phone-bar"><span>9:41</span><i /></div>
+    <div className="bk-phone-screen">
+      <header><b>{title}</b>{sub && <small>{sub}</small>}</header>
+      {card && <div className="bk-phone-card"><small>{card.label}</small><strong>{card.value}</strong>{card.note && <span>{card.note}</span>}</div>}
+      {actions.length > 0 && <div className="bk-phone-actions">{actions.map(({ label, icon }) => {
+        const Icon = icons[icon];
+        return <span key={label}><i><Icon /></i>{label}</span>;
+      })}</div>}
+      {fields.length > 0 && <dl className="bk-phone-fields">{fields.map(({ label, value }) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>}
+      {qr && <div className="bk-phone-qr">{QR_CELLS.map((on, i) => <i key={i} data-on={on || [0, 1, 9, 10, 7, 8, 16, 17, 63, 64, 72, 73].includes(i) || undefined} />)}</div>}
+      {code && <div className="bk-phone-code">{[...code].map((digit, i) => <span key={i}>{digit}</span>)}</div>}
+      {rows.length > 0 && <ul className="bk-phone-rows">{rows.map(({ title: label, meta, amount, tone }) => <li key={label + (meta ?? '')}>
+        <span><b>{label}</b>{meta && <small>{meta}</small>}</span>{amount && <em data-tone={tone}>{amount}</em>}
+      </li>)}</ul>}
+      {button && <span className="bk-phone-button">{button}</span>}
+    </div>
+  </div>;
+}
+
+function Feature({ eyebrow, title, text, bullets = [], actions = [], note, image, phone, reverse }) {
+  return <section className="bk-feature" data-reverse={reverse || undefined}>
+    <div className="bk-feature-media" data-mode={image && phone ? 'both' : image ? 'photo' : 'phone'}>
+      {image && <Img image={image} />}
+      {phone && <Phone {...phone} />}
+    </div>
+    <div className="bk-feature-copy">
+      {eyebrow && <p className="bk-kicker">{eyebrow}</p>}
+      <h2>{title}</h2>
+      {text && <p>{text}</p>}
+      {bullets.length > 0 && <ul>{bullets.map(item => <li key={item}><Check aria-hidden="true" />{item}</li>)}</ul>}
+      {actions.length > 0 && <div className="press-actions">{actions.map(item => <Action key={item.label} {...item} />)}</div>}
+      {note && <small>{note}</small>}
+    </div>
+  </section>;
+}
+
+function Steps({ eyebrow, title, text, items }) {
+  return <section className="bk-steps">
+    <header>{eyebrow && <p className="bk-kicker">{eyebrow}</p>}<h2>{title}</h2>{text && <p>{text}</p>}</header>
+    <ol>{items.map(({ title: label, text: body, phone }, index) => <li key={label}>
+      <div className="bk-steps-shot"><Phone {...phone} /></div>
+      <span className="bk-steps-n">{String(index + 1).padStart(2, '0')}</span>
+      <h3>{label}</h3><p>{body}</p>
+    </li>)}</ol>
+  </section>;
+}
+
+function Rates({ eyebrow, title, text, columns, rows, highlight, note, action }) {
+  return <section className="bk-rates">
+    <div className="bk-rates-copy">
+      {eyebrow && <p className="bk-kicker">{eyebrow}</p>}
+      <h2>{title}</h2>{text && <p>{text}</p>}
+      {action && <div className="press-actions"><Action {...action} /></div>}
+    </div>
+    <div className="bk-rates-table">
+      <table>
+        <thead><tr>{columns.map(column => <th key={column} scope="col">{column}</th>)}</tr></thead>
+        <tbody>{rows.map((row, index) => <tr key={row[0]} data-on={index === highlight || undefined}>{row.map((cell, i) => (i === 0 ? <th key={i} scope="row">{cell}</th> : <td key={i}>{cell}</td>))}</tr>)}</tbody>
+      </table>
+      {note && <p>{note}</p>}
+    </div>
+  </section>;
+}
+
 export const pressRenderers = {
+  'bk-feature': Feature,
+  'bk-steps': Steps,
+  'bk-rates': Rates,
   'bank-services': Services,
   'bank-accounts': Accounts,
   'bank-review': Review,

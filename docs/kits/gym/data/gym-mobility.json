@@ -2,14 +2,12 @@
   "app": "Lực Studio",
   "blocks": [
     {
-      "block": "heading",
+      "block": "fitness-class",
+      "image": "gym-class/mobility-02.webp",
+      "discipline": "MOBILITY",
       "title": "Giãn cơ và phục hồi",
-      "description": "Buổi tập tốc độ nhẹ, tập trung vào chuyển động hông, lưng và vai."
-    },
-    {
-      "block": "kv",
-      "title": "Chi tiết buổi tập",
-      "items": [
+      "description": "Buổi tập tốc độ nhẹ, tập trung vào chuyển động hông, lưng và vai. Kết thúc bằng 8 phút thở và thả lỏng.",
+      "facts": [
         {
           "label": "Giờ tập",
           "value": "07/12 · 18:30 · 50 phút"
@@ -25,17 +23,30 @@
         {
           "label": "Cấp độ",
           "value": "Mọi cấp độ"
+        },
+        {
+          "label": "Chỗ trống",
+          "value": "3 / 20"
+        },
+        {
+          "label": "Mang theo",
+          "value": "Quần áo co giãn"
         }
-      ]
-    },
-    {
-      "block": "care-notice",
-      "title": "Giữ chỗ buổi tập",
-      "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
-      "icon": "CalendarDays",
-      "action": {
-        "label": "Xem xác nhận",
+      ],
+      "coach": {
+        "name": "HLV Bảo Linh",
+        "role": "Mobility",
+        "image": "gym-coach/c5.webp",
+        "bio": "Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều."
+      },
+      "note": "Studio 3 có sẵn thảm, gạch yoga và dây kháng lực.",
+      "primary": {
+        "label": "Giữ chỗ buổi này",
         "href": "gym-mobility-confirmed"
+      },
+      "secondary": {
+        "label": "Lịch cả tuần",
+        "href": "gym-schedule"
       }
     }
   ]

@@ -6,10 +6,33 @@
       "icon": "Target",
       "title": "Bạn chưa đặt mục tiêu nào",
       "description": "Chọn một mục tiêu như quỹ khẩn cấp hay chuyến du lịch, Túi Tiền sẽ gợi ý mức gửi hàng tháng phù hợp.",
-      "action": "Tạo mục tiêu đầu tiên",
-      "effect": {
-        "kind": "ui-empty-box"
-      }
+      "action": "Tạo mục tiêu đầu tiên"
+    },
+    {
+      "block": "photo-cards",
+      "title": "Bắt đầu từ một mẫu",
+      "description": "Túi Tiền tính sẵn mức gửi hằng tháng theo thu chi 3 tháng gần nhất của bạn.",
+      "columns": 3,
+      "items": [
+        {
+          "image": "da-lat/highlands-01.webp",
+          "title": "Chuyến đi Đà Lạt 4 ngày",
+          "text": "15 triệu trong 6 tháng",
+          "meta": "Gửi 2,5 tr mỗi tháng"
+        },
+        {
+          "image": "laptop/laptop-04.webp",
+          "title": "Laptop làm việc mới",
+          "text": "20 triệu trong 8 tháng",
+          "meta": "Gửi 2,5 tr mỗi tháng"
+        },
+        {
+          "image": "course-language/course-language-03.webp",
+          "title": "Khóa IELTS 6 tháng",
+          "text": "12 triệu trong 6 tháng",
+          "meta": "Gửi 2 tr mỗi tháng"
+        }
+      ]
     }
   ]
 }

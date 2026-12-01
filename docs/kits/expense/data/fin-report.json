@@ -8,8 +8,6 @@
         {
           "block": "heatmap",
           "title": "Nhịp chi tiêu theo ngày",
-          "icon": "CalendarDays",
-          "hue": "amber",
           "range": "Tháng 11",
           "days": [
             "T2",
@@ -75,45 +73,43 @@
         },
         {
           "block": "rank-bars",
-          "title": "Chi nhiều nhất tháng này",
-          "icon": "ChartPie",
-          "hue": "red",
-          "range": "Tháng 11",
+          "title": "Chi tiêu theo nhóm",
+          "range": "Tháng 11 · 22 tr",
           "items": [
             {
               "label": "Nhà ở",
               "icon": "House",
-              "amount": "9,7 tr",
-              "share": 88,
+              "amount": "9,74 tr · 44%",
+              "share": 44,
               "hue": "blue"
             },
             {
               "label": "Ăn uống",
               "icon": "Utensils",
-              "amount": "6,2 tr",
-              "share": 62,
+              "amount": "6,2 tr · 28%",
+              "share": 28,
               "hue": "amber"
-            },
-            {
-              "label": "Di chuyển",
-              "icon": "Car",
-              "amount": "2,1 tr",
-              "share": 30,
-              "hue": "violet"
             },
             {
               "label": "Giải trí",
               "icon": "Film",
-              "amount": "2,65 tr",
-              "share": 34,
+              "amount": "2,65 tr · 12%",
+              "share": 12,
               "hue": "red"
             },
             {
-              "label": "Sức khỏe",
-              "icon": "HeartPulse",
-              "amount": "0,5 tr",
-              "share": 12,
-              "hue": "green"
+              "label": "Di chuyển",
+              "icon": "Car",
+              "amount": "2,1 tr · 10%",
+              "share": 10,
+              "hue": "violet"
+            },
+            {
+              "label": "Học tập",
+              "icon": "GraduationCap",
+              "amount": "0,8 tr · 4%",
+              "share": 4,
+              "hue": "blue"
             }
           ]
         }
@@ -125,9 +121,7 @@
       "children": [
         {
           "block": "chart",
-          "title": "So sánh 6 tháng",
-          "icon": "ChartPie",
-          "hue": "blue",
+          "title": "Thu và chi 6 tháng (triệu ₫)",
           "legend": [
             {
               "label": "Thu",
@@ -179,8 +173,8 @@
             },
             {
               "thang": "T11",
-              "thu": 36,
-              "chi": 24
+              "thu": 35.8,
+              "chi": 22
             }
           ]
         },
@@ -193,7 +187,7 @@
               2,
               6,
               2,
-              12
+              14
             ],
             "labels": [
               "T6",
@@ -208,20 +202,19 @@
           },
           "block": "fx-panel",
           "title": "Để dành mỗi tháng",
-          "description": "Thu trừ chi, triệu đồng",
+          "description": "Thu trừ chi, triệu đồng · T11: 35,8 − 22 = 13,8 tr",
           "height": 240
         }
       ]
     },
     {
       "block": "table",
-      "icon": "Receipt",
-      "hue": "red",
       "title": "Khoản chi lớn nhất",
       "columns": [
         "Mô tả",
         "Nhóm",
         "Ngày",
+        "Nguồn tiền",
         "Số tiền"
       ],
       "rows": [
@@ -229,28 +222,46 @@
           "Thuê nhà tháng 11",
           "Nhà ở",
           "20/11/2026",
+          "Chuyển khoản",
           "-8.500.000₫"
-        ],
-        [
-          "Vé máy bay Đà Lạt",
-          "Du lịch",
-          "12/11/2026",
-          "-3.240.000₫"
-        ],
-        [
-          "Học phí con",
-          "Học tập",
-          "10/11/2026",
-          "-3.200.000₫"
         ],
         [
           "Tiền điện tháng 11",
           "Nhà ở",
           "25/11/2026",
+          "Chuyển khoản",
           "-1.240.000₫"
+        ],
+        [
+          "Vé hòa nhạc cuối tuần (2 vé)",
+          "Giải trí",
+          "14/11/2026",
+          "Thẻ Visa",
+          "-1.200.000₫"
+        ],
+        [
+          "Bảo dưỡng xe máy",
+          "Di chuyển",
+          "08/11/2026",
+          "Tiền mặt",
+          "-650.000₫"
+        ],
+        [
+          "Khóa học Excel online",
+          "Học tập",
+          "03/11/2026",
+          "Ví MoMo",
+          "-499.000₫"
+        ],
+        [
+          "Đi chợ cuối tuần",
+          "Ăn uống",
+          "22/11/2026",
+          "Thẻ Visa",
+          "-486.000₫"
         ]
       ],
-      "amountColumn": 3
+      "amountColumn": 4
     }
   ]
 }

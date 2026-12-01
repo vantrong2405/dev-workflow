@@ -65,381 +65,192 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <section class="tr-search" data-compact="false" data-photo="true">
-          <img class="pic-img tr-hero-img" data-photo="resort/resort-02.webp" alt="" loading="eager" decoding="async" src="assets/photos/resort/resort-02.webp" data-bind="$.blocks.0.image">
-          <div class="tr-hero-scrim" aria-hidden="true">
-          </div>
-          <div class="tr-hero" data-effect="true">
-            <div>
-              <em data-bind="$.blocks.0.eyebrow">Ưu đãi cuối năm · giảm đến 40%
-              </em>
+        <section class="st-hero" data-align="left" style="--st-h: 640px;">
+          <img class="pic-img st-hero-bg" data-photo="resort/resort-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/resort/resort-01.webp" data-bind="$.blocks.0.image">
+          <div class="st-hero-inner">
+            <div class="st-hero-copy">
+              <p class="st-eyebrow" data-bind="$.blocks.0.eyebrow">Mây Stay · Mùa lễ hội cuối năm
+              </p>
               <h1 data-bind="$.blocks.0.title">Chỗ nghỉ ấm áp cho mọi chuyến đi
               </h1>
-              <p data-bind="$.blocks.0.description">Từ homestay nhỏ trên đồi đến resort ven biển. Giá rõ ràng, hủy phòng linh hoạt.
+              <p class="st-lead" data-bind="$.blocks.0.description">Hơn 2.000 chỗ nghỉ từ homestay trên đồi đến resort ven biển. Giá đã gồm thuế và phí, phần lớn hủy miễn phí đến 48 giờ trước ngày nhận phòng.
               </p>
-            </div>
-            <div data-fx="resort-miniature" data-fx-config="{}" class="fx-backdrop tr-hero-fx" aria-hidden="true">
-              <div class="fx-host">
+              <div class="st-actions" data-each="$.blocks.0.actions">
+                <a class="st-btn" data-primary="true" href="ho-results.html" data-bind="label" data-item="">Xem chỗ nghỉ ở Đà Lạt
+                </a>
+                <a class="st-btn" data-primary="false" href="ho-deals.html" data-bind="label" data-item="">Ưu đãi tháng 12
+                </a>
               </div>
             </div>
+            <figure class="st-hero-inset">
+              <img class="pic-img " data-photo="suite/suite-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/suite/suite-02.webp" data-bind="$.blocks.0.inset">
+            </figure>
           </div>
-          <div class="tr-searchcard">
-            <div class="tr-tabs" data-each="$.blocks.0.tabs.items">
-              <span data-active="true" data-bind="." data-item="">Khách sạn
-              </span>
-              <span data-active="false" data-bind="." data-item="">Homestay &amp; Villa
-              </span>
-              <span data-active="false" data-bind="." data-item="">Căn hộ
-              </span>
-            </div>
-            <div class="tr-bar" style="--cols: 13;" data-each="$.blocks.0.fields">
-              <div class="tr-field" style="grid-column: span 4;" data-item="">
-                <span class="tr-field-icon">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true" data-icon-from="icon">
-                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
-                  </path>
-                  <circle cx="12" cy="10" r="3">
-                </circle>
-              </svg>
-            </span>
-            <div>
+          <div class="st-search" data-each="$.blocks.0.fields">
+            <div data-item="">
               <small data-bind="label">Điểm đến
               </small>
-              <b data-bind="value">Đà Lạt
+              <b data-bind="value">Đà Lạt, Lâm Đồng
               </b>
-              <em data-bind="sub">Lâm Đồng, Việt Nam
-              </em>
             </div>
+            <div data-item="">
+              <small data-bind="label">Nhận phòng
+              </small>
+              <b data-bind="value">T7, 05/12/2026
+              </b>
+            </div>
+            <div data-item="">
+              <small data-bind="label">Trả phòng
+              </small>
+              <b data-bind="value">T2, 07/12/2026
+              </b>
+            </div>
+            <div data-item="">
+              <small data-bind="label">Khách
+              </small>
+              <b data-bind="value">2 người lớn · 1 phòng
+              </b>
+            </div>
+            <span class="st-btn" data-primary="true" data-bind="$.blocks.0.cta">Tìm chỗ nghỉ
+            </span>
           </div>
-          <div class="tr-field" style="grid-column: span 3;" data-item="">
-            <span class="tr-field-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true" data-icon-from="icon">
-                <path d="M8 2v3">
+        </section>
+      </div>
+      <div data-block="blocks.1" style="display: contents;">
+        <section class="tr-section">
+          <header class="tr-head">
+            <h2 data-bind="$.blocks.1.title">Điểm đến được yêu thích
+            </h2>
+            <span class="tr-more">
+              <span data-bind="$.blocks.1.link">Xem tất cả
+              </span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+                <path d="m9 18 6-6-6-6">
               </path>
-              <path d="M16 2v3">
-            </path>
-            <rect x="3" y="3" width="18" height="18" rx="2">
-          </rect>
-          <path d="M3 9h18">
-        </path>
-        <path d="M8 13h.01">
-      </path>
-      <path d="M12 13h.01">
-    </path>
-    <path d="M16 13h.01">
-  </path>
-  <path d="M8 17h.01">
-</path>
-<path d="M12 17h.01">
-</path>
-<path d="M16 17h.01">
-</path>
-</svg>
-</span>
-<div>
-  <small data-bind="label">Nhận phòng
-  </small>
-  <b data-bind="value">05/12/2026
-  </b>
-  <em data-bind="sub">Thứ Bảy
-  </em>
-</div>
-</div>
-<div class="tr-field" style="grid-column: span 3;" data-item="">
-  <span class="tr-field-icon">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true" data-icon-from="icon">
-      <path d="M8 2v3">
-    </path>
-    <path d="M16 2v3">
-  </path>
-  <rect x="3" y="3" width="18" height="18" rx="2">
-</rect>
-<path d="M3 9h18">
-</path>
-<path d="M8 13h.01">
-</path>
-<path d="M12 13h.01">
-</path>
-<path d="M16 13h.01">
-</path>
-<path d="M8 17h.01">
-</path>
-<path d="M12 17h.01">
-</path>
-<path d="M16 17h.01">
-</path>
-</svg>
-</span>
-<div>
-  <small data-bind="label">Trả phòng
-  </small>
-  <b data-bind="value">07/12/2026
-  </b>
-  <em data-bind="sub">2 đêm
-  </em>
-</div>
-</div>
-<div class="tr-field" style="grid-column: span 3;" data-item="">
-  <span class="tr-field-icon">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true" data-icon-from="icon">
-      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
-    </path>
-    <path d="M16 3.128a4 4 0 0 1 0 7.744">
-  </path>
-  <path d="M22 21v-2a4 4 0 0 0-3-3.87">
-</path>
-<circle cx="9" cy="7" r="4">
-</circle>
-</svg>
-</span>
-<div>
-  <small data-bind="label">Khách &amp; phòng
-  </small>
-  <b data-bind="value">2 khách
-  </b>
-  <em data-bind="sub">1 phòng
-  </em>
-</div>
-</div>
-<a class="tr-go" href="ho-results.html">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search" aria-hidden="true">
-    <path d="m21 21-4.34-4.34">
-  </path>
-  <circle cx="11" cy="11" r="8">
-</circle>
-</svg>
-<span data-bind="$.blocks.0.cta">Tìm chỗ nghỉ
-</span>
-</a>
-</div>
-<ul class="tr-quick" data-each="$.blocks.0.chips">
-  <li data-item="">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
-      <path d="M20 6 9 17l-5-5">
-    </path>
-  </svg>
-  <span data-bind=".">Miễn phí hủy phòng
-  </span>
-</li>
-<li data-item="">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
-    <path d="M20 6 9 17l-5-5">
-  </path>
-</svg>
-<span data-bind=".">Gồm bữa sáng
-</span>
-</li>
-<li data-item="">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
-    <path d="M20 6 9 17l-5-5">
-  </path>
-</svg>
-<span data-bind=".">Thanh toán tại chỗ
-</span>
-</li>
-<li data-item="">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
-    <path d="M20 6 9 17l-5-5">
-  </path>
-</svg>
-<span data-bind=".">Đã gồm thuế phí
-</span>
-</li>
-</ul>
-</div>
-</section>
-</div>
-<div data-block="blocks.1" style="display: contents;">
-  <section class="tr-section">
-    <header class="tr-head">
-      <h2 data-bind="$.blocks.1.title">Điểm đến được yêu thích
-      </h2>
-      <span class="tr-more">
-        <span data-bind="$.blocks.1.link">Xem tất cả
-        </span>
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-          <path d="m9 18 6-6-6-6">
-        </path>
-      </svg>
-    </span>
-  </header>
-  <div class="tr-places" data-each="$.blocks.1.items">
-    <a class="tr-place has-photo" href="ho-results.html" data-big="true" data-item="">
-      <img class="pic-img " data-photo="da-lat/lake-01.webp" alt="Đà Lạt" loading="lazy" decoding="async" src="assets/photos/da-lat/lake-01.webp" data-bind="image">
-      <div>
-        <h3 data-bind="name">Đà Lạt
-        </h3>
-        <small data-bind="region">Lâm Đồng
-        </small>
-        <p>
-          <span data-bind="count">1.240 chỗ nghỉ
+            </svg>
           </span>
-          <strong data-bind="price">Từ 420.000₫
-          </strong>
-        </p>
-      </div>
-    </a>
-    <a class="tr-place has-photo" href="ho-results.html" data-big="false" data-item="">
-      <img class="pic-img " data-photo="phu-quoc/beach-03.webp" alt="Phú Quốc" loading="lazy" decoding="async" src="assets/photos/phu-quoc/beach-03.webp" data-bind="image">
-      <div>
-        <h3 data-bind="name">Phú Quốc
-        </h3>
-        <small data-bind="region">Kiên Giang
-        </small>
-        <p>
-          <span data-bind="count">860 chỗ nghỉ
-          </span>
-          <strong data-bind="price">Từ 650.000₫
-          </strong>
-        </p>
-      </div>
-    </a>
-    <a class="tr-place has-photo" href="ho-results.html" data-big="false" data-item="">
-      <img class="pic-img " data-photo="hoi-an/lanterns-01.webp" alt="Hội An" loading="lazy" decoding="async" src="assets/photos/hoi-an/lanterns-01.webp" data-bind="image">
-      <div>
-        <h3 data-bind="name">Hội An
-        </h3>
-        <small data-bind="region">Quảng Nam
-        </small>
-        <p>
-          <span data-bind="count">640 chỗ nghỉ
-          </span>
-          <strong data-bind="price">Từ 380.000₫
-          </strong>
-        </p>
-      </div>
-    </a>
-    <a class="tr-place has-photo" href="ho-results.html" data-big="false" data-item="">
-      <img class="pic-img " data-photo="nha-trang/city-01.webp" alt="Nha Trang" loading="lazy" decoding="async" src="assets/photos/nha-trang/city-01.webp" data-bind="image">
-      <div>
-        <h3 data-bind="name">Nha Trang
-        </h3>
-        <small data-bind="region">Khánh Hòa
-        </small>
-        <p>
-          <span data-bind="count">1.020 chỗ nghỉ
-          </span>
-          <strong data-bind="price">Từ 480.000₫
-          </strong>
-        </p>
-      </div>
-    </a>
-    <a class="tr-place has-photo" href="ho-results.html" data-big="false" data-item="">
-      <img class="pic-img " data-photo="sapa/terraces-01.webp" alt="Sa Pa" loading="lazy" decoding="async" src="assets/photos/sapa/terraces-01.webp" data-bind="image">
-      <div>
-        <h3 data-bind="name">Sa Pa
-        </h3>
-        <small data-bind="region">Lào Cai
-        </small>
-        <p>
-          <span data-bind="count">390 chỗ nghỉ
-          </span>
-          <strong data-bind="price">Từ 350.000₫
-          </strong>
-        </p>
-      </div>
-    </a>
-  </div>
-</section>
-</div>
-<div data-block="blocks.2" style="display: contents;">
-  <section class="mk-card mk-categories">
-    <h2 class="mk-section-title" data-bind="$.blocks.2.title">Tìm theo loại chỗ nghỉ
-    </h2>
-    <div class="mk-category-grid" data-each="$.blocks.2.items">
-      <a class="mk-category" href="ho-results.html" data-item="">
-        <span class="mk-cat-photo has-photo">
-          <img class="pic-img " data-photo="boutique/boutique-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/boutique/boutique-01.webp" data-bind="image">
-        </span>
-        <b data-bind="label">Khách sạn
-        </b>
-      </a>
-      <a class="mk-category" href="ho-results.html" data-item="">
-        <span class="mk-cat-photo has-photo">
-          <img class="pic-img " data-photo="resort/resort-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/resort/resort-01.webp" data-bind="image">
-        </span>
-        <b data-bind="label">Resort
-        </b>
-      </a>
-      <a class="mk-category" href="ho-results.html" data-item="">
-        <span class="mk-cat-photo has-photo">
-          <img class="pic-img " data-photo="homestay/homestay-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/homestay/homestay-02.webp" data-bind="image">
-        </span>
-        <b data-bind="label">Homestay
-        </b>
-      </a>
-      <a class="mk-category" href="ho-results.html" data-item="">
-        <span class="mk-cat-photo has-photo">
-          <img class="pic-img " data-photo="villa/villa-05.webp" alt="" loading="eager" decoding="sync" src="assets/photos/villa/villa-05.webp" data-bind="image">
-        </span>
-        <b data-bind="label">Villa
-        </b>
-      </a>
-      <a class="mk-category" href="ho-results.html" data-item="">
-        <span class="mk-cat-photo has-photo">
-          <img class="pic-img " data-photo="suite/suite-05.webp" alt="" loading="eager" decoding="sync" src="assets/photos/suite/suite-05.webp" data-bind="image">
-        </span>
-        <b data-bind="label">Căn hộ
-        </b>
-      </a>
-      <a class="mk-category" href="ho-results.html" data-item="">
-        <span class="mk-cat-photo has-photo">
-          <img class="pic-img " data-photo="mountain-lodge/lodge-05.webp" alt="" loading="eager" decoding="sync" src="assets/photos/mountain-lodge/lodge-05.webp" data-bind="image">
-        </span>
-        <b data-bind="label">Glamping
-        </b>
-      </a>
-      <a class="mk-category" href="ho-results.html" data-item="">
-        <span class="mk-cat-photo has-photo">
-          <img class="pic-img " data-photo="resort/resort-05.webp" alt="" loading="eager" decoding="sync" src="assets/photos/resort/resort-05.webp" data-bind="image">
-        </span>
-        <b data-bind="label">Bungalow
-        </b>
-      </a>
-      <a class="mk-category" href="ho-results.html" data-item="">
-        <span class="mk-cat-photo has-photo">
-          <img class="pic-img " data-photo="mountain-lodge/lodge-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/mountain-lodge/lodge-03.webp" data-bind="image">
-        </span>
-        <b data-bind="label">Nhà trên cây
-        </b>
-      </a>
-    </div>
-  </section>
-</div>
-<div data-block="blocks.3" style="display: contents;">
-  <section class="tr-section">
-    <header class="tr-head">
-      <h2 data-bind="$.blocks.3.title">Ưu đãi cuối tuần ở Đà Lạt
-      </h2>
-      <span class="tr-more">
-        <span data-bind="$.blocks.3.link">Xem tất cả
-        </span>
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-          <path d="m9 18 6-6-6-6">
-        </path>
-      </svg>
-    </span>
-  </header>
-  <div class="tr-stays" data-layout="grid" style="--cols: 4;" data-each="$.blocks.3.items">
-    <a class="tr-card tr-stay" href="ho-property.html" data-item="">
-      <div class="tr-stay-art">
-        <div class="tr-art has-photo ">
-          <img class="pic-img " data-photo="pool/pool-05.webp" alt="Đồi Thông Retreat &amp; Spa" loading="lazy" decoding="async" src="assets/photos/pool/pool-05.webp" data-bind="image">
+        </header>
+        <div class="tr-places" data-each="$.blocks.1.items">
+          <a class="tr-place has-photo" href="ho-results.html" data-big="true" data-item="">
+            <img class="pic-img " data-photo="da-lat/lake-01.webp" alt="Đà Lạt" loading="lazy" decoding="async" src="assets/photos/da-lat/lake-01.webp" data-bind="image">
+            <div>
+              <h3 data-bind="name">Đà Lạt
+              </h3>
+              <small data-bind="region">Lâm Đồng
+              </small>
+              <p>
+                <span data-bind="count">1.240 chỗ nghỉ
+                </span>
+                <strong data-bind="price">Từ 420.000₫
+                </strong>
+              </p>
+            </div>
+          </a>
+          <a class="tr-place has-photo" href="ho-results.html" data-big="false" data-item="">
+            <img class="pic-img " data-photo="phu-quoc/beach-03.webp" alt="Phú Quốc" loading="lazy" decoding="async" src="assets/photos/phu-quoc/beach-03.webp" data-bind="image">
+            <div>
+              <h3 data-bind="name">Phú Quốc
+              </h3>
+              <small data-bind="region">Kiên Giang
+              </small>
+              <p>
+                <span data-bind="count">860 chỗ nghỉ
+                </span>
+                <strong data-bind="price">Từ 650.000₫
+                </strong>
+              </p>
+            </div>
+          </a>
+          <a class="tr-place has-photo" href="ho-results.html" data-big="false" data-item="">
+            <img class="pic-img " data-photo="hoi-an/lanterns-01.webp" alt="Hội An" loading="lazy" decoding="async" src="assets/photos/hoi-an/lanterns-01.webp" data-bind="image">
+            <div>
+              <h3 data-bind="name">Hội An
+              </h3>
+              <small data-bind="region">Quảng Nam
+              </small>
+              <p>
+                <span data-bind="count">640 chỗ nghỉ
+                </span>
+                <strong data-bind="price">Từ 380.000₫
+                </strong>
+              </p>
+            </div>
+          </a>
+          <a class="tr-place has-photo" href="ho-results.html" data-big="false" data-item="">
+            <img class="pic-img " data-photo="nha-trang/city-01.webp" alt="Nha Trang" loading="lazy" decoding="async" src="assets/photos/nha-trang/city-01.webp" data-bind="image">
+            <div>
+              <h3 data-bind="name">Nha Trang
+              </h3>
+              <small data-bind="region">Khánh Hòa
+              </small>
+              <p>
+                <span data-bind="count">1.020 chỗ nghỉ
+                </span>
+                <strong data-bind="price">Từ 480.000₫
+                </strong>
+              </p>
+            </div>
+          </a>
+          <a class="tr-place has-photo" href="ho-results.html" data-big="false" data-item="">
+            <img class="pic-img " data-photo="sapa/terraces-01.webp" alt="Sa Pa" loading="lazy" decoding="async" src="assets/photos/sapa/terraces-01.webp" data-bind="image">
+            <div>
+              <h3 data-bind="name">Sa Pa
+              </h3>
+              <small data-bind="region">Lào Cai
+              </small>
+              <p>
+                <span data-bind="count">390 chỗ nghỉ
+                </span>
+                <strong data-bind="price">Từ 350.000₫
+                </strong>
+              </p>
+            </div>
+          </a>
         </div>
-        <span class="tr-flag" data-bind="tag">Ưu đãi cuối tuần
-        </span>
-        <span class="tr-heart" data-on="false">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart" aria-hidden="true">
-            <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
-          </path>
-        </svg>
-      </span>
+      </section>
     </div>
-    <div class="tr-stay-body">
-      <div class="tr-stay-top">
-        <span class="tr-type" data-bind="type">Resort
+    <div data-block="blocks.2" style="display: contents;">
+      <section class="tr-section">
+        <header class="tr-head">
+          <h2 data-bind="$.blocks.2.title">Ưu đãi cuối tuần ở Đà Lạt
+          </h2>
+          <span class="tr-more">
+            <span data-bind="$.blocks.2.link">Xem tất cả
+            </span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+              <path d="m9 18 6-6-6-6">
+            </path>
+          </svg>
         </span>
-        <span class="tr-stars" aria-label="4 / 5">
+      </header>
+      <div class="tr-stays" data-layout="grid" data-each="$.blocks.2.items" style="--cols: 4;">
+        <a class="tr-card tr-stay" href="ho-property.html" data-item="">
+          <div class="tr-stay-art">
+            <div class="tr-art has-photo ">
+              <img class="pic-img " data-photo="pool/pool-05.webp" alt="Đồi Thông Retreat &amp; Spa" loading="lazy" decoding="async" src="assets/photos/pool/pool-05.webp" data-bind="image">
+            </div>
+            <span class="tr-flag" data-bind="tag">Ưu đãi cuối tuần
+            </span>
+            <span class="tr-heart" data-on="false">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart" aria-hidden="true">
+                <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+              </path>
+            </svg>
+          </span>
+        </div>
+        <div class="tr-stay-body">
+          <div class="tr-stay-top">
+            <span class="tr-type" data-bind="type">Resort
+            </span>
+            <span class="tr-stars" aria-label="4 / 5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+                <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+              </path>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+              <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+            </path>
+          </svg>
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
             <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
           </path>
@@ -448,24 +259,16 @@
           <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
         </path>
       </svg>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="false">
         <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
       </path>
     </svg>
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-    </path>
-  </svg>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="false">
-    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-  </path>
-</svg>
-</span>
+  </span>
 </div>
 <h3 data-bind="name">Đồi Thông Retreat &amp; Spa
 </h3>
 <p class="tr-loc">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true" data-icon-from="icon">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true">
     <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
   </path>
   <circle cx="12" cy="10" r="3">
@@ -560,7 +363,7 @@
 <h3 data-bind="name">Sương Mù Boutique Hotel
 </h3>
 <p class="tr-loc">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true" data-icon-from="icon">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true">
     <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
   </path>
   <circle cx="12" cy="10" r="3">
@@ -647,7 +450,7 @@
 <h3 data-bind="name">Nhà Gỗ Cà Phê Homestay
 </h3>
 <p class="tr-loc">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true" data-icon-from="icon">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true">
     <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
   </path>
   <circle cx="12" cy="10" r="3">
@@ -742,7 +545,7 @@
 <h3 data-bind="name">Thung Lũng Hoa Villa
 </h3>
 <p class="tr-loc">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true" data-icon-from="icon">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true">
     <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
   </path>
   <circle cx="12" cy="10" r="3">
@@ -790,71 +593,350 @@
 </div>
 </section>
 </div>
+<div data-block="blocks.3" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <p class="st-kicker" data-bind="$.blocks.3.eyebrow">Loại chỗ nghỉ
+        </p>
+        <h2 data-bind="$.blocks.3.title">Ở kiểu nào cho chuyến này
+        </h2>
+      </div>
+      <a class="st-link" href="ho-results.html">
+        <span data-bind="$.blocks.3.link.label">Xem tất cả
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+          <path d="M5 12h14">
+        </path>
+        <path d="m12 5 7 7-7 7">
+      </path>
+    </svg>
+  </a>
+</header>
+<div class="st-cards" data-variant="tall" data-each="$.blocks.3.items" style="--st-cols: 4;">
+  <a class="st-card" href="ho-results.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="resort/resort-05.webp" alt="Resort" loading="lazy" decoding="async" src="assets/photos/resort/resort-05.webp" data-bind="image">
+    </span>
+    <span class="st-card-body">
+      <small data-bind="meta">640 chỗ nghỉ · từ 1.150.000₫
+      </small>
+      <b data-bind="title">Resort
+      </b>
+      <span data-bind="text">Hồ bơi, spa, bữa sáng tại chỗ
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="ho-results.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="homestay/homestay-03.webp" alt="Homestay" loading="lazy" decoding="async" src="assets/photos/homestay/homestay-03.webp" data-bind="image">
+    </span>
+    <span class="st-card-body">
+      <small data-bind="meta">1.080 chỗ nghỉ · từ 380.000₫
+      </small>
+      <b data-bind="title">Homestay
+      </b>
+      <span data-bind="text">Phòng gỗ, chủ nhà người địa phương
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="ho-results.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="mountain-lodge/lodge-05.webp" alt="Glamping &amp; nhà gỗ" loading="lazy" decoding="async" src="assets/photos/mountain-lodge/lodge-05.webp" data-bind="image">
+    </span>
+    <span class="st-card-body">
+      <small data-bind="meta">210 chỗ nghỉ · từ 690.000₫
+      </small>
+      <b data-bind="title">Glamping &amp; nhà gỗ
+      </b>
+      <span data-bind="text">Ngủ giữa đồi thông, có lò sưởi
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="ho-results.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="suite/suite-07.webp" alt="Căn hộ &amp; villa" loading="lazy" decoding="async" src="assets/photos/suite/suite-07.webp" data-bind="image">
+    </span>
+    <span class="st-card-body">
+      <small data-bind="meta">520 chỗ nghỉ · từ 890.000₫
+      </small>
+      <b data-bind="title">Căn hộ &amp; villa
+      </b>
+      <span data-bind="text">Có bếp, hợp gia đình và nhóm bạn
+      </span>
+    </span>
+  </a>
+</div>
+</section>
+</div>
 <div data-block="blocks.4" style="display: contents;">
-  <section class="tr-section">
-    <header class="tr-head">
-      <h2 data-bind="$.blocks.4.title">Vì sao ở cùng Mây Stay
+  <section class="st-split" data-reverse="false">
+    <div class="st-split-media" data-count="2">
+      <img class="pic-img " data-photo="suite/suite-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/suite/suite-03.webp" data-bind="$.blocks.4.image">
+      <img class="pic-img " data-photo="homestay/homestay-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/homestay/homestay-04.webp" data-bind="$.blocks.4.images.0">
+      <div class="st-split-stat">
+        <b data-bind="$.blocks.4.stat.value">9,1/10
+        </b>
+        <span data-bind="$.blocks.4.stat.label">điểm hài lòng trung bình năm 2026
+        </span>
+      </div>
+    </div>
+    <div class="st-split-copy">
+      <p class="st-kicker" data-bind="$.blocks.4.eyebrow">Trước khi lên trang
+      </p>
+      <h2 data-bind="$.blocks.4.title">Ảnh chụp tại chỗ, giá không đổi ở bước thanh toán
       </h2>
+      <p data-bind="$.blocks.4.text">Đội ngũ Mây Stay đến từng chỗ nghỉ để chụp ảnh phòng, đo khoảng cách tới trung tâm và ghi lại chính sách hủy bằng tiếng Việt.
+      </p>
+      <ul data-each="$.blocks.4.bullets">
+        <li data-bind="." data-item="">Ảnh phòng cập nhật mỗi 6 tháng
+        </li>
+        <li data-bind="." data-item="">Giá hiển thị đã gồm thuế VAT và phí dịch vụ
+        </li>
+        <li data-bind="." data-item="">Đánh giá chỉ đến từ khách đã lưu trú
+        </li>
+        <li data-bind="." data-item="">Đổi phòng khác khi phòng không đúng mô tả
+        </li>
+      </ul>
+      <div class="st-actions">
+        <a class="st-btn" data-primary="false" href="ho-property.html" data-bind="$.blocks.4.actions.0.label">Xem chỗ nghỉ mẫu
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.5" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <h2 data-bind="$.blocks.5.title">Khách đã ở nói gì
+        </h2>
+        <p data-bind="$.blocks.5.description">Trích từ đánh giá sau lưu trú, tháng 10–11/2026.
+        </p>
+      </div>
     </header>
-    <div class="tr-perks" style="--n: 4;" data-each="$.blocks.4.items">
-      <div class="tr-perk" data-item="">
-        <span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check lucide-verified" aria-hidden="true" data-icon-from="icon">
-            <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z">
+    <div class="st-quotes" data-each="$.blocks.5.items">
+      <figure class="st-quote" data-item="">
+        <span class="st-stars" aria-label="5 / 5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
           </path>
-          <path d="m16 9-5.5 5.5L8 12">
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+          <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
         </path>
       </svg>
-    </span>
-    <b data-bind="title">Ảnh và đánh giá thật
-    </b>
-    <p data-bind="text">Mọi đánh giá đến từ khách đã lưu trú. Ảnh được kiểm duyệt trước khi đăng.
-    </p>
-  </div>
-  <div class="tr-perk" data-item="">
-    <span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw" aria-hidden="true" data-icon-from="icon">
-        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+        <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
       </path>
-      <path d="M3 3v5h5">
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
     </path>
   </svg>
-</span>
-<b data-bind="title">Hủy phòng linh hoạt
-</b>
-<p data-bind="text">Hàng nghìn chỗ nghỉ miễn phí hủy đến 48 giờ trước ngày nhận phòng.
-</p>
-</div>
-<div class="tr-perk" data-item="">
-  <span>
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tag" aria-hidden="true" data-icon-from="icon">
-      <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z">
-    </path>
-    <circle cx="7.5" cy="7.5" r=".5" fill="currentColor">
-  </circle>
-</svg>
-</span>
-<b data-bind="title">Giá cuối cùng, rõ ràng
-</b>
-<p data-bind="text">Giá đã gồm thuế và phí dịch vụ. Không còn con số bất ngờ ở bước thanh toán.
-</p>
-</div>
-<div class="tr-perk" data-item="">
-  <span>
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-headset" aria-hidden="true" data-icon-from="icon">
-      <path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z">
-    </path>
-    <path d="M21 16v2a4 4 0 0 1-4 4h-5">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
   </path>
 </svg>
 </span>
-<b data-bind="title">Hỗ trợ tại chỗ
-</b>
-<p data-bind="text">Gặp sự cố khi nhận phòng? Chúng tôi làm việc trực tiếp với chủ nhà cho bạn.
-</p>
-</div>
+<blockquote data-bind="quote">Sáng mở cửa ban công là thấy cả rừng thông trong sương. Phòng y như ảnh trên trang.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/woman-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-02.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Hạnh Nguyễn
+    </b>
+    <small data-bind="role">Gia đình · Đồi Thông Retreat, Đà Lạt
+    </small>
+  </span>
+</figcaption>
+</figure>
+<figure class="st-quote" data-item="">
+  <span class="st-stars" aria-label="5 / 5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+</span>
+<blockquote data-bind="quote">Đặt phòng hai phút, đến nơi lễ tân đã có sẵn tên. Giá đúng như lúc xem, không thêm phí.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/man-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-03.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Quốc Bảo
+    </b>
+    <small data-bind="role">Công tác · Hội An
+    </small>
+  </span>
+</figcaption>
+</figure>
+<figure class="st-quote" data-item="">
+  <span class="st-stars" aria-label="4 / 5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+    </path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+  </path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="false">
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+</path>
+</svg>
+</span>
+<blockquote data-bind="quote">Đổi lịch bay nên phải hủy, tiền về thẻ sau ba ngày làm việc, không cần gọi ai.
+</blockquote>
+<figcaption>
+  <img class="pic-img st-face" data-photo="face/woman-05.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-05.webp" data-bind="image">
+  <span>
+    <b data-bind="name">Thu Trang
+    </b>
+    <small data-bind="role">Cặp đôi · Phú Quốc
+    </small>
+  </span>
+</figcaption>
+</figure>
 </div>
 </section>
+</div>
+<div data-block="blocks.6" style="display: contents;">
+  <section class="st-band" data-photo="yes">
+    <img class="pic-img st-band-bg" data-photo="resort/resort-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/resort/resort-02.webp" data-bind="$.blocks.6.image">
+    <div class="st-band-inner">
+      <h2 data-bind="$.blocks.6.title">Mây Stay trong năm 2026
+      </h2>
+      <dl data-each="$.blocks.6.items">
+        <div data-item="">
+          <dt data-bind="value">2.140
+          </dt>
+          <dd data-bind="label">chỗ nghỉ đã kiểm tra tận nơi
+          </dd>
+        </div>
+        <div data-item="">
+          <dt data-bind="value">186.000
+          </dt>
+          <dd data-bind="label">đêm nghỉ đã đặt
+          </dd>
+        </div>
+        <div data-item="">
+          <dt data-bind="value">9,1
+          </dt>
+          <dd data-bind="label">điểm hài lòng trung bình
+          </dd>
+        </div>
+        <div data-item="">
+          <dt data-bind="value">24/7
+          </dt>
+          <dd data-bind="label">hỗ trợ bằng tiếng Việt
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.7" style="display: contents;">
+  <section class="st-faq">
+    <div>
+      <h2 data-bind="$.blocks.7.title">Câu hỏi thường gặp
+      </h2>
+      <p data-bind="$.blocks.7.description">Chưa thấy câu trả lời? Nhắn cho Mây Stay trong mục Trợ giúp.
+      </p>
+    </div>
+    <div class="st-faq-list" data-each="$.blocks.7.items">
+      <details open="" data-item="">
+        <summary>
+          <span data-bind="q">Giá hiển thị đã gồm thuế chưa?
+          </span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+            <path d="m6 9 6 6 6-6">
+          </path>
+        </svg>
+      </summary>
+      <p data-bind="a">Đã gồm thuế VAT và phí dịch vụ. Số tiền ở bước thanh toán đúng bằng giá bạn thấy khi chọn phòng.
+      </p>
+    </details>
+    <details data-item="">
+      <summary>
+        <span data-bind="q">Tôi được hủy miễn phí đến khi nào?
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+          <path d="m6 9 6 6 6-6">
+        </path>
+      </svg>
+    </summary>
+    <p data-bind="a">Phần lớn chỗ nghỉ cho hủy miễn phí đến 48 giờ trước ngày nhận phòng. Hạn hủy của từng phòng ghi rõ trước khi bạn đặt.
+    </p>
+  </details>
+  <details data-item="">
+    <summary>
+      <span data-bind="q">Có thanh toán tại chỗ nghỉ được không?
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+        <path d="m6 9 6 6 6-6">
+      </path>
+    </svg>
+  </summary>
+  <p data-bind="a">Được với các chỗ nghỉ có nhãn Thanh toán tại chỗ. Bạn cũng có thể trả bằng thẻ nội địa, thẻ quốc tế hoặc ví điện tử.
+  </p>
+</details>
+<details data-item="">
+  <summary>
+    <span data-bind="q">Khi nào tôi nhận được tiền hoàn?
+    </span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+      <path d="m6 9 6 6 6-6">
+    </path>
+  </svg>
+</summary>
+<p data-bind="a">Tiền hoàn về thẻ hoặc ví trong 3–7 ngày làm việc kể từ khi hủy thành công.
+</p>
+</details>
+</div>
+</section>
+</div>
+<div data-block="blocks.8" style="display: contents;">
+  <section class="st-cta" data-photo="yes">
+    <img class="pic-img st-cta-bg" data-photo="travel-hero/hero-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/travel-hero/hero-02.webp" data-bind="$.blocks.8.image">
+    <div>
+      <p class="st-eyebrow" data-bind="$.blocks.8.eyebrow">Ưu đãi thành viên
+      </p>
+      <h2 data-bind="$.blocks.8.title">Giảm thêm 10% cho đêm đầu tiên
+      </h2>
+      <p data-bind="$.blocks.8.text">Đăng nhập để thấy giá thành viên ở hơn 600 chỗ nghỉ, áp dụng đến hết 31/12/2026.
+      </p>
+      <div class="st-actions" data-each="$.blocks.8.actions">
+        <a class="st-btn" data-primary="true" href="ho-deals.html" data-bind="label" data-item="">Xem ưu đãi
+        </a>
+        <a class="st-btn" data-primary="false" href="ho-bookings.html" data-bind="label" data-item="">Đặt phòng của tôi
+        </a>
+      </div>
+    </div>
+  </section>
 </div>
 </div>
 </div>
@@ -1164,10 +1246,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Mây Stay","blocks":[{"block":"ho-search","eyebrow":"Ưu đãi cuối năm · giảm đến 40%","title":"Chỗ nghỉ ấm áp cho mọi chuyến đi","description":"Từ homestay nhỏ trên đồi đến resort ven biển. Giá rõ ràng, hủy phòng linh hoạt.","tabs":{"items":["Khách sạn","Homestay & Villa","Căn hộ"],"active":0},"fields":[{"label":"Điểm đến","value":"Đà Lạt","sub":"Lâm Đồng, Việt Nam","icon":"MapPin","span":4},{"label":"Nhận phòng","value":"05/12/2026","sub":"Thứ Bảy","icon":"CalendarDays","span":3},{"label":"Trả phòng","value":"07/12/2026","sub":"2 đêm","icon":"CalendarDays","span":3},{"label":"Khách & phòng","value":"2 khách","sub":"1 phòng","icon":"Users","span":3}],"cta":"Tìm chỗ nghỉ","href":"ho-results","chips":["Miễn phí hủy phòng","Gồm bữa sáng","Thanh toán tại chỗ","Đã gồm thuế phí"],"image":"resort/resort-02.webp","effect":{"kind":"resort-miniature"}},{"block":"ho-places","title":"Điểm đến được yêu thích","link":"Xem tất cả","items":[{"name":"Đà Lạt","region":"Lâm Đồng","count":"1.240 chỗ nghỉ","price":"Từ 420.000₫","image":"da-lat/lake-01.webp","tone":"success","href":"ho-results"},{"name":"Phú Quốc","region":"Kiên Giang","count":"860 chỗ nghỉ","price":"Từ 650.000₫","image":"phu-quoc/beach-03.webp","tone":"chart","href":"ho-results"},{"name":"Hội An","region":"Quảng Nam","count":"640 chỗ nghỉ","price":"Từ 380.000₫","image":"hoi-an/lanterns-01.webp","tone":"warning","href":"ho-results"},{"name":"Nha Trang","region":"Khánh Hòa","count":"1.020 chỗ nghỉ","price":"Từ 480.000₫","image":"nha-trang/city-01.webp","tone":"accent","href":"ho-results"},{"name":"Sa Pa","region":"Lào Cai","count":"390 chỗ nghỉ","price":"Từ 350.000₫","image":"sapa/terraces-01.webp","tone":"neutral","href":"ho-results"}]},{"block":"category-grid","title":"Tìm theo loại chỗ nghỉ","items":[{"label":"Khách sạn","image":"boutique/boutique-01.webp","tone":"accent","href":"ho-results"},{"label":"Resort","image":"resort/resort-01.webp","tone":"chart","href":"ho-results"},{"label":"Homestay","image":"homestay/homestay-02.webp","tone":"warning","href":"ho-results"},{"label":"Villa","image":"villa/villa-05.webp","tone":"success","href":"ho-results"},{"label":"Căn hộ","image":"suite/suite-05.webp","tone":"neutral","href":"ho-results"},{"label":"Glamping","image":"mountain-lodge/lodge-05.webp","tone":"success","href":"ho-results"},{"label":"Bungalow","image":"resort/resort-05.webp","tone":"warning","href":"ho-results"},{"label":"Nhà trên cây","image":"mountain-lodge/lodge-03.webp","tone":"accent","href":"ho-results"}]},{"block":"ho-stays","title":"Ưu đãi cuối tuần ở Đà Lạt","link":"Xem tất cả","layout":"grid","columns":4,"items":[{"name":"Đồi Thông Retreat & Spa","type":"Resort","stars":4,"rating":"9,2","ratingLabel":"Tuyệt vời","reviews":"1.284 đánh giá","location":"Phường 3, Đà Lạt","distance":"Cách chợ 1,8 km","amenities":["Hồ bơi nước nóng","Bữa sáng","Spa"],"freeCancel":"Miễn phí hủy phòng","tag":"Ưu đãi cuối tuần","left":"Còn 3 phòng","price":"1.680.000₫","oldPrice":"1.950.000₫","discount":"-14%","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"pool/pool-05.webp","tone":"success","href":"ho-property"},{"name":"Sương Mù Boutique Hotel","type":"Khách sạn","stars":4,"rating":"8,9","ratingLabel":"Rất tốt","reviews":"962 đánh giá","location":"Trung tâm Đà Lạt","distance":"Cách hồ Xuân Hương 600 m","amenities":["Wifi","Bữa sáng","Lễ tân 24h"],"freeCancel":"Miễn phí hủy phòng","price":"1.150.000₫","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"boutique/boutique-03.webp","tone":"chart","href":"ho-property"},{"name":"Nhà Gỗ Cà Phê Homestay","type":"Homestay","stars":3,"rating":"9,5","ratingLabel":"Xuất sắc","reviews":"418 đánh giá","location":"Phường 9, Đà Lạt","distance":"Cách trung tâm 3,2 km","amenities":["Bếp chung","Sân vườn","Cà phê miễn phí"],"freeCancel":"Miễn phí hủy phòng","left":"Còn 2 phòng","price":"720.000₫","oldPrice":"850.000₫","discount":"-15%","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"homestay/homestay-03.webp","tone":"warning","href":"ho-property"},{"name":"Thung Lũng Hoa Villa","type":"Villa","stars":5,"rating":"9,0","ratingLabel":"Tuyệt vời","reviews":"536 đánh giá","location":"Đường Hồ Tùng Mậu, Đà Lạt","distance":"Cách trung tâm 5 km","amenities":["Hồ bơi riêng","Bếp BBQ","View đồi"],"freeCancel":"Miễn phí hủy phòng","price":"3.250.000₫","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"mountain-lodge/lodge-01.webp","tone":"accent","href":"ho-property"}]},{"block":"fl-perks","title":"Vì sao ở cùng Mây Stay","items":[{"icon":"BadgeCheck","title":"Ảnh và đánh giá thật","text":"Mọi đánh giá đến từ khách đã lưu trú. Ảnh được kiểm duyệt trước khi đăng."},{"icon":"RotateCcw","title":"Hủy phòng linh hoạt","text":"Hàng nghìn chỗ nghỉ miễn phí hủy đến 48 giờ trước ngày nhận phòng."},{"icon":"Tag","title":"Giá cuối cùng, rõ ràng","text":"Giá đã gồm thuế và phí dịch vụ. Không còn con số bất ngờ ở bước thanh toán."},{"icon":"Headset","title":"Hỗ trợ tại chỗ","text":"Gặp sự cố khi nhận phòng? Chúng tôi làm việc trực tiếp với chủ nhà cho bạn."}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Mây Stay","blocks":[{"block":"photo-hero","image":"resort/resort-01.webp","eyebrow":"Mây Stay · Mùa lễ hội cuối năm","title":"Chỗ nghỉ ấm áp cho mọi chuyến đi","description":"Hơn 2.000 chỗ nghỉ từ homestay trên đồi đến resort ven biển. Giá đã gồm thuế và phí, phần lớn hủy miễn phí đến 48 giờ trước ngày nhận phòng.","actions":[{"label":"Xem chỗ nghỉ ở Đà Lạt","href":"ho-results","primary":true},{"label":"Ưu đãi tháng 12","href":"ho-deals"}],"fields":[{"label":"Điểm đến","value":"Đà Lạt, Lâm Đồng"},{"label":"Nhận phòng","value":"T7, 05/12/2026"},{"label":"Trả phòng","value":"T2, 07/12/2026"},{"label":"Khách","value":"2 người lớn · 1 phòng"}],"cta":"Tìm chỗ nghỉ","height":640,"inset":"suite/suite-02.webp"},{"block":"ho-places","title":"Điểm đến được yêu thích","link":"Xem tất cả","items":[{"name":"Đà Lạt","region":"Lâm Đồng","count":"1.240 chỗ nghỉ","price":"Từ 420.000₫","image":"da-lat/lake-01.webp","tone":"success","href":"ho-results"},{"name":"Phú Quốc","region":"Kiên Giang","count":"860 chỗ nghỉ","price":"Từ 650.000₫","image":"phu-quoc/beach-03.webp","tone":"chart","href":"ho-results"},{"name":"Hội An","region":"Quảng Nam","count":"640 chỗ nghỉ","price":"Từ 380.000₫","image":"hoi-an/lanterns-01.webp","tone":"warning","href":"ho-results"},{"name":"Nha Trang","region":"Khánh Hòa","count":"1.020 chỗ nghỉ","price":"Từ 480.000₫","image":"nha-trang/city-01.webp","tone":"accent","href":"ho-results"},{"name":"Sa Pa","region":"Lào Cai","count":"390 chỗ nghỉ","price":"Từ 350.000₫","image":"sapa/terraces-01.webp","tone":"neutral","href":"ho-results"}]},{"block":"ho-stays","title":"Ưu đãi cuối tuần ở Đà Lạt","link":"Xem tất cả","layout":"grid","columns":4,"items":[{"name":"Đồi Thông Retreat & Spa","type":"Resort","stars":4,"rating":"9,2","ratingLabel":"Tuyệt vời","reviews":"1.284 đánh giá","location":"Phường 3, Đà Lạt","distance":"Cách chợ 1,8 km","amenities":["Hồ bơi nước nóng","Bữa sáng","Spa"],"freeCancel":"Miễn phí hủy phòng","tag":"Ưu đãi cuối tuần","left":"Còn 3 phòng","price":"1.680.000₫","oldPrice":"1.950.000₫","discount":"-14%","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"pool/pool-05.webp","tone":"success","href":"ho-property"},{"name":"Sương Mù Boutique Hotel","type":"Khách sạn","stars":4,"rating":"8,9","ratingLabel":"Rất tốt","reviews":"962 đánh giá","location":"Trung tâm Đà Lạt","distance":"Cách hồ Xuân Hương 600 m","amenities":["Wifi","Bữa sáng","Lễ tân 24h"],"freeCancel":"Miễn phí hủy phòng","price":"1.150.000₫","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"boutique/boutique-03.webp","tone":"chart","href":"ho-property"},{"name":"Nhà Gỗ Cà Phê Homestay","type":"Homestay","stars":3,"rating":"9,5","ratingLabel":"Xuất sắc","reviews":"418 đánh giá","location":"Phường 9, Đà Lạt","distance":"Cách trung tâm 3,2 km","amenities":["Bếp chung","Sân vườn","Cà phê miễn phí"],"freeCancel":"Miễn phí hủy phòng","left":"Còn 2 phòng","price":"720.000₫","oldPrice":"850.000₫","discount":"-15%","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"homestay/homestay-03.webp","tone":"warning","href":"ho-property"},{"name":"Thung Lũng Hoa Villa","type":"Villa","stars":5,"rating":"9,0","ratingLabel":"Tuyệt vời","reviews":"536 đánh giá","location":"Đường Hồ Tùng Mậu, Đà Lạt","distance":"Cách trung tâm 5 km","amenities":["Hồ bơi riêng","Bếp BBQ","View đồi"],"freeCancel":"Miễn phí hủy phòng","price":"3.250.000₫","unit":"/ đêm","note":"Đã gồm thuế và phí","image":"mountain-lodge/lodge-01.webp","tone":"accent","href":"ho-property"}]},{"block":"photo-cards","eyebrow":"Loại chỗ nghỉ","title":"Ở kiểu nào cho chuyến này","link":{"label":"Xem tất cả","href":"ho-results"},"columns":4,"variant":"tall","items":[{"image":"resort/resort-05.webp","title":"Resort","text":"Hồ bơi, spa, bữa sáng tại chỗ","meta":"640 chỗ nghỉ · từ 1.150.000₫","href":"ho-results"},{"image":"homestay/homestay-03.webp","title":"Homestay","text":"Phòng gỗ, chủ nhà người địa phương","meta":"1.080 chỗ nghỉ · từ 380.000₫","href":"ho-results"},{"image":"mountain-lodge/lodge-05.webp","title":"Glamping & nhà gỗ","text":"Ngủ giữa đồi thông, có lò sưởi","meta":"210 chỗ nghỉ · từ 690.000₫","href":"ho-results"},{"image":"suite/suite-07.webp","title":"Căn hộ & villa","text":"Có bếp, hợp gia đình và nhóm bạn","meta":"520 chỗ nghỉ · từ 890.000₫","href":"ho-results"}]},{"block":"split","image":"suite/suite-03.webp","images":["homestay/homestay-04.webp"],"eyebrow":"Trước khi lên trang","title":"Ảnh chụp tại chỗ, giá không đổi ở bước thanh toán","text":"Đội ngũ Mây Stay đến từng chỗ nghỉ để chụp ảnh phòng, đo khoảng cách tới trung tâm và ghi lại chính sách hủy bằng tiếng Việt.","bullets":["Ảnh phòng cập nhật mỗi 6 tháng","Giá hiển thị đã gồm thuế VAT và phí dịch vụ","Đánh giá chỉ đến từ khách đã lưu trú","Đổi phòng khác khi phòng không đúng mô tả"],"actions":[{"label":"Xem chỗ nghỉ mẫu","href":"ho-property"}],"stat":{"value":"9,1/10","label":"điểm hài lòng trung bình năm 2026"}},{"block":"testimonials","title":"Khách đã ở nói gì","description":"Trích từ đánh giá sau lưu trú, tháng 10–11/2026.","items":[{"quote":"Sáng mở cửa ban công là thấy cả rừng thông trong sương. Phòng y như ảnh trên trang.","name":"Hạnh Nguyễn","role":"Gia đình · Đồi Thông Retreat, Đà Lạt","image":"face/woman-02.webp","rating":5},{"quote":"Đặt phòng hai phút, đến nơi lễ tân đã có sẵn tên. Giá đúng như lúc xem, không thêm phí.","name":"Quốc Bảo","role":"Công tác · Hội An","image":"face/man-03.webp","rating":5},{"quote":"Đổi lịch bay nên phải hủy, tiền về thẻ sau ba ngày làm việc, không cần gọi ai.","name":"Thu Trang","role":"Cặp đôi · Phú Quốc","image":"face/woman-05.webp","rating":4}]},{"block":"stats-band","image":"resort/resort-02.webp","title":"Mây Stay trong năm 2026","items":[{"value":"2.140","label":"chỗ nghỉ đã kiểm tra tận nơi"},{"value":"186.000","label":"đêm nghỉ đã đặt"},{"value":"9,1","label":"điểm hài lòng trung bình"},{"value":"24/7","label":"hỗ trợ bằng tiếng Việt"}]},{"block":"faq","title":"Câu hỏi thường gặp","description":"Chưa thấy câu trả lời? Nhắn cho Mây Stay trong mục Trợ giúp.","open":0,"items":[{"q":"Giá hiển thị đã gồm thuế chưa?","a":"Đã gồm thuế VAT và phí dịch vụ. Số tiền ở bước thanh toán đúng bằng giá bạn thấy khi chọn phòng."},{"q":"Tôi được hủy miễn phí đến khi nào?","a":"Phần lớn chỗ nghỉ cho hủy miễn phí đến 48 giờ trước ngày nhận phòng. Hạn hủy của từng phòng ghi rõ trước khi bạn đặt."},{"q":"Có thanh toán tại chỗ nghỉ được không?","a":"Được với các chỗ nghỉ có nhãn Thanh toán tại chỗ. Bạn cũng có thể trả bằng thẻ nội địa, thẻ quốc tế hoặc ví điện tử."},{"q":"Khi nào tôi nhận được tiền hoàn?","a":"Tiền hoàn về thẻ hoặc ví trong 3–7 ngày làm việc kể từ khi hủy thành công."}]},{"block":"cta-band","image":"travel-hero/hero-02.webp","eyebrow":"Ưu đãi thành viên","title":"Giảm thêm 10% cho đêm đầu tiên","text":"Đăng nhập để thấy giá thành viên ở hơn 600 chỗ nghỉ, áp dụng đến hết 31/12/2026.","actions":[{"label":"Xem ưu đãi","href":"ho-deals","primary":true},{"label":"Đặt phòng của tôi","href":"ho-bookings"}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

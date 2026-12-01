@@ -57,4 +57,17 @@ export const mediaBlocks = [
     block: z.literal('me-venue'), title: text, address: text, description: text, image: text,
     amenities: z.array(z.strictObject({ title: text, description: text })).min(1), action,
   }),
+  // Cinema (cn-): films now showing with poster, synopsis and today's times; a plain price list.
+  z.strictObject({
+    block: z.literal('cn-films'), title: text, description: text.optional(), checkout: id, soldOut: id,
+    items: z.array(z.strictObject({
+      title: text, image: text, meta: text, synopsis: text, credit: text.optional(), tag: text.optional(), day: text,
+      shows: z.array(z.strictObject({ id, time: text, soldOut: z.boolean().optional() })).min(1).max(6),
+    })).min(1).max(6),
+  }),
+  z.strictObject({
+    block: z.literal('cn-prices'), title: text, description: text.optional(),
+    groups: z.array(z.strictObject({ title: text, rows: z.array(z.strictObject({ label: text, note: text.optional(), price: text })).min(1).max(6) })).min(1).max(3),
+    note: text.optional(),
+  }),
 ];

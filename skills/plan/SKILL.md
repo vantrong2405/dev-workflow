@@ -33,9 +33,8 @@ plan `Source: self-analyzed (no upstream spec/clarify)`.
 Create the implementation plan from the available scope and record its provenance.
 Fill `templates/04-plan.md` for the ticket.
 Each task must map to AC/claim, target repo/path, DoD, and test command.
-When the spec has a `Vibe business flow` section, include `templates/vibe/plan.md` as an
-appendix. Use the same flow and acceptance IDs, and link the current diagram revision and
-approved mockup manifest for the linked screens. Keep the mapping current on revisions.
+For a Vibe implementation or when the spec has a `Vibe business flow` section, include `templates/vibe/plan.md` as an
+appendix. Use the same flow and acceptance IDs, and link any required diagram and bind the approved mockup using the appendix fields; for a nonvisual slice record its rationale. Keep the mapping current on revisions.
 Keep `- **Review protocol:** redteam-v2` on every new or revised plan. Track task
 progress in `05-impl-log.md` so the reviewed plan stays stable.
 

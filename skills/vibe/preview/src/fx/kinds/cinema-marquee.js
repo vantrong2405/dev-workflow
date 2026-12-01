@@ -128,13 +128,13 @@ export default {
       resize(width, height) {
         const aspect = width / height;
         const narrow = width < 730;
-        centerX = narrow ? Math.min(0.17, aspect * 0.2) : aspect * 1.43;
+        centerX = narrow ? Math.min(0.17, aspect * 0.2) : aspect * -1.34;
         centerY = narrow ? 1.05 : 0.1;
         card.scale.setScalar(narrow ? Math.min(0.65, aspect * 0.64) : 0.89);
       },
       update(time) {
-        card.position.set(centerX, centerY + Math.sin(time * 0.53) * 0.12, 0);
-        card.rotation.set(-0.14 + Math.sin(time * 0.4) * 0.05 + pointer.y * 0.08, -0.29 + Math.cos(time * 0.39) * 0.13 + pointer.x * 0.1, -0.14 + Math.sin(time * 0.31) * 0.05);
+        card.position.set(centerX, centerY + Math.sin(time * 0.53) * 0.035, 0);
+        card.rotation.set(-0.04 + pointer.y * 0.02, 0.12 + pointer.x * 0.03, 0);
         animateLights(time);
       },
     };

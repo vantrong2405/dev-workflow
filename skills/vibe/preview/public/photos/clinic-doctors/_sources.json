@@ -1,0 +1,42 @@
+[
+ {
+  "file": "clinic-doctors/dr-dung.webp",
+  "set": "clinic-doctors",
+  "pexels": 15641079,
+  "url": "https://www.pexels.com/photo/15641079/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "clinic-doctors/dr-an.webp",
+  "set": "clinic-doctors",
+  "pexels": 14438788,
+  "url": "https://www.pexels.com/photo/14438788/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "clinic-doctors/dr-nhi.webp",
+  "set": "clinic-doctors",
+  "pexels": 8376309,
+  "url": "https://www.pexels.com/photo/8376309/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "clinic-doctors/team.webp",
+  "set": "clinic-doctors",
+  "pexels": 14438789,
+  "url": "https://www.pexels.com/photo/14438789/",
+  "w": 640,
+  "h": 960
+ },
+ {
+  "file": "clinic-doctors/dr-ha.webp",
+  "set": "clinic-doctors",
+  "pexels": 4173251,
+  "url": "https://www.pexels.com/photo/4173251/",
+  "w": 640,
+  "h": 427
+ }
+]

@@ -49,93 +49,89 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <header class="screen-heading">
-          <div>
+        <section class="fitness-classpage">
+          <img class="pic-img fitness-class-photo" data-photo="gym-class/coach-02.webp" alt="" loading="eager" decoding="async" src="assets/photos/gym-class/coach-02.webp" data-bind="$.blocks.0.image">
+          <div class="fitness-class-copy">
+            <p class="fitness-kicker" data-bind="$.blocks.0.discipline">STRENGTH
+            </p>
             <h1 data-bind="$.blocks.0.title">Sức mạnh nền tảng
             </h1>
-            <p data-bind="$.blocks.0.description">Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn.
+            <p class="fitness-lead" data-bind="$.blocks.0.description">Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn. Bốn bài chính mỗi buổi, HLV chỉnh động tác và gợi ý mức tạ cho từng người.
             </p>
-          </div>
-        </header>
-      </div>
-      <div data-block="blocks.1" style="display: contents;">
-        <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-2 py-4 shadow-none">
-          <div class="panel-head px-4">
-            <div class="panel-title">
+            <dl class="fitness-facts" data-each="$.blocks.0.facts">
+              <div data-item="">
+                <dt data-bind="label">Giờ tập
+                </dt>
+                <dd data-bind="value">07/12 · 06:30 · 45 phút
+                </dd>
+              </div>
+              <div data-item="">
+                <dt data-bind="label">Địa điểm
+                </dt>
+                <dd data-bind="value">Studio chính · Khu tạ
+                </dd>
+              </div>
+              <div data-item="">
+                <dt data-bind="label">Huấn luyện viên
+                </dt>
+                <dd data-bind="value">HLV Gia Hân
+                </dd>
+              </div>
+              <div data-item="">
+                <dt data-bind="label">Cấp độ
+                </dt>
+                <dd data-bind="value">Từ cơ bản
+                </dd>
+              </div>
+              <div data-item="">
+                <dt data-bind="label">Chỗ trống
+                </dt>
+                <dd data-bind="value">4 / 12
+                </dd>
+              </div>
+              <div data-item="">
+                <dt data-bind="label">Mang theo
+                </dt>
+                <dd data-bind="value">Giày đế bằng, khăn
+                </dd>
+              </div>
+            </dl>
+            <div class="fitness-coachcard">
+              <img class="pic-img " data-photo="gym-coach/c10.webp" alt="" loading="lazy" decoding="async" src="assets/photos/gym-coach/c10.webp" data-bind="$.blocks.0.coach.image">
               <div>
-                <h3 data-bind="$.blocks.1.title">Chi tiết buổi tập
-                </h3>
+                <small data-bind="$.blocks.0.coach.role">Sức mạnh
+                </small>
+                <strong data-bind="$.blocks.0.coach.name">HLV Gia Hân
+                </strong>
+                <p data-bind="$.blocks.0.coach.bio">Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần.
+                </p>
               </div>
             </div>
-          </div>
-          <dl class="detail-fields px-4" data-each="$.blocks.1.items">
-            <div data-item="">
-              <dt data-bind="label">Giờ tập
-              </dt>
-              <dd data-bind="value">07/12 · 06:30 · 45 phút
-              </dd>
-            </div>
-            <div data-item="">
-              <dt data-bind="label">Địa điểm
-              </dt>
-              <dd data-bind="value">Studio chính · Khu tạ
-              </dd>
-            </div>
-            <div data-item="">
-              <dt data-bind="label">Huấn luyện viên
-              </dt>
-              <dd data-bind="value">HLV Gia Hân
-              </dd>
-            </div>
-            <div data-item="">
-              <dt data-bind="label">Cấp độ
-              </dt>
-              <dd data-bind="value">Từ cơ bản
-              </dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-      <div data-block="blocks.2" style="display: contents;">
-        <section class="care-notice">
-          <span class="care-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true">
-              <path d="M8 2v3">
+            <div class="fitness-actions">
+              <a class="care-action" data-primary="" href="gym-strength-confirmed.html">
+                <span data-bind="$.blocks.0.primary.label">Giữ chỗ buổi này
+                </span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+                  <path d="M5 12h14">
+                </path>
+                <path d="m12 5 7 7-7 7">
+              </path>
+            </svg>
+          </a>
+          <a class="care-action" href="gym-schedule.html">
+            <span data-bind="$.blocks.0.secondary.label">Lịch cả tuần
+            </span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+              <path d="M5 12h14">
             </path>
-            <path d="M16 2v3">
+            <path d="m12 5 7 7-7 7">
           </path>
-          <rect x="3" y="3" width="18" height="18" rx="2">
-        </rect>
-        <path d="M3 9h18">
-      </path>
-      <path d="M8 13h.01">
-    </path>
-    <path d="M12 13h.01">
-  </path>
-  <path d="M16 13h.01">
-</path>
-<path d="M8 17h.01">
-</path>
-<path d="M12 17h.01">
-</path>
-<path d="M16 17h.01">
-</path>
-</svg>
-</span>
-<h2 data-bind="$.blocks.2.title">Giữ chỗ buổi tập
-</h2>
-<p data-bind="$.blocks.2.description">Xem bước xác nhận với thông tin lớp vừa chọn.
-</p>
-<a class="care-action" href="gym-strength-confirmed.html">
-  <span data-bind="$.blocks.2.action.label">Xem xác nhận
-  </span>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
-    <path d="M5 12h14">
-  </path>
-  <path d="m12 5 7 7-7 7">
-</path>
-</svg>
-</a>
+        </svg>
+      </a>
+    </div>
+    <p class="fitness-note" data-bind="$.blocks.0.note">Lần đầu tập tạ? Báo HLV khi vào lớp để được hướng dẫn mức tạ khởi điểm.
+    </p>
+  </div>
 </section>
 </div>
 </div>
@@ -388,8 +384,8 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Lực Studio","blocks":[{"block":"heading","title":"Sức mạnh nền tảng","description":"Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn."},{"block":"kv","title":"Chi tiết buổi tập","items":[{"label":"Giờ tập","value":"07/12 · 06:30 · 45 phút"},{"label":"Địa điểm","value":"Studio chính · Khu tạ"},{"label":"Huấn luyện viên","value":"HLV Gia Hân"},{"label":"Cấp độ","value":"Từ cơ bản"}]},{"block":"care-notice","title":"Giữ chỗ buổi tập","description":"Xem bước xác nhận với thông tin lớp vừa chọn.","icon":"CalendarDays","action":{"label":"Xem xác nhận","href":"gym-strength-confirmed"}}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald" selected>Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Lực Studio","blocks":[{"block":"fitness-class","image":"gym-class/coach-02.webp","discipline":"STRENGTH","title":"Sức mạnh nền tảng","description":"Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn. Bốn bài chính mỗi buổi, HLV chỉnh động tác và gợi ý mức tạ cho từng người.","facts":[{"label":"Giờ tập","value":"07/12 · 06:30 · 45 phút"},{"label":"Địa điểm","value":"Studio chính · Khu tạ"},{"label":"Huấn luyện viên","value":"HLV Gia Hân"},{"label":"Cấp độ","value":"Từ cơ bản"},{"label":"Chỗ trống","value":"4 / 12"},{"label":"Mang theo","value":"Giày đế bằng, khăn"}],"coach":{"name":"HLV Gia Hân","role":"Sức mạnh","image":"gym-coach/c10.webp","bio":"Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần."},"note":"Lần đầu tập tạ? Báo HLV khi vào lớp để được hướng dẫn mức tạ khởi điểm.","primary":{"label":"Giữ chỗ buổi này","href":"gym-strength-confirmed"},"secondary":{"label":"Lịch cả tuần","href":"gym-schedule"}}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald" selected>Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
 </body>

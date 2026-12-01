@@ -2,6 +2,8 @@
 
 [English](USER-GUIDE.md) · [Tiếng Việt](USER-GUIDE.vi.md) · **日本語**
 
+Quick（`--quick`）では対象を絞って検証し、会話で結果を報告します。小さな独立した P2 の変更には自動で Quick を選びます。以下は Standard（`--standard`）と Strict（`--strict`）の手順です。P0 とリリース準備には Strict と独立レビューが必要です。
+
 ## タスクを始める
 
 [インストール](INSTALL.md)後、対象リポジトリを開き、`/ak` に依頼を渡すか、

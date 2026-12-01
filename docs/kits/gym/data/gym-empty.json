@@ -10,6 +10,82 @@
         "label": "Tìm lớp tập",
         "href": "gym-schedule"
       }
+    },
+    {
+      "block": "fitness-schedule",
+      "title": "Còn chỗ hôm nay",
+      "description": "Thứ Hai, 07/12",
+      "action": {
+        "label": "Xem cả tuần",
+        "href": "gym-schedule"
+      },
+      "items": [
+        {
+          "time": "06:30",
+          "duration": "45 phút",
+          "title": "Sức mạnh nền tảng",
+          "discipline": "STRENGTH",
+          "coach": "HLV Gia Hân",
+          "availability": "Còn 4 chỗ",
+          "image": "gym-coach/c10.webp",
+          "href": "gym-strength",
+          "room": "Khu tạ"
+        },
+        {
+          "time": "12:15",
+          "duration": "35 phút",
+          "title": "Cardio theo nhịp",
+          "discipline": "CONDITIONING",
+          "coach": "HLV Minh Quân",
+          "availability": "Còn 6 chỗ",
+          "image": "gym-coach/c2.webp",
+          "href": "gym-cardio",
+          "room": "Studio 2"
+        },
+        {
+          "time": "18:30",
+          "duration": "50 phút",
+          "title": "Giãn cơ và phục hồi",
+          "discipline": "MOBILITY",
+          "coach": "HLV Bảo Linh",
+          "availability": "Còn 3 chỗ",
+          "image": "gym-coach/c5.webp",
+          "href": "gym-mobility",
+          "room": "Studio 3"
+        }
+      ]
+    },
+    {
+      "block": "fitness-visit",
+      "title": "Ghé Lực Studio",
+      "description": "Cách Hồ Con Rùa 5 phút đi bộ. Buổi tập thử đầu tiên miễn phí.",
+      "map": "gym-map/luc-studio.webp",
+      "address": "142 Nguyễn Đình Chiểu, phường Xuân Hòa, TP. Hồ Chí Minh",
+      "hours": [
+        {
+          "day": "Thứ Hai – Thứ Sáu",
+          "time": "05:30 – 22:00"
+        },
+        {
+          "day": "Thứ Bảy",
+          "time": "06:30 – 20:00"
+        },
+        {
+          "day": "Chủ nhật",
+          "time": "07:00 – 18:00"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Hotline",
+          "value": "028 3930 1424"
+        },
+        {
+          "label": "Gửi xe",
+          "value": "Xe máy miễn phí, tầng hầm B1"
+        }
+      ],
+      "note": "Mang giày sạch và khăn riêng. Tủ khóa dùng trong ngày, không cần mang ổ khóa."
     }
   ]
 }

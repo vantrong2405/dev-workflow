@@ -140,12 +140,9 @@
     {
       "block": "banner",
       "tone": "accent",
-      "icon": "ShieldCheck",
-      "title": "Thông tin thẻ được mã hóa",
-      "description": "Mây Stay không lưu số thẻ. Giao dịch được xác thực trực tiếp với ngân hàng phát hành.",
-      "effect": {
-        "kind": "ui-lock"
-      }
+      "icon": "Info",
+      "title": "Kiểm tra lại trước khi thanh toán",
+      "description": "Kiểm tra ngày nhận phòng, trả phòng và chính sách hủy trước khi thanh toán."
     }
   ]
 }

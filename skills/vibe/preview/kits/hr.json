@@ -100,10 +100,7 @@
                 "value": "248",
                 "badge": "+12 so với quý trước",
                 "icon": "Users",
-                "hue": "green",
-                "effect": {
-                  "kind": "team-network"
-                }
+                "hue": "green"
               },
               {
                 "label": "Nhân viên mới",
@@ -298,37 +295,295 @@
                 ]
               },
               {
-                "block": "fx-panel",
-                "kind": "ui-donut",
+                "block": "pj-split",
                 "title": "Loại hợp đồng",
-                "description": "Tháng 11",
-                "height": 230,
-                "config": {
-                  "values": [
-                    62,
-                    28,
-                    7,
-                    3
-                  ],
-                  "center": "248",
-                  "caption": "nhân sự"
-                },
-                "legend": [
+                "description": "Tháng 11 · toàn công ty",
+                "icon": "FileText",
+                "total": "248 người",
+                "segments": [
                   {
                     "label": "Không thời hạn",
-                    "value": "62%"
+                    "value": 154,
+                    "display": "154 · 62%",
+                    "hue": "green"
                   },
                   {
                     "label": "Có thời hạn",
-                    "value": "28%"
+                    "value": 69,
+                    "display": "69 · 28%",
+                    "hue": "blue"
                   },
                   {
                     "label": "Thử việc",
-                    "value": "7%"
+                    "value": 17,
+                    "display": "17 · 7%",
+                    "hue": "amber"
                   },
                   {
                     "label": "Cộng tác viên",
-                    "value": "3%"
+                    "value": 8,
+                    "display": "8 · 3%",
+                    "hue": "violet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "hr-calendar",
+                "title": "Ai vắng mặt",
+                "description": "Phòng Kỹ thuật và Kinh doanh · 2 tuần tới",
+                "icon": "CalendarDays",
+                "range": "2 tuần",
+                "days": [
+                  {
+                    "label": "T2",
+                    "date": "23"
+                  },
+                  {
+                    "label": "T3",
+                    "date": "24"
+                  },
+                  {
+                    "label": "T4",
+                    "date": "25"
+                  },
+                  {
+                    "label": "T5",
+                    "date": "26"
+                  },
+                  {
+                    "label": "T6",
+                    "date": "27"
+                  },
+                  {
+                    "label": "T7",
+                    "date": "28",
+                    "weekend": true
+                  },
+                  {
+                    "label": "CN",
+                    "date": "29",
+                    "weekend": true
+                  },
+                  {
+                    "label": "T2",
+                    "date": "30"
+                  },
+                  {
+                    "label": "T3",
+                    "date": "1"
+                  },
+                  {
+                    "label": "T4",
+                    "date": "2"
+                  },
+                  {
+                    "label": "T5",
+                    "date": "3"
+                  },
+                  {
+                    "label": "T6",
+                    "date": "4"
+                  },
+                  {
+                    "label": "T7",
+                    "date": "5",
+                    "weekend": true
+                  },
+                  {
+                    "label": "CN",
+                    "date": "6",
+                    "weekend": true
+                  }
+                ],
+                "today": 4,
+                "legend": [
+                  {
+                    "label": "Nghỉ phép",
+                    "kind": "leave"
+                  },
+                  {
+                    "label": "Nghỉ ốm",
+                    "kind": "sick"
+                  },
+                  {
+                    "label": "Làm từ xa",
+                    "kind": "wfh"
+                  }
+                ],
+                "rows": [
+                  {
+                    "name": "Trần Minh Khoa",
+                    "initials": "MK",
+                    "hue": "blue",
+                    "cells": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "leave",
+                      "leave",
+                      "leave",
+                      "",
+                      "",
+                      ""
+                    ]
+                  },
+                  {
+                    "name": "Lê Thu Trang",
+                    "initials": "TT",
+                    "hue": "green",
+                    "cells": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  },
+                  {
+                    "name": "Võ Ngọc Anh",
+                    "initials": "NA",
+                    "hue": "red",
+                    "cells": [
+                      "sick",
+                      "sick",
+                      "sick",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  },
+                  {
+                    "name": "Bùi Thanh Tùng",
+                    "initials": "TT",
+                    "hue": "blue",
+                    "cells": [
+                      "",
+                      "wfh",
+                      "wfh",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "wfh",
+                      "wfh",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  },
+                  {
+                    "name": "Hoàng Mai Phương",
+                    "initials": "MP",
+                    "hue": "violet",
+                    "cells": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "leave",
+                      "leave",
+                      "leave"
+                    ]
+                  },
+                  {
+                    "name": "Đặng Gia Hân",
+                    "initials": "GH",
+                    "hue": "violet",
+                    "cells": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "leave",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  }
+                ]
+              },
+              {
+                "block": "hr-people",
+                "variant": "list",
+                "title": "Sắp hết thử việc",
+                "icon": "Hourglass",
+                "link": "Xem tất cả 5",
+                "items": [
+                  {
+                    "name": "Phạm Quốc Bảo",
+                    "initials": "QB",
+                    "hue": "amber",
+                    "role": "Chuyên viên Marketing",
+                    "dept": "Marketing",
+                    "note": "Đánh giá · 01/12",
+                    "noteIcon": "CalendarClock",
+                    "statusTone": "warning",
+                    "href": "hr-profile"
+                  },
+                  {
+                    "name": "Lý Bảo Ngọc",
+                    "initials": "BN",
+                    "hue": "violet",
+                    "role": "Chuyên viên tuyển dụng",
+                    "dept": "Nhân sự",
+                    "note": "Đánh giá · 15/12",
+                    "noteIcon": "CalendarClock",
+                    "statusTone": "accent",
+                    "href": "hr-profile"
+                  },
+                  {
+                    "name": "Đỗ Văn Hiếu",
+                    "initials": "VH",
+                    "hue": "blue",
+                    "role": "Kỹ sư kiểm thử",
+                    "dept": "Kỹ thuật",
+                    "note": "Đánh giá · 02/01",
+                    "noteIcon": "CalendarClock",
+                    "statusTone": "accent",
+                    "href": "hr-profile"
                   }
                 ]
               }
@@ -339,7 +594,7 @@
     },
     {
       "id": "hr-directory",
-      "label": "Danh bạ nhân sự",
+      "label": "Con người / Danh bạ nhân sự",
       "template": "page",
       "variant": "default",
       "scene": "default",
@@ -532,7 +787,7 @@
     },
     {
       "id": "hr-grid",
-      "label": "Danh bạ dạng lưới",
+      "label": "Con người / Danh bạ nhân sự",
       "template": "page",
       "variant": "default",
       "scene": "default",
@@ -546,7 +801,7 @@
           {
             "block": "heading",
             "title": "Danh bạ nhân sự",
-            "description": "Xem dạng lưới, lọc theo phòng ban",
+            "description": "248 người · 3 văn phòng · xem dạng lưới",
             "actions": [
               {
                 "label": "Xuất danh sách",
@@ -680,6 +935,34 @@
                 "statusTone": "success",
                 "href": "hr-profile",
                 "email": "long.nd@nhanhoa.vn"
+              },
+              {
+                "name": "Lý Bảo Ngọc",
+                "initials": "BN",
+                "hue": "violet",
+                "role": "Chuyên viên tuyển dụng",
+                "dept": "Nhân sự",
+                "code": "NV-0207",
+                "place": "Hà Nội",
+                "since": "15/10/2026",
+                "status": "Thử việc",
+                "statusTone": "warning",
+                "href": "hr-profile",
+                "email": "ngoc.lb@nhanhoa.vn"
+              },
+              {
+                "name": "Đỗ Văn Hiếu",
+                "initials": "VH",
+                "hue": "blue",
+                "role": "Kỹ sư kiểm thử",
+                "dept": "Kỹ thuật",
+                "code": "NV-0210",
+                "place": "Đà Nẵng",
+                "since": "02/11/2026",
+                "status": "Thử việc",
+                "statusTone": "warning",
+                "href": "hr-profile",
+                "email": "hieu.dv@nhanhoa.vn"
               }
             ]
           }
@@ -928,7 +1211,7 @@
     },
     {
       "id": "hr-leave",
-      "label": "Nghỉ phép",
+      "label": "Vận hành / Nghỉ phép",
       "template": "page",
       "variant": "default",
       "scene": "default",
@@ -941,8 +1224,8 @@
         "blocks": [
           {
             "block": "heading",
-            "title": "Đơn nghỉ phép",
-            "description": "Phòng Kỹ thuật và Kinh doanh · 14 đơn trong tháng",
+            "title": "Nghỉ phép",
+            "description": "Đơn nghỉ phép · Phòng Kỹ thuật và Kinh doanh · 14 đơn trong tháng",
             "actions": [
               {
                 "label": "Chính sách phép",
@@ -1303,7 +1586,7 @@
     },
     {
       "id": "hr-attendance",
-      "label": "Chấm công",
+      "label": "Vận hành / Chấm công",
       "template": "page",
       "variant": "default",
       "scene": "default",
@@ -1316,8 +1599,8 @@
         "blocks": [
           {
             "block": "heading",
-            "title": "Bảng chấm công",
-            "description": "Tuần 23/11 – 29/11/2026 · Phòng Kỹ thuật, Kinh doanh, Marketing",
+            "title": "Chấm công",
+            "description": "Bảng chấm công · Tuần 23/11 – 29/11/2026 · Phòng Kỹ thuật, Kinh doanh, Marketing",
             "actions": [
               {
                 "label": "Xuất bảng công",
@@ -1696,7 +1979,7 @@
     },
     {
       "id": "hr-payroll",
-      "label": "Kỳ lương",
+      "label": "Lương / Kỳ lương tháng 11/2026",
       "template": "page",
       "variant": "default",
       "scene": "default",
@@ -1721,10 +2004,7 @@
                 "label": "Duyệt bảng lương",
                 "icon": "Check"
               }
-            ],
-            "effect": {
-              "kind": "ui-lock"
-            }
+            ]
           },
           {
             "block": "steps",
@@ -1870,13 +2150,94 @@
                 "cta": "Duyệt và chuyển kế toán"
               }
             ]
+          },
+          {
+            "block": "row",
+            "widths": "2:1",
+            "children": [
+              {
+                "block": "pj-split",
+                "title": "Quỹ lương gộp theo phòng ban",
+                "description": "Tháng 11/2026 · 248 người",
+                "icon": "Building",
+                "total": "4,92 tỷ ₫",
+                "segments": [
+                  {
+                    "label": "Kỹ thuật · 86 người",
+                    "value": 2050,
+                    "display": "2,05 tỷ ₫",
+                    "hue": "green"
+                  },
+                  {
+                    "label": "Kinh doanh · 58 người",
+                    "value": 1120,
+                    "display": "1,12 tỷ ₫",
+                    "hue": "blue"
+                  },
+                  {
+                    "label": "Vận hành · 42 người",
+                    "value": 740,
+                    "display": "0,74 tỷ ₫",
+                    "hue": "amber"
+                  },
+                  {
+                    "label": "Khối khác · 62 người",
+                    "value": 1010,
+                    "display": "1,01 tỷ ₫",
+                    "hue": "violet"
+                  }
+                ]
+              },
+              {
+                "block": "hr-people",
+                "variant": "list",
+                "title": "3 phiếu cần kiểm tra",
+                "icon": "Flag",
+                "link": "Mở từng phiếu",
+                "items": [
+                  {
+                    "name": "Phạm Quốc Bảo",
+                    "initials": "QB",
+                    "hue": "amber",
+                    "role": "Chuyên viên Marketing",
+                    "dept": "Marketing",
+                    "note": "Thiếu mã số thuế",
+                    "noteIcon": "Flag",
+                    "statusTone": "warning",
+                    "href": "hr-profile"
+                  },
+                  {
+                    "name": "Ngô Đức Long",
+                    "initials": "ĐL",
+                    "hue": "green",
+                    "role": "Nhân viên Kinh doanh",
+                    "dept": "Kinh doanh",
+                    "note": "OT +6 giờ",
+                    "noteIcon": "Zap",
+                    "statusTone": "warning",
+                    "href": "hr-profile"
+                  },
+                  {
+                    "name": "Đỗ Văn Hiếu",
+                    "initials": "VH",
+                    "hue": "blue",
+                    "role": "Kỹ sư kiểm thử",
+                    "dept": "Kỹ thuật",
+                    "note": "OT +2 giờ",
+                    "noteIcon": "Zap",
+                    "statusTone": "warning",
+                    "href": "hr-profile"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
     },
     {
       "id": "hr-recruiting",
-      "label": "Tuyển dụng",
+      "label": "Con người / Tuyển dụng",
       "template": "page",
       "variant": "default",
       "scene": "default",
@@ -2089,7 +2450,7 @@
     },
     {
       "id": "hr-org",
-      "label": "Sơ đồ tổ chức",
+      "label": "Con người / Sơ đồ tổ chức",
       "template": "page",
       "variant": "default",
       "scene": "default",
@@ -2114,10 +2475,7 @@
                 "label": "Chỉnh sửa cơ cấu",
                 "icon": "Pencil"
               }
-            ],
-            "effect": {
-              "kind": "team-network"
-            }
+            ]
           },
           {
             "block": "hr-orgchart",
@@ -2253,13 +2611,67 @@
                 }
               ]
             }
+          },
+          {
+            "block": "table",
+            "title": "Khối và phòng ban",
+            "icon": "Building",
+            "hue": "green",
+            "columns": [
+              "Khối",
+              "Phụ trách",
+              "Nhân sự",
+              "Vị trí mở",
+              "Văn phòng",
+              "Trạng thái"
+            ],
+            "statusColumn": 5,
+            "statusTones": {
+              "Đủ biên chế": "success",
+              "Đang tuyển": "warning",
+              "Tái cơ cấu": "accent"
+            },
+            "rows": [
+              [
+                "Công nghệ",
+                "Lê Thanh Sơn",
+                "94",
+                "5",
+                "Hà Nội · Đà Nẵng",
+                "Đang tuyển"
+              ],
+              [
+                "Kinh doanh",
+                "Võ Thị Mai",
+                "100",
+                "2",
+                "Hà Nội · TP. Hồ Chí Minh",
+                "Đang tuyển"
+              ],
+              [
+                "Tài chính",
+                "Đặng Quốc Huy",
+                "28",
+                "1",
+                "Hà Nội",
+                "Đang tuyển"
+              ],
+              [
+                "Nhân sự",
+                "Trần Ngọc Diệp",
+                "26",
+                "1",
+                "Hà Nội",
+                "Đang tuyển"
+              ]
+            ]
           }
         ]
       }
     },
     {
       "id": "hr-empty",
-      "label": "Hộp duyệt trống",
+      "label": "Vận hành / Nghỉ phép",
       "template": "page",
       "variant": "default",
       "scene": "default",
@@ -2272,8 +2684,8 @@
         "blocks": [
           {
             "block": "heading",
-            "title": "Đơn nghỉ phép",
-            "description": "Phòng Kỹ thuật · tháng 11/2026",
+            "title": "Nghỉ phép",
+            "description": "Đơn nghỉ phép · Phòng Kỹ thuật · tháng 11/2026",
             "actions": [
               {
                 "label": "Tạo đơn thay",
@@ -2296,10 +2708,7 @@
             "icon": "ClipboardCheck",
             "title": "Không còn yêu cầu nào chờ bạn duyệt",
             "description": "Tất cả đơn nghỉ phép, tăng ca và điều chỉnh công đã được xử lý. Khi nhân viên gửi đơn mới, bạn sẽ nhận thông báo và đơn xuất hiện ở đây.",
-            "action": "Xem đơn đã xử lý",
-            "effect": {
-              "kind": "ui-success"
-            }
+            "action": "Xem đơn đã xử lý"
           },
           {
             "block": "hr-balances",

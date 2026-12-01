@@ -2,47 +2,27 @@
   "app": "Ăn Là Mê",
   "blocks": [
     {
-      "block": "carousel",
-      "slides": [
+      "block": "photo-hero",
+      "image": "food-table/spread-03.webp",
+      "eyebrow": "Bữa trưa văn phòng · Freeship đơn từ 99.000₫",
+      "title": "Cơm trưa nóng hổi, giao tận bàn trong 20 phút",
+      "description": "1.200 quán quanh Quận 1 đang nhận đơn. Nhập EMLAN30 để giảm 30.000₫ cho đơn đầu tiên.",
+      "fields": [
         {
-          "eyebrow": "Bữa trưa văn phòng",
-          "title": "Freeship mọi đơn từ 99k",
-          "description": "Chọn món nóng hổi, giao tận bàn trong 20 phút. Nhập EMLAN30 giảm thêm 30k.",
-          "cta": "Đặt ngay",
-          "image": "banner-delivery/banner-delivery-01.webp",
-          "tone": "warning",
-          "href": "fd-restaurant",
-          "effect": {
-            "kind": "steam-bowl"
-          }
+          "label": "Giao đến",
+          "value": "12 Lê Lợi, Quận 1"
         },
         {
-          "title": "Trà sữa mua 1 tặng 1",
-          "image": "bubble-tea/bubble-tea-05.webp",
-          "tone": "chart"
+          "label": "Thời gian",
+          "value": "Giao ngay · 20–30 phút"
         },
         {
-          "title": "Pizza giảm 30k",
-          "image": "pizza/pizza-04.webp",
-          "tone": "accent"
+          "label": "Bạn thèm gì",
+          "value": "Bún chả, phở, cơm tấm…"
         }
       ],
-      "side": [
-        {
-          "title": "Mã giảm 30.000₫",
-          "subtitle": "Cho đơn đầu tiên",
-          "image": "fried-chicken/fried-chicken-04.webp",
-          "tone": "accent",
-          "href": "fd-promos"
-        },
-        {
-          "title": "Giao nhanh 15 phút",
-          "subtitle": "Quán trong bán kính 1 km",
-          "image": "banner-delivery/banner-delivery-02.webp",
-          "tone": "success",
-          "href": "fd-search"
-        }
-      ]
+      "cta": "Tìm món",
+      "height": 540
     },
     {
       "block": "category-grid",
@@ -260,56 +240,6 @@
       ]
     },
     {
-      "block": "fd-collections",
-      "title": "Bộ sưu tập thèm ăn",
-      "items": [
-        {
-          "title": "Bữa sáng no nê",
-          "subtitle": "24 quán",
-          "tone": "warning",
-          "images": [
-            "banh-mi/banh-mi-04.webp",
-            "coffee/coffee-01.webp",
-            "banh-mi/banh-mi-03.webp"
-          ],
-          "href": "fd-search"
-        },
-        {
-          "title": "Cơm trưa dưới 60k",
-          "subtitle": "48 quán",
-          "tone": "accent",
-          "images": [
-            "com-tam/com-tam-02.webp",
-            "com-tam/com-tam-03.webp",
-            "com-tam/com-tam-04.webp"
-          ],
-          "href": "fd-search"
-        },
-        {
-          "title": "Đêm muộn vẫn mở",
-          "subtitle": "17 quán",
-          "tone": "chart",
-          "images": [
-            "lau/lau-03.webp",
-            "goi-cuon/goi-cuon-02.webp",
-            "pho/pho-02.webp"
-          ],
-          "href": "fd-search"
-        },
-        {
-          "title": "Ăn chay thanh đạm",
-          "subtitle": "12 quán",
-          "tone": "success",
-          "images": [
-            "salad/salad-03.webp",
-            "salad/salad-02.webp",
-            "salad/salad-04.webp"
-          ],
-          "href": "fd-search"
-        }
-      ]
-    },
-    {
       "block": "fd-popular",
       "title": "Món được đặt nhiều tuần này",
       "link": "Xem thêm",
@@ -396,6 +326,123 @@
           "sold": "Đã bán 1,5k",
           "rating": 4.8,
           "href": "fd-dish"
+        }
+      ]
+    },
+    {
+      "block": "fd-collections",
+      "title": "Bộ sưu tập thèm ăn",
+      "items": [
+        {
+          "title": "Bữa sáng no nê",
+          "subtitle": "24 quán",
+          "tone": "warning",
+          "images": [
+            "banh-mi/banh-mi-04.webp",
+            "coffee/coffee-01.webp",
+            "banh-mi/banh-mi-03.webp"
+          ],
+          "href": "fd-search"
+        },
+        {
+          "title": "Cơm trưa dưới 60k",
+          "subtitle": "48 quán",
+          "tone": "accent",
+          "images": [
+            "com-tam/com-tam-02.webp",
+            "com-tam/com-tam-03.webp",
+            "com-tam/com-tam-04.webp"
+          ],
+          "href": "fd-search"
+        },
+        {
+          "title": "Đêm muộn vẫn mở",
+          "subtitle": "17 quán",
+          "tone": "chart",
+          "images": [
+            "lau/lau-03.webp",
+            "goi-cuon/goi-cuon-02.webp",
+            "pho/pho-02.webp"
+          ],
+          "href": "fd-search"
+        },
+        {
+          "title": "Ăn chay thanh đạm",
+          "subtitle": "12 quán",
+          "tone": "success",
+          "images": [
+            "salad/salad-03.webp",
+            "salad/salad-02.webp",
+            "salad/salad-04.webp"
+          ],
+          "href": "fd-search"
+        }
+      ]
+    },
+    {
+      "block": "split",
+      "image": "kitchen-chef/kitchen-chef-02.webp",
+      "images": [
+        "courier/courier-06.webp"
+      ],
+      "eyebrow": "Từ bếp đến cửa",
+      "title": "Món rời bếp là có tài xế chờ sẵn",
+      "text": "Ăn Là Mê báo đơn cho quán ngay khi bạn đặt và gọi tài xế gần nhất lúc món sắp xong, nên món đến tay bạn vẫn còn nóng.",
+      "bullets": [
+        "Theo dõi tài xế trên bản đồ từng phút",
+        "Phí giao hiện trước khi đặt, không đổi theo giờ cao điểm",
+        "Món thiếu hoặc sai được hoàn tiền trong mục Đơn hàng"
+      ],
+      "actions": [
+        {
+          "label": "Xem đơn đang giao",
+          "href": "fd-tracking"
+        }
+      ],
+      "stat": {
+        "value": "24 phút",
+        "label": "thời gian giao trung bình ở Quận 1"
+      },
+      "reverse": true
+    },
+    {
+      "block": "testimonials",
+      "title": "Thực khách nói gì",
+      "items": [
+        {
+          "quote": "Bún chả Hàng Than đến nơi chả vẫn còn xém cạnh, nước chấm để riêng không bị tràn. Trưa nào văn phòng cũng gọi.",
+          "name": "Minh An",
+          "role": "Nhân viên văn phòng · Quận 1",
+          "image": "face/woman-01.webp",
+          "rating": 5
+        },
+        {
+          "quote": "Phí giao hiện ngay từ đầu, tối mưa cũng không bị cộng thêm. Tài xế gọi trước khi tới cổng.",
+          "name": "Đức Huy",
+          "role": "Đặt tối · Quận 3",
+          "image": "face/man-02.webp",
+          "rating": 5
+        },
+        {
+          "quote": "Có lần thiếu một ly trà, mình báo trong ứng dụng và được hoàn 35.000₫ ngay hôm đó.",
+          "name": "Ngọc Trâm",
+          "role": "Đặt cho cả nhà · Bình Thạnh",
+          "image": "face/woman-10.webp",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "block": "cta-band",
+      "image": "kitchen-chef/kitchen-chef-01.webp",
+      "eyebrow": "Dành cho chủ quán",
+      "title": "Mở quán trên Ăn Là Mê, nhận đơn từ tuần sau",
+      "text": "Đăng thực đơn, chọn giờ mở cửa và nhận tiền về tài khoản mỗi ngày. Đội ngũ đến chụp ảnh món tại quán.",
+      "actions": [
+        {
+          "label": "Đăng ký mở quán",
+          "href": "fd-restaurant",
+          "primary": true
         }
       ]
     }

@@ -9,13 +9,52 @@
       "height": 260
     },
     {
-      "block": "care-notice",
-      "title": "Xác nhận giữ chỗ",
-      "description": "Lịch mẫu: Cardio theo nhịp, 12:15 ngày 07/12 tại Studio 2 · Tầng 1. Đây là bản xem trước.",
-      "icon": "CircleCheck",
-      "action": {
+      "block": "fitness-class",
+      "image": "gym-coach/c9.webp",
+      "discipline": "CONDITIONING",
+      "title": "Cardio theo nhịp",
+      "description": "Lịch mẫu. Đây là bản xem trước, chưa giữ chỗ thật.",
+      "facts": [
+        {
+          "label": "Giờ tập",
+          "value": "07/12 · 12:15 · 35 phút"
+        },
+        {
+          "label": "Địa điểm",
+          "value": "Studio 2 · Tầng 1"
+        },
+        {
+          "label": "Huấn luyện viên",
+          "value": "HLV Minh Quân"
+        },
+        {
+          "label": "Cấp độ",
+          "value": "Từ cơ bản"
+        },
+        {
+          "label": "Chỗ trống",
+          "value": "6 / 16"
+        },
+        {
+          "label": "Mang theo",
+          "value": "Bình nước, khăn"
+        }
+      ],
+      "coach": {
+        "name": "HLV Minh Quân",
+        "role": "Conditioning",
+        "image": "gym-coach/c2.webp",
+        "bio": "Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt."
+      },
+      "status": "Đã giữ chỗ · Mã LS-1215",
+      "note": "Đến sớm 10 phút để khởi động. Hủy miễn phí trước giờ học 2 tiếng.",
+      "primary": {
         "label": "Quay lại lịch lớp",
         "href": "gym-schedule"
+      },
+      "secondary": {
+        "label": "Lịch của tôi",
+        "href": "gym-empty"
       }
     }
   ]

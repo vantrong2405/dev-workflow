@@ -17,10 +17,11 @@ project locale and write to `04b-plan-review.md` from the matching template. Kee
 the template's field names, heading and status values for the checker. If the draft
 is missing, route to `:plan` and review it once it exists.
 
-For a plan with a `Vibe implementation mapping` section, read its referenced business
-diagrams, design record, mockup manifest and approvals. Use `templates/vibe/redteam.md` as the Vibe review
-appendix and record actual findings in the standard Counterexamples table. Verify that the
-current screen controls, business branches and runnable checks agree with each other.
+For a `Vibe implementation mapping`, check the referenced inputs applicable to the route.
+Use `templates/vibe/redteam.md` as prompts and keep each finding only in the standard
+Counterexamples table. Verify that approved screen states, ACs and runnable assertions agree.
+For design-only handoff, challenge the design and identify pending runtime checks; a handoff
+review grants no G4/build verdict.
 
 ## Review in opposition
 

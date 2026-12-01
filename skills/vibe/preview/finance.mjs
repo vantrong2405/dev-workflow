@@ -25,6 +25,8 @@ export const financeBlocks = [
   }),
   z.strictObject({
     block: z.literal('jars'), title: text.optional(), columns: z.union([z.literal(2), z.literal(3)]).optional(),
+    // list: dense budget rows (bar, spent / limit, % used) instead of ring tiles.
+    layout: z.enum(['rings', 'list']).optional(),
     items: z.array(z.strictObject({ label: text, icon, spent: z.number().min(0), limit: z.number().positive(), display: text, hint: text.optional(), hue })).min(2).max(9),
   }),
   z.strictObject({

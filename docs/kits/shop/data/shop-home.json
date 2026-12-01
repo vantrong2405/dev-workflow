@@ -11,10 +11,7 @@
           "cta": "Mua ngay",
           "image": "banner-sale/banner-sale-02.webp",
           "tone": "accent",
-          "href": "shop-flash",
-          "effect": {
-            "kind": "parcel-stack"
-          }
+          "href": "shop-flash"
         },
         {
           "title": "Sale 12.12",
@@ -242,6 +239,61 @@
       ]
     },
     {
+      "block": "photo-cards",
+      "eyebrow": "Chợ Xinh Mall",
+      "title": "Gian hàng chính hãng tuần này",
+      "description": "Hàng do thương hiệu bán trực tiếp, đổi trả trong 30 ngày.",
+      "link": {
+        "label": "Xem tất cả gian hàng",
+        "href": "shop-store"
+      },
+      "columns": 4,
+      "variant": "overlay",
+      "items": [
+        {
+          "image": "sneakers/sneakers-03.webp",
+          "title": "Sneaker Việt",
+          "text": "Giày chạy bộ, giày đi học · giảm đến 35%",
+          "tag": "Mall",
+          "href": "shop-store"
+        },
+        {
+          "image": "skincare/skincare-04.webp",
+          "title": "Mộc Lan Skincare",
+          "text": "Serum, kem chống nắng · quà tặng từ 299.000₫",
+          "tag": "Mall",
+          "href": "shop-store"
+        },
+        {
+          "image": "headphones/headphones-04.webp",
+          "title": "Tai Nghe Zone",
+          "text": "Tai nghe chống ồn · trả góp 0%",
+          "tag": "Mall",
+          "href": "shop-store"
+        },
+        {
+          "image": "furniture/furniture-04.webp",
+          "title": "Nhà Gỗ Nhỏ",
+          "text": "Ghế, sofa, đèn bàn · giao lắp tại Hà Nội và TP.HCM",
+          "tag": "Mall",
+          "href": "shop-store"
+        }
+      ]
+    },
+    {
+      "block": "logo-strip",
+      "title": "Hơn 1.200 thương hiệu đang bán trên Chợ Xinh Mall",
+      "items": [
+        "Áo Thun Store",
+        "Sneaker Việt",
+        "Mộc Lan",
+        "Tai Nghe Zone",
+        "Nhà Gỗ Nhỏ",
+        "Bếp Xinh",
+        "Gấu Bông Nhà Mây"
+      ]
+    },
+    {
       "block": "market-products",
       "title": "Gợi ý hôm nay",
       "columns": 6,
@@ -424,6 +476,33 @@
         }
       ],
       "more": "Xem thêm"
+    },
+    {
+      "block": "split",
+      "image": "banner-delivery/banner-delivery-02.webp",
+      "images": [
+        "banner-delivery/banner-delivery-03.webp"
+      ],
+      "eyebrow": "Giao nhanh 2h",
+      "title": "Đặt trước 16:00, nhận hàng trong buổi chiều",
+      "text": "Hàng có nhãn Giao nhanh 2h nằm sẵn ở kho nội thành Hà Nội, TP. Hồ Chí Minh và Đà Nẵng, shipper nhận đơn ngay khi bạn thanh toán.",
+      "bullets": [
+        "Miễn phí giao cho đơn từ 299.000₫",
+        "Theo dõi shipper trong mục Đơn mua",
+        "Đổi trả trong 30 ngày, shipper đến lấy tận nơi"
+      ],
+      "actions": [
+        {
+          "label": "Xem hàng giao nhanh",
+          "href": "shop-category",
+          "primary": true
+        }
+      ],
+      "stat": {
+        "value": "1 giờ 46 phút",
+        "label": "thời gian giao trung bình tháng 11/2026"
+      },
+      "reverse": true
     }
   ]
 }

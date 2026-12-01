@@ -19,7 +19,7 @@ export const siteBlocks = [
     align: z.enum(['left', 'center', 'bottom']).optional(),
     height: z.number().int().min(320).max(820).optional(),
     // A second photo framed on the right (a person, a product, a room) on wide screens.
-    inset: text.optional(),
+    inset: text.optional(), mascot: text.optional(),
   }),
   z.strictObject({
     block: z.literal('photo-cards'),

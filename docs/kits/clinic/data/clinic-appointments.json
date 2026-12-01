@@ -17,12 +17,44 @@
         {
           "block": "care-notice",
           "title": "Bạn chưa có lịch khám",
-          "description": "Lịch khám đã đặt sẽ xuất hiện ở đây.",
+          "description": "Sau khi đặt, lịch khám, mã check-in và hướng dẫn chuẩn bị sẽ hiện ở đây. Bạn cũng nhận tin nhắn nhắc lịch trước 1 ngày.",
           "icon": "CalendarDays",
           "action": {
             "label": "Tìm lịch khám",
             "href": "clinic-specialties"
           }
+        }
+      ]
+    },
+    {
+      "block": "care-specialties",
+      "title": "Gợi ý cho bạn",
+      "description": "Ba chuyên khoa còn nhiều giờ trống trong tuần này.",
+      "action": {
+        "label": "Xem đội ngũ",
+        "href": "clinic-team"
+      },
+      "items": [
+        {
+          "title": "Nội tổng quát",
+          "description": "Khám định kỳ, theo dõi huyết áp, tiểu đường và các bệnh mạn tính ở người lớn.",
+          "image": "clinic-place/bp-02.webp",
+          "meta": "250.000₫ · Thứ 2 đến thứ 7",
+          "href": "clinic-general"
+        },
+        {
+          "title": "Tim mạch",
+          "description": "Tư vấn sức khỏe tim mạch, đo điện tim, siêu âm tim và theo dõi huyết áp.",
+          "image": "clinic-place/ecg-01.webp",
+          "meta": "350.000₫ · Chiều thứ 3, thứ 5",
+          "href": "clinic-cardiology"
+        },
+        {
+          "title": "Nhi khoa",
+          "description": "Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng.",
+          "image": "clinic-place/pediatric-01.webp",
+          "meta": "250.000₫ · Sáng thứ 3, 5, 7",
+          "href": "clinic-pediatrics"
         }
       ]
     }

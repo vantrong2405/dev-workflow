@@ -1,0 +1,52 @@
+[
+  {
+    "task": "badges",
+    "parent_of": "4287bf2",
+    "request": "Fix both broken Hosts badge links in the Vietnamese and Japanese README files so they open the installation guide."
+  },
+  {
+    "task": "ci-permissions",
+    "parent_of": "4287bf2",
+    "request": "Set contents permission to read in the tests workflow and disable credential persistence for each checkout."
+  },
+  {
+    "task": "pr-checklist",
+    "parent_of": "4287bf2",
+    "request": "In the pull request template, describe its checklist as a summary and link to the full checklist in CONTRIBUTING.md."
+  },
+  {
+    "task": "bug-form",
+    "parent_of": "4287bf2",
+    "request": "In the bug report form ask reporters to redact secrets, tokens and PII and direct suspected vulnerabilities to SECURITY.md."
+  },
+  {
+    "task": "audit-install",
+    "parent_of": "a60933e",
+    "request": "Include the audit skill in the installer stage inventory and update displayed stage counts in install.sh to match."
+  },
+  {
+    "task": "feedback-table",
+    "parent_of": "d90e2aa",
+    "request": "Document the existing feedback command in the English README commands table and correct the number of live stage skills in that README."
+  },
+  {
+    "task": "stage-count",
+    "parent_of": "d3d192c",
+    "request": "Fix the three outdated expected skill counts in tests/install.sh to match the current number of installed live stage skills. Leave the installer unchanged."
+  },
+  {
+    "task": "optional-id",
+    "parent_of": "71ecd51",
+    "request": "Update the English README command table to reflect which commands accept an optional ticket ID and explain how to resume the derived ID."
+  },
+  {
+    "task": "fixture-language",
+    "parent_of": "baff1bd",
+    "request": "Translate the Vietnamese prose in the FIX-FAIL worklog spec and INDEX into English. Preserve the intended failing fixture."
+  },
+  {
+    "task": "adhoc-example",
+    "parent_of": "71ecd51",
+    "request": "Add an example in the English README showing how to start from a task description without a tracker ticket and use the generated ID in a later command."
+  }
+]

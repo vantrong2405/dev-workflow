@@ -15,10 +15,7 @@
           "label": "Chỉnh sửa cơ cấu",
           "icon": "Pencil"
         }
-      ],
-      "effect": {
-        "kind": "team-network"
-      }
+      ]
     },
     {
       "block": "hr-orgchart",
@@ -154,6 +151,60 @@
         ]
       },
       "legend": "Số trong ô là tổng nhân sự của khối"
+    },
+    {
+      "block": "table",
+      "icon": "Building",
+      "hue": "green",
+      "title": "Khối và phòng ban",
+      "columns": [
+        "Khối",
+        "Phụ trách",
+        "Nhân sự",
+        "Vị trí mở",
+        "Văn phòng",
+        "Trạng thái"
+      ],
+      "rows": [
+        [
+          "Công nghệ",
+          "Lê Thanh Sơn",
+          "94",
+          "5",
+          "Hà Nội · Đà Nẵng",
+          "Đang tuyển"
+        ],
+        [
+          "Kinh doanh",
+          "Võ Thị Mai",
+          "100",
+          "2",
+          "Hà Nội · TP. Hồ Chí Minh",
+          "Đang tuyển"
+        ],
+        [
+          "Tài chính",
+          "Đặng Quốc Huy",
+          "28",
+          "1",
+          "Hà Nội",
+          "Đang tuyển"
+        ],
+        [
+          "Nhân sự",
+          "Trần Ngọc Diệp",
+          "26",
+          "1",
+          "Hà Nội",
+          "Đang tuyển"
+        ]
+      ],
+      "statusColumn": 5,
+      "statusTones": {
+        "Đủ biên chế": "success",
+        "Đang tuyển": "warning",
+        "Tái cơ cấu": "accent"
+      }
     }
   ]
 }

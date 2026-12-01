@@ -6,7 +6,34 @@ const link = z.strictObject({ label: text, href: text });
 const story = z.strictObject({ title: text, desk: text, summary: text, time: text, image: text, href: text });
 const service = z.strictObject({ title: text, description: text, icon: z.enum(iconNames), href: text });
 
+// A phone screen drawn in CSS (bk- blocks): a header, an optional balance card, quick actions, rows, form fields, a QR or OTP code and a button.
+const phone = z.strictObject({
+  title: text, sub: text.optional(),
+  card: z.strictObject({ label: text, value: text, note: text.optional() }).optional(),
+  actions: z.array(z.strictObject({ label: text, icon: z.enum(iconNames) })).max(4).optional(),
+  rows: z.array(z.strictObject({ title: text, meta: text.optional(), amount: text.optional(), tone: z.enum(['in', 'out']).optional() })).max(5).optional(),
+  fields: z.array(z.strictObject({ label: text, value: text })).max(5).optional(),
+  qr: z.boolean().optional(), code: text.optional(), button: text.optional(),
+});
+const cta = z.strictObject({ label: text, href: text, primary: z.boolean().optional() });
+
 export const pressBlocks = [
+  // Alternating marketing section: copy on one side, a photo and/or a phone mockup on the other.
+  z.strictObject({
+    block: z.literal('bk-feature'), eyebrow: text.optional(), title: text, text: text.optional(), bullets: z.array(text).max(5).optional(),
+    actions: z.array(cta).max(2).optional(), note: text.optional(), image: text.optional(), phone: phone.optional(), reverse: z.boolean().optional(),
+  }),
+  // Numbered "how it works" with one phone screen per step.
+  z.strictObject({
+    block: z.literal('bk-steps'), eyebrow: text.optional(), title: text, text: text.optional(),
+    items: z.array(z.strictObject({ title: text, text: text, phone })).min(2).max(4),
+  }),
+  // Rates or fees table with intro copy on the left.
+  z.strictObject({
+    block: z.literal('bk-rates'), eyebrow: text.optional(), title: text, text: text.optional(),
+    columns: z.array(text).min(2).max(5), rows: z.array(z.array(text).min(2).max(5)).min(2).max(10), highlight: z.number().int().min(0).optional(),
+    note: text.optional(), action: cta.optional(),
+  }),
   z.strictObject({ block: z.literal('bank-services'), title: text, items: z.array(service).min(2) }),
   z.strictObject({
     block: z.literal('bank-accounts'), title: text, description: text.optional(), action: link.optional(),

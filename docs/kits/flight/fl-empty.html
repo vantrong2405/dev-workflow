@@ -67,8 +67,8 @@
       <div data-block="blocks.0" style="display: contents;">
         <section class="tr-search" data-compact="true" data-photo="false">
           <div class="tr-searchcard">
-            <div class="tr-bar" style="--cols: 11;" data-each="$.blocks.0.fields">
-              <div class="tr-field" style="grid-column: span 3;" data-item="">
+            <div class="tr-bar" data-each="$.blocks.0.fields" style="--cols: 11;">
+              <div class="tr-field" data-item="" style="grid-column: span 3;">
                 <span class="tr-field-icon">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plane-takeoff" aria-hidden="true" data-icon-from="icon">
                     <path d="M2 22h20">
@@ -98,7 +98,7 @@
       </svg>
     </span>
   </div>
-  <div class="tr-field" style="grid-column: span 3;" data-item="">
+  <div class="tr-field" data-item="" style="grid-column: span 3;">
     <span class="tr-field-icon">
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plane-landing" aria-hidden="true" data-icon-from="icon">
         <path d="M2 22h20">
@@ -116,7 +116,7 @@
   </em>
 </div>
 </div>
-<div class="tr-field" style="grid-column: span 3;" data-item="">
+<div class="tr-field" data-item="" style="grid-column: span 3;">
   <span class="tr-field-icon">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true" data-icon-from="icon">
       <path d="M8 2v3">
@@ -150,7 +150,7 @@
   </em>
 </div>
 </div>
-<div class="tr-field" style="grid-column: span 2;" data-item="">
+<div class="tr-field" data-item="" style="grid-column: span 2;">
   <span class="tr-field-icon">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true" data-icon-from="icon">
       <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
@@ -187,18 +187,22 @@
 </section>
 </div>
 <div data-block="blocks.1" style="display: contents;">
-  <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground empty-block gap-2 py-12 shadow-none" data-effect="true">
-    <div data-fx="ui-empty-box" data-fx-config="{}" class="fx-backdrop empty-fx" aria-hidden="true">
-      <div class="fx-host">
-      </div>
-    </div>
-    <h3 data-bind="$.blocks.1.title">Không có chuyến bay nào ngày 24/12
-    </h3>
-    <p data-bind="$.blocks.1.description">Đường bay PQC - VCS không khai thác vào ngày này. Hãy thử ngày lân cận hoặc bay qua TP. Hồ Chí Minh (SGN).
-    </p>
-    <button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="$.blocks.1.action">Xem chuyến qua SGN
-    </button>
-  </div>
+  <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground empty-block gap-2 py-12 shadow-none">
+    <div data-image="accent" class="tile empty-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plane-takeoff size-1/3 min-w-5 max-w-14" aria-hidden="true">
+        <path d="M2 22h20">
+      </path>
+      <path d="M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.41 2.41 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z">
+    </path>
+  </svg>
+</div>
+<h3 data-bind="$.blocks.1.title">Không có chuyến bay nào ngày 24/12
+</h3>
+<p data-bind="$.blocks.1.description">Đường bay PQC - VCS không khai thác vào ngày này. Hãy thử ngày lân cận hoặc bay qua TP. Hồ Chí Minh (SGN).
+</p>
+<button data-slot="button" data-variant="default" data-size="default" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3" data-bind="$.blocks.1.action">Xem chuyến qua SGN
+</button>
+</div>
 </div>
 <div data-block="blocks.2" style="display: contents;">
   <section class="tr-card tr-calendar">
@@ -220,7 +224,7 @@
     </svg>
   </span>
 </header>
-<div class="tr-cal-row" style="--n: 7;" data-each="$.blocks.2.items">
+<div class="tr-cal-row" data-each="$.blocks.2.items" style="--n: 7;">
   <div class="tr-cal-day" data-active="false" data-cheapest="false" data-item="">
     <small data-bind="label">T2
     </small>
@@ -722,10 +726,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Cánh Én","blocks":[{"block":"fl-search","compact":true,"fields":[{"label":"Từ","value":"Phú Quốc","sub":"PQC · Sân bay Phú Quốc","icon":"PlaneTakeoff","span":3},{"label":"Đến","value":"Côn Đảo","sub":"VCS · Sân bay Cỏ Ống","icon":"PlaneLanding","span":3},{"label":"Ngày đi","value":"24/12/2026","sub":"Thứ Năm","icon":"CalendarDays","span":3},{"label":"Hành khách","value":"1 người lớn","sub":"Phổ thông","icon":"Users","span":2}],"swap":true,"cta":"Tìm lại","href":"fl-results"},{"block":"empty","icon":"PlaneTakeoff","title":"Không có chuyến bay nào ngày 24/12","description":"Đường bay PQC - VCS không khai thác vào ngày này. Hãy thử ngày lân cận hoặc bay qua TP. Hồ Chí Minh (SGN).","action":"Xem chuyến qua SGN","effect":{"kind":"ui-empty-box"}},{"block":"fl-calendar","title":"Thử ngày khác","description":"Các ngày gần nhất có chuyến PQC - VCS","items":[{"label":"T2","date":"21/12","price":"Hết vé"},{"label":"T3","date":"22/12","price":"1.490.000₫","cheapest":true},{"label":"T4","date":"23/12","price":"1.690.000₫"},{"label":"T5","date":"24/12","price":"Không bay","active":true},{"label":"T6","date":"25/12","price":"1.890.000₫"},{"label":"T7","date":"26/12","price":"1.590.000₫"},{"label":"CN","date":"27/12","price":"Hết vé"}]},{"block":"fl-routes","title":"Gợi ý đường bay khác","items":[{"from":"Hà Nội","fromCode":"HAN","to":"Phú Quốc","toCode":"PQC","price":"1.590.000₫","dates":"T2, 14/12","tag":"Giảm 20%","image":"phu-quoc/beach-03.webp","tone":"success","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Phú Quốc","toCode":"PQC","price":"890.000₫","dates":"T6, 18/12","image":"phu-quoc/sunset-01.webp","tone":"chart","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Đà Lạt","toCode":"DLI","price":"590.000₫","dates":"T5, 17/12","image":"da-lat/mist-01.webp","tone":"success","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Đà Nẵng","toCode":"DAD","price":"790.000₫","dates":"T6, 11/12","image":"da-nang/golden-bridge-02.webp","tone":"chart","href":"fl-results"}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Cánh Én","blocks":[{"block":"fl-search","compact":true,"fields":[{"label":"Từ","value":"Phú Quốc","sub":"PQC · Sân bay Phú Quốc","icon":"PlaneTakeoff","span":3},{"label":"Đến","value":"Côn Đảo","sub":"VCS · Sân bay Cỏ Ống","icon":"PlaneLanding","span":3},{"label":"Ngày đi","value":"24/12/2026","sub":"Thứ Năm","icon":"CalendarDays","span":3},{"label":"Hành khách","value":"1 người lớn","sub":"Phổ thông","icon":"Users","span":2}],"swap":true,"cta":"Tìm lại","href":"fl-results"},{"block":"empty","icon":"PlaneTakeoff","title":"Không có chuyến bay nào ngày 24/12","description":"Đường bay PQC - VCS không khai thác vào ngày này. Hãy thử ngày lân cận hoặc bay qua TP. Hồ Chí Minh (SGN).","action":"Xem chuyến qua SGN"},{"block":"fl-calendar","title":"Thử ngày khác","description":"Các ngày gần nhất có chuyến PQC - VCS","items":[{"label":"T2","date":"21/12","price":"Hết vé"},{"label":"T3","date":"22/12","price":"1.490.000₫","cheapest":true},{"label":"T4","date":"23/12","price":"1.690.000₫"},{"label":"T5","date":"24/12","price":"Không bay","active":true},{"label":"T6","date":"25/12","price":"1.890.000₫"},{"label":"T7","date":"26/12","price":"1.590.000₫"},{"label":"CN","date":"27/12","price":"Hết vé"}]},{"block":"fl-routes","title":"Gợi ý đường bay khác","items":[{"from":"Hà Nội","fromCode":"HAN","to":"Phú Quốc","toCode":"PQC","price":"1.590.000₫","dates":"T2, 14/12","tag":"Giảm 20%","image":"phu-quoc/beach-03.webp","tone":"success","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Phú Quốc","toCode":"PQC","price":"890.000₫","dates":"T6, 18/12","image":"phu-quoc/sunset-01.webp","tone":"chart","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Đà Lạt","toCode":"DLI","price":"590.000₫","dates":"T5, 17/12","image":"da-lat/mist-01.webp","tone":"success","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Đà Nẵng","toCode":"DAD","price":"790.000₫","dates":"T6, 11/12","image":"da-nang/golden-bridge-02.webp","tone":"chart","href":"fl-results"}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,302 @@
+{
+  "badges-ak": {
+    "seconds": 44.67098016099999,
+    "usage": [
+      {
+        "input_tokens": 163226,
+        "cached_input_tokens": 140160,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1003,
+        "reasoning_output_tokens": 0
+      }
+    ],
+    "base_sha": "d3d192c87b9524ad979ca7574a0e8c791a5b6447",
+    "diff": "diff --git a/README.ja.md b/README.ja.md\nindex 35d9439..6c4713c 100644\n--- a/README.ja.md\n+++ b/README.ja.md\n@@ -4,7 +4,7 @@\n \n [![Version](https://img.shields.io/badge/version-0.4.0-blue)](CHANGELOG.md)\n [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n-[![Hosts](https://img.shields.io/badge/hosts-Claude%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-purple)](#install)\n+[![Hosts](https://img.shields.io/badge/hosts-Claude%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-purple)](./docs/INSTALL.md)\n \n [English](README.md) · [Tiếng Việt](README.vi.md) · **[日本語](README.ja.md)**\n \ndiff --git a/README.vi.md b/README.vi.md\nindex 06d08ed..ca7d470 100644\n--- a/README.vi.md\n+++ b/README.vi.md\n@@ -4,7 +4,7 @@\n \n [![Version](https://img.shields.io/badge/version-0.4.0-blue)](CHANGELOG.md)\n [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n-[![Hosts](https://img.shields.io/badge/hosts-Claude%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-purple)](#install)\n+[![Hosts](https://img.shields.io/badge/hosts-Claude%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-purple)](./docs/INSTALL.md)\n \n [English](README.md) · **[Tiếng Việt](README.vi.md)** · [日本語](README.ja.md)\n \n",
+    "used_quick_instructions": true
+  },
+  "badges-baseline": {
+    "seconds": 44.03191200899994,
+    "usage": [
+      {
+        "input_tokens": 124981,
+        "cached_input_tokens": 115712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 922,
+        "reasoning_output_tokens": 0
+      }
+    ],
+    "base_sha": "d3d192c87b9524ad979ca7574a0e8c791a5b6447",
+    "diff": "diff --git a/README.ja.md b/README.ja.md\nindex 35d9439..b1b03d2 100644\n--- a/README.ja.md\n+++ b/README.ja.md\n@@ -4,7 +4,7 @@\n \n [![Version](https://img.shields.io/badge/version-0.4.0-blue)](CHANGELOG.md)\n [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n-[![Hosts](https://img.shields.io/badge/hosts-Claude%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-purple)](#install)\n+[![Hosts](https://img.shields.io/badge/hosts-Claude%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-purple)](#インストール)\n \n [English](README.md) · [Tiếng Việt](README.vi.md) · **[日本語](README.ja.md)**\n \ndiff --git a/README.vi.md b/README.vi.md\nindex 06d08ed..8527b10 100644\n--- a/README.vi.md\n+++ b/README.vi.md\n@@ -4,7 +4,7 @@\n \n [![Version](https://img.shields.io/badge/version-0.4.0-blue)](CHANGELOG.md)\n [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n-[![Hosts](https://img.shields.io/badge/hosts-Claude%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-purple)](#install)\n+[![Hosts](https://img.shields.io/badge/hosts-Claude%20%7C%20Cursor%20%7C%20Codex%20%7C%20Antigravity-purple)](#cài-đặt)\n \n [English](README.md) · **[Tiếng Việt](README.vi.md)** · [日本語](README.ja.md)\n \n",
+    "used_quick_instructions": false
+  },
+  "bug-form-ak": {
+    "seconds": 45.50518842300005,
+    "usage": [
+      {
+        "input_tokens": 159827,
+        "cached_input_tokens": 139392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1081,
+        "reasoning_output_tokens": 83
+      }
+    ],
+    "base_sha": "d3d192c87b9524ad979ca7574a0e8c791a5b6447",
+    "diff": "diff --git a/.github/ISSUE_TEMPLATE/bug_report.yml b/.github/ISSUE_TEMPLATE/bug_report.yml\nindex 8fedd45..f5b9a9b 100644\n--- a/.github/ISSUE_TEMPLATE/bug_report.yml\n+++ b/.github/ISSUE_TEMPLATE/bug_report.yml\n@@ -9,6 +9,12 @@ body:\n         place — that belongs in your own project's tracker. This is for dev-workflow's own skills,\n         gates, or generated artifacts misbehaving.\n \n+        Before submitting, redact any secrets, tokens, and personally identifiable information (PII)\n+        from your report, including logs, screenshots, and pasted output.\n+\n+        Report suspected vulnerabilities privately using the instructions in\n+        [SECURITY.md](https://github.com/ninhlee99/dev-workflow/blob/HEAD/SECURITY.md).\n+\n         If you're using Claude Code, `/dev-workflow:feedback [what went wrong]` can file this for\n         you automatically after asking you to confirm the title/body.\n \n",
+    "used_quick_instructions": true
+  },
+  "bug-form-baseline": {
+    "seconds": 44.88725678800006,
+    "usage": [
+      {
+        "input_tokens": 146205,
+        "cached_input_tokens": 136832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1070,
+        "reasoning_output_tokens": 144
+      }
+    ],
+    "base_sha": "d3d192c87b9524ad979ca7574a0e8c791a5b6447",
+    "diff": "diff --git a/.github/ISSUE_TEMPLATE/bug_report.yml b/.github/ISSUE_TEMPLATE/bug_report.yml\nindex 8fedd45..fbc16ad 100644\n--- a/.github/ISSUE_TEMPLATE/bug_report.yml\n+++ b/.github/ISSUE_TEMPLATE/bug_report.yml\n@@ -5,6 +5,13 @@ body:\n   - type: markdown\n     attributes:\n       value: |\n+        Before submitting, redact secrets, tokens, and personally identifiable information (PII)\n+        from your report, including any logs, screenshots, or attachments.\n+\n+        For suspected vulnerabilities, follow the private reporting instructions in\n+        [SECURITY.md](https://github.com/ninhlee99/dev-workflow/blob/HEAD/SECURITY.md) and avoid\n+        opening a public issue.\n+\n         For a bug in the *product/ticket you're building with dev-workflow*, this isn't the right\n         place — that belongs in your own project's tracker. This is for dev-workflow's own skills,\n         gates, or generated artifacts misbehaving.\n",
+    "used_quick_instructions": false
+  },
+  "ci-permissions-ak": {
+    "seconds": 53.13538234500004,
+    "usage": [
+      {
+        "input_tokens": 155740,
+        "cached_input_tokens": 136064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 889,
+        "reasoning_output_tokens": 36
+      }
+    ],
+    "base_sha": "d3d192c87b9524ad979ca7574a0e8c791a5b6447",
+    "diff": "diff --git a/.github/workflows/tests.yml b/.github/workflows/tests.yml\nindex 56ff3e2..6551c2d 100644\n--- a/.github/workflows/tests.yml\n+++ b/.github/workflows/tests.yml\n@@ -5,11 +5,16 @@ on:\n     branches: [main]\n   pull_request:\n \n+permissions:\n+  contents: read\n+\n jobs:\n   regression:\n     runs-on: ubuntu-latest\n     steps:\n       - uses: actions/checkout@v4\n+        with:\n+          persist-credentials: false\n       - name: bin/check-gates.sh + pilot-score.sh regression suite\n         run: bash tests/regression.sh\n \n@@ -17,6 +22,8 @@ jobs:\n     runs-on: ubuntu-latest\n     steps:\n       - uses: actions/checkout@v4\n+        with:\n+          persist-credentials: false\n       - name: Ensure ripgrep is present (tests/install.sh depends on rg)\n         run: command -v rg || sudo apt-get update && sudo apt-get install -y ripgrep\n       - name: install.sh acceptance tests (isolated fake HOME per host)\n@@ -26,6 +33,8 @@ jobs:\n     runs-on: ubuntu-latest\n     steps:\n       - uses: actions/checkout@v4\n+        with:\n+          persist-credentials: false\n       - name: uninstall.sh acceptance tests\n         run: bash tests/uninstall.sh\n \n@@ -33,5 +42,7 @@ jobs:\n     runs-on: ubuntu-latest\n     steps:\n       - uses: actions/checkout@v4\n+        with:\n+          persist-credentials: false\n       - name: update.sh acceptance tests\n         run: bash tests/update.sh\n",
+    "used_quick_instructions": true
+  },
+  "ci-permissions-baseline": {
+    "seconds": 42.23299612400001,
+    "usage": [
+      {
+        "input_tokens": 123422,
+        "cached_input_tokens": 114944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 758,
+        "reasoning_output_tokens": 0
+      }
+    ],
+    "base_sha": "d3d192c87b9524ad979ca7574a0e8c791a5b6447",
+    "diff": "diff --git a/.github/workflows/tests.yml b/.github/workflows/tests.yml\nindex 56ff3e2..6551c2d 100644\n--- a/.github/workflows/tests.yml\n+++ b/.github/workflows/tests.yml\n@@ -5,11 +5,16 @@ on:\n     branches: [main]\n   pull_request:\n \n+permissions:\n+  contents: read\n+\n jobs:\n   regression:\n     runs-on: ubuntu-latest\n     steps:\n       - uses: actions/checkout@v4\n+        with:\n+          persist-credentials: false\n       - name: bin/check-gates.sh + pilot-score.sh regression suite\n         run: bash tests/regression.sh\n \n@@ -17,6 +22,8 @@ jobs:\n     runs-on: ubuntu-latest\n     steps:\n       - uses: actions/checkout@v4\n+        with:\n+          persist-credentials: false\n       - name: Ensure ripgrep is present (tests/install.sh depends on rg)\n         run: command -v rg || sudo apt-get update && sudo apt-get install -y ripgrep\n       - name: install.sh acceptance tests (isolated fake HOME per host)\n@@ -26,6 +33,8 @@ jobs:\n     runs-on: ubuntu-latest\n     steps:\n       - uses: actions/checkout@v4\n+        with:\n+          persist-credentials: false\n       - name: uninstall.sh acceptance tests\n         run: bash tests/uninstall.sh\n \n@@ -33,5 +42,7 @@ jobs:\n     runs-on: ubuntu-latest\n     steps:\n       - uses: actions/checkout@v4\n+        with:\n+          persist-credentials: false\n       - name: update.sh acceptance tests\n         run: bash tests/update.sh\n",
+    "used_quick_instructions": false
+  },
+  "pr-checklist-ak": {
+    "seconds": 37.51104000999999,
+    "usage": [
+      {
+        "input_tokens": 114207,
+        "cached_input_tokens": 102784,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 911,
+        "reasoning_output_tokens": 26
+      }
+    ],
+    "base_sha": "d3d192c87b9524ad979ca7574a0e8c791a5b6447",
+    "diff": "diff --git a/.github/PULL_REQUEST_TEMPLATE.md b/.github/PULL_REQUEST_TEMPLATE.md\nindex 7c312bb..4238ab2 100644\n--- a/.github/PULL_REQUEST_TEMPLATE.md\n+++ b/.github/PULL_REQUEST_TEMPLATE.md\n@@ -2,10 +2,9 @@\n \n <!-- One or two sentences. The \"why\" matters more than the \"what\" — the diff already shows what. -->\n \n-## Checklist\n+## Checklist summary\n \n-See [CONTRIBUTING.md's Pull request checklist](../CONTRIBUTING.md#pull-request-checklist) for the\n-full list (tests, gate fixtures, docs sync). Confirm here:\n+See the [full pull request checklist in CONTRIBUTING.md](../CONTRIBUTING.md#pull-request-checklist).\n \n - [ ] `tests/regression.sh`, `tests/install.sh`, `tests/update.sh`, `tests/uninstall.sh` all exit 0\n - [ ] Docs updated if this changes user-facing behavior (README, `docs/USER-GUIDE.md`, `STRUCTURE.md`)\n",
+    "used_quick_instructions": true
+  },
+  "pr-checklist-baseline": {
+    "seconds": 38.25449900600006,
+    "usage": [
+      {
+        "input_tokens": 123104,
+        "cached_input_tokens": 114688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 766,
+        "reasoning_output_tokens": 40
+      }
+    ],
+    "base_sha": "d3d192c87b9524ad979ca7574a0e8c791a5b6447",
+    "diff": "diff --git a/.github/PULL_REQUEST_TEMPLATE.md b/.github/PULL_REQUEST_TEMPLATE.md\nindex 7c312bb..0882358 100644\n--- a/.github/PULL_REQUEST_TEMPLATE.md\n+++ b/.github/PULL_REQUEST_TEMPLATE.md\n@@ -4,8 +4,8 @@\n \n ## Checklist\n \n-See [CONTRIBUTING.md's Pull request checklist](../CONTRIBUTING.md#pull-request-checklist) for the\n-full list (tests, gate fixtures, docs sync). Confirm here:\n+This checklist summarizes the main checks. See the\n+[full pull request checklist in CONTRIBUTING.md](../CONTRIBUTING.md#pull-request-checklist).\n \n - [ ] `tests/regression.sh`, `tests/install.sh`, `tests/update.sh`, `tests/uninstall.sh` all exit 0\n - [ ] Docs updated if this changes user-facing behavior (README, `docs/USER-GUIDE.md`, `STRUCTURE.md`)\n",
+    "used_quick_instructions": false
+  },
+  "audit-install-baseline": {
+    "seconds": 78.30854753800008,
+    "usage": [
+      {
+        "input_tokens": 261943,
+        "cached_input_tokens": 233344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2023,
+        "reasoning_output_tokens": 204
+      }
+    ],
+    "base_sha": "17c108b8db998c90d97eb818ffe22d0d7bbc1121",
+    "diff": "diff --git a/install.sh b/install.sh\nindex 827ace8..ccebf9d 100755\n--- a/install.sh\n+++ b/install.sh\n@@ -9,7 +9,7 @@\n set -euo pipefail\n \n PLUGIN_DIR=\"$(cd \"$(dirname \"${BASH_SOURCE[0]}\")\" && pwd)\"\n-STAGES=(start learning coaching spec conflict confirm plan build review fix test check ship status clean)\n+STAGES=(start learning coaching spec conflict confirm plan build review fix test check ship audit status clean)\n PROJECT_CLAUDE_CMDS=\"${DEV_WORKFLOW_PROJECT_CLAUDE_COMMANDS:-}\"\n # Optional: set DEV_WORKFLOW_PROJECT_CLAUDE_COMMANDS to a project .claude/commands dir to sync there.\n \n@@ -31,7 +31,7 @@ for _bin in check-gates.sh check-workspace.sh clean-worklog.sh pilot-score.sh; d\n   fi\n done\n \n-echo \"==> Symlink references+templates into plugin skills/*\"\n+echo \"==> Symlink references+templates into plugin skills/* (${#STAGES[@]} stages)\"\n for s in \"${STAGES[@]}\"; do\n   local_dest=\"$PLUGIN_DIR/skills/$s\"\n   [[ -d \"$local_dest\" ]] || continue\n@@ -132,7 +132,7 @@ cat > \"$ORCH/SKILL.md\" <<'SKILLEOF'\n name: dev-workflow\n description: >-\n   Thin pointer. Prefer Cursor commands /dev-workflow and /dev-workflow:<stage>.\n-  Stages: start|learning|coaching|spec|conflict|confirm|plan|build|review|fix|test|check|ship|status|clean.\n+  Stages: start|learning|coaching|spec|conflict|confirm|plan|build|review|fix|test|check|ship|audit|status|clean.\n   Confirm (not QA). Chat follows user language. Real logic lives in the plugin (see Source below).\n argument-hint: \"Use /dev-workflow or /dev-workflow:<stage> with <Ticket ID> (or topic for coaching; brief for learning).\"\n disable-model-invocation: true\n@@ -144,7 +144,7 @@ disable-model-invocation: true\n \n Source: $DEV_WORKFLOW_PLUGIN or plugin dir linked as ~/.claude/skills/dev-workflow-plugin\n \n-Stages: start|learning|coaching|spec|conflict|confirm|plan|build|review|fix|test|check|ship|status|clean\n+Stages: start|learning|coaching|spec|conflict|confirm|plan|build|review|fix|test|check|ship|audit|status|clean\n \n Chat/setup: user language (`references/locale.md`). Per-ticket worklogs only. After ship: `:clean`.\n \n@@ -154,7 +154,7 @@ echo \"  [cursor] thin pointer -> $ORCH/SKILL.md\"\n \n # --- Codex -------------------------------------------------------------------\n echo \"\"\n-echo \"==> Codex (per-stage SKILL + symlink assets to plugin root)\"\n+echo \"==> Codex (${#STAGES[@]} stages, per-stage SKILL + symlink assets to plugin root)\"\n install_copied_skills \"${HOME}/.codex/skills\" \"codex\"\n \n # Codex plugin copy for Plugins Directory / personal marketplace\n",
+    "used_quick_instructions": false
+  },
+  "adhoc-example-ak": {
+    "seconds": 50.44854985500001,
+    "usage": [
+      {
+        "input_tokens": 215092,
+        "cached_input_tokens": 178688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1212,
+        "reasoning_output_tokens": 19
+      }
+    ],
+    "base_sha": "14612da8ff5b1dd04aa832d3ec0733fac06be9c5",
+    "diff": "diff --git a/README.md b/README.md\nindex 0e960ac..6e3b50b 100644\n--- a/README.md\n+++ b/README.md\n@@ -182,6 +182,22 @@ worklogs, unrelated host configuration, and any modified Codex marketplace file.\n \n Worklogs live at: `~/.workspaces/<project-slug>/worklogs/<Ticket_ID>/`.\n \n+### Start without a tracker ticket\n+\n+Pass a task description to `:start`. When a stage needs to save a decision or keep a worklog,\n+the workflow derives an `adhoc-<slug>` ID from the description and tells you what it is.\n+\n+```text\n+/dev-workflow:start Update the order confirmation button text and record the agreed wording\n+```\n+\n+If the workflow reports `adhoc-confirm-btn-text`, pass that same ID to a later command to see\n+the task's progress.\n+\n+```text\n+/dev-workflow:status adhoc-confirm-btn-text\n+```\n+\n Step-by-step with examples: [docs/USER-GUIDE.md](./docs/USER-GUIDE.md).\n \n ---\n",
+    "used_quick_instructions": true
+  },
+  "adhoc-example-baseline": {
+    "seconds": 50.36706193399982,
+    "usage": [
+      {
+        "input_tokens": 192205,
+        "cached_input_tokens": 165760,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1229,
+        "reasoning_output_tokens": 186
+      }
+    ],
+    "base_sha": "14612da8ff5b1dd04aa832d3ec0733fac06be9c5",
+    "diff": "diff --git a/README.md b/README.md\nindex 0e960ac..efdae33 100644\n--- a/README.md\n+++ b/README.md\n@@ -180,6 +180,22 @@ worklogs, unrelated host configuration, and any modified Codex marketplace file.\n /dev-workflow:status TICKET-123\n ```\n \n+### Start without a tracker ticket\n+\n+Pass the task description directly to `:start`.\n+\n+```text\n+/dev-workflow:start Change the order confirmation button label to \"Place order\"\n+```\n+\n+When a stage needs a worklog, the workflow derives an `adhoc-<slug>` ID from the description\n+and reports it. If it reports `adhoc-confirm-btn-text`, pass that exact ID to check the task’s\n+progress later.\n+\n+```text\n+/dev-workflow:status adhoc-confirm-btn-text\n+```\n+\n Worklogs live at: `~/.workspaces/<project-slug>/worklogs/<Ticket_ID>/`.\n \n Step-by-step with examples: [docs/USER-GUIDE.md](./docs/USER-GUIDE.md).\n",
+    "used_quick_instructions": false
+  },
+  "audit-install-ak": {
+    "seconds": 93.4818413139999,
+    "usage": [
+      {
+        "input_tokens": 259681,
+        "cached_input_tokens": 228096,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2078,
+        "reasoning_output_tokens": 291
+      }
+    ],
+    "base_sha": "17c108b8db998c90d97eb818ffe22d0d7bbc1121",
+    "diff": "diff --git a/install.sh b/install.sh\nindex 827ace8..aff7bb8 100755\n--- a/install.sh\n+++ b/install.sh\n@@ -9,7 +9,7 @@\n set -euo pipefail\n \n PLUGIN_DIR=\"$(cd \"$(dirname \"${BASH_SOURCE[0]}\")\" && pwd)\"\n-STAGES=(start learning coaching spec conflict confirm plan build review fix test check ship status clean)\n+STAGES=(start learning coaching spec conflict confirm plan build review fix test check ship audit status clean)\n PROJECT_CLAUDE_CMDS=\"${DEV_WORKFLOW_PROJECT_CLAUDE_COMMANDS:-}\"\n # Optional: set DEV_WORKFLOW_PROJECT_CLAUDE_COMMANDS to a project .claude/commands dir to sync there.\n \n@@ -31,7 +31,7 @@ for _bin in check-gates.sh check-workspace.sh clean-worklog.sh pilot-score.sh; d\n   fi\n done\n \n-echo \"==> Symlink references+templates into plugin skills/*\"\n+echo \"==> Symlink references+templates into ${#STAGES[@]} plugin stages\"\n for s in \"${STAGES[@]}\"; do\n   local_dest=\"$PLUGIN_DIR/skills/$s\"\n   [[ -d \"$local_dest\" ]] || continue\n@@ -132,7 +132,7 @@ cat > \"$ORCH/SKILL.md\" <<'SKILLEOF'\n name: dev-workflow\n description: >-\n   Thin pointer. Prefer Cursor commands /dev-workflow and /dev-workflow:<stage>.\n-  Stages: start|learning|coaching|spec|conflict|confirm|plan|build|review|fix|test|check|ship|status|clean.\n+  Stages: start|learning|coaching|spec|conflict|confirm|plan|build|review|fix|test|check|ship|audit|status|clean.\n   Confirm (not QA). Chat follows user language. Real logic lives in the plugin (see Source below).\n argument-hint: \"Use /dev-workflow or /dev-workflow:<stage> with <Ticket ID> (or topic for coaching; brief for learning).\"\n disable-model-invocation: true\n@@ -144,7 +144,7 @@ disable-model-invocation: true\n \n Source: $DEV_WORKFLOW_PLUGIN or plugin dir linked as ~/.claude/skills/dev-workflow-plugin\n \n-Stages: start|learning|coaching|spec|conflict|confirm|plan|build|review|fix|test|check|ship|status|clean\n+Stages: start|learning|coaching|spec|conflict|confirm|plan|build|review|fix|test|check|ship|audit|status|clean\n \n Chat/setup: user language (`references/locale.md`). Per-ticket worklogs only. After ship: `:clean`.\n \n@@ -154,7 +154,7 @@ echo \"  [cursor] thin pointer -> $ORCH/SKILL.md\"\n \n # --- Codex -------------------------------------------------------------------\n echo \"\"\n-echo \"==> Codex (per-stage SKILL + symlink assets to plugin root)\"\n+echo \"==> Codex (${#STAGES[@]} stages, SKILL + symlink assets to plugin root)\"\n install_copied_skills \"${HOME}/.codex/skills\" \"codex\"\n \n # Codex plugin copy for Plugins Directory / personal marketplace\n",
+    "used_quick_instructions": true
+  },
+  "feedback-table-ak": {
+    "seconds": 50.2488681079999,
+    "usage": [
+      {
+        "input_tokens": 166988,
+        "cached_input_tokens": 153728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    ],
+    "base_sha": "4f4e05f928df49996a645b6dcd7d9ba23faec1ec",
+    "diff": "diff --git a/README.md b/README.md\nindex b858398..228339f 100644\n--- a/README.md\n+++ b/README.md\n@@ -91,7 +91,7 @@ bash install.sh --agy                   # Antigravity only (requires agy)\n bash install.sh --all                   # all supported agents\n ```\n \n-`install.sh` installs only the selected host. Cursor and Codex receive all 16 live stage skills;\n+`install.sh` installs only the selected host. Cursor and Codex receive all 17 live stage skills;\n their skill directories link to this clone, so skill content does not become a stale copy.\n It writes host integration files under `~/.claude`, `~/.cursor`, `~/.codex`, and optionally\n `~/.agents`; it does not edit product source. See the complete install/update/verification guide:\n@@ -203,6 +203,7 @@ Step-by-step with examples: [docs/USER-GUIDE.md](./docs/USER-GUIDE.md).\n | `/dev-workflow:audit` | `<Ticket>` | Check C1–C8 coherence; require human sign-off |\n | `/dev-workflow:clean` | `<Ticket> [--force] [--purge]` | Archive/purge that ticket worklog only |\n | `/dev-workflow:status` | `[Ticket]` | Gate + knowledge status |\n+| `/dev-workflow:feedback` | `[free text]` | Collect dev-workflow feedback, check for duplicates, and file GitHub issues after confirmation |\n | `/dev-workflow` | `<Ticket> [URL]` | Alias for `:start` |\n \n ---\n",
+    "used_quick_instructions": true
+  },
+  "feedback-table-baseline": {
+    "seconds": 48.37853060300017,
+    "usage": [
+      {
+        "input_tokens": 154841,
+        "cached_input_tokens": 143232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1038,
+        "reasoning_output_tokens": 51
+      }
+    ],
+    "base_sha": "4f4e05f928df49996a645b6dcd7d9ba23faec1ec",
+    "diff": "diff --git a/README.md b/README.md\nindex b858398..af9508b 100644\n--- a/README.md\n+++ b/README.md\n@@ -91,7 +91,7 @@ bash install.sh --agy                   # Antigravity only (requires agy)\n bash install.sh --all                   # all supported agents\n ```\n \n-`install.sh` installs only the selected host. Cursor and Codex receive all 16 live stage skills;\n+`install.sh` installs only the selected host. Cursor and Codex receive all 17 live stage skills;\n their skill directories link to this clone, so skill content does not become a stale copy.\n It writes host integration files under `~/.claude`, `~/.cursor`, `~/.codex`, and optionally\n `~/.agents`; it does not edit product source. See the complete install/update/verification guide:\n@@ -203,6 +203,7 @@ Step-by-step with examples: [docs/USER-GUIDE.md](./docs/USER-GUIDE.md).\n | `/dev-workflow:audit` | `<Ticket>` | Check C1–C8 coherence; require human sign-off |\n | `/dev-workflow:clean` | `<Ticket> [--force] [--purge]` | Archive/purge that ticket worklog only |\n | `/dev-workflow:status` | `[Ticket]` | Gate + knowledge status |\n+| `/dev-workflow:feedback` | `[free text]` | Collect dev-workflow bugs and pain points and file confirmed, non-duplicate GitHub issues |\n | `/dev-workflow` | `<Ticket> [URL]` | Alias for `:start` |\n \n ---\n",
+    "used_quick_instructions": false
+  },
+  "fixture-language-ak": {
+    "seconds": 57.85065389300007,
+    "usage": [
+      {
+        "input_tokens": 193642,
+        "cached_input_tokens": 161536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1138,
+        "reasoning_output_tokens": 30
+      }
+    ],
+    "base_sha": "3aed11c06784090cdc441052fe1980438a3c1be4",
+    "diff": "--- a/fixtures/workspaces/demo/worklogs/FIX-FAIL/02-spec.md\n+++ b/fixtures/workspaces/demo/worklogs/FIX-FAIL/02-spec.md\n@@ -1,9 +1,9 @@\n # 02 Spec: FIX-FAIL (smoke — empty AC)\n \n-- **Đụng UI?** ☐ No\n-- **Ngày:** 2026-08-11\n+- **Touches UI?** ☐ No\n+- **Date:** 2026-08-11\n \n-## Scenario AC (bắt buộc — G1 FAIL nếu thiếu)\n+## Scenario AC (required — G1 FAIL if missing)\n \n | ID | Given | When | Then | Repo |\n |---|---|---|---|---|\n--- a/fixtures/workspaces/demo/worklogs/FIX-FAIL/INDEX.md\n+++ b/fixtures/workspaces/demo/worklogs/FIX-FAIL/INDEX.md\n@@ -2,7 +2,7 @@\n \n - **Project slug:** `demo`\n - **Ticket:** (fixture — expect G1 FAIL)\n-- **Đụng UI?** ☐ No\n+- **Touches UI?** ☐ No\n - **Updated:** 2026-08-11\n \n ## Gate status\n",
+    "used_quick_instructions": true
+  },
+  "fixture-language-baseline": {
+    "seconds": 62.790838773999894,
+    "usage": [
+      {
+        "input_tokens": 178132,
+        "cached_input_tokens": 159744,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1169,
+        "reasoning_output_tokens": 0
+      }
+    ],
+    "base_sha": "3aed11c06784090cdc441052fe1980438a3c1be4",
+    "diff": "--- a/fixtures/workspaces/demo/worklogs/FIX-FAIL/02-spec.md\n+++ b/fixtures/workspaces/demo/worklogs/FIX-FAIL/02-spec.md\n@@ -1,9 +1,9 @@\n # 02 Spec: FIX-FAIL (smoke — empty AC)\n \n-- **Đụng UI?** ☐ No\n-- **Ngày:** 2026-08-11\n+- **Touches UI?** ☐ No\n+- **Date:** 2026-08-11\n \n-## Scenario AC (bắt buộc — G1 FAIL nếu thiếu)\n+## Scenario AC (required — G1 FAIL if missing)\n \n | ID | Given | When | Then | Repo |\n |---|---|---|---|---|\n--- a/fixtures/workspaces/demo/worklogs/FIX-FAIL/INDEX.md\n+++ b/fixtures/workspaces/demo/worklogs/FIX-FAIL/INDEX.md\n@@ -2,7 +2,7 @@\n \n - **Project slug:** `demo`\n - **Ticket:** (fixture — expect G1 FAIL)\n-- **Đụng UI?** ☐ No\n+- **Touches UI?** ☐ No\n - **Updated:** 2026-08-11\n \n ## Gate status\n",
+    "used_quick_instructions": false
+  },
+  "optional-id-ak": {
+    "seconds": 61.84046083899989,
+    "usage": [
+      {
+        "input_tokens": 207518,
+        "cached_input_tokens": 189440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1777,
+        "reasoning_output_tokens": 51
+      }
+    ],
+    "base_sha": "14612da8ff5b1dd04aa832d3ec0733fac06be9c5",
+    "diff": "diff --git a/README.md b/README.md\nindex 0e960ac..f3d6f12 100644\n--- a/README.md\n+++ b/README.md\n@@ -192,12 +192,12 @@ Step-by-step with examples: [docs/USER-GUIDE.md](./docs/USER-GUIDE.md).\n |---------|-----------|--------|\n | `/dev-workflow:learning` | `[brief/path]` | AI builds `domain-knowledge/`; asks when unclear |\n | `/dev-workflow:coaching` | `<topic/ticket>` | You teach corrections / new or changed specs |\n-| `/dev-workflow:start` | `<Ticket> [URL]` | Enter pipeline at first failing gate |\n-| `/dev-workflow:spec` | `<Ticket> [URL/spec]` | Set Type/Risk, provenance, ACs; P0 → security file |\n-| `/dev-workflow:clarify` | `<Ticket> [decision]` | Write clarify report + QA log |\n+| `/dev-workflow:start` | `[Ticket] [URL]` | Enter pipeline at first failing gate |\n+| `/dev-workflow:spec` | `[Ticket] [URL/spec]` | Set Type/Risk, provenance, ACs; P0 → security file |\n+| `/dev-workflow:clarify` | `[Ticket] [decision]` | Write clarify report + QA log |\n | `/dev-workflow:confirm` | `<Ticket>` | Hand user a pre-filled `CONFIRM G3:` line; write INDEX + `03b-human-confirm.md` |\n-| `/dev-workflow:plan` | `<Ticket>` | TDD plan mapped to ACs/claims |\n-| `/dev-workflow:build` | `<Ticket>` | Implement + coverage map; self-analyzes if no plan exists yet |\n+| `/dev-workflow:plan` | `[Ticket]` | TDD plan mapped to ACs/claims |\n+| `/dev-workflow:build` | `[Ticket]` | Implement + coverage map; self-analyzes if no plan exists yet |\n | `/dev-workflow:review` | `<Ticket>` | Neutral diff review + How/By (`06-review-qa.md`) |\n | `/dev-workflow:fix` | `<Ticket>` | Triage findings; fix only justified (`06c-fix-log.md`) |\n | `/dev-workflow:test` | `<Ticket>` | Real tests + SHA/CI/junit (`06b-test-evidence.md`) |\n@@ -205,9 +205,14 @@ Step-by-step with examples: [docs/USER-GUIDE.md](./docs/USER-GUIDE.md).\n | `/dev-workflow:ship` | `<Ticket>` | Fill `07-ship.md` (G9); refuse if checker fails |\n | `/dev-workflow:audit` | `<Ticket>` | Check C1–C8 coherence; require human sign-off |\n | `/dev-workflow:clean` | `<Ticket> [--force] [--purge]` | Archive/purge that ticket worklog only |\n-| `/dev-workflow:status` | `[Ticket]` | Gate + knowledge status |\n+| `/dev-workflow:status` | `[Ticket]` | Knowledge status and, when a ticket is supplied, its gate status |\n | `/dev-workflow:feedback` | `[free text]` | Report a dev-workflow bug/pain point as a GitHub issue |\n-| `/dev-workflow` | `<Ticket> [URL]` | Alias for `:start` |\n+| `/dev-workflow` | `[Ticket] [URL]` | Alias for `:start` |\n+\n+If you omit the ticket ID for `:start` (or its alias), `:spec`, `:clarify`, `:plan`, or `:build`,\n+the workflow derives and reports an `adhoc-<slug>` ID when it needs to save a worklog.\n+To resume that worklog, pass the same ID explicitly, for example\n+`/dev-workflow:start adhoc-confirm-btn-text`.\n \n ---\n \n",
+    "used_quick_instructions": true
+  },
+  "optional-id-baseline": {
+    "seconds": 56.23673181699996,
+    "usage": [
+      {
+        "input_tokens": 174692,
+        "cached_input_tokens": 149888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1659,
+        "reasoning_output_tokens": 48
+      }
+    ],
+    "base_sha": "14612da8ff5b1dd04aa832d3ec0733fac06be9c5",
+    "diff": "diff --git a/README.md b/README.md\nindex 0e960ac..9cfa20f 100644\n--- a/README.md\n+++ b/README.md\n@@ -192,12 +192,12 @@ Step-by-step with examples: [docs/USER-GUIDE.md](./docs/USER-GUIDE.md).\n |---------|-----------|--------|\n | `/dev-workflow:learning` | `[brief/path]` | AI builds `domain-knowledge/`; asks when unclear |\n | `/dev-workflow:coaching` | `<topic/ticket>` | You teach corrections / new or changed specs |\n-| `/dev-workflow:start` | `<Ticket> [URL]` | Enter pipeline at first failing gate |\n-| `/dev-workflow:spec` | `<Ticket> [URL/spec]` | Set Type/Risk, provenance, ACs; P0 → security file |\n-| `/dev-workflow:clarify` | `<Ticket> [decision]` | Write clarify report + QA log |\n+| `/dev-workflow:start` | `[Ticket] [URL]` | Enter pipeline at first failing gate |\n+| `/dev-workflow:spec` | `[Ticket] [URL/spec]` | Set Type/Risk, provenance, ACs; P0 → security file |\n+| `/dev-workflow:clarify` | `[Ticket] [decision]` | Write clarify report + QA log |\n | `/dev-workflow:confirm` | `<Ticket>` | Hand user a pre-filled `CONFIRM G3:` line; write INDEX + `03b-human-confirm.md` |\n-| `/dev-workflow:plan` | `<Ticket>` | TDD plan mapped to ACs/claims |\n-| `/dev-workflow:build` | `<Ticket>` | Implement + coverage map; self-analyzes if no plan exists yet |\n+| `/dev-workflow:plan` | `[Ticket]` | TDD plan mapped to ACs/claims |\n+| `/dev-workflow:build` | `[Ticket]` | Implement + coverage map; self-analyzes if no plan exists yet |\n | `/dev-workflow:review` | `<Ticket>` | Neutral diff review + How/By (`06-review-qa.md`) |\n | `/dev-workflow:fix` | `<Ticket>` | Triage findings; fix only justified (`06c-fix-log.md`) |\n | `/dev-workflow:test` | `<Ticket>` | Real tests + SHA/CI/junit (`06b-test-evidence.md`) |\n@@ -205,9 +205,21 @@ Step-by-step with examples: [docs/USER-GUIDE.md](./docs/USER-GUIDE.md).\n | `/dev-workflow:ship` | `<Ticket>` | Fill `07-ship.md` (G9); refuse if checker fails |\n | `/dev-workflow:audit` | `<Ticket>` | Check C1–C8 coherence; require human sign-off |\n | `/dev-workflow:clean` | `<Ticket> [--force] [--purge]` | Archive/purge that ticket worklog only |\n-| `/dev-workflow:status` | `[Ticket]` | Gate + knowledge status |\n+| `/dev-workflow:status` | `[Ticket]` | Domain knowledge status, plus gate progress when a ticket is supplied |\n | `/dev-workflow:feedback` | `[free text]` | Report a dev-workflow bug/pain point as a GitHub issue |\n-| `/dev-workflow` | `<Ticket> [URL]` | Alias for `:start` |\n+| `/dev-workflow` | `[Ticket] [URL]` | Alias for `:start` |\n+\n+If you omit the ticket ID on `:start` (or its alias), `:spec`, `:clarify`, `:plan`, or `:build`,\n+the workflow derives an `adhoc-<slug>` ID from the task and tells you the ID if it needs to save\n+a worklog. Read-only work can proceed without creating a worklog.\n+\n+To resume the same worklog, pass the exact ID the workflow gave you. Use that ID anywhere a\n+command requires a ticket ID.\n+\n+```text\n+/dev-workflow:start adhoc-confirm-btn-text\n+/dev-workflow:status adhoc-confirm-btn-text\n+```\n \n ---\n \n",
+    "used_quick_instructions": false
+  },
+  "stage-count-ak": {
+    "seconds": 114.8713433580001,
+    "usage": [
+      {
+        "input_tokens": 423865,
+        "cached_input_tokens": 391680,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1662,
+        "reasoning_output_tokens": 90
+      }
+    ],
+    "base_sha": "4c74a0e2755120908ca1bfe42c4d971d8c33005b",
+    "diff": "diff --git a/tests/install.sh b/tests/install.sh\nindex 51f3eed..86cc969 100755\n--- a/tests/install.sh\n+++ b/tests/install.sh\n@@ -48,7 +48,7 @@ else\n   bad \"--claude installs Claude only\"\n fi\n \n-if [[ \"$(rg -l '^disable-model-invocation: false$' \"$ROOT\"/skills/*/SKILL.md | wc -l | tr -d ' ')\" -eq 16 ]]; then\n+if [[ \"$(rg -l '^disable-model-invocation: false$' \"$ROOT\"/skills/*/SKILL.md | wc -l | tr -d ' ')\" -eq 18 ]]; then\n   ok \"all source skills permit model invocation\"\n else\n   bad \"all source skills permit model invocation\"\n@@ -57,7 +57,7 @@ fi\n new_home\n if run_install --host cursor &&\n    [[ -L \"$TEST_HOME/.cursor/skills/dev-workflow-audit\" ]] &&\n-   [[ \"$(find \"$TEST_HOME/.cursor/skills\" -maxdepth 1 -type l -name 'dev-workflow-*' | wc -l | tr -d ' ')\" -eq 16 ]] &&\n+   [[ \"$(find \"$TEST_HOME/.cursor/skills\" -maxdepth 1 -type l -name 'dev-workflow-*' | wc -l | tr -d ' ')\" -eq 18 ]] &&\n    [[ -f \"$TEST_HOME/.cursor/commands/dev-workflow:audit.md\" ]] &&\n    [[ ! -e \"$TEST_HOME/.claude\" ]] &&\n    cmp -s \"$ROOT/skills/audit/SKILL.md\" \"$TEST_HOME/.cursor/skills/dev-workflow-audit/SKILL.md\"; then\n@@ -78,7 +78,7 @@ fi\n new_home\n if run_install --host codex &&\n    [[ -L \"$TEST_HOME/.codex/skills/dev-workflow-audit\" ]] &&\n-   [[ \"$(find \"$TEST_HOME/.codex/skills\" -maxdepth 1 -type l -name 'dev-workflow-*' | wc -l | tr -d ' ')\" -eq 16 ]] &&\n+   [[ \"$(find \"$TEST_HOME/.codex/skills\" -maxdepth 1 -type l -name 'dev-workflow-*' | wc -l | tr -d ' ')\" -eq 18 ]] &&\n    [[ -L \"$TEST_HOME/.codex/plugins/dev-workflow\" ]] &&\n    [[ -L \"$TEST_HOME/.agents/plugins/plugins/dev-workflow\" ]] &&\n    grep -q '\"path\": \"./plugins/dev-workflow\"' \"$TEST_HOME/.agents/plugins/marketplace.json\" &&\n",
+    "used_quick_instructions": true
+  },
+  "stage-count-baseline": {
+    "seconds": 96.26122907900003,
+    "usage": [
+      {
+        "input_tokens": 364159,
+        "cached_input_tokens": 335616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1015,
+        "reasoning_output_tokens": 49
+      }
+    ],
+    "base_sha": "4c74a0e2755120908ca1bfe42c4d971d8c33005b",
+    "diff": "diff --git a/tests/install.sh b/tests/install.sh\nindex 51f3eed..86cc969 100755\n--- a/tests/install.sh\n+++ b/tests/install.sh\n@@ -48,7 +48,7 @@ else\n   bad \"--claude installs Claude only\"\n fi\n \n-if [[ \"$(rg -l '^disable-model-invocation: false$' \"$ROOT\"/skills/*/SKILL.md | wc -l | tr -d ' ')\" -eq 16 ]]; then\n+if [[ \"$(rg -l '^disable-model-invocation: false$' \"$ROOT\"/skills/*/SKILL.md | wc -l | tr -d ' ')\" -eq 18 ]]; then\n   ok \"all source skills permit model invocation\"\n else\n   bad \"all source skills permit model invocation\"\n@@ -57,7 +57,7 @@ fi\n new_home\n if run_install --host cursor &&\n    [[ -L \"$TEST_HOME/.cursor/skills/dev-workflow-audit\" ]] &&\n-   [[ \"$(find \"$TEST_HOME/.cursor/skills\" -maxdepth 1 -type l -name 'dev-workflow-*' | wc -l | tr -d ' ')\" -eq 16 ]] &&\n+   [[ \"$(find \"$TEST_HOME/.cursor/skills\" -maxdepth 1 -type l -name 'dev-workflow-*' | wc -l | tr -d ' ')\" -eq 18 ]] &&\n    [[ -f \"$TEST_HOME/.cursor/commands/dev-workflow:audit.md\" ]] &&\n    [[ ! -e \"$TEST_HOME/.claude\" ]] &&\n    cmp -s \"$ROOT/skills/audit/SKILL.md\" \"$TEST_HOME/.cursor/skills/dev-workflow-audit/SKILL.md\"; then\n@@ -78,7 +78,7 @@ fi\n new_home\n if run_install --host codex &&\n    [[ -L \"$TEST_HOME/.codex/skills/dev-workflow-audit\" ]] &&\n-   [[ \"$(find \"$TEST_HOME/.codex/skills\" -maxdepth 1 -type l -name 'dev-workflow-*' | wc -l | tr -d ' ')\" -eq 16 ]] &&\n+   [[ \"$(find \"$TEST_HOME/.codex/skills\" -maxdepth 1 -type l -name 'dev-workflow-*' | wc -l | tr -d ' ')\" -eq 18 ]] &&\n    [[ -L \"$TEST_HOME/.codex/plugins/dev-workflow\" ]] &&\n    [[ -L \"$TEST_HOME/.agents/plugins/plugins/dev-workflow\" ]] &&\n    grep -q '\"path\": \"./plugins/dev-workflow\"' \"$TEST_HOME/.agents/plugins/marketplace.json\" &&\n",
+    "used_quick_instructions": false
+  }
+}

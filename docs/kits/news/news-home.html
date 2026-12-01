@@ -51,50 +51,30 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <section data-fx="folded-edition" data-fx-config="{}" class="fx-stage" data-align="left" data-tone="dark" style="--fx-h: 510px;">
-          <div class="fx-host" aria-hidden="true">
-          </div>
-          <div class="fx-content">
-            <p class="fx-eyebrow" data-bind="$.blocks.0.eyebrow">Ấn bản cuối tuần · 27/11/2026
-            </p>
-            <h1 data-bind="$.blocks.0.title">Đọc thành phố, từ những điều gần nhất
-            </h1>
-            <p class="fx-desc" data-bind="$.blocks.0.description">Góc nhìn về đô thị, văn hóa và đời sống qua các câu chuyện quanh mình.
-            </p>
-            <div class="fx-actions" data-each="$.blocks.0.actions">
-              <a class="fx-btn" data-primary="true" href="news-river.html" data-bind="label" data-item="">Đọc câu chuyện chính
-              </a>
-              <a class="fx-btn" data-primary="false" href="news-urban.html" data-bind="label" data-item="">Xem chuyên mục đô thị
-              </a>
-            </div>
-          </div>
-        </section>
-      </div>
-      <div data-block="blocks.1" style="display: contents;">
         <section class="press-edition">
           <div class="press-masthead">
-            <h2 data-bind="$.blocks.1.title">Trong ấn bản
+            <h2 data-bind="$.blocks.0.title">Trang nhất
             </h2>
-            <p data-bind="$.blocks.1.date">Thứ Sáu, 27/11/2026
+            <p data-bind="$.blocks.0.date">Thứ Sáu, 27/11/2026
             </p>
           </div>
           <div class="press-edition-grid">
             <div class="press-lead">
               <a class="press-card" href="news-river.html">
-                <img class="pic-img " data-photo="ho-chi-minh/skyline-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/ho-chi-minh/skyline-02.webp" data-bind="$.blocks.1.lead.image">
+                <img class="pic-img " data-photo="news-photos/saigon-riverside.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/saigon-riverside.webp" data-bind="$.blocks.0.lead.image">
                 <div>
-                  <small data-bind="$.blocks.1.lead.desk">Đô thị
+                  <small data-bind="$.blocks.0.lead.desk">Đô thị
                   </small>
-                  <h3 data-bind="$.blocks.1.lead.title">Thành phố gần hơn từ lối đi ven sông
+                  <h3 data-bind="$.blocks.0.lead.title">Thành phố gần hơn từ lối đi ven sông
                   </h3>
-                  <p data-bind="$.blocks.1.lead.summary">Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.
+                  <p data-bind="$.blocks.0.lead.summary">Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.
                   </p>
-                  <span data-bind="$.blocks.1.lead.time">27/11/2026 · 6 phút đọc
+                  <span data-bind="$.blocks.0.lead.time">27/11/2026 · 6 phút đọc
                   </span>
                 </div>
               </a>
             </div>
-            <div class="press-column" data-each="$.blocks.1.items">
+            <div class="press-column" data-each="$.blocks.0.items">
               <a class="press-card" href="news-old-town.html" data-item="">
                 <img class="pic-img " data-photo="ha-noi/old-quarter-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/ha-noi/old-quarter-01.webp" data-bind="image">
                 <div>
@@ -134,12 +114,298 @@
                   </span>
                 </div>
               </a>
+              <a class="press-card" href="news-urban.html" data-item="">
+                <img class="pic-img " data-photo="news-photos/hanoi-after-rain.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/hanoi-after-rain.webp" data-bind="image">
+                <div>
+                  <small data-bind="desk">Đô thị
+                  </small>
+                  <h3 data-bind="title">Sau cơn mưa chiều, phố nào ngập trước?
+                  </h3>
+                  <p data-bind="summary">Ghi nhận ở 12 điểm trũng quen thuộc sau trận mưa 70 mm chiều 24/11 và những đoạn đường thoát nước nhanh hơn năm ngoái.
+                  </p>
+                  <span data-bind="time">25/11/2026 · 5 phút đọc
+                  </span>
+                </div>
+              </a>
             </div>
           </div>
         </section>
       </div>
-    </div>
+      <div data-block="blocks.1" style="display: contents;">
+        <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
+          <div data-block="blocks.1.children.0" style="display: contents;">
+            <section class="press-edition">
+              <div class="press-masthead">
+                <h2 data-bind="$.blocks.1.children.0.title">Mới cập nhật
+                </h2>
+              </div>
+              <div class="press-list" data-each="$.blocks.1.children.0.items">
+                <a class="press-card" href="news-urban.html" data-item="">
+                  <img class="pic-img " data-photo="news-photos/water-bus.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/water-bus.webp" data-bind="image">
+                  <div>
+                    <small data-bind="desk">Đô thị
+                    </small>
+                    <h3 data-bind="title">Buýt đường sông thêm hai bến mới từ tháng 12
+                    </h3>
+                    <p data-bind="summary">Tuyến Bạch Đằng đến Linh Đông mở thêm bến Thanh Đa và Bình An, giá vé giữ nguyên 15.000₫ mỗi lượt.
+                    </p>
+                    <span data-bind="time">24/11/2026 · 3 phút đọc
+                    </span>
+                  </div>
+                </a>
+                <a class="press-card" href="news-life.html" data-item="">
+                  <img class="pic-img " data-photo="news-photos/street-market.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/street-market.webp" data-bind="image">
+                  <div>
+                    <small data-bind="desk">Đời sống
+                    </small>
+                    <h3 data-bind="title">Gánh hàng rong và chuyện giữ vỉa hè
+                    </h3>
+                    <p data-bind="summary">Người bán, người đi bộ và cửa hàng mặt phố cùng chia nhau vài mét vỉa hè mỗi sáng.
+                    </p>
+                    <span data-bind="time">24/11/2026 · 7 phút đọc
+                    </span>
+                  </div>
+                </a>
+                <a class="press-card" href="news-culture.html" data-item="">
+                  <img class="pic-img " data-photo="news-photos/cyclo-market.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/cyclo-market.webp" data-bind="image">
+                  <div>
+                    <small data-bind="desk">Văn hóa
+                    </small>
+                    <h3 data-bind="title">Xích lô còn chạy ở phố cổ, cho ai?
+                    </h3>
+                    <p data-bind="summary">Khoảng 300 chiếc xích lô còn hoạt động, phần lớn chở khách du lịch theo tuyến cố định quanh hồ Hoàn Kiếm.
+                    </p>
+                    <span data-bind="time">23/11/2026 · 6 phút đọc
+                    </span>
+                  </div>
+                </a>
+                <a class="press-card" href="news-life.html" data-item="">
+                  <img class="pic-img " data-photo="news-photos/hanoi-market.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/hanoi-market.webp" data-bind="image">
+                  <div>
+                    <small data-bind="desk">Đời sống
+                    </small>
+                    <h3 data-bind="title">Chợ sớm và giá rau tuần cuối tháng 11
+                    </h3>
+                    <p data-bind="summary">Giá rau ăn lá tăng 10 đến 15% sau đợt mưa, trong khi củ quả giữ ổn định ở các chợ đầu mối.
+                    </p>
+                    <span data-bind="time">26/11/2026 · 3 phút đọc
+                    </span>
+                  </div>
+                </a>
+              </div>
+            </section>
+          </div>
+          <div data-block="blocks.1.children.1" style="display: contents;">
+            <section class="press-edition">
+              <div class="press-masthead">
+                <h2 data-bind="$.blocks.1.children.1.title">Đọc nhiều trong tuần
+                </h2>
+              </div>
+              <div class="press-list" data-each="$.blocks.1.children.1.items">
+                <a class="press-card" href="news-river.html" data-item="">
+                  <img class="pic-img " data-photo="news-photos/saigon-riverside.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/saigon-riverside.webp" data-bind="image">
+                  <div>
+                    <small data-bind="desk">Đô thị
+                    </small>
+                    <h3 data-bind="title">Thành phố gần hơn từ lối đi ven sông
+                    </h3>
+                    <p data-bind="summary">Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.
+                    </p>
+                    <span data-bind="time">27/11/2026 · 6 phút đọc
+                    </span>
+                  </div>
+                </a>
+                <a class="press-card" href="news-urban.html" data-item="">
+                  <img class="pic-img " data-photo="news-photos/hanoi-after-rain.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/hanoi-after-rain.webp" data-bind="image">
+                  <div>
+                    <small data-bind="desk">Đô thị
+                    </small>
+                    <h3 data-bind="title">Sau cơn mưa chiều, phố nào ngập trước?
+                    </h3>
+                    <p data-bind="summary">Ghi nhận ở 12 điểm trũng quen thuộc sau trận mưa 70 mm chiều 24/11 và những đoạn đường thoát nước nhanh hơn năm ngoái.
+                    </p>
+                    <span data-bind="time">25/11/2026 · 5 phút đọc
+                    </span>
+                  </div>
+                </a>
+                <a class="press-card" href="news-culture.html" data-item="">
+                  <img class="pic-img " data-photo="news-photos/cai-rang.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/cai-rang.webp" data-bind="image">
+                  <div>
+                    <small data-bind="desk">Văn hóa
+                    </small>
+                    <h3 data-bind="title">Năm giờ sáng ở chợ nổi Cái Răng
+                    </h3>
+                    <p data-bind="summary">Những ghe hàng cắm cây bẹo từ đêm, người mua đến bằng xuồng trước khi trời sáng.
+                    </p>
+                    <span data-bind="time">22/11/2026 · 8 phút đọc
+                    </span>
+                  </div>
+                </a>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+      <div data-block="blocks.2" style="display: contents;">
+        <section class="st-split" data-reverse="false">
+          <div class="st-split-media" data-count="2">
+            <img class="pic-img " data-photo="news-photos/cai-rang.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/cai-rang.webp" data-bind="$.blocks.2.image">
+            <img class="pic-img " data-photo="news-photos/water-bus.webp" alt="" loading="lazy" decoding="async" src="assets/photos/news-photos/water-bus.webp" data-bind="$.blocks.2.images.0">
+          </div>
+          <div class="st-split-copy">
+            <p class="st-kicker" data-bind="$.blocks.2.eyebrow">Chuyên đề · 4 kỳ
+            </p>
+            <h2 data-bind="$.blocks.2.title">Sống cùng sông
+            </h2>
+            <p data-bind="$.blocks.2.text">Từ bến buýt đường sông ở Sài Gòn đến chợ nổi miền Tây, chuyên đề đi theo những người sống, làm việc và di chuyển trên mặt nước.
+            </p>
+            <ul data-each="$.blocks.2.bullets">
+              <li data-bind="." data-item="">Kỳ 1 · Thành phố gần hơn từ lối đi ven sông
+              </li>
+              <li data-bind="." data-item="">Kỳ 2 · Buýt đường sông thêm hai bến mới
+              </li>
+              <li data-bind="." data-item="">Kỳ 3 · Năm giờ sáng ở chợ nổi Cái Răng
+              </li>
+              <li data-bind="." data-item="">Kỳ 4 · Đà Nẵng qua những nhịp cầu
+              </li>
+            </ul>
+            <div class="st-actions">
+              <a class="st-btn" data-primary="true" href="news-river.html" data-bind="$.blocks.2.actions.0.label">Đọc kỳ 1
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div data-block="blocks.3" style="display: contents;">
+        <section class="st-section">
+          <header class="st-head">
+            <div>
+              <p class="st-kicker" data-bind="$.blocks.3.eyebrow">Phóng sự ảnh
+              </p>
+              <h2 data-bind="$.blocks.3.title">Thành phố qua ống kính tuần này
+              </h2>
+            </div>
+            <a class="st-link" href="news-culture.html">
+              <span data-bind="$.blocks.3.link.label">Xem tất cả
+              </span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+                <path d="M5 12h14">
+              </path>
+              <path d="m12 5 7 7-7 7">
+            </path>
+          </svg>
+        </a>
+      </header>
+      <div class="st-cards" data-variant="overlay" data-each="$.blocks.3.items" style="--st-cols: 3;">
+        <a class="st-card" href="news-culture.html" data-item="">
+          <span class="st-card-media">
+            <img class="pic-img " data-photo="news-photos/boat-woman.webp" alt="Người chèo đò cuối cùng ở bến Phong Điền" loading="lazy" decoding="async" src="assets/photos/news-photos/boat-woman.webp" data-bind="image">
+          </span>
+          <span class="st-card-body">
+            <small data-bind="meta">18 ảnh · Văn hóa
+            </small>
+            <b data-bind="title">Người chèo đò cuối cùng ở bến Phong Điền
+            </b>
+          </span>
+        </a>
+        <a class="st-card" href="news-urban.html" data-item="">
+          <span class="st-card-media">
+            <img class="pic-img " data-photo="news-photos/rain-riders.webp" alt="Giờ tan tầm dưới mưa" loading="lazy" decoding="async" src="assets/photos/news-photos/rain-riders.webp" data-bind="image">
+          </span>
+          <span class="st-card-body">
+            <small data-bind="meta">12 ảnh · Đô thị
+            </small>
+            <b data-bind="title">Giờ tan tầm dưới mưa
+            </b>
+          </span>
+        </a>
+        <a class="st-card" href="news-life.html" data-item="">
+          <span class="st-card-media">
+            <img class="pic-img " data-photo="news-photos/hanoi-market.webp" alt="Một ngày ở chợ Châu Long" loading="lazy" decoding="async" src="assets/photos/news-photos/hanoi-market.webp" data-bind="image">
+          </span>
+          <span class="st-card-body">
+            <small data-bind="meta">15 ảnh · Đời sống
+            </small>
+            <b data-bind="title">Một ngày ở chợ Châu Long
+            </b>
+          </span>
+        </a>
+      </div>
+    </section>
   </div>
+  <div data-block="blocks.4" style="display: contents;">
+    <section class="st-section">
+      <header class="st-head">
+        <div>
+          <h2 data-bind="$.blocks.4.title">Góc nhìn
+          </h2>
+          <p data-bind="$.blocks.4.description">Ý kiến của các cây bút thường xuyên, không nhất thiết là quan điểm của tòa soạn.
+          </p>
+        </div>
+      </header>
+      <div class="st-quotes" data-each="$.blocks.4.items">
+        <figure class="st-quote" data-item="">
+          <blockquote data-bind="quote">Một vỉa hè tốt không cần rộng hơn, chỉ cần không bị cắt ngang mỗi mười mét bởi một lối xe lên.
+          </blockquote>
+          <figcaption>
+            <img class="pic-img st-face" data-photo="portrait-man/portrait-man-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/portrait-man/portrait-man-06.webp" data-bind="image">
+            <span>
+              <b data-bind="name">Kiến trúc sư Đặng Hoài
+              </b>
+              <small data-bind="role">Chuyên mục Đô thị · thứ Ba
+              </small>
+            </span>
+          </figcaption>
+        </figure>
+        <figure class="st-quote" data-item="">
+          <blockquote data-bind="quote">Phố cũ không giữ được bằng biển cấm. Nó giữ được khi người trẻ còn muốn thuê lại tầng một để mở tiệm.
+          </blockquote>
+          <figcaption>
+            <img class="pic-img st-face" data-photo="portrait-woman/portrait-woman-10.webp" alt="" loading="lazy" decoding="async" src="assets/photos/portrait-woman/portrait-woman-10.webp" data-bind="image">
+            <span>
+              <b data-bind="name">Nhà nghiên cứu Lý Thu Trang
+              </b>
+              <small data-bind="role">Chuyên mục Văn hóa · thứ Năm
+              </small>
+            </span>
+          </figcaption>
+        </figure>
+        <figure class="st-quote" data-item="">
+          <blockquote data-bind="quote">Giá một ly cà phê ở quận 3 đã tăng 20% trong hai năm. Phần lớn nằm ở tiền thuê mặt bằng, không phải ở hạt.
+          </blockquote>
+          <figcaption>
+            <img class="pic-img st-face" data-photo="portrait-man/portrait-man-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/portrait-man/portrait-man-02.webp" data-bind="image">
+            <span>
+              <b data-bind="name">Nhà báo Hồ Quang Vinh
+              </b>
+              <small data-bind="role">Chuyên mục Đời sống · thứ Bảy
+              </small>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+  <div data-block="blocks.5" style="display: contents;">
+    <section class="st-cta" data-photo="no">
+      <div>
+        <p class="st-eyebrow" data-bind="$.blocks.5.eyebrow">Bản tin
+        </p>
+        <h2 data-bind="$.blocks.5.title">Nhận ấn bản cuối tuần
+        </h2>
+        <p data-bind="$.blocks.5.text">Năm bài đáng đọc nhất về đô thị, văn hóa và đời sống, gửi lúc 7 giờ sáng thứ Sáu.
+        </p>
+        <div class="st-actions" data-each="$.blocks.5.actions">
+          <a class="st-btn" data-primary="true" href="news-home.html" data-bind="label" data-item="">Đăng ký nhận bản tin
+          </a>
+          <a class="st-btn" data-primary="false" href="news-saved.html" data-bind="label" data-item="">Bài đã lưu
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+</div>
 </main>
 </div>
 </div>
@@ -388,10 +654,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Mạch Phố","blocks":[{"kind":"folded-edition","block":"fx-stage","eyebrow":"Ấn bản cuối tuần · 27/11/2026","title":"Đọc thành phố, từ những điều gần nhất","description":"Góc nhìn về đô thị, văn hóa và đời sống qua các câu chuyện quanh mình.","actions":[{"label":"Đọc câu chuyện chính","href":"news-river","primary":true},{"label":"Xem chuyên mục đô thị","href":"news-urban"}],"height":510},{"block":"press-edition","title":"Trong ấn bản","date":"Thứ Sáu, 27/11/2026","lead":{"title":"Thành phố gần hơn từ lối đi ven sông","desk":"Đô thị","summary":"Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.","time":"27/11/2026 · 6 phút đọc","image":"ho-chi-minh/skyline-02.webp","href":"news-river"},"items":[{"title":"Một buổi sáng cùng những người giữ phố cũ","desk":"Văn hóa","summary":"Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.","time":"27/11/2026 · 4 phút đọc","image":"ha-noi/old-quarter-01.webp","href":"news-old-town"},{"title":"Từ hạt đến ly ở một xưởng rang nhỏ","desk":"Đời sống","summary":"Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.","time":"26/11/2026 · 5 phút đọc","image":"coffee/coffee-06.webp","href":"news-coffee"},{"title":"Đà Nẵng qua những nhịp cầu","desk":"Đô thị","summary":"Quan sát thành phố từ những cây cầu nối khu dân cư với bờ biển và trung tâm.","time":"25/11/2026 · 6 phút đọc","image":"da-nang/dragon-bridge-02.webp","href":"news-bridges"}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Mạch Phố","blocks":[{"block":"press-edition","title":"Trang nhất","date":"Thứ Sáu, 27/11/2026","lead":{"title":"Thành phố gần hơn từ lối đi ven sông","desk":"Đô thị","summary":"Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.","time":"27/11/2026 · 6 phút đọc","image":"news-photos/saigon-riverside.webp","href":"news-river"},"items":[{"title":"Một buổi sáng cùng những người giữ phố cũ","desk":"Văn hóa","summary":"Qua những nếp nhà và hàng quán, người dân kể lại cách họ gìn giữ nhịp sống của khu phố.","time":"27/11/2026 · 4 phút đọc","image":"ha-noi/old-quarter-01.webp","href":"news-old-town"},{"title":"Từ hạt đến ly ở một xưởng rang nhỏ","desk":"Đời sống","summary":"Một mẻ rang và những phép thử để giữ hương vị ổn định khi mùa vụ thay đổi.","time":"26/11/2026 · 5 phút đọc","image":"coffee/coffee-06.webp","href":"news-coffee"},{"title":"Đà Nẵng qua những nhịp cầu","desk":"Đô thị","summary":"Quan sát thành phố từ những cây cầu nối khu dân cư với bờ biển và trung tâm.","time":"25/11/2026 · 6 phút đọc","image":"da-nang/dragon-bridge-02.webp","href":"news-bridges"},{"title":"Sau cơn mưa chiều, phố nào ngập trước?","desk":"Đô thị","summary":"Ghi nhận ở 12 điểm trũng quen thuộc sau trận mưa 70 mm chiều 24/11 và những đoạn đường thoát nước nhanh hơn năm ngoái.","time":"25/11/2026 · 5 phút đọc","image":"news-photos/hanoi-after-rain.webp","href":"news-urban"}]},{"block":"row","widths":"2:1","children":[{"block":"press-list","title":"Mới cập nhật","items":[{"title":"Buýt đường sông thêm hai bến mới từ tháng 12","desk":"Đô thị","summary":"Tuyến Bạch Đằng đến Linh Đông mở thêm bến Thanh Đa và Bình An, giá vé giữ nguyên 15.000₫ mỗi lượt.","time":"24/11/2026 · 3 phút đọc","image":"news-photos/water-bus.webp","href":"news-urban"},{"title":"Gánh hàng rong và chuyện giữ vỉa hè","desk":"Đời sống","summary":"Người bán, người đi bộ và cửa hàng mặt phố cùng chia nhau vài mét vỉa hè mỗi sáng.","time":"24/11/2026 · 7 phút đọc","image":"news-photos/street-market.webp","href":"news-life"},{"title":"Xích lô còn chạy ở phố cổ, cho ai?","desk":"Văn hóa","summary":"Khoảng 300 chiếc xích lô còn hoạt động, phần lớn chở khách du lịch theo tuyến cố định quanh hồ Hoàn Kiếm.","time":"23/11/2026 · 6 phút đọc","image":"news-photos/cyclo-market.webp","href":"news-culture"},{"title":"Chợ sớm và giá rau tuần cuối tháng 11","desk":"Đời sống","summary":"Giá rau ăn lá tăng 10 đến 15% sau đợt mưa, trong khi củ quả giữ ổn định ở các chợ đầu mối.","time":"26/11/2026 · 3 phút đọc","image":"news-photos/hanoi-market.webp","href":"news-life"}]},{"block":"press-list","title":"Đọc nhiều trong tuần","items":[{"title":"Thành phố gần hơn từ lối đi ven sông","desk":"Đô thị","summary":"Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.","time":"27/11/2026 · 6 phút đọc","image":"news-photos/saigon-riverside.webp","href":"news-river"},{"title":"Sau cơn mưa chiều, phố nào ngập trước?","desk":"Đô thị","summary":"Ghi nhận ở 12 điểm trũng quen thuộc sau trận mưa 70 mm chiều 24/11 và những đoạn đường thoát nước nhanh hơn năm ngoái.","time":"25/11/2026 · 5 phút đọc","image":"news-photos/hanoi-after-rain.webp","href":"news-urban"},{"title":"Năm giờ sáng ở chợ nổi Cái Răng","desk":"Văn hóa","summary":"Những ghe hàng cắm cây bẹo từ đêm, người mua đến bằng xuồng trước khi trời sáng.","time":"22/11/2026 · 8 phút đọc","image":"news-photos/cai-rang.webp","href":"news-culture"}]}]},{"block":"split","image":"news-photos/cai-rang.webp","images":["news-photos/water-bus.webp"],"eyebrow":"Chuyên đề · 4 kỳ","title":"Sống cùng sông","text":"Từ bến buýt đường sông ở Sài Gòn đến chợ nổi miền Tây, chuyên đề đi theo những người sống, làm việc và di chuyển trên mặt nước.","bullets":["Kỳ 1 · Thành phố gần hơn từ lối đi ven sông","Kỳ 2 · Buýt đường sông thêm hai bến mới","Kỳ 3 · Năm giờ sáng ở chợ nổi Cái Răng","Kỳ 4 · Đà Nẵng qua những nhịp cầu"],"actions":[{"label":"Đọc kỳ 1","href":"news-river","primary":true}]},{"block":"photo-cards","eyebrow":"Phóng sự ảnh","title":"Thành phố qua ống kính tuần này","link":{"label":"Xem tất cả","href":"news-culture"},"columns":3,"variant":"overlay","items":[{"image":"news-photos/boat-woman.webp","title":"Người chèo đò cuối cùng ở bến Phong Điền","meta":"18 ảnh · Văn hóa","href":"news-culture"},{"image":"news-photos/rain-riders.webp","title":"Giờ tan tầm dưới mưa","meta":"12 ảnh · Đô thị","href":"news-urban"},{"image":"news-photos/hanoi-market.webp","title":"Một ngày ở chợ Châu Long","meta":"15 ảnh · Đời sống","href":"news-life"}]},{"block":"testimonials","title":"Góc nhìn","description":"Ý kiến của các cây bút thường xuyên, không nhất thiết là quan điểm của tòa soạn.","items":[{"quote":"Một vỉa hè tốt không cần rộng hơn, chỉ cần không bị cắt ngang mỗi mười mét bởi một lối xe lên.","name":"Kiến trúc sư Đặng Hoài","role":"Chuyên mục Đô thị · thứ Ba","image":"portrait-man/portrait-man-06.webp"},{"quote":"Phố cũ không giữ được bằng biển cấm. Nó giữ được khi người trẻ còn muốn thuê lại tầng một để mở tiệm.","name":"Nhà nghiên cứu Lý Thu Trang","role":"Chuyên mục Văn hóa · thứ Năm","image":"portrait-woman/portrait-woman-10.webp"},{"quote":"Giá một ly cà phê ở quận 3 đã tăng 20% trong hai năm. Phần lớn nằm ở tiền thuê mặt bằng, không phải ở hạt.","name":"Nhà báo Hồ Quang Vinh","role":"Chuyên mục Đời sống · thứ Bảy","image":"portrait-man/portrait-man-02.webp"}]},{"block":"cta-band","eyebrow":"Bản tin","title":"Nhận ấn bản cuối tuần","text":"Năm bài đáng đọc nhất về đô thị, văn hóa và đời sống, gửi lúc 7 giờ sáng thứ Sáu.","actions":[{"label":"Đăng ký nhận bản tin","href":"news-home","primary":true},{"label":"Bài đã lưu","href":"news-saved"}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

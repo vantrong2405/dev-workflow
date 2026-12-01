@@ -62,16 +62,27 @@
       "blurb": "Showroom xe điện và trải nghiệm lái thử tại Đà Nẵng.",
       "footer": [
         {
-          "title": "Địa điểm",
+          "title": "Dòng xe",
           "links": [
-            "Hải Châu, Đà Nẵng"
+            "Quartz GT · Fastback",
+            "Tidal X · SUV",
+            "Lumen S · Sedan"
           ]
         },
         {
-          "title": "Giờ tiếp khách",
+          "title": "Showroom",
           "links": [
+            "Hải Châu, Đà Nẵng",
             "Thứ Hai – Chủ Nhật",
             "09:00 – 18:00"
+          ]
+        },
+        {
+          "title": "Liên hệ",
+          "links": [
+            "Hotline 0236 3 888 120",
+            "Lái thử & tư vấn",
+            "Lịch hẹn của tôi"
           ]
         }
       ]
@@ -210,27 +221,147 @@
             }
           },
           {
-            "block": "lst-collections",
-            "title": "Trải nghiệm tại showroom",
-            "style": "vehicle",
-            "items": [
+            "block": "split",
+            "image": "va-life/charging-indoor.webp",
+            "eyebrow": "Pin & sạc",
+            "title": "Một lần sạc đủ cho Đà Nẵng – Huế và quay về",
+            "text": "Cả ba mẫu đi được từ 480 đến 560 km mỗi lần sạc đầy. Ở trạm sạc nhanh, Quartz GT nhận công suất tới 200 kW; ở nhà, xe sạc qua đêm bằng ổ AC Type 2.",
+            "bullets": [
+              "Quartz GT · pin 82 kWh · sạc DC tối đa 200 kW",
+              "Lumen S · pin 77 kWh · sạc DC tối đa 175 kW",
+              "Tidal X · pin 74 kWh · sạc DC tối đa 150 kW"
+            ],
+            "stat": {
+              "value": "560 km",
+              "label": "Tầm hoạt động của Lumen S"
+            },
+            "actions": [
               {
                 "label": "So sánh thông số",
-                "href": "va-compare",
-                "icon": "ArrowLeftRight",
-                "description": "Tầm hoạt động, dung lượng pin và công suất"
+                "href": "va-compare"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "reverse": true,
+            "image": "va-life/cabin-sunroof.webp",
+            "images": [
+              "va-life/seats-redblack.webp"
+            ],
+            "eyebrow": "Cabin",
+            "title": "Ngồi vào trước khi chọn",
+            "text": "Ba chiếc xe trưng bày ở showroom đều mở cửa. Gập thử hàng ghế sau của Tidal X, ngước nhìn mui kính của Quartz GT, duỗi chân ở hàng sau của Lumen S.",
+            "bullets": [
+              "Nút vật lý cho điều hòa trên cả ba mẫu",
+              "Tidal X: ghế sau gập phẳng, cửa hậu mở cao",
+              "Lumen S: kính cách âm, khoảng để chân rộng"
+            ],
+            "actions": [
+              {
+                "label": "Xem các dòng xe",
+                "href": "va-inventory"
+              }
+            ]
+          },
+          {
+            "block": "photo-cards",
+            "eyebrow": "Lái thử",
+            "title": "Ba bước từ màn hình đến sau tay lái",
+            "columns": 3,
+            "link": {
+              "label": "Đặt lịch lái thử",
+              "href": "va-visit"
+            },
+            "items": [
+              {
+                "image": "va-cars/suv.webp",
+                "meta": "Bước 1 · 2 phút",
+                "title": "Chọn mẫu xe và khung giờ",
+                "text": "Ba mẫu xe, ba khung giờ mỗi cuối tuần. Chỉ cần tên và số điện thoại.",
+                "href": "va-visit"
               },
               {
-                "label": "Xem xe tại showroom",
-                "href": "va-inventory",
-                "icon": "CarFront",
-                "description": "Ba phiên bản với ba kiểu thân xe"
+                "image": "va-life/showroom-couple.webp",
+                "meta": "Bước 2 · 15 phút",
+                "title": "Gặp tư vấn viên tại Hải Châu",
+                "text": "Ngồi thử cả hai hàng ghế, hỏi về pin, sạc tại nhà và giá lăn bánh.",
+                "href": "va-visit"
               },
+              {
+                "image": "va-life/interior-moody.webp",
+                "meta": "Bước 3 · 30 phút",
+                "title": "Cầm lái trên đường Võ Nguyên Giáp",
+                "text": "Cung đường ven biển có đoạn tăng tốc và đoạn phố đông để thử camera đỗ xe.",
+                "href": "va-visit"
+              }
+            ]
+          },
+          {
+            "block": "testimonials",
+            "title": "Người đã lái thử nói gì",
+            "items": [
+              {
+                "quote": "Tôi định mua SUV xăng, lái Tidal X một vòng Võ Nguyên Giáp thì đổi ý. Camera toàn cảnh đỗ xe trong hẻm rất dễ.",
+                "name": "Trần Minh Khoa",
+                "role": "Lái thử Tidal X · 10/2026",
+                "image": "face/man-08.webp",
+                "rating": 5
+              },
+              {
+                "quote": "Tư vấn viên không vội. Cả nhà ngồi thử hàng ghế sau của Lumen S gần 20 phút rồi mới ra đường.",
+                "name": "Lê Thu Hà",
+                "role": "Lái thử Lumen S · 11/2026",
+                "image": "face/woman-08.webp",
+                "rating": 5
+              },
+              {
+                "quote": "Quartz GT tăng tốc đúng như thông số. Tôi chỉ mong khung giờ cuối tuần có nhiều hơn.",
+                "name": "Phạm Quốc Bảo",
+                "role": "Lái thử Quartz GT · 11/2026",
+                "image": "face/man-02.webp",
+                "rating": 4
+              }
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Câu hỏi trước khi lái thử",
+            "description": "Chưa thấy câu trả lời? Gọi 0236 3 888 120 trong giờ tiếp khách.",
+            "items": [
+              {
+                "q": "Tôi cần mang gì khi đến lái thử?",
+                "a": "Bằng lái hạng B còn hiệu lực và căn cước công dân. Tư vấn viên sẽ chụp lại bằng lái trước khi giao chìa khóa."
+              },
+              {
+                "q": "Một buổi lái thử kéo dài bao lâu?",
+                "a": "Khoảng 45 phút: 15 phút làm quen với xe trong showroom và 30 phút trên đường, luôn có tư vấn viên ngồi cùng."
+              },
+              {
+                "q": "Giá niêm yết đã gồm những gì?",
+                "a": "Giá tham khảo chưa gồm lệ phí trước bạ, biển số và bảo hiểm. Sau buổi lái thử, tư vấn viên gửi bảng giá lăn bánh theo nơi bạn đăng ký xe."
+              },
+              {
+                "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
+                "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "va-life/charging-street.webp",
+            "eyebrow": "Showroom Hải Châu",
+            "title": "Cuối tuần này còn ba khung giờ lái thử",
+            "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
+            "actions": [
               {
                 "label": "Đặt lịch lái thử",
                 "href": "va-visit",
-                "icon": "CalendarDays",
-                "description": "Chọn mẫu xe và khung giờ của bạn"
+                "primary": true
+              },
+              {
+                "label": "So sánh dòng xe",
+                "href": "va-compare"
               }
             ]
           }
@@ -339,15 +470,59 @@
             }
           },
           {
-            "block": "banner",
-            "tone": "accent",
-            "icon": "Gauge",
+            "block": "split",
+            "image": "va-life/showroom-couple.webp",
+            "eyebrow": "Mua xe tại Vạch Đỏ",
+            "title": "Từ lái thử đến nhận xe trong bốn tuần",
+            "text": "Sau buổi lái thử, tư vấn viên gửi bảng giá lăn bánh, lịch giao xe theo màu bạn chọn và hướng dẫn lắp bộ sạc tại nhà.",
+            "bullets": [
+              "Tuần 1: lái thử và nhận bảng giá lăn bánh",
+              "Tuần 2: chọn màu, ký hợp đồng mua bán",
+              "Tuần 3–4: đăng ký, đăng kiểm và giao xe tại showroom"
+            ],
+            "actions": [
+              {
+                "label": "Đặt lịch lái thử",
+                "href": "va-visit",
+                "primary": true
+              }
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Về giá và màu xe",
+            "items": [
+              {
+                "q": "Giá trên trang có phải giá lăn bánh?",
+                "a": "Chưa. Đây là giá tham khảo của xe, chưa gồm lệ phí trước bạ, biển số và bảo hiểm."
+              },
+              {
+                "q": "Mỗi dòng có những màu nào?",
+                "a": "Xe trưng bày là Quartz GT đỏ núi lửa, Tidal X xanh băng và Lumen S bạc champagne. Bảng màu đầy đủ có tại showroom."
+              },
+              {
+                "q": "Tôi có thể lái thử hai mẫu trong một buổi không?",
+                "a": "Có. Ghi chú khi đặt lịch, tư vấn viên sẽ xếp khung giờ dài hơn để bạn lái lần lượt từng mẫu."
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "va-life/charging-street.webp",
+            "eyebrow": "Showroom Hải Châu",
             "title": "Chưa chắc chọn dòng nào?",
-            "description": "Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.",
-            "action": "So sánh dòng xe",
-            "effect": {
-              "kind": "ui-waves"
-            }
+            "text": "Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.",
+            "actions": [
+              {
+                "label": "Đặt lịch lái thử",
+                "href": "va-visit",
+                "primary": true
+              },
+              {
+                "label": "So sánh dòng xe",
+                "href": "va-compare"
+              }
+            ]
           }
         ]
       },
@@ -413,7 +588,21 @@
             "back": {
               "label": "Dòng xe",
               "href": "va-inventory"
-            }
+            },
+            "gallery": [
+              {
+                "image": "va-life/interior-moody.webp",
+                "caption": "Khoang lái với nút vật lý cho điều hòa"
+              },
+              {
+                "image": "va-life/seat-red.webp",
+                "caption": "Ghế trước ôm lưng"
+              },
+              {
+                "image": "va-life/charging-street.webp",
+                "caption": "Cổng sạc DC tối đa 200 kW"
+              }
+            ]
           },
           {
             "block": "fx-panel",
@@ -443,6 +632,43 @@
               "scale": 1.3,
               "y": -0.35
             }
+          },
+          {
+            "block": "split",
+            "reverse": true,
+            "image": "va-life/charging-indoor.webp",
+            "eyebrow": "Sạc",
+            "title": "Sạc nhanh nhất trong ba mẫu",
+            "text": "Ở trạm DC, Quartz GT nhận tới 200 kW. Bộ pin 82 kWh cho tầm hoạt động 520 km, đủ cho Đà Nẵng – Hội An – Huế trong một ngày.",
+            "bullets": [
+              "Hai mô-tơ, dẫn động AWD",
+              "0–100 km/h trong 4,2 giây",
+              "Công suất 340 kW"
+            ],
+            "actions": [
+              {
+                "label": "So sánh với Tidal X và Lumen S",
+                "href": "va-compare"
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "va-cars/coupe.webp",
+            "eyebrow": "Showroom Hải Châu",
+            "title": "Lái thử Quartz GT cuối tuần này",
+            "text": "Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.",
+            "actions": [
+              {
+                "label": "Đặt lịch lái thử",
+                "href": "va-visit",
+                "primary": true
+              },
+              {
+                "label": "So sánh dòng xe",
+                "href": "va-compare"
+              }
+            ]
           }
         ]
       },
@@ -508,7 +734,58 @@
             "back": {
               "label": "Dòng xe",
               "href": "va-inventory"
-            }
+            },
+            "gallery": [
+              {
+                "image": "va-life/cabin-sunroof.webp",
+                "caption": "Khoang lái hàng trước"
+              },
+              {
+                "image": "va-life/cabin-beige.webp",
+                "caption": "Hàng ghế sau rộng cho ba người lớn"
+              },
+              {
+                "image": "va-life/charging-indoor.webp",
+                "caption": "Sạc qua đêm tại nhà"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "reverse": true,
+            "image": "va-life/showroom-couple.webp",
+            "eyebrow": "Cho cả nhà",
+            "title": "Năm chỗ, cốp rộng, đỗ xe trong hẻm",
+            "text": "Tidal X dành cho những chuyến đi dài cuối tuần: ghế sau gập phẳng khi cần chở đồ, cửa hậu mở cao, camera toàn cảnh khi đỗ trong phố.",
+            "bullets": [
+              "Tầm hoạt động 480 km",
+              "Pin 74 kWh · sạc DC tối đa 150 kW",
+              "Dẫn động cầu sau"
+            ],
+            "actions": [
+              {
+                "label": "So sánh dòng xe",
+                "href": "va-compare"
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "va-cars/suv.webp",
+            "eyebrow": "Showroom Hải Châu",
+            "title": "Lái thử Tidal X cuối tuần này",
+            "text": "Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.",
+            "actions": [
+              {
+                "label": "Đặt lịch lái thử",
+                "href": "va-visit",
+                "primary": true
+              },
+              {
+                "label": "So sánh dòng xe",
+                "href": "va-compare"
+              }
+            ]
           }
         ]
       },
@@ -574,7 +851,58 @@
             "back": {
               "label": "Dòng xe",
               "href": "va-inventory"
-            }
+            },
+            "gallery": [
+              {
+                "image": "va-life/seats-redblack.webp",
+                "caption": "Khoảng để chân hàng sau"
+              },
+              {
+                "image": "va-life/cabin-sunroof.webp",
+                "caption": "Kính cách âm hai lớp"
+              },
+              {
+                "image": "va-life/charging-street.webp",
+                "caption": "Sạc DC tối đa 175 kW"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "reverse": true,
+            "image": "va-life/interior-moody.webp",
+            "eyebrow": "Đi xa",
+            "title": "Đi xa nhất trong ba mẫu",
+            "text": "Dáng mui thoải và bộ pin 77 kWh cho Lumen S tầm hoạt động 560 km. Cabin yên tĩnh nhờ kính cách âm, hàng ghế sau rộng cho người lớn.",
+            "bullets": [
+              "0–100 km/h trong 6,2 giây",
+              "Công suất 235 kW, dẫn động cầu sau",
+              "Sạc DC tối đa 175 kW"
+            ],
+            "actions": [
+              {
+                "label": "So sánh dòng xe",
+                "href": "va-compare"
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "va-cars/sedan.webp",
+            "eyebrow": "Showroom Hải Châu",
+            "title": "Lái thử Lumen S cuối tuần này",
+            "text": "Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.",
+            "actions": [
+              {
+                "label": "Đặt lịch lái thử",
+                "href": "va-visit",
+                "primary": true
+              },
+              {
+                "label": "So sánh dòng xe",
+                "href": "va-compare"
+              }
+            ]
           }
         ]
       },
@@ -689,6 +1017,24 @@
               "unit": " km",
               "highlight": 2
             }
+          },
+          {
+            "block": "cta-band",
+            "image": "va-life/charging-street.webp",
+            "eyebrow": "Showroom Hải Châu",
+            "title": "Lái thử để cảm nhận khác biệt",
+            "text": "Bảng thông số chỉ kể một nửa. Hãy lái lần lượt hai mẫu trong cùng một buổi.",
+            "actions": [
+              {
+                "label": "Đặt lịch lái thử",
+                "href": "va-visit",
+                "primary": true
+              },
+              {
+                "label": "So sánh dòng xe",
+                "href": "va-compare"
+              }
+            ]
           }
         ]
       },
@@ -727,6 +1073,62 @@
               "label": "Xác nhận lịch",
               "href": "va-confirmed"
             }
+          },
+          {
+            "block": "photo-cards",
+            "eyebrow": "Lái thử",
+            "title": "Ba bước từ màn hình đến sau tay lái",
+            "columns": 3,
+            "link": {
+              "label": "Đặt lịch lái thử",
+              "href": "va-visit"
+            },
+            "items": [
+              {
+                "image": "va-cars/suv.webp",
+                "meta": "Bước 1 · 2 phút",
+                "title": "Chọn mẫu xe và khung giờ",
+                "text": "Ba mẫu xe, ba khung giờ mỗi cuối tuần. Chỉ cần tên và số điện thoại.",
+                "href": "va-visit"
+              },
+              {
+                "image": "va-life/showroom-couple.webp",
+                "meta": "Bước 2 · 15 phút",
+                "title": "Gặp tư vấn viên tại Hải Châu",
+                "text": "Ngồi thử cả hai hàng ghế, hỏi về pin, sạc tại nhà và giá lăn bánh.",
+                "href": "va-visit"
+              },
+              {
+                "image": "va-life/interior-moody.webp",
+                "meta": "Bước 3 · 30 phút",
+                "title": "Cầm lái trên đường Võ Nguyên Giáp",
+                "text": "Cung đường ven biển có đoạn tăng tốc và đoạn phố đông để thử camera đỗ xe.",
+                "href": "va-visit"
+              }
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Câu hỏi trước khi lái thử",
+            "description": "Chưa thấy câu trả lời? Gọi 0236 3 888 120 trong giờ tiếp khách.",
+            "items": [
+              {
+                "q": "Tôi cần mang gì khi đến lái thử?",
+                "a": "Bằng lái hạng B còn hiệu lực và căn cước công dân. Tư vấn viên sẽ chụp lại bằng lái trước khi giao chìa khóa."
+              },
+              {
+                "q": "Một buổi lái thử kéo dài bao lâu?",
+                "a": "Khoảng 45 phút: 15 phút làm quen với xe trong showroom và 30 phút trên đường, luôn có tư vấn viên ngồi cùng."
+              },
+              {
+                "q": "Giá niêm yết đã gồm những gì?",
+                "a": "Giá tham khảo chưa gồm lệ phí trước bạ, biển số và bảo hiểm. Sau buổi lái thử, tư vấn viên gửi bảng giá lăn bánh theo nơi bạn đăng ký xe."
+              },
+              {
+                "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
+                "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
+              }
+            ]
           }
         ]
       },
@@ -745,25 +1147,46 @@
         "app": "Vạch Đỏ",
         "blocks": [
           {
-            "block": "row",
-            "widths": "1:2",
-            "children": [
+            "block": "lst-booking",
+            "style": "vehicle",
+            "status": "Đã xác nhận lịch lái thử",
+            "title": "Lái thử Quartz GT",
+            "subtitle": "Fastback điện · Đỏ núi lửa",
+            "image": "va-cars/coupe.webp",
+            "rows": [
               {
-                "block": "fx-panel",
-                "kind": "ui-success",
-                "height": 420
+                "label": "Thời gian",
+                "value": "Thứ Sáu · 04/12 · 09:30"
               },
               {
-                "block": "lst-status",
-                "title": "Đã hoàn tất đăng ký lái thử",
-                "icon": "CalendarCheck",
-                "description": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
-                "action": {
-                  "label": "Về trang chủ",
-                  "href": "va-home"
-                }
+                "label": "Showroom",
+                "value": "Hải Châu, Đà Nẵng"
+              },
+              {
+                "label": "Thời lượng",
+                "value": "Khoảng 45 phút"
+              },
+              {
+                "label": "Mã lịch hẹn",
+                "value": "VD-0412-0930"
               }
-            ]
+            ],
+            "notes": [
+              "Mang theo bằng lái hạng B và căn cước công dân.",
+              "Đến trước 10 phút để làm quen với xe.",
+              "Cần đổi giờ? Mở Lịch hẹn của tôi hoặc gọi 0236 3 888 120."
+            ],
+            "actions": [
+              {
+                "label": "Lịch hẹn của tôi",
+                "href": "va-appointments"
+              },
+              {
+                "label": "Về trang chủ",
+                "href": "va-home"
+              }
+            ],
+            "note": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại."
           }
         ]
       },
@@ -803,6 +1226,34 @@
                   "label": "Lái thử",
                   "href": "va-visit"
                 }
+              }
+            ]
+          },
+          {
+            "block": "photo-cards",
+            "title": "Bắt đầu với một mẫu xe",
+            "columns": 3,
+            "items": [
+              {
+                "image": "va-cars/coupe.webp",
+                "meta": "Fastback · 1,49 tỷ ₫",
+                "title": "Quartz GT",
+                "text": "520 km · 0–100 km/h trong 4,2 giây",
+                "href": "va-quartz"
+              },
+              {
+                "image": "va-cars/suv.webp",
+                "meta": "SUV · 1,28 tỷ ₫",
+                "title": "Tidal X",
+                "text": "480 km · năm chỗ, ghế sau gập phẳng",
+                "href": "va-tidal"
+              },
+              {
+                "image": "va-cars/sedan.webp",
+                "meta": "Sedan · 1,19 tỷ ₫",
+                "title": "Lumen S",
+                "text": "560 km · kính cách âm, hàng sau rộng",
+                "href": "va-lumen"
               }
             ]
           }

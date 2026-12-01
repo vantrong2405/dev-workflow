@@ -2,23 +2,44 @@
   "app": "Vạch Đỏ",
   "blocks": [
     {
-      "block": "row",
-      "widths": "1:2",
-      "children": [
+      "block": "lst-booking",
+      "style": "vehicle",
+      "status": "Đã xác nhận lịch lái thử",
+      "title": "Lái thử Quartz GT",
+      "subtitle": "Fastback điện · Đỏ núi lửa",
+      "image": "va-cars/coupe.webp",
+      "rows": [
         {
-          "kind": "ui-success",
-          "block": "fx-panel",
-          "height": 420
+          "label": "Thời gian",
+          "value": "Thứ Sáu · 04/12 · 09:30"
         },
         {
-          "block": "lst-status",
-          "title": "Đã hoàn tất đăng ký lái thử",
-          "description": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
-          "icon": "CalendarCheck",
-          "action": {
-            "label": "Về trang chủ",
-            "href": "va-home"
-          }
+          "label": "Showroom",
+          "value": "Hải Châu, Đà Nẵng"
+        },
+        {
+          "label": "Thời lượng",
+          "value": "Khoảng 45 phút"
+        },
+        {
+          "label": "Mã lịch hẹn",
+          "value": "VD-0412-0930"
+        }
+      ],
+      "notes": [
+        "Mang theo bằng lái hạng B và căn cước công dân.",
+        "Đến trước 10 phút để làm quen với xe.",
+        "Cần đổi giờ? Mở Lịch hẹn của tôi hoặc gọi 0236 3 888 120."
+      ],
+      "note": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
+      "actions": [
+        {
+          "label": "Lịch hẹn của tôi",
+          "href": "va-appointments"
+        },
+        {
+          "label": "Về trang chủ",
+          "href": "va-home"
         }
       ]
     }

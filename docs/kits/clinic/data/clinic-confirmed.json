@@ -15,41 +15,76 @@
       "widths": "2:1",
       "children": [
         {
-          "block": "care-notice",
-          "title": "Xác nhận lịch khám",
-          "description": "Đây là thông tin minh họa của lịch vừa chọn.",
-          "icon": "CalendarCheck",
-          "action": {
-            "label": "Xem màn lịch của tôi",
-            "href": "clinic-appointments"
-          }
-        },
-        {
-          "kind": "ui-success",
-          "block": "fx-panel",
-          "title": "Đã giữ chỗ",
-          "description": "Thứ 2 · 07/12 · 08:30",
-          "height": 200,
-          "legend": [
+          "block": "cx-booking",
+          "status": "Đã đặt lịch",
+          "code": "AM-0712-0830",
+          "title": "Khám nội tổng quát",
+          "doctor": "BS. Lê Minh Dung · Bác sĩ chuyên khoa I Nội",
+          "image": "clinic-doc/doc-03.webp",
+          "rows": [
             {
-              "label": "Phòng khám",
-              "value": "Phòng 202"
+              "label": "Ngày khám",
+              "value": "Thứ 2, 07/12/2026"
+            },
+            {
+              "label": "Giờ khám",
+              "value": "08:30 · nên đến trước 10 phút"
+            },
+            {
+              "label": "Phòng",
+              "value": "Phòng 202, tầng 2"
+            },
+            {
+              "label": "Phí khám",
+              "value": "250.000₫ · trả tại quầy"
+            },
+            {
+              "label": "Người khám",
+              "value": "Nguyễn Thị Mai · 1988"
+            },
+            {
+              "label": "Địa chỉ",
+              "value": "45 Nguyễn Văn Trỗi, Phú Nhuận"
+            }
+          ],
+          "notesTitle": "Chuẩn bị trước khi đến",
+          "notes": [
+            "Nhịn ăn 8 tiếng nếu muốn xét nghiệm đường huyết, mỡ máu",
+            "Mang CCCD và thẻ bảo hiểm sức khỏe nếu có",
+            "Đổi hoặc hủy lịch trước 2 tiếng qua hotline 1900 2468"
+          ],
+          "actions": [
+            {
+              "label": "Xem lịch của tôi",
+              "href": "clinic-appointments"
+            },
+            {
+              "label": "Về trang chủ",
+              "href": "clinic-home"
             }
           ]
-        }
-      ]
-    },
-    {
-      "block": "care-appointments",
-      "title": "Thông tin lịch khám",
-      "items": [
+        },
         {
-          "day": "Thứ 2",
-          "date": "07/12",
-          "time": "08:30",
-          "title": "Khám nội tổng quát",
-          "detail": "BS. Lê Minh Dung · Phòng 202",
-          "status": "Lịch mẫu"
+          "block": "kv",
+          "title": "Đã giữ chỗ",
+          "items": [
+            {
+              "label": "Địa chỉ",
+              "value": "128 Nguyễn Đình Chiểu, Quận 3"
+            },
+            {
+              "label": "Phòng",
+              "value": "Phòng 202 · Tầng 2"
+            },
+            {
+              "label": "Có mặt",
+              "value": "Trước giờ hẹn 10 phút"
+            },
+            {
+              "label": "Đổi lịch",
+              "value": "028 3930 6868"
+            }
+          ]
         }
       ]
     }

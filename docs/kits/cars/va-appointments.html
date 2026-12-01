@@ -116,6 +116,57 @@
 </div>
 </div>
 </div>
+<div data-block="blocks.1" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <h2 data-bind="$.blocks.1.title">Bắt đầu với một mẫu xe
+        </h2>
+      </div>
+    </header>
+    <div class="st-cards" data-variant="card" style="--st-cols: 3;" data-each="$.blocks.1.items">
+      <a class="st-card" href="va-quartz.html" data-item="">
+        <span class="st-card-media">
+          <img class="pic-img " data-photo="va-cars/coupe.webp" alt="Quartz GT" loading="lazy" decoding="async" src="assets/photos/va-cars/coupe.webp" data-bind="image">
+        </span>
+        <span class="st-card-body">
+          <small data-bind="meta">Fastback · 1,49 tỷ ₫
+          </small>
+          <b data-bind="title">Quartz GT
+          </b>
+          <span data-bind="text">520 km · 0–100 km/h trong 4,2 giây
+          </span>
+        </span>
+      </a>
+      <a class="st-card" href="va-tidal.html" data-item="">
+        <span class="st-card-media">
+          <img class="pic-img " data-photo="va-cars/suv.webp" alt="Tidal X" loading="lazy" decoding="async" src="assets/photos/va-cars/suv.webp" data-bind="image">
+        </span>
+        <span class="st-card-body">
+          <small data-bind="meta">SUV · 1,28 tỷ ₫
+          </small>
+          <b data-bind="title">Tidal X
+          </b>
+          <span data-bind="text">480 km · năm chỗ, ghế sau gập phẳng
+          </span>
+        </span>
+      </a>
+      <a class="st-card" href="va-lumen.html" data-item="">
+        <span class="st-card-media">
+          <img class="pic-img " data-photo="va-cars/sedan.webp" alt="Lumen S" loading="lazy" decoding="async" src="assets/photos/va-cars/sedan.webp" data-bind="image">
+        </span>
+        <span class="st-card-body">
+          <small data-bind="meta">Sedan · 1,19 tỷ ₫
+          </small>
+          <b data-bind="title">Lumen S
+          </b>
+          <span data-bind="text">560 km · kính cách âm, hàng sau rộng
+          </span>
+        </span>
+      </a>
+    </div>
+  </section>
+</div>
 </div>
 </div>
 </main>
@@ -140,17 +191,33 @@
 </p>
 </div>
 <div>
-  <h4>Địa điểm
+  <h4>Dòng xe
   </h4>
-  <span>Hải Châu, Đà Nẵng
+  <span>Quartz GT · Fastback
+  </span>
+  <span>Tidal X · SUV
+  </span>
+  <span>Lumen S · Sedan
   </span>
 </div>
 <div>
-  <h4>Giờ tiếp khách
+  <h4>Showroom
   </h4>
+  <span>Hải Châu, Đà Nẵng
+  </span>
   <span>Thứ Hai – Chủ Nhật
   </span>
   <span>09:00 – 18:00
+  </span>
+</div>
+<div>
+  <h4>Liên hệ
+  </h4>
+  <span>Hotline 0236 3 888 120
+  </span>
+  <span>Lái thử &amp; tư vấn
+  </span>
+  <span>Lịch hẹn của tôi
   </span>
 </div>
 </div>
@@ -402,8 +469,8 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"row","widths":"1:2","children":[{"kind":"cars-turntable","config":{"scale":1.6,"y":-1},"block":"fx-panel","height":420},{"block":"lst-status","title":"Bạn chưa có lịch lái thử","description":"Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.","icon":"CalendarDays","action":{"label":"Lái thử","href":"va-visit"}}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"row","widths":"1:2","children":[{"kind":"cars-turntable","config":{"scale":1.6,"y":-1},"block":"fx-panel","height":420},{"block":"lst-status","title":"Bạn chưa có lịch lái thử","description":"Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.","icon":"CalendarDays","action":{"label":"Lái thử","href":"va-visit"}}]},{"block":"photo-cards","title":"Bắt đầu với một mẫu xe","columns":3,"items":[{"image":"va-cars/coupe.webp","title":"Quartz GT","text":"520 km · 0–100 km/h trong 4,2 giây","meta":"Fastback · 1,49 tỷ ₫","href":"va-quartz"},{"image":"va-cars/suv.webp","title":"Tidal X","text":"480 km · năm chỗ, ghế sau gập phẳng","meta":"SUV · 1,28 tỷ ₫","href":"va-tidal"},{"image":"va-cars/sedan.webp","title":"Lumen S","text":"560 km · kính cách âm, hàng sau rộng","meta":"Sedan · 1,19 tỷ ₫","href":"va-lumen"}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
 <script src="assets/fx.js" defer></script>

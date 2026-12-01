@@ -18,71 +18,66 @@
       "image": "team/team-01.webp"
     },
     {
-      "block": "hd-categories",
+      "block": "photo-cards",
+      "title": "Chủ đề hướng dẫn",
+      "description": "240 bài viết, chia theo 8 nhóm việc thường gặp tại cửa hàng.",
       "columns": 4,
+      "variant": "card",
       "items": [
         {
-          "icon": "Rocket",
-          "label": "Bắt đầu nhanh",
-          "description": "Tạo tài khoản, mời nhân viên, thiết lập cửa hàng đầu tiên.",
-          "count": "24 bài",
-          "tone": "accent",
+          "image": "helpdesk-kb/printer-b.webp",
+          "title": "Bắt đầu nhanh",
+          "text": "Tạo tài khoản, mời nhân viên, thiết lập cửa hàng đầu tiên.",
+          "meta": "24 bài",
           "href": "hd-article"
         },
         {
-          "icon": "ShieldCheck",
-          "label": "Tài khoản và bảo mật",
-          "description": "Đăng nhập, mã OTP, phân quyền và xác thực hai bước.",
-          "count": "31 bài",
-          "tone": "chart",
+          "image": "smartphone/smartphone-06.webp",
+          "title": "Tài khoản và bảo mật",
+          "text": "Đăng nhập, mã OTP, phân quyền và xác thực hai bước.",
+          "meta": "31 bài",
           "href": "hd-article"
         },
         {
-          "icon": "Receipt",
-          "label": "Hóa đơn và thanh toán",
-          "description": "Gói dịch vụ, xuất hóa đơn điện tử, hoàn tiền.",
-          "count": "38 bài",
-          "tone": "warning",
+          "image": "helpdesk-kb/mobile-a.webp",
+          "title": "Hóa đơn và thanh toán",
+          "text": "Gói dịch vụ, xuất hóa đơn điện tử, hoàn tiền.",
+          "meta": "38 bài",
           "href": "hd-article"
         },
         {
-          "icon": "Package",
-          "label": "Kho và đơn hàng",
-          "description": "Nhập xuất kho, kiểm kê, đồng bộ đơn từ sàn.",
-          "count": "46 bài",
-          "tone": "success",
+          "image": "helpdesk-kb/stock-a.webp",
+          "title": "Kho và đơn hàng",
+          "text": "Nhập xuất kho, kiểm kê, đồng bộ đơn từ sàn.",
+          "meta": "46 bài",
           "href": "hd-article"
         },
         {
-          "icon": "Printer",
-          "label": "Thiết bị và máy in",
-          "description": "Máy in nhiệt, máy quét mã vạch, ngăn kéo tiền.",
-          "count": "19 bài",
-          "tone": "neutral",
+          "image": "helpdesk-kb/printer-a.webp",
+          "title": "Thiết bị và máy in",
+          "text": "Máy in nhiệt, máy quét mã vạch, ngăn kéo tiền.",
+          "meta": "19 bài",
           "href": "hd-article"
         },
         {
-          "icon": "ChartColumn",
-          "label": "Báo cáo",
-          "description": "Xuất Excel, lịch gửi báo cáo, biểu đồ doanh thu.",
-          "count": "27 bài",
-          "tone": "accent",
+          "image": "laptop/laptop-03.webp",
+          "title": "Báo cáo",
+          "text": "Xuất Excel, lịch gửi báo cáo, biểu đồ doanh thu.",
+          "meta": "27 bài",
           "href": "hd-article"
         },
         {
-          "icon": "Link",
-          "label": "Tích hợp",
-          "description": "Kết nối sàn thương mại điện tử, kế toán, vận chuyển.",
-          "count": "33 bài",
-          "tone": "chart",
+          "image": "courier/courier-06.webp",
+          "title": "Tích hợp",
+          "text": "Kết nối sàn thương mại điện tử, kế toán, vận chuyển.",
+          "meta": "33 bài",
           "href": "hd-article"
         },
         {
-          "icon": "Smartphone",
-          "label": "Ứng dụng di động",
-          "description": "Cài đặt, thông báo, lỗi thường gặp trên iOS và Android.",
-          "count": "22 bài",
-          "tone": "warning",
+          "image": "helpdesk-kb/mobile-b.webp",
+          "title": "Ứng dụng di động",
+          "text": "Cài đặt, thông báo, lỗi thường gặp trên iOS và Android.",
+          "meta": "22 bài",
           "href": "hd-article"
         }
       ]

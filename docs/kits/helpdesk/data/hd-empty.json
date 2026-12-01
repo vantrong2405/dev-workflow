@@ -16,10 +16,7 @@
       "icon": "CircleCheck",
       "title": "Hộp thư trống, hết ticket rồi!",
       "description": "Bạn đã xử lý hết yêu cầu. Thời gian phản hồi trung bình hôm nay là 9 phút, nhanh nhất tuần này.",
-      "action": "Xem ticket đã đóng",
-      "effect": {
-        "kind": "ui-success"
-      }
+      "action": "Xem ticket đã đóng"
     },
     {
       "block": "hd-articles",

@@ -41,8 +41,6 @@
       "children": [
         {
           "block": "table",
-          "icon": "Wallet",
-          "hue": "blue",
           "title": "Nguồn tiền",
           "primary": {
             "label": "Thêm ví",
@@ -101,37 +99,37 @@
           "amountColumn": 2
         },
         {
-          "kind": "ui-donut",
-          "config": {
-            "values": [
-              50,
-              41,
-              6,
-              3
-            ],
-            "center": "128,6 tr",
-            "caption": "tổng tài sản"
-          },
-          "block": "fx-panel",
+          "block": "rank-bars",
           "title": "Cơ cấu tài sản",
-          "description": "Tỉ trọng theo nguồn tiền",
-          "height": 230,
-          "legend": [
+          "range": "128,6 tr",
+          "items": [
             {
-              "label": "Tiết kiệm",
-              "value": "50%"
+              "label": "Tiết kiệm VPBank",
+              "icon": "PiggyBank",
+              "amount": "64,9 tr",
+              "share": 50,
+              "hue": "green"
             },
             {
               "label": "Techcombank",
-              "value": "41%"
+              "icon": "Landmark",
+              "amount": "52,4 tr",
+              "share": 41,
+              "hue": "red"
             },
             {
               "label": "Ví MoMo",
-              "value": "6%"
+              "icon": "Smartphone",
+              "amount": "8,1 tr",
+              "share": 6,
+              "hue": "violet"
             },
             {
               "label": "Tiền mặt",
-              "value": "3%"
+              "icon": "Banknote",
+              "amount": "3,2 tr",
+              "share": 3,
+              "hue": "amber"
             }
           ]
         }

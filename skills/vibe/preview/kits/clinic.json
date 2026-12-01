@@ -52,7 +52,35 @@
           "href": "clinic-appointments"
         }
       ],
-      "actions": []
+      "actions": [],
+      "blurb": "Phòng khám đa khoa An Mạch · 45 Nguyễn Văn Trỗi, Phú Nhuận, TP.HCM · Hotline 1900 2468",
+      "footer": [
+        {
+          "title": "Chuyên khoa",
+          "links": [
+            "Nội tổng quát",
+            "Tim mạch",
+            "Nhi khoa",
+            "Gói khám sức khỏe"
+          ]
+        },
+        {
+          "title": "Bệnh nhân",
+          "links": [
+            "Đặt lịch khám",
+            "Lịch của tôi",
+            "Bảng giá",
+            "Câu hỏi thường gặp"
+          ]
+        },
+        {
+          "title": "Giờ mở cửa",
+          "links": [
+            "Thứ 2 – Thứ 7: 07:00–20:00",
+            "Chủ nhật: 07:00–12:00"
+          ]
+        }
+      ]
     }
   },
   "screens": [
@@ -70,10 +98,295 @@
         "app": "An Mạch",
         "blocks": [
           {
-            "block": "fx-stage",
-            "kind": "heart-signal",
-            "title": "Chăm sóc sức khỏe, gần bạn hơn",
-            "description": "Chọn chuyên khoa, tham khảo lịch bác sĩ và tìm khung giờ khám phù hợp.",
+            "block": "photo-hero",
+            "image": "clinic-care/consult-1.webp",
+            "eyebrow": "Phòng khám đa khoa An Mạch · 128 Nguyễn Đình Chiểu, Quận 3",
+            "title": "Khám đúng giờ hẹn, bác sĩ có đủ thời gian cho bạn",
+            "description": "Đặt giờ khám với bác sĩ bạn chọn, đến đúng giờ và nhận kết quả xét nghiệm trong ngày.",
+            "actions": [
+              {
+                "label": "Xem đội ngũ bác sĩ",
+                "href": "clinic-team"
+              }
+            ],
+            "fields": [
+              {
+                "label": "Chuyên khoa",
+                "value": "Nội tổng quát"
+              },
+              {
+                "label": "Bác sĩ",
+                "value": "BS. Lê Minh Dung"
+              },
+              {
+                "label": "Ngày khám",
+                "value": "Thứ 2, 07/12/2026"
+              },
+              {
+                "label": "Khung giờ",
+                "value": "08:30"
+              }
+            ],
+            "cta": "Tìm lịch khám",
+            "height": 600,
+            "stats": [
+              {
+                "value": "07:00–20:00",
+                "label": "Thứ 2 đến thứ 7, chủ nhật đến 12:00"
+              },
+              {
+                "value": "Từ 250.000₫",
+                "label": "Phí khám chuyên khoa"
+              },
+              {
+                "value": "2 giờ",
+                "label": "Có kết quả xét nghiệm máu cơ bản"
+              }
+            ]
+          },
+          {
+            "block": "care-specialties",
+            "title": "Khám theo chuyên khoa",
+            "description": "Đặt trước giờ khám với bác sĩ bạn chọn, không phải chờ bốc số.",
+            "action": {
+              "label": "Xem đội ngũ",
+              "href": "clinic-team"
+            },
+            "items": [
+              {
+                "title": "Nội tổng quát",
+                "description": "Khám định kỳ, theo dõi huyết áp, tiểu đường và các bệnh mạn tính ở người lớn.",
+                "image": "clinic-place/bp-02.webp",
+                "meta": "250.000₫ · Thứ 2 đến thứ 7",
+                "href": "clinic-general"
+              },
+              {
+                "title": "Tim mạch",
+                "description": "Tư vấn sức khỏe tim mạch, đo điện tim, siêu âm tim và theo dõi huyết áp.",
+                "image": "clinic-place/ecg-01.webp",
+                "meta": "350.000₫ · Chiều thứ 3, thứ 5",
+                "href": "clinic-cardiology"
+              },
+              {
+                "title": "Nhi khoa",
+                "description": "Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng.",
+                "image": "clinic-place/pediatric-01.webp",
+                "meta": "250.000₫ · Sáng thứ 3, 5, 7",
+                "href": "clinic-pediatrics"
+              }
+            ]
+          },
+          {
+            "block": "photo-cards",
+            "eyebrow": "Một buổi khám",
+            "title": "Từ lúc đến tới lúc về, khoảng 60 phút",
+            "columns": 3,
+            "items": [
+              {
+                "image": "clinic-place/waiting-01.webp",
+                "meta": "Bước 1",
+                "title": "Quét mã check-in tại quầy",
+                "text": "Mã có trong tin nhắn xác nhận. Bạn được gọi vào phòng đúng giờ đã hẹn."
+              },
+              {
+                "image": "clinic-place/bp-01.webp",
+                "meta": "Bước 2",
+                "title": "Khám với bác sĩ đã chọn",
+                "text": "Bác sĩ khám, đo huyết áp, chỉ định xét nghiệm nếu cần và giải thích rõ từng mục."
+              },
+              {
+                "image": "clinic-place/lab-02.webp",
+                "meta": "Bước 3",
+                "title": "Nhận kết quả qua tin nhắn",
+                "text": "Kết quả máu cơ bản có sau khoảng 2 giờ, kèm đơn thuốc và lịch tái khám."
+              }
+            ]
+          },
+          {
+            "block": "care-team",
+            "title": "Bác sĩ của An Mạch",
+            "description": "Mỗi bác sĩ có lịch cố định trong tuần, bạn chọn đúng người theo dõi mình lâu dài.",
+            "action": {
+              "label": "Xem cả đội ngũ",
+              "href": "clinic-team"
+            },
+            "items": [
+              {
+                "name": "BS. Lê Minh Dung",
+                "specialty": "Nội tổng quát",
+                "degree": "Bác sĩ chuyên khoa I Nội · 12 năm",
+                "bio": "Theo dõi bệnh mạn tính cho người đi làm, khám sức khỏe định kỳ.",
+                "schedule": "Thứ 2, 4, 6 · 08:00–11:30",
+                "image": "clinic-doc/doc-03.webp",
+                "href": "clinic-general"
+              },
+              {
+                "name": "BS. Nguyễn Trần An",
+                "specialty": "Tim mạch",
+                "degree": "Thạc sĩ, Bác sĩ Tim mạch · 14 năm",
+                "bio": "Tăng huyết áp, rối loạn nhịp tim, đọc điện tim và siêu âm tim.",
+                "schedule": "Thứ 3, 5 · 13:30–17:00",
+                "image": "clinic-doc/doc-06.webp",
+                "href": "clinic-cardiology"
+              },
+              {
+                "name": "BS. Trần Bảo Nhi",
+                "specialty": "Nhi khoa",
+                "degree": "Bác sĩ chuyên khoa I Nhi · 9 năm",
+                "bio": "Khám trẻ sơ sinh, theo dõi tăng trưởng, tư vấn dinh dưỡng cho bé.",
+                "schedule": "Thứ 3, 5, 7 · 08:00–11:30",
+                "image": "clinic-doc/doc-04.webp",
+                "href": "clinic-pediatrics"
+              },
+              {
+                "name": "BS. Đỗ Thanh Hương",
+                "specialty": "Nội tổng quát",
+                "degree": "Bác sĩ chuyên khoa I Nội · 8 năm",
+                "bio": "Khám ngoài giờ hành chính cho người bận rộn, tư vấn xét nghiệm.",
+                "schedule": "Thứ 2 đến thứ 6 · 17:00–20:00",
+                "image": "clinic-doc/doc-02.webp",
+                "href": "clinic-general"
+              }
+            ]
+          },
+          {
+            "block": "cx-prices",
+            "eyebrow": "Bảng giá",
+            "title": "Giá khám niêm yết, biết trước khi đến",
+            "description": "Phí khám đã gồm tư vấn và đơn thuốc. Xét nghiệm chỉ làm khi bác sĩ chỉ định, báo giá trước khi lấy mẫu.",
+            "action": {
+              "label": "Đặt lịch khám",
+              "href": "clinic-specialties"
+            },
+            "groups": [
+              {
+                "label": "Khám chuyên khoa",
+                "rows": [
+                  {
+                    "service": "Khám nội tổng quát",
+                    "detail": "Khám lâm sàng, đo huyết áp, tư vấn",
+                    "duration": "20 phút",
+                    "price": "250.000₫"
+                  },
+                  {
+                    "service": "Khám tim mạch",
+                    "detail": "Khám, đọc điện tim nếu có",
+                    "duration": "30 phút",
+                    "price": "350.000₫"
+                  },
+                  {
+                    "service": "Khám nhi khoa",
+                    "detail": "Trẻ từ sơ sinh đến 15 tuổi",
+                    "duration": "20 phút",
+                    "price": "250.000₫"
+                  }
+                ]
+              },
+              {
+                "label": "Gói khám và xét nghiệm",
+                "rows": [
+                  {
+                    "service": "Gói khám sức khỏe cơ bản",
+                    "detail": "Khám nội, 12 chỉ số máu, nước tiểu, X-quang ngực, siêu âm bụng",
+                    "duration": "2 giờ",
+                    "price": "1.290.000₫"
+                  },
+                  {
+                    "service": "Gói tầm soát tim mạch",
+                    "detail": "Khám tim mạch, điện tim, siêu âm tim, mỡ máu, đường huyết",
+                    "duration": "2,5 giờ",
+                    "price": "2.490.000₫"
+                  },
+                  {
+                    "service": "Điện tim (ECG)",
+                    "detail": "Kết quả có ngay sau khi đo",
+                    "duration": "10 phút",
+                    "price": "120.000₫"
+                  }
+                ]
+              }
+            ],
+            "note": "Giá áp dụng từ 01/11/2026, đã gồm VAT. Phòng khám xuất hóa đơn để bạn gửi bảo hiểm sức khỏe."
+          },
+          {
+            "block": "split",
+            "image": "clinic-place/room-02.webp",
+            "images": [
+              "clinic-place/waiting-01.webp"
+            ],
+            "reverse": true,
+            "eyebrow": "Địa chỉ",
+            "title": "45 Nguyễn Văn Trỗi, Phú Nhuận",
+            "text": "Cách sân bay Tân Sơn Nhất 10 phút. Phòng khám ở tầng 2 và 3, có thang máy và lối đi cho xe lăn.",
+            "bullets": [
+              "Thứ 2 đến thứ 7: 07:00–20:00 · Chủ nhật: 07:00–12:00",
+              "Gửi xe máy miễn phí, ô tô đỗ tại bãi Nguyễn Văn Trỗi",
+              "Hotline đặt lịch 1900 2468, nhấn phím 1"
+            ],
+            "actions": [
+              {
+                "label": "Đặt lịch khám",
+                "href": "clinic-specialties",
+                "primary": true
+              }
+            ]
+          },
+          {
+            "block": "testimonials",
+            "title": "Bệnh nhân nói về An Mạch",
+            "items": [
+              {
+                "quote": "Đặt lịch 8:30, 8:35 đã vào phòng. Bác sĩ Dung giải thích kết quả mỡ máu rất kỹ, còn ghi lại lịch tái khám cho tôi.",
+                "name": "Hoàng Văn Phúc",
+                "role": "Khám nội tổng quát",
+                "image": "face/man-06.webp",
+                "rating": 5
+              },
+              {
+                "quote": "Bé nhà mình sợ bác sĩ, nhưng bác sĩ Nhi kiên nhẫn chơi với bé trước khi khám. Phòng chờ sạch, không đông.",
+                "name": "Ngô Thảo Vy",
+                "role": "Mẹ bé Bin, 4 tuổi",
+                "image": "face/woman-03.webp",
+                "rating": 5
+              },
+              {
+                "quote": "Làm gói tầm soát tim mạch buổi sáng, trưa đã có kết quả qua tin nhắn. Giá đúng như bảng niêm yết.",
+                "name": "Trương Thị Lan",
+                "role": "Gói tầm soát tim mạch",
+                "image": "face/teacher-02.webp",
+                "rating": 4
+              }
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Câu hỏi thường gặp",
+            "description": "Cần hỗ trợ thêm, gọi 1900 2468 từ 07:00 đến 20:00.",
+            "items": [
+              {
+                "q": "Tôi có cần nhịn ăn trước khi khám?",
+                "a": "Chỉ cần nhịn ăn 8 tiếng nếu bạn định xét nghiệm đường huyết hoặc mỡ máu. Bạn vẫn uống nước lọc bình thường."
+              },
+              {
+                "q": "Đổi hoặc hủy lịch thế nào?",
+                "a": "Gọi 1900 2468 hoặc vào Lịch của tôi trước giờ khám ít nhất 2 tiếng. Không mất phí đổi lịch."
+              },
+              {
+                "q": "Phòng khám có xuất hóa đơn cho bảo hiểm không?",
+                "a": "Có. Bạn nhận hóa đơn điện tử qua email trong ngày để gửi công ty bảo hiểm sức khỏe."
+              },
+              {
+                "q": "Trẻ nhỏ cần mang theo gì?",
+                "a": "Sổ tiêm chủng, kết quả khám cũ nếu có và một món đồ chơi quen thuộc để bé bớt lo."
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "clinic-place/bp-02.webp",
+            "eyebrow": "Đặt lịch trong 1 phút",
+            "title": "Chọn bác sĩ, chọn giờ, đến đúng hẹn",
+            "text": "Lịch tuần này còn chỗ ở cả ba chuyên khoa. Tin nhắn xác nhận gửi ngay sau khi đặt.",
             "actions": [
               {
                 "label": "Tìm lịch khám",
@@ -83,36 +396,6 @@
               {
                 "label": "Xem đội ngũ",
                 "href": "clinic-team"
-              }
-            ],
-            "height": 520,
-            "eyebrow": "Phòng khám đa khoa"
-          },
-          {
-            "block": "care-specialties",
-            "title": "Khám theo chuyên khoa",
-            "action": {
-              "label": "Xem đội ngũ",
-              "href": "clinic-team"
-            },
-            "items": [
-              {
-                "title": "Nội tổng quát",
-                "description": "Khám định kỳ và theo dõi sức khỏe người lớn.",
-                "icon": "Stethoscope",
-                "href": "clinic-general"
-              },
-              {
-                "title": "Tim mạch",
-                "description": "Tư vấn sức khỏe tim mạch và theo dõi huyết áp.",
-                "icon": "HeartPulse",
-                "href": "clinic-cardiology"
-              },
-              {
-                "title": "Nhi khoa",
-                "description": "Khám định kỳ và theo dõi phát triển của trẻ.",
-                "icon": "Baby",
-                "href": "clinic-pediatrics"
               }
             ]
           }
@@ -135,6 +418,7 @@
           {
             "block": "care-specialties",
             "title": "Khám theo chuyên khoa",
+            "description": "Đặt trước giờ khám với bác sĩ bạn chọn, không phải chờ bốc số.",
             "action": {
               "label": "Xem đội ngũ",
               "href": "clinic-team"
@@ -142,20 +426,23 @@
             "items": [
               {
                 "title": "Nội tổng quát",
-                "description": "Khám định kỳ và theo dõi sức khỏe người lớn.",
-                "icon": "Stethoscope",
+                "description": "Khám định kỳ, theo dõi huyết áp, tiểu đường và các bệnh mạn tính ở người lớn.",
+                "image": "clinic-place/bp-02.webp",
+                "meta": "250.000₫ · Thứ 2 đến thứ 7",
                 "href": "clinic-general"
               },
               {
                 "title": "Tim mạch",
-                "description": "Tư vấn sức khỏe tim mạch và theo dõi huyết áp.",
-                "icon": "HeartPulse",
+                "description": "Tư vấn sức khỏe tim mạch, đo điện tim, siêu âm tim và theo dõi huyết áp.",
+                "image": "clinic-place/ecg-01.webp",
+                "meta": "350.000₫ · Chiều thứ 3, thứ 5",
                 "href": "clinic-cardiology"
               },
               {
                 "title": "Nhi khoa",
-                "description": "Khám định kỳ và theo dõi phát triển của trẻ.",
-                "icon": "Baby",
+                "description": "Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng.",
+                "image": "clinic-place/pediatric-01.webp",
+                "meta": "250.000₫ · Sáng thứ 3, 5, 7",
                 "href": "clinic-pediatrics"
               }
             ]
@@ -200,7 +487,85 @@
                   "href": "clinic-pediatrics-confirmed"
                 }
               }
+            ],
+            "description": "Các khung giờ còn trống trong tuần 07–12/12/2026."
+          },
+          {
+            "block": "faq",
+            "title": "Trước khi đặt lịch",
+            "items": [
+              {
+                "q": "Tôi có cần nhịn ăn trước khi khám không?",
+                "a": "Nếu làm xét nghiệm đường huyết hoặc mỡ máu, bạn nhịn ăn 8 giờ trước khi lấy máu, vẫn được uống nước lọc. Khám nội hoặc nhi thông thường không cần nhịn ăn."
+              },
+              {
+                "q": "Đến trễ giờ hẹn thì sao?",
+                "a": "Phòng khám giữ lịch trong 15 phút. Sau thời gian đó lễ tân sẽ xếp bạn vào khung giờ trống gần nhất trong ngày."
+              },
+              {
+                "q": "Phòng khám có nhận bảo hiểm y tế không?",
+                "a": "Phòng khám nhận bảo hiểm sức khỏe tư nhân của các đối tác bên dưới. Bạn mang thẻ bảo hiểm và CCCD khi đến khám."
+              }
             ]
+          },
+          {
+            "block": "cx-prices",
+            "eyebrow": "Bảng giá",
+            "title": "Giá khám niêm yết, biết trước khi đến",
+            "description": "Phí khám đã gồm tư vấn và đơn thuốc. Xét nghiệm chỉ làm khi bác sĩ chỉ định, báo giá trước khi lấy mẫu.",
+            "action": {
+              "label": "Đặt lịch khám",
+              "href": "clinic-specialties"
+            },
+            "groups": [
+              {
+                "label": "Khám chuyên khoa",
+                "rows": [
+                  {
+                    "service": "Khám nội tổng quát",
+                    "detail": "Khám lâm sàng, đo huyết áp, tư vấn",
+                    "duration": "20 phút",
+                    "price": "250.000₫"
+                  },
+                  {
+                    "service": "Khám tim mạch",
+                    "detail": "Khám, đọc điện tim nếu có",
+                    "duration": "30 phút",
+                    "price": "350.000₫"
+                  },
+                  {
+                    "service": "Khám nhi khoa",
+                    "detail": "Trẻ từ sơ sinh đến 15 tuổi",
+                    "duration": "20 phút",
+                    "price": "250.000₫"
+                  }
+                ]
+              },
+              {
+                "label": "Gói khám và xét nghiệm",
+                "rows": [
+                  {
+                    "service": "Gói khám sức khỏe cơ bản",
+                    "detail": "Khám nội, 12 chỉ số máu, nước tiểu, X-quang ngực, siêu âm bụng",
+                    "duration": "2 giờ",
+                    "price": "1.290.000₫"
+                  },
+                  {
+                    "service": "Gói tầm soát tim mạch",
+                    "detail": "Khám tim mạch, điện tim, siêu âm tim, mỡ máu, đường huyết",
+                    "duration": "2,5 giờ",
+                    "price": "2.490.000₫"
+                  },
+                  {
+                    "service": "Điện tim (ECG)",
+                    "detail": "Kết quả có ngay sau khi đo",
+                    "duration": "10 phút",
+                    "price": "120.000₫"
+                  }
+                ]
+              }
+            ],
+            "note": "Giá áp dụng từ 01/11/2026, đã gồm VAT. Phòng khám xuất hóa đơn để bạn gửi bảo hiểm sức khỏe."
           }
         ]
       }
@@ -221,28 +586,62 @@
           {
             "block": "care-team",
             "title": "Đội ngũ bác sĩ",
-            "description": "Hồ sơ và ảnh minh họa dùng trong prototype.",
+            "description": "4 bác sĩ khám cố định theo lịch tuần. Chọn một bác sĩ để xem giờ còn trống.",
             "items": [
               {
                 "name": "BS. Lê Minh Dung",
                 "specialty": "Nội tổng quát",
+                "degree": "Bác sĩ chuyên khoa I Nội · 12 năm",
+                "bio": "Theo dõi bệnh mạn tính cho người đi làm, khám sức khỏe định kỳ.",
                 "schedule": "Thứ 2, 4, 6 · 08:00–11:30",
-                "image": "portrait-woman/portrait-woman-05.webp",
+                "image": "clinic-doc/doc-03.webp",
                 "href": "clinic-general"
               },
               {
                 "name": "BS. Nguyễn Trần An",
                 "specialty": "Tim mạch",
+                "degree": "Thạc sĩ, Bác sĩ Tim mạch · 14 năm",
+                "bio": "Tăng huyết áp, rối loạn nhịp tim, đọc điện tim và siêu âm tim.",
                 "schedule": "Thứ 3, 5 · 13:30–17:00",
-                "image": "portrait-man/portrait-man-04.webp",
+                "image": "clinic-doc/doc-06.webp",
                 "href": "clinic-cardiology"
               },
               {
                 "name": "BS. Trần Bảo Nhi",
                 "specialty": "Nhi khoa",
+                "degree": "Bác sĩ chuyên khoa I Nhi · 9 năm",
+                "bio": "Khám trẻ sơ sinh, theo dõi tăng trưởng, tư vấn dinh dưỡng cho bé.",
                 "schedule": "Thứ 3, 5, 7 · 08:00–11:30",
-                "image": "portrait-woman/portrait-woman-10.webp",
+                "image": "clinic-doc/doc-04.webp",
                 "href": "clinic-pediatrics"
+              },
+              {
+                "name": "BS. Đỗ Thanh Hương",
+                "specialty": "Nội tổng quát",
+                "degree": "Bác sĩ chuyên khoa I Nội · 8 năm",
+                "bio": "Khám ngoài giờ hành chính cho người bận rộn, tư vấn xét nghiệm.",
+                "schedule": "Thứ 2 đến thứ 6 · 17:00–20:00",
+                "image": "clinic-doc/doc-02.webp",
+                "href": "clinic-general"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "image": "clinic-place/room-02.webp",
+            "eyebrow": "Cách chúng tôi khám",
+            "title": "Mỗi lượt khám 20 đến 30 phút, không vội",
+            "text": "Lịch được giãn đủ để bác sĩ hỏi bệnh, khám và giải thích kết quả. Hồ sơ của bạn được lưu lại, lần tái khám bác sĩ đã nắm tiền sử.",
+            "bullets": [
+              "Một bác sĩ theo dõi bạn qua các lần tái khám",
+              "Đơn thuốc và kết quả gửi qua tin nhắn, xem lại bất cứ lúc nào",
+              "Xét nghiệm chỉ làm khi cần, báo giá trước"
+            ],
+            "actions": [
+              {
+                "label": "Tìm lịch khám",
+                "href": "clinic-specialties",
+                "primary": true
               }
             ]
           }
@@ -263,18 +662,26 @@
         "app": "An Mạch",
         "blocks": [
           {
-            "block": "heading",
+            "block": "photo-hero",
+            "image": "clinic-care/cardio-4.webp",
+            "eyebrow": "Chuyên khoa",
             "title": "Nội tổng quát",
-            "description": "Lịch khám mẫu với BS. Lê Minh Dung. Chọn một khung giờ để xem bước xác nhận.",
-            "effect": {
-              "kind": "clinic-calendar",
-              "config": {
-                "year": 2026,
-                "month": 12,
-                "day": 7,
-                "time": "08:30"
+            "description": "Khám định kỳ, theo dõi huyết áp, tiểu đường và mỡ máu cho người lớn. Lịch sáng thứ 2, 4, 6 với BS. Lê Minh Dung.",
+            "stats": [
+              {
+                "value": "350.000 ₫",
+                "label": "phí khám"
+              },
+              {
+                "value": "20–30 phút",
+                "label": "mỗi lượt khám"
+              },
+              {
+                "value": "Phòng 202",
+                "label": "tầng 2 hoặc 3"
               }
-            }
+            ],
+            "height": 380
           },
           {
             "block": "steps",
@@ -286,22 +693,109 @@
             "current": 1
           },
           {
-            "block": "care-appointments",
-            "title": "Khung giờ có thể chọn",
-            "items": [
+            "block": "cx-slots",
+            "title": "Chọn ngày và giờ khám",
+            "description": "BS. Lê Minh Dung · Phòng 202 · 250.000₫/lượt",
+            "days": [
               {
                 "day": "Thứ 2",
                 "date": "07/12",
-                "time": "08:30",
-                "title": "Khám nội tổng quát",
-                "detail": "BS. Lê Minh Dung · Phòng 202",
-                "status": "Còn lịch",
-                "action": {
-                  "label": "Chọn giờ này",
-                  "href": "clinic-confirmed"
-                }
+                "open": "5 giờ trống",
+                "current": true
+              },
+              {
+                "day": "Thứ 4",
+                "date": "09/12",
+                "open": "3 giờ trống"
+              },
+              {
+                "day": "Thứ 6",
+                "date": "11/12",
+                "open": "6 giờ trống"
+              },
+              {
+                "day": "Thứ 2",
+                "date": "14/12",
+                "open": "7 giờ trống"
+              },
+              {
+                "day": "Thứ 4",
+                "date": "16/12",
+                "open": "7 giờ trống"
               }
-            ]
+            ],
+            "groups": [
+              {
+                "label": "Buổi sáng",
+                "times": [
+                  {
+                    "time": "08:00",
+                    "state": "full"
+                  },
+                  {
+                    "time": "08:30",
+                    "state": "picked",
+                    "href": "clinic-confirmed"
+                  },
+                  {
+                    "time": "09:00",
+                    "state": "open",
+                    "href": "clinic-confirmed"
+                  },
+                  {
+                    "time": "09:30",
+                    "state": "full"
+                  },
+                  {
+                    "time": "10:00",
+                    "state": "open",
+                    "href": "clinic-confirmed"
+                  },
+                  {
+                    "time": "10:30",
+                    "state": "open",
+                    "href": "clinic-confirmed"
+                  },
+                  {
+                    "time": "11:00",
+                    "state": "open",
+                    "href": "clinic-confirmed"
+                  }
+                ]
+              }
+            ],
+            "note": "Đã chọn: Thứ 2, 07/12 lúc 08:30. Lịch được giữ 10 phút.",
+            "action": {
+              "label": "Tiếp tục xác nhận",
+              "href": "clinic-confirmed"
+            }
+          },
+          {
+            "block": "cx-doctor",
+            "image": "clinic-doc/doc-03.webp",
+            "name": "BS. Lê Minh Dung",
+            "degree": "Bác sĩ chuyên khoa I Nội · 12 năm kinh nghiệm",
+            "specialty": "Nội tổng quát",
+            "bio": "Bác sĩ Dung theo dõi bệnh mạn tính cho người đi làm: tăng huyết áp, tiểu đường type 2, rối loạn mỡ máu. Mỗi lần khám chị ghi lại chỉ số để so sánh qua các lần tái khám.",
+            "facts": [
+              {
+                "label": "Lịch khám",
+                "value": "Thứ 2, 4, 6 · 08:00–11:30"
+              },
+              {
+                "label": "Phòng",
+                "value": "Phòng 202, tầng 2"
+              },
+              {
+                "label": "Phí khám",
+                "value": "250.000₫"
+              },
+              {
+                "label": "Ngôn ngữ",
+                "value": "Tiếng Việt, tiếng Anh"
+              }
+            ],
+            "quote": "Phần lớn bệnh mạn tính kiểm soát được nếu đo đều và tái khám đúng hẹn."
           }
         ]
       }
@@ -333,41 +827,76 @@
             "widths": "2:1",
             "children": [
               {
-                "block": "care-notice",
-                "title": "Xác nhận lịch khám",
-                "description": "Đây là thông tin minh họa của lịch vừa chọn.",
-                "icon": "CalendarCheck",
-                "action": {
-                  "label": "Xem màn lịch của tôi",
-                  "href": "clinic-appointments"
-                }
-              },
-              {
-                "block": "fx-panel",
-                "kind": "ui-success",
-                "title": "Đã giữ chỗ",
-                "description": "Thứ 2 · 07/12 · 08:30",
-                "height": 200,
-                "legend": [
+                "block": "cx-booking",
+                "status": "Đã đặt lịch",
+                "code": "AM-0712-0830",
+                "title": "Khám nội tổng quát",
+                "doctor": "BS. Lê Minh Dung · Bác sĩ chuyên khoa I Nội",
+                "image": "clinic-doc/doc-03.webp",
+                "rows": [
                   {
-                    "label": "Phòng khám",
-                    "value": "Phòng 202"
+                    "label": "Ngày khám",
+                    "value": "Thứ 2, 07/12/2026"
+                  },
+                  {
+                    "label": "Giờ khám",
+                    "value": "08:30 · nên đến trước 10 phút"
+                  },
+                  {
+                    "label": "Phòng",
+                    "value": "Phòng 202, tầng 2"
+                  },
+                  {
+                    "label": "Phí khám",
+                    "value": "250.000₫ · trả tại quầy"
+                  },
+                  {
+                    "label": "Người khám",
+                    "value": "Nguyễn Thị Mai · 1988"
+                  },
+                  {
+                    "label": "Địa chỉ",
+                    "value": "45 Nguyễn Văn Trỗi, Phú Nhuận"
+                  }
+                ],
+                "notesTitle": "Chuẩn bị trước khi đến",
+                "notes": [
+                  "Nhịn ăn 8 tiếng nếu muốn xét nghiệm đường huyết, mỡ máu",
+                  "Mang CCCD và thẻ bảo hiểm sức khỏe nếu có",
+                  "Đổi hoặc hủy lịch trước 2 tiếng qua hotline 1900 2468"
+                ],
+                "actions": [
+                  {
+                    "label": "Xem lịch của tôi",
+                    "href": "clinic-appointments"
+                  },
+                  {
+                    "label": "Về trang chủ",
+                    "href": "clinic-home"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "block": "care-appointments",
-            "title": "Thông tin lịch khám",
-            "items": [
+              },
               {
-                "day": "Thứ 2",
-                "date": "07/12",
-                "time": "08:30",
-                "title": "Khám nội tổng quát",
-                "detail": "BS. Lê Minh Dung · Phòng 202",
-                "status": "Lịch mẫu"
+                "block": "kv",
+                "title": "Đã giữ chỗ",
+                "items": [
+                  {
+                    "label": "Địa chỉ",
+                    "value": "128 Nguyễn Đình Chiểu, Quận 3"
+                  },
+                  {
+                    "label": "Phòng",
+                    "value": "Phòng 202 · Tầng 2"
+                  },
+                  {
+                    "label": "Có mặt",
+                    "value": "Trước giờ hẹn 10 phút"
+                  },
+                  {
+                    "label": "Đổi lịch",
+                    "value": "028 3930 6868"
+                  }
+                ]
               }
             ]
           }
@@ -390,7 +919,7 @@
           {
             "block": "heading",
             "title": "Tim mạch",
-            "description": "Lịch khám mẫu với BS. Nguyễn Trần An. Chọn một khung giờ để xem bước xác nhận.",
+            "description": "Tư vấn tăng huyết áp, rối loạn nhịp tim, đo điện tim và siêu âm tim. Lịch chiều thứ 3, 5 với BS. Nguyễn Trần An.",
             "effect": {
               "kind": "heart-signal",
               "config": {
@@ -408,22 +937,103 @@
             "current": 1
           },
           {
-            "block": "care-appointments",
-            "title": "Khung giờ có thể chọn",
-            "items": [
+            "block": "cx-slots",
+            "title": "Chọn ngày và giờ khám",
+            "description": "BS. Nguyễn Trần An · Phòng 301 · 350.000₫/lượt",
+            "days": [
               {
                 "day": "Thứ 3",
                 "date": "08/12",
-                "time": "14:00",
-                "title": "Khám tim mạch",
-                "detail": "BS. Nguyễn Trần An · Phòng 301",
-                "status": "Còn lịch",
-                "action": {
-                  "label": "Chọn giờ này",
-                  "href": "clinic-cardiology-confirmed"
-                }
+                "open": "4 giờ trống",
+                "current": true
+              },
+              {
+                "day": "Thứ 5",
+                "date": "10/12",
+                "open": "2 giờ trống"
+              },
+              {
+                "day": "Thứ 3",
+                "date": "15/12",
+                "open": "6 giờ trống"
+              },
+              {
+                "day": "Thứ 5",
+                "date": "17/12",
+                "open": "7 giờ trống"
               }
-            ]
+            ],
+            "groups": [
+              {
+                "label": "Buổi chiều",
+                "times": [
+                  {
+                    "time": "13:30",
+                    "state": "full"
+                  },
+                  {
+                    "time": "14:00",
+                    "state": "picked",
+                    "href": "clinic-cardiology-confirmed"
+                  },
+                  {
+                    "time": "14:30",
+                    "state": "open",
+                    "href": "clinic-cardiology-confirmed"
+                  },
+                  {
+                    "time": "15:00",
+                    "state": "full"
+                  },
+                  {
+                    "time": "15:30",
+                    "state": "open",
+                    "href": "clinic-cardiology-confirmed"
+                  },
+                  {
+                    "time": "16:00",
+                    "state": "full"
+                  },
+                  {
+                    "time": "16:30",
+                    "state": "open",
+                    "href": "clinic-cardiology-confirmed"
+                  }
+                ]
+              }
+            ],
+            "note": "Đã chọn: Thứ 3, 08/12 lúc 14:00. Lịch được giữ 10 phút.",
+            "action": {
+              "label": "Tiếp tục xác nhận",
+              "href": "clinic-cardiology-confirmed"
+            }
+          },
+          {
+            "block": "cx-doctor",
+            "image": "clinic-doc/doc-06.webp",
+            "name": "BS. Nguyễn Trần An",
+            "degree": "Thạc sĩ, Bác sĩ Tim mạch · 14 năm kinh nghiệm",
+            "specialty": "Tim mạch",
+            "bio": "Bác sĩ An khám và theo dõi tăng huyết áp, rối loạn nhịp tim, suy tim giai đoạn sớm. Điện tim được đo và đọc ngay trong buổi khám.",
+            "facts": [
+              {
+                "label": "Lịch khám",
+                "value": "Thứ 3, 5 · 13:30–17:00"
+              },
+              {
+                "label": "Phòng",
+                "value": "Phòng 301, tầng 3"
+              },
+              {
+                "label": "Phí khám",
+                "value": "350.000₫"
+              },
+              {
+                "label": "Điện tim (ECG)",
+                "value": "120.000₫ nếu cần"
+              }
+            ],
+            "quote": "Mang theo sổ đo huyết áp ở nhà, đó là dữ liệu quý nhất cho buổi khám."
           }
         ]
       }
@@ -455,41 +1065,76 @@
             "widths": "2:1",
             "children": [
               {
-                "block": "care-notice",
-                "title": "Xác nhận lịch khám",
-                "description": "Đây là thông tin minh họa của lịch vừa chọn.",
-                "icon": "CalendarCheck",
-                "action": {
-                  "label": "Xem màn lịch của tôi",
-                  "href": "clinic-appointments"
-                }
-              },
-              {
-                "block": "fx-panel",
-                "kind": "ui-success",
-                "title": "Đã giữ chỗ",
-                "description": "Thứ 3 · 08/12 · 14:00",
-                "height": 200,
-                "legend": [
+                "block": "cx-booking",
+                "status": "Đã đặt lịch",
+                "code": "AM-0812-1400",
+                "title": "Khám tim mạch",
+                "doctor": "BS. Nguyễn Trần An · Thạc sĩ, Bác sĩ Tim mạch",
+                "image": "clinic-doc/doc-06.webp",
+                "rows": [
                   {
-                    "label": "Phòng khám",
-                    "value": "Phòng 301"
+                    "label": "Ngày khám",
+                    "value": "Thứ 3, 08/12/2026"
+                  },
+                  {
+                    "label": "Giờ khám",
+                    "value": "14:00 · nên đến trước 10 phút"
+                  },
+                  {
+                    "label": "Phòng",
+                    "value": "Phòng 301, tầng 3"
+                  },
+                  {
+                    "label": "Phí khám",
+                    "value": "350.000₫ · trả tại quầy"
+                  },
+                  {
+                    "label": "Người khám",
+                    "value": "Nguyễn Thị Mai · 1988"
+                  },
+                  {
+                    "label": "Địa chỉ",
+                    "value": "45 Nguyễn Văn Trỗi, Phú Nhuận"
+                  }
+                ],
+                "notesTitle": "Chuẩn bị trước khi đến",
+                "notes": [
+                  "Mang sổ đo huyết áp và đơn thuốc đang dùng",
+                  "Mang CCCD và thẻ bảo hiểm sức khỏe nếu có",
+                  "Đổi hoặc hủy lịch trước 2 tiếng qua hotline 1900 2468"
+                ],
+                "actions": [
+                  {
+                    "label": "Xem lịch của tôi",
+                    "href": "clinic-appointments"
+                  },
+                  {
+                    "label": "Về trang chủ",
+                    "href": "clinic-home"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "block": "care-appointments",
-            "title": "Thông tin lịch khám",
-            "items": [
+              },
               {
-                "day": "Thứ 3",
-                "date": "08/12",
-                "time": "14:00",
-                "title": "Khám tim mạch",
-                "detail": "BS. Nguyễn Trần An · Phòng 301",
-                "status": "Lịch mẫu"
+                "block": "kv",
+                "title": "Đã giữ chỗ",
+                "items": [
+                  {
+                    "label": "Địa chỉ",
+                    "value": "128 Nguyễn Đình Chiểu, Quận 3"
+                  },
+                  {
+                    "label": "Phòng",
+                    "value": "Phòng 301 · Tầng 3"
+                  },
+                  {
+                    "label": "Có mặt",
+                    "value": "Trước giờ hẹn 10 phút"
+                  },
+                  {
+                    "label": "Đổi lịch",
+                    "value": "028 3930 6868"
+                  }
+                ]
               }
             ]
           }
@@ -510,18 +1155,26 @@
         "app": "An Mạch",
         "blocks": [
           {
-            "block": "heading",
+            "block": "photo-hero",
+            "image": "clinic-care/peds-5.webp",
+            "eyebrow": "Chuyên khoa",
             "title": "Nhi khoa",
-            "description": "Lịch khám mẫu với BS. Trần Bảo Nhi. Chọn một khung giờ để xem bước xác nhận.",
-            "effect": {
-              "kind": "clinic-calendar",
-              "config": {
-                "year": 2026,
-                "month": 12,
-                "day": 10,
-                "time": "09:00"
+            "description": "Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng. Lịch sáng thứ 3, 5, 7 với BS. Trần Bảo Nhi.",
+            "stats": [
+              {
+                "value": "300.000 ₫",
+                "label": "phí khám"
+              },
+              {
+                "value": "20–30 phút",
+                "label": "mỗi lượt khám"
+              },
+              {
+                "value": "Phòng 204",
+                "label": "tầng 2 hoặc 3"
               }
-            }
+            ],
+            "height": 380
           },
           {
             "block": "steps",
@@ -533,22 +1186,103 @@
             "current": 1
           },
           {
-            "block": "care-appointments",
-            "title": "Khung giờ có thể chọn",
-            "items": [
+            "block": "cx-slots",
+            "title": "Chọn ngày và giờ khám",
+            "description": "BS. Trần Bảo Nhi · Phòng 204 · 250.000₫/lượt",
+            "days": [
+              {
+                "day": "Thứ 3",
+                "date": "08/12",
+                "open": "Đã kín"
+              },
               {
                 "day": "Thứ 5",
                 "date": "10/12",
-                "time": "09:00",
-                "title": "Khám nhi khoa",
-                "detail": "BS. Trần Bảo Nhi · Phòng 204",
-                "status": "Còn lịch",
-                "action": {
-                  "label": "Chọn giờ này",
-                  "href": "clinic-pediatrics-confirmed"
-                }
+                "open": "4 giờ trống",
+                "current": true
+              },
+              {
+                "day": "Thứ 7",
+                "date": "12/12",
+                "open": "1 giờ trống"
+              },
+              {
+                "day": "Thứ 3",
+                "date": "15/12",
+                "open": "5 giờ trống"
               }
-            ]
+            ],
+            "groups": [
+              {
+                "label": "Buổi sáng",
+                "times": [
+                  {
+                    "time": "08:00",
+                    "state": "full"
+                  },
+                  {
+                    "time": "08:30",
+                    "state": "full"
+                  },
+                  {
+                    "time": "09:00",
+                    "state": "picked",
+                    "href": "clinic-pediatrics-confirmed"
+                  },
+                  {
+                    "time": "09:30",
+                    "state": "open",
+                    "href": "clinic-pediatrics-confirmed"
+                  },
+                  {
+                    "time": "10:00",
+                    "state": "open",
+                    "href": "clinic-pediatrics-confirmed"
+                  },
+                  {
+                    "time": "10:30",
+                    "state": "full"
+                  },
+                  {
+                    "time": "11:00",
+                    "state": "open",
+                    "href": "clinic-pediatrics-confirmed"
+                  }
+                ]
+              }
+            ],
+            "note": "Đã chọn: Thứ 5, 10/12 lúc 09:00. Lịch được giữ 10 phút.",
+            "action": {
+              "label": "Tiếp tục xác nhận",
+              "href": "clinic-pediatrics-confirmed"
+            }
+          },
+          {
+            "block": "cx-doctor",
+            "image": "clinic-doc/doc-04.webp",
+            "name": "BS. Trần Bảo Nhi",
+            "degree": "Bác sĩ chuyên khoa I Nhi · 9 năm kinh nghiệm",
+            "specialty": "Nhi khoa",
+            "bio": "Bác sĩ Nhi khám cho trẻ sơ sinh đến 15 tuổi: sốt, ho, tiêu hóa, theo dõi cân nặng và chiều cao. Phòng 204 có góc chơi để bé làm quen trước khi khám.",
+            "facts": [
+              {
+                "label": "Lịch khám",
+                "value": "Thứ 3, 5, 7 · 08:00–11:30"
+              },
+              {
+                "label": "Phòng",
+                "value": "Phòng 204, tầng 2"
+              },
+              {
+                "label": "Phí khám",
+                "value": "250.000₫"
+              },
+              {
+                "label": "Mang theo",
+                "value": "Sổ tiêm chủng của bé"
+              }
+            ],
+            "quote": "Bố mẹ cứ hỏi hết những gì lo lắng, không có câu hỏi nào là thừa."
           }
         ]
       }
@@ -580,41 +1314,76 @@
             "widths": "2:1",
             "children": [
               {
-                "block": "care-notice",
-                "title": "Xác nhận lịch khám",
-                "description": "Đây là thông tin minh họa của lịch vừa chọn.",
-                "icon": "CalendarCheck",
-                "action": {
-                  "label": "Xem màn lịch của tôi",
-                  "href": "clinic-appointments"
-                }
-              },
-              {
-                "block": "fx-panel",
-                "kind": "ui-success",
-                "title": "Đã giữ chỗ",
-                "description": "Thứ 5 · 10/12 · 09:00",
-                "height": 200,
-                "legend": [
+                "block": "cx-booking",
+                "status": "Đã đặt lịch",
+                "code": "AM-1012-0900",
+                "title": "Khám nhi khoa",
+                "doctor": "BS. Trần Bảo Nhi · Bác sĩ chuyên khoa I Nhi",
+                "image": "clinic-doc/doc-04.webp",
+                "rows": [
                   {
-                    "label": "Phòng khám",
-                    "value": "Phòng 204"
+                    "label": "Ngày khám",
+                    "value": "Thứ 5, 10/12/2026"
+                  },
+                  {
+                    "label": "Giờ khám",
+                    "value": "09:00 · nên đến trước 10 phút"
+                  },
+                  {
+                    "label": "Phòng",
+                    "value": "Phòng 204, tầng 2"
+                  },
+                  {
+                    "label": "Phí khám",
+                    "value": "250.000₫ · trả tại quầy"
+                  },
+                  {
+                    "label": "Người khám",
+                    "value": "Bé Lê Gia Bảo · 4 tuổi"
+                  },
+                  {
+                    "label": "Địa chỉ",
+                    "value": "45 Nguyễn Văn Trỗi, Phú Nhuận"
+                  }
+                ],
+                "notesTitle": "Chuẩn bị trước khi đến",
+                "notes": [
+                  "Mang sổ tiêm chủng và kết quả khám cũ của bé",
+                  "Mang CCCD và thẻ bảo hiểm sức khỏe nếu có",
+                  "Đổi hoặc hủy lịch trước 2 tiếng qua hotline 1900 2468"
+                ],
+                "actions": [
+                  {
+                    "label": "Xem lịch của tôi",
+                    "href": "clinic-appointments"
+                  },
+                  {
+                    "label": "Về trang chủ",
+                    "href": "clinic-home"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "block": "care-appointments",
-            "title": "Thông tin lịch khám",
-            "items": [
+              },
               {
-                "day": "Thứ 5",
-                "date": "10/12",
-                "time": "09:00",
-                "title": "Khám nhi khoa",
-                "detail": "BS. Trần Bảo Nhi · Phòng 204",
-                "status": "Lịch mẫu"
+                "block": "kv",
+                "title": "Đã giữ chỗ",
+                "items": [
+                  {
+                    "label": "Địa chỉ",
+                    "value": "128 Nguyễn Đình Chiểu, Quận 3"
+                  },
+                  {
+                    "label": "Phòng",
+                    "value": "Phòng 204 · Tầng 2"
+                  },
+                  {
+                    "label": "Có mặt",
+                    "value": "Trước giờ hẹn 10 phút"
+                  },
+                  {
+                    "label": "Đổi lịch",
+                    "value": "028 3930 6868"
+                  }
+                ]
               }
             ]
           }
@@ -650,12 +1419,44 @@
               {
                 "block": "care-notice",
                 "title": "Bạn chưa có lịch khám",
-                "description": "Lịch khám đã đặt sẽ xuất hiện ở đây.",
+                "description": "Sau khi đặt, lịch khám, mã check-in và hướng dẫn chuẩn bị sẽ hiện ở đây. Bạn cũng nhận tin nhắn nhắc lịch trước 1 ngày.",
                 "icon": "CalendarDays",
                 "action": {
                   "label": "Tìm lịch khám",
                   "href": "clinic-specialties"
                 }
+              }
+            ]
+          },
+          {
+            "block": "care-specialties",
+            "title": "Gợi ý cho bạn",
+            "description": "Ba chuyên khoa còn nhiều giờ trống trong tuần này.",
+            "action": {
+              "label": "Xem đội ngũ",
+              "href": "clinic-team"
+            },
+            "items": [
+              {
+                "title": "Nội tổng quát",
+                "description": "Khám định kỳ, theo dõi huyết áp, tiểu đường và các bệnh mạn tính ở người lớn.",
+                "image": "clinic-place/bp-02.webp",
+                "meta": "250.000₫ · Thứ 2 đến thứ 7",
+                "href": "clinic-general"
+              },
+              {
+                "title": "Tim mạch",
+                "description": "Tư vấn sức khỏe tim mạch, đo điện tim, siêu âm tim và theo dõi huyết áp.",
+                "image": "clinic-place/ecg-01.webp",
+                "meta": "350.000₫ · Chiều thứ 3, thứ 5",
+                "href": "clinic-cardiology"
+              },
+              {
+                "title": "Nhi khoa",
+                "description": "Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng.",
+                "image": "clinic-place/pediatric-01.webp",
+                "meta": "250.000₫ · Sáng thứ 3, 5, 7",
+                "href": "clinic-pediatrics"
               }
             ]
           }

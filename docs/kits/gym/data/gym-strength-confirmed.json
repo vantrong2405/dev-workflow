@@ -9,13 +9,52 @@
       "height": 260
     },
     {
-      "block": "care-notice",
-      "title": "Xác nhận giữ chỗ",
-      "description": "Lịch mẫu: Sức mạnh nền tảng, 06:30 ngày 07/12 tại Studio chính · Khu tạ. Đây là bản xem trước.",
-      "icon": "CircleCheck",
-      "action": {
+      "block": "fitness-class",
+      "image": "gym-class/coach-02.webp",
+      "discipline": "STRENGTH",
+      "title": "Sức mạnh nền tảng",
+      "description": "Lịch mẫu. Đây là bản xem trước, chưa giữ chỗ thật.",
+      "facts": [
+        {
+          "label": "Giờ tập",
+          "value": "07/12 · 06:30 · 45 phút"
+        },
+        {
+          "label": "Địa điểm",
+          "value": "Studio chính · Khu tạ"
+        },
+        {
+          "label": "Huấn luyện viên",
+          "value": "HLV Gia Hân"
+        },
+        {
+          "label": "Cấp độ",
+          "value": "Từ cơ bản"
+        },
+        {
+          "label": "Chỗ trống",
+          "value": "4 / 12"
+        },
+        {
+          "label": "Mang theo",
+          "value": "Giày đế bằng, khăn"
+        }
+      ],
+      "coach": {
+        "name": "HLV Gia Hân",
+        "role": "Sức mạnh",
+        "image": "gym-coach/c10.webp",
+        "bio": "Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần."
+      },
+      "status": "Đã giữ chỗ · Mã LS-0630",
+      "note": "Đến sớm 10 phút để khởi động. Hủy miễn phí trước giờ học 2 tiếng.",
+      "primary": {
         "label": "Quay lại lịch lớp",
         "href": "gym-schedule"
+      },
+      "secondary": {
+        "label": "Lịch của tôi",
+        "href": "gym-empty"
       }
     }
   ]

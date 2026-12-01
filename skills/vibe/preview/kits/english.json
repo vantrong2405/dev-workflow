@@ -76,25 +76,89 @@
         "app": "Nói Mỗi Ngày",
         "blocks": [
           {
-            "block": "fx-stage",
-            "kind": "word-sphere",
-            "tone": "light",
-            "height": 480,
-            "eyebrow": "Lộ trình giao tiếp A1–B1",
-            "title": "Tiếng Anh cho chuyện mỗi ngày.",
-            "description": "Tập nói bằng tình huống thật, ghi nhớ từ vựng theo ngữ cảnh và thấy mình tiến bộ sau mỗi bài ngắn.",
-            "actions": [
+            "block": "li-welcome",
+            "eyebrow": "Tiếng Anh giao tiếp · Học từ những điều quen thuộc",
+            "title": "Tự tin nói tiếng Anh mỗi ngày.",
+            "description": "Luyện những cuộc trò chuyện bạn thực sự cần, từ làm quen, hỏi đường đến công việc. Mỗi bài chỉ 8–12 phút.",
+            "mascot": "be-mascot/be-chao.png",
+            "image": "english-people/online-lesson.webp",
+            "prompt": "Hi! Nice to meet you.",
+            "reply": "Nice to meet you, too!",
+            "action": {
+              "label": "Học thử bài đầu",
+              "href": "en-lesson"
+            },
+            "secondary": {
+              "label": "Xem lộ trình",
+              "href": "en-path"
+            },
+            "mascotWave": "be-mascot/be-vay.png"
+          },
+          {
+            "block": "li-steps",
+            "title": "Một cuộc trò chuyện, từng bước nhỏ",
+            "description": "Bắt đầu từ tình huống quen thuộc và luyện câu bạn sẽ dùng ngoài đời.",
+            "action": {
+              "label": "Xem bài học",
+              "href": "en-lesson"
+            },
+            "items": [
               {
-                "label": "Học bài hôm nay",
-                "href": "en-lesson",
-                "primary": true
+                "title": "Hiểu tình huống",
+                "text": "Đọc đoạn hội thoại ngắn và xem nghĩa tiếng Việt ngay dưới từng câu.",
+                "screen": {
+                  "title": "Ở quán cà phê",
+                  "sub": "Bài 1 · Giao tiếp A1",
+                  "rows": [
+                    {
+                      "text": "Hi! What can I get for you?",
+                      "sub": "Bạn muốn dùng gì?",
+                      "side": "left"
+                    },
+                    {
+                      "text": "Could I have an iced latte?",
+                      "sub": "Cho mình ly latte đá nhé.",
+                      "side": "right"
+                    }
+                  ]
+                }
               },
               {
-                "label": "Xem lộ trình",
-                "href": "en-path"
+                "title": "Ghi nhớ cụm từ",
+                "text": "Lật thẻ, xem phiên âm và thử đặt cụm từ vào một câu.",
+                "screen": {
+                  "title": "Thẻ từ hôm nay",
+                  "sub": "Lật để xem nghĩa",
+                  "rows": [
+                    {
+                      "text": "to go",
+                      "sub": "mang đi"
+                    },
+                    {
+                      "text": "for here",
+                      "sub": "dùng tại đây"
+                    }
+                  ],
+                  "button": "Xem thẻ từ"
+                }
+              },
+              {
+                "title": "Dùng lại ngay",
+                "text": "Chọn câu trả lời phù hợp và xem lời giải trước khi qua bài tiếp theo.",
+                "screen": {
+                  "title": "Thử một câu nhé",
+                  "sub": "Bài 1 · Câu hỏi ngắn",
+                  "rows": [
+                    {
+                      "text": "A coffee to go, please.",
+                      "state": "correct",
+                      "sub": "Một ly cà phê mang đi nhé."
+                    }
+                  ],
+                  "button": "Tiếp tục"
+                }
               }
-            ],
-            "image": "course-language/course-language-01.webp"
+            ]
           },
           {
             "block": "li-path",
@@ -116,7 +180,7 @@
                 "level": "A1 · Tình huống 02",
                 "duration": "10 phút",
                 "status": "Sắp mở",
-                "image": "london/tower-bridge-02.webp"
+                "image": "english-people/lady-direction.webp"
               },
               {
                 "title": "Chào đồng nghiệp mới",
@@ -124,13 +188,192 @@
                 "level": "A2 · Tình huống 03",
                 "duration": "12 phút",
                 "status": "Sắp mở",
-                "image": "office/office-02.webp"
+                "image": "english-people/cafeteria-talk.webp"
               }
             ],
             "action": {
               "label": "Tất cả bài học",
               "href": "en-path"
             }
+          },
+          {
+            "block": "split",
+            "image": "english-people/learner-floor.webp",
+            "images": [
+              "english-people/online-lesson.webp"
+            ],
+            "eyebrow": "Một bài học diễn ra thế nào",
+            "title": "Nghe, nói lại, rồi tự nói theo cách của bạn",
+            "text": "Mỗi tình huống bắt đầu bằng một đoạn hội thoại 4 đến 6 lượt lời. Bạn đọc to lời của nhân vật, ôn các cụm từ mới bằng thẻ từ, rồi trả lời một câu hỏi ngắn để chốt bài.",
+            "bullets": [
+              "Hội thoại có bản dịch từng câu",
+              "Thẻ từ có phiên âm và câu ví dụ",
+              "Ôn lại tự động sau 1, 3 và 7 ngày",
+              "Nhắc học lúc 20:00 nếu hôm đó bạn chưa mở bài"
+            ],
+            "stat": {
+              "value": "8 phút",
+              "label": "trung bình mỗi bài"
+            },
+            "actions": [
+              {
+                "label": "Thử bài 1 miễn phí",
+                "href": "en-lesson",
+                "primary": true
+              }
+            ]
+          },
+          {
+            "block": "photo-cards",
+            "eyebrow": "Lớp nói 1-1",
+            "title": "Nói chuyện với giáo viên mỗi tuần",
+            "description": "Buổi 25 phút qua video, giáo viên dùng đúng tình huống bạn vừa học.",
+            "columns": 4,
+            "variant": "tall",
+            "items": [
+              {
+                "image": "instructor/instructor-07.webp",
+                "title": "Daniel Hughes",
+                "meta": "Giọng Anh · Manchester",
+                "text": "9 năm dạy giao tiếp cho người đi làm. Tối T2, T4, T6."
+              },
+              {
+                "image": "portrait-woman/portrait-woman-09.webp",
+                "title": "Amara Lewis",
+                "meta": "Giọng Mỹ · Chicago",
+                "text": "Chuyên phát âm và ngữ điệu. Sáng T3, T5, T7."
+              },
+              {
+                "image": "instructor/instructor-03.webp",
+                "title": "Trần Ngọc Diệp",
+                "meta": "Giáo viên Việt Nam",
+                "text": "Giải thích ngữ pháp bằng tiếng Việt cho người mới bắt đầu."
+              },
+              {
+                "image": "portrait-man/portrait-man-08.webp",
+                "title": "Lê Hoàng Phúc",
+                "meta": "Tiếng Anh công sở",
+                "text": "Họp, email và thuyết trình. Trưa T2 đến T6."
+              }
+            ]
+          },
+          {
+            "block": "testimonials",
+            "title": "Người học kể lại",
+            "items": [
+              {
+                "quote": "Tuần đầu mình chỉ dám nói to một mình trong phòng. Đến bài 6 thì đã tự gọi món ở quán cà phê gần công ty với khách nước ngoài ngồi cạnh.",
+                "name": "Nguyễn Hà My",
+                "role": "Kế toán, Hà Nội · học 3 tháng",
+                "image": "portrait-woman/portrait-woman-08.webp",
+                "rating": 5
+              },
+              {
+                "quote": "Mỗi tối 10 phút trên xe buýt. Thẻ từ ôn lại đúng lúc mình sắp quên.",
+                "name": "Phan Đức Long",
+                "role": "Kỹ sư, TP.HCM · học 5 tháng",
+                "image": "portrait-man/portrait-man-02.webp",
+                "rating": 5
+              },
+              {
+                "quote": "Buổi nói 1-1 với thầy Daniel giúp mình bớt ngại nhất. Thầy dùng lại đúng câu trong bài mình vừa học.",
+                "name": "Võ Thanh Tâm",
+                "role": "Nhân viên bán hàng, Đà Nẵng · học 2 tháng",
+                "image": "portrait-woman/portrait-woman-11.webp",
+                "rating": 4
+              }
+            ]
+          },
+          {
+            "block": "fitness-passes",
+            "title": "Chọn cách học",
+            "description": "Học thử bài 1 không cần đăng ký. Giá đã gồm VAT.",
+            "items": [
+              {
+                "name": "Tự học",
+                "price": "0₫",
+                "interval": "mãi mãi",
+                "features": [
+                  "6 tình huống A1 đầu tiên",
+                  "Thẻ từ và câu hỏi ôn",
+                  "Theo dõi chuỗi ngày học"
+                ],
+                "action": {
+                  "label": "Bắt đầu bài 1",
+                  "href": "en-lesson"
+                }
+              },
+              {
+                "name": "Trọn lộ trình",
+                "price": "149.000₫",
+                "interval": "/ tháng",
+                "featured": true,
+                "features": [
+                  "Toàn bộ 36 tình huống A1–B1",
+                  "Ôn tập tự động theo lịch",
+                  "Chấm phát âm từng câu",
+                  "Tải bài để học ngoại tuyến"
+                ],
+                "action": {
+                  "label": "Xem lộ trình",
+                  "href": "en-path"
+                }
+              },
+              {
+                "name": "Kèm 1-1",
+                "price": "690.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "Mọi quyền lợi Trọn lộ trình",
+                  "4 buổi nói 25 phút với giáo viên",
+                  "Nhận xét sau mỗi buổi"
+                ],
+                "action": {
+                  "label": "Xem giáo viên",
+                  "href": "en-path"
+                }
+              }
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Câu hỏi thường gặp",
+            "items": [
+              {
+                "q": "Mình mất gốc, có học được không?",
+                "a": "Được. Lộ trình bắt đầu từ A1 với câu ngắn, có bản dịch từng câu. Bài kiểm tra đầu vào 5 phút sẽ gợi ý điểm bắt đầu."
+              },
+              {
+                "q": "Mỗi ngày cần học bao lâu?",
+                "a": "Một bài 8 đến 12 phút. Học 5 ngày mỗi tuần thì khoảng 7 tuần xong A1."
+              },
+              {
+                "q": "Buổi 1-1 đặt lịch thế nào?",
+                "a": "Chọn giáo viên và khung giờ trống trong tuần, đổi lịch miễn phí trước giờ học 6 tiếng."
+              },
+              {
+                "q": "Có hoàn tiền không?",
+                "a": "Gói tháng được hoàn trong 7 ngày đầu nếu bạn học chưa quá 5 bài."
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "english-people/cafe-chat.webp",
+            "eyebrow": "Bài 1 · 8 phút",
+            "title": "Gọi một ly latte đá bằng tiếng Anh",
+            "text": "Bắt đầu với tình huống quen nhất. Không cần đăng ký.",
+            "actions": [
+              {
+                "label": "Học bài hôm nay",
+                "href": "en-lesson",
+                "primary": true
+              },
+              {
+                "label": "Xem lộ trình",
+                "href": "en-path"
+              }
+            ]
           }
         ]
       }
@@ -173,7 +416,7 @@
                 "level": "A1 · Tình huống 02",
                 "duration": "10 phút",
                 "status": "Sắp mở",
-                "image": "london/tower-bridge-02.webp"
+                "image": "english-people/lady-direction.webp"
               },
               {
                 "title": "Chào đồng nghiệp mới",
@@ -181,7 +424,7 @@
                 "level": "A2 · Tình huống 03",
                 "duration": "12 phút",
                 "status": "Sắp mở",
-                "image": "office/office-02.webp"
+                "image": "english-people/cafeteria-talk.webp"
               }
             ]
           },
@@ -223,7 +466,8 @@
             "action": {
               "label": "Luyện tập hôm nay",
               "href": "en-lesson"
-            }
+            },
+            "mascot": "be-mascot/be-lo-trinh.png"
           }
         ]
       }
@@ -283,10 +527,7 @@
             "tone": "accent",
             "icon": "Mic",
             "title": "Đến lượt bạn nói",
-            "description": "Đọc to lời của khách hai lần, lần sau nhanh hơn lần đầu. Nhịp câu quan trọng hơn phát âm hoàn hảo.",
-            "effect": {
-              "kind": "ui-waves"
-            }
+            "description": "Đọc to lời của khách hai lần, lần sau nhanh hơn lần đầu. Nhịp câu quan trọng hơn phát âm hoàn hảo."
           }
         ]
       }
@@ -412,14 +653,30 @@
                 "action": {
                   "label": "Xem tiến độ",
                   "href": "en-progress"
-                }
+                },
+                "mascot": "be-mascot/be-vui.png"
               },
               {
-                "block": "fx-panel",
-                "kind": "ui-success",
-                "title": "Sắp xong bài 1",
-                "description": "Chọn đúng câu này là bạn hoàn thành tình huống gọi món đầu tiên.",
-                "height": 240
+                "block": "kv",
+                "title": "Bài 1 · Gọi món ở quán cà phê",
+                "items": [
+                  {
+                    "label": "Câu hỏi",
+                    "value": "5 / 5"
+                  },
+                  {
+                    "label": "Đã trả lời đúng",
+                    "value": "4 câu"
+                  },
+                  {
+                    "label": "Thời gian học",
+                    "value": "7 phút"
+                  },
+                  {
+                    "label": "Bài tiếp theo",
+                    "value": "Hỏi đường trong thành phố"
+                  }
+                ]
               }
             ]
           }
@@ -509,7 +766,8 @@
                 "action": {
                   "label": "Luyện tập hôm nay",
                   "href": "en-lesson"
-                }
+                },
+                "mascot": "be-mascot/be-tim-hieu.png"
               },
               {
                 "block": "progress-list",

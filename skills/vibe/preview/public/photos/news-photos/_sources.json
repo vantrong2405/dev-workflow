@@ -1,0 +1,82 @@
+[
+ {
+  "file": "news-photos/hanoi-after-rain.webp",
+  "set": "news-photos",
+  "pexels": 30829090,
+  "url": "https://www.pexels.com/photo/30829090/",
+  "w": 1400,
+  "h": 786
+ },
+ {
+  "file": "news-photos/rain-riders.webp",
+  "set": "news-photos",
+  "pexels": 9999925,
+  "url": "https://www.pexels.com/photo/9999925/",
+  "w": 900,
+  "h": 600
+ },
+ {
+  "file": "news-photos/hanoi-market.webp",
+  "set": "news-photos",
+  "pexels": 28489662,
+  "url": "https://www.pexels.com/photo/28489662/",
+  "w": 900,
+  "h": 507
+ },
+ {
+  "file": "news-photos/street-market.webp",
+  "set": "news-photos",
+  "pexels": 1660884,
+  "url": "https://www.pexels.com/photo/1660884/",
+  "w": 900,
+  "h": 600
+ },
+ {
+  "file": "news-photos/saigon-riverside.webp",
+  "set": "news-photos",
+  "pexels": 15467070,
+  "url": "https://www.pexels.com/photo/15467070/",
+  "w": 1400,
+  "h": 933
+ },
+ {
+  "file": "news-photos/river-sunset.webp",
+  "set": "news-photos",
+  "pexels": 1337973,
+  "url": "https://www.pexels.com/photo/1337973/",
+  "w": 900,
+  "h": 1353
+ },
+ {
+  "file": "news-photos/water-bus.webp",
+  "set": "news-photos",
+  "pexels": 14689134,
+  "url": "https://www.pexels.com/photo/14689134/",
+  "w": 900,
+  "h": 600
+ },
+ {
+  "file": "news-photos/cai-rang.webp",
+  "set": "news-photos",
+  "pexels": 28428669,
+  "url": "https://www.pexels.com/photo/28428669/",
+  "w": 900,
+  "h": 600
+ },
+ {
+  "file": "news-photos/boat-woman.webp",
+  "set": "news-photos",
+  "pexels": 3180637,
+  "url": "https://www.pexels.com/photo/3180637/",
+  "w": 900,
+  "h": 600
+ },
+ {
+  "file": "news-photos/cyclo-market.webp",
+  "set": "news-photos",
+  "pexels": 34744705,
+  "url": "https://www.pexels.com/photo/34744705/",
+  "w": 900,
+  "h": 605
+ }
+]

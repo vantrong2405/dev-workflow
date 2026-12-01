@@ -29,6 +29,13 @@
       },
       "save": true,
       "saved": true
+    },
+    {
+      "block": "banner",
+      "tone": "success",
+      "icon": "Bookmark",
+      "title": "Đã lưu vào danh sách của bạn",
+      "description": "Sống dưới đèo sương nằm trong Phim đã lưu. Quay lại xem bất cứ khi nào bạn có thời gian."
     }
   ]
 }

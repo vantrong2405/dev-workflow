@@ -1,0 +1,58 @@
+[
+ {
+  "file": "clinic-place/bp-01.webp",
+  "set": "clinic-place",
+  "pexels": 7108344,
+  "url": "https://www.pexels.com/photo/7108344/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "file": "clinic-place/lab-02.webp",
+  "set": "clinic-place",
+  "pexels": 8600447,
+  "url": "https://www.pexels.com/photo/8600447/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "clinic-place/bp-02.webp",
+  "set": "clinic-place",
+  "pexels": 5215000,
+  "url": "https://www.pexels.com/photo/5215000/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "clinic-place/pediatric-01.webp",
+  "set": "clinic-place",
+  "pexels": 5998457,
+  "url": "https://www.pexels.com/photo/5998457/",
+  "w": 1200,
+  "h": 1797
+ },
+ {
+  "file": "clinic-place/waiting-01.webp",
+  "set": "clinic-place",
+  "pexels": 8459996,
+  "url": "https://www.pexels.com/photo/8459996/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "clinic-place/ecg-01.webp",
+  "set": "clinic-place",
+  "pexels": 8460101,
+  "url": "https://www.pexels.com/photo/8460101/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "file": "clinic-place/room-02.webp",
+  "set": "clinic-place",
+  "pexels": 7789616,
+  "url": "https://www.pexels.com/photo/7789616/",
+  "w": 1200,
+  "h": 800
+ }
+]

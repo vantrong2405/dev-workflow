@@ -60,64 +60,108 @@
             <div class="fx-actions" data-each="$.blocks.0.actions">
               <a class="fx-btn" data-primary="true" href="gym-schedule.html" data-bind="label" data-item="">Xem lịch lớp
               </a>
-              <a class="fx-btn" data-primary="false" href="gym-passes.html" data-bind="label" data-item="">Khám phá hội viên
+              <a class="fx-btn" data-primary="false" href="gym-passes.html" data-bind="label" data-item="">Xem gói hội viên
               </a>
             </div>
           </div>
         </section>
       </div>
       <div data-block="blocks.1" style="display: contents;">
+        <section class="st-section">
+          <header class="st-head">
+            <div>
+              <p class="st-kicker" data-bind="$.blocks.1.eyebrow">Ba nhóm lớp
+              </p>
+              <h2 data-bind="$.blocks.1.title">Chọn lớp theo mục tiêu
+              </h2>
+              <p data-bind="$.blocks.1.description">Mỗi lớp tối đa 12 người, có HLV chỉnh động tác từng lượt.
+              </p>
+            </div>
+          </header>
+          <div class="st-cards" data-variant="overlay" style="--st-cols: 3;" data-each="$.blocks.1.items">
+            <a class="st-card" href="gym-strength.html" data-item="">
+              <span class="st-card-media">
+                <img class="pic-img " data-photo="gym-class/coach-02.webp" alt="Sức mạnh nền tảng" loading="lazy" decoding="async" src="assets/photos/gym-class/coach-02.webp" data-bind="image">
+              </span>
+              <span class="st-card-body">
+                <small data-bind="meta">STRENGTH · 45 phút
+                </small>
+                <b data-bind="title">Sức mạnh nền tảng
+                </b>
+                <span data-bind="text">Squat, deadlift, kettlebell. Tăng tải theo tuần.
+                </span>
+              </span>
+            </a>
+            <a class="st-card" href="gym-cardio.html" data-item="">
+              <span class="st-card-media">
+                <img class="pic-img " data-photo="gym-coach/c9.webp" alt="Cardio theo nhịp" loading="lazy" decoding="async" src="assets/photos/gym-coach/c9.webp" data-bind="image">
+              </span>
+              <span class="st-card-body">
+                <small data-bind="meta">CONDITIONING · 35 phút
+                </small>
+                <b data-bind="title">Cardio theo nhịp
+                </b>
+                <span data-bind="text">Máy chèo, xe đạp và bước bục theo trạm.
+                </span>
+              </span>
+            </a>
+            <a class="st-card" href="gym-mobility.html" data-item="">
+              <span class="st-card-media">
+                <img class="pic-img " data-photo="gym-class/mobility-02.webp" alt="Giãn cơ và phục hồi" loading="lazy" decoding="async" src="assets/photos/gym-class/mobility-02.webp" data-bind="image">
+              </span>
+              <span class="st-card-body">
+                <small data-bind="meta">MOBILITY · 50 phút
+                </small>
+                <b data-bind="title">Giãn cơ và phục hồi
+                </b>
+                <span data-bind="text">Hông, lưng, vai. Phù hợp mọi cấp độ.
+                </span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+      <div data-block="blocks.2" style="display: contents;">
         <section class="care-section">
           <div class="care-section-head">
             <div>
-              <h2 data-bind="$.blocks.1.title">Lịch lớp · Thứ Hai, 07/12
+              <h2 data-bind="$.blocks.2.title">Lịch lớp hôm nay · Thứ Hai, 07/12
               </h2>
+              <p data-bind="$.blocks.2.description">Giữ chỗ trước tối đa 7 ngày. Hủy miễn phí trước giờ học 2 tiếng.
+              </p>
             </div>
-          </div>
-          <ul class="fitness-schedule" data-each="$.blocks.1.items">
-            <li data-item="">
-              <a href="gym-strength.html">
-                <span class="fitness-time">
-                  <strong data-bind="time">06:30
-                  </strong>
-                  <small data-bind="duration">45 phút
-                  </small>
-                </span>
-                <span class="fitness-class">
-                  <small data-bind="discipline">STRENGTH
-                  </small>
-                  <strong data-bind="title">Sức mạnh nền tảng
-                  </strong>
-                  <span data-bind="coach">HLV Gia Hân
-                  </span>
-                </span>
-                <span class="fitness-open" data-bind="availability">Còn 4 chỗ
-                </span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
-                  <path d="M5 12h14">
-                </path>
-                <path d="m12 5 7 7-7 7">
+            <a class="care-action" href="gym-schedule.html">
+              <span data-bind="$.blocks.2.action.label">Xem cả tuần
+              </span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+                <path d="M5 12h14">
               </path>
-            </svg>
-          </a>
-        </li>
+              <path d="m12 5 7 7-7 7">
+            </path>
+          </svg>
+        </a>
+      </div>
+      <ul class="fitness-schedule" data-each="$.blocks.2.items">
         <li data-item="">
-          <a href="gym-cardio.html">
+          <a href="gym-strength.html">
             <span class="fitness-time">
-              <strong data-bind="time">12:15
+              <strong data-bind="time">06:30
               </strong>
-              <small data-bind="duration">35 phút
+              <small data-bind="duration">45 phút
               </small>
             </span>
             <span class="fitness-class">
-              <small data-bind="discipline">CONDITIONING
+              <small data-bind="discipline">STRENGTH
               </small>
-              <strong data-bind="title">Cardio theo nhịp
+              <strong data-bind="title">Sức mạnh nền tảng
               </strong>
-              <span data-bind="coach">HLV Minh Quân
+              <span>
+                <span data-bind="coach">HLV Gia Hân
+                </span> · Khu tạ
               </span>
             </span>
-            <span class="fitness-open" data-bind="availability">Còn 6 chỗ
+            <img class="pic-img fitness-coach" data-photo="gym-coach/c10.webp" alt="" loading="lazy" decoding="async" src="assets/photos/gym-coach/c10.webp" data-bind="image">
+            <span class="fitness-open" data-bind="availability">Còn 4 chỗ
             </span>
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
               <path d="M5 12h14">
@@ -128,22 +172,25 @@
       </a>
     </li>
     <li data-item="">
-      <a href="gym-mobility.html">
+      <a href="gym-cardio.html">
         <span class="fitness-time">
-          <strong data-bind="time">18:30
+          <strong data-bind="time">12:15
           </strong>
-          <small data-bind="duration">50 phút
+          <small data-bind="duration">35 phút
           </small>
         </span>
         <span class="fitness-class">
-          <small data-bind="discipline">MOBILITY
+          <small data-bind="discipline">CONDITIONING
           </small>
-          <strong data-bind="title">Giãn cơ và phục hồi
+          <strong data-bind="title">Cardio theo nhịp
           </strong>
-          <span data-bind="coach">HLV Bảo Linh
+          <span>
+            <span data-bind="coach">HLV Minh Quân
+            </span> · Studio 2
           </span>
         </span>
-        <span class="fitness-open" data-bind="availability">Còn 3 chỗ
+        <img class="pic-img fitness-coach" data-photo="gym-coach/c2.webp" alt="" loading="lazy" decoding="async" src="assets/photos/gym-coach/c2.webp" data-bind="image">
+        <span class="fitness-open" data-bind="availability">Còn 6 chỗ
         </span>
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
           <path d="M5 12h14">
@@ -153,7 +200,422 @@
     </svg>
   </a>
 </li>
+<li data-item="">
+  <a href="gym-mobility.html">
+    <span class="fitness-time">
+      <strong data-bind="time">18:30
+      </strong>
+      <small data-bind="duration">50 phút
+      </small>
+    </span>
+    <span class="fitness-class">
+      <small data-bind="discipline">MOBILITY
+      </small>
+      <strong data-bind="title">Giãn cơ và phục hồi
+      </strong>
+      <span>
+        <span data-bind="coach">HLV Bảo Linh
+        </span> · Studio 3
+      </span>
+    </span>
+    <img class="pic-img fitness-coach" data-photo="gym-coach/c5.webp" alt="" loading="lazy" decoding="async" src="assets/photos/gym-coach/c5.webp" data-bind="image">
+    <span class="fitness-open" data-bind="availability">Còn 3 chỗ
+    </span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+      <path d="M5 12h14">
+    </path>
+    <path d="m12 5 7 7-7 7">
+  </path>
+</svg>
+</a>
+</li>
 </ul>
+</section>
+</div>
+<div data-block="blocks.3" style="display: contents;">
+  <section class="care-section">
+    <div class="care-section-head">
+      <div>
+        <h2 data-bind="$.blocks.3.title">Huấn luyện viên
+        </h2>
+        <p data-bind="$.blocks.3.description">Bốn HLV toàn thời gian, mỗi người phụ trách một nhóm lớp.
+        </p>
+      </div>
+    </div>
+    <div class="fitness-coaches" data-each="$.blocks.3.items">
+      <article class="fitness-coach-card" data-item="">
+        <img class="pic-img " data-photo="gym-coach/c10.webp" alt="" loading="lazy" decoding="async" src="assets/photos/gym-coach/c10.webp" data-bind="image">
+        <div>
+          <small data-bind="role">Sức mạnh
+          </small>
+          <h3 data-bind="name">HLV Gia Hân
+          </h3>
+          <p data-bind="bio">Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần.
+          </p>
+          <span data-bind="classes">Sức mạnh nền tảng · T2, T4, T6 · 06:30
+          </span>
+        </div>
+      </article>
+      <article class="fitness-coach-card" data-item="">
+        <img class="pic-img " data-photo="gym-coach/c2.webp" alt="" loading="lazy" decoding="async" src="assets/photos/gym-coach/c2.webp" data-bind="image">
+        <div>
+          <small data-bind="role">Conditioning
+          </small>
+          <h3 data-bind="name">HLV Minh Quân
+          </h3>
+          <p data-bind="bio">Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt.
+          </p>
+          <span data-bind="classes">Cardio theo nhịp · T2 – T6 · 12:15
+          </span>
+        </div>
+      </article>
+      <article class="fitness-coach-card" data-item="">
+        <img class="pic-img " data-photo="gym-coach/c5.webp" alt="" loading="lazy" decoding="async" src="assets/photos/gym-coach/c5.webp" data-bind="image">
+        <div>
+          <small data-bind="role">Mobility
+          </small>
+          <h3 data-bind="name">HLV Bảo Linh
+          </h3>
+          <p data-bind="bio">Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều.
+          </p>
+          <span data-bind="classes">Giãn cơ và phục hồi · T2, T5 · 18:30
+          </span>
+        </div>
+      </article>
+      <article class="fitness-coach-card" data-item="">
+        <img class="pic-img " data-photo="gym-coach/c1.webp" alt="" loading="lazy" decoding="async" src="assets/photos/gym-coach/c1.webp" data-bind="image">
+        <div>
+          <small data-bind="role">Huấn luyện cá nhân
+          </small>
+          <h3 data-bind="name">HLV Đức Anh
+          </h3>
+          <p data-bind="bio">Kèm 1-1 theo mục tiêu, đo tiến độ mỗi 4 tuần. Phụ trách hội viên Studio Plus.
+          </p>
+          <span data-bind="classes">Theo lịch hẹn · T2 – T7
+          </span>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.4" style="display: contents;">
+  <section class="care-section">
+    <div class="care-section-head">
+      <div>
+        <h2 data-bind="$.blocks.4.title">Gói hội viên
+        </h2>
+        <p data-bind="$.blocks.4.description">Không phí gia nhập. Đổi gói hoặc tạm dừng tối đa 30 ngày mỗi năm.
+        </p>
+      </div>
+      <a class="care-action" href="gym-passes.html">
+        <span data-bind="$.blocks.4.action.label">So sánh các gói
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+          <path d="M5 12h14">
+        </path>
+        <path d="m12 5 7 7-7 7">
+      </path>
+    </svg>
+  </a>
+</div>
+<div class="fitness-passes" data-each="$.blocks.4.items">
+  <article data-item="">
+    <h3 data-bind="name">Tập tự do
+    </h3>
+    <p class="fitness-price">
+      <strong data-bind="price">490.000₫
+      </strong>
+      <span data-bind="interval">/ tháng
+      </span>
+    </p>
+    <ul data-each="features">
+      <li data-item="">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+          <path d="M20 6 9 17l-5-5">
+        </path>
+      </svg>
+      <span data-bind=".">Dùng khu tạ và cardio
+      </span>
+    </li>
+    <li data-item="">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5">
+      </path>
+    </svg>
+    <span data-bind=".">Tủ khóa trong ngày
+    </span>
+  </li>
+</ul>
+<a class="care-action" href="gym-pass-basic.html">
+  <span data-bind="action.label">Xem gói Tập tự do
+  </span>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+    <path d="M5 12h14">
+  </path>
+  <path d="m12 5 7 7-7 7">
+</path>
+</svg>
+</a>
+</article>
+<article data-featured="true" data-item="">
+  <h3 data-bind="name">Studio
+  </h3>
+  <p class="fitness-price">
+    <strong data-bind="price">790.000₫
+    </strong>
+    <span data-bind="interval">/ tháng
+    </span>
+  </p>
+  <ul data-each="features">
+    <li data-item="">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5">
+      </path>
+    </svg>
+    <span data-bind=".">Dùng khu tạ và cardio
+    </span>
+  </li>
+  <li data-item="">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+      <path d="M20 6 9 17l-5-5">
+    </path>
+  </svg>
+  <span data-bind=".">Tham gia các lớp nhóm
+  </span>
+</li>
+<li data-item="">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+    <path d="M20 6 9 17l-5-5">
+  </path>
+</svg>
+<span data-bind=".">Một buổi định hướng với HLV
+</span>
+</li>
+</ul>
+<a class="care-action" href="gym-pass-studio.html">
+  <span data-bind="action.label">Xem gói Studio
+  </span>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+    <path d="M5 12h14">
+  </path>
+  <path d="m12 5 7 7-7 7">
+</path>
+</svg>
+</a>
+</article>
+<article data-item="">
+  <h3 data-bind="name">Studio Plus
+  </h3>
+  <p class="fitness-price">
+    <strong data-bind="price">1.290.000₫
+    </strong>
+    <span data-bind="interval">/ tháng
+    </span>
+  </p>
+  <ul data-each="features">
+    <li data-item="">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5">
+      </path>
+    </svg>
+    <span data-bind=".">Toàn bộ quyền lợi Studio
+    </span>
+  </li>
+  <li data-item="">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+      <path d="M20 6 9 17l-5-5">
+    </path>
+  </svg>
+  <span data-bind=".">Hai buổi huấn luyện cá nhân
+  </span>
+</li>
+</ul>
+<a class="care-action" href="gym-pass-plus.html">
+  <span data-bind="action.label">Xem gói Studio Plus
+  </span>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+    <path d="M5 12h14">
+  </path>
+  <path d="m12 5 7 7-7 7">
+</path>
+</svg>
+</a>
+</article>
+</div>
+</section>
+</div>
+<div data-block="blocks.5" style="display: contents;">
+  <section class="care-section">
+    <div class="care-section-head">
+      <div>
+        <h2 data-bind="$.blocks.5.title">Bên trong studio
+        </h2>
+        <p data-bind="$.blocks.5.description">Ba tầng, 600 m², mở cửa từ 05:30 mỗi sáng.
+        </p>
+      </div>
+    </div>
+    <div class="fitness-gallery" data-count="6" data-each="$.blocks.5.items">
+      <figure data-item="">
+        <img class="pic-img " data-photo="gym-class/studio-02.webp" alt="Khu tạ tự do · tầng trệt" loading="lazy" decoding="async" src="assets/photos/gym-class/studio-02.webp" data-bind="image">
+        <figcaption data-bind="caption">Khu tạ tự do · tầng trệt
+        </figcaption>
+      </figure>
+      <figure data-item="">
+        <img class="pic-img " data-photo="gym-class/strength-01.webp" alt="Ghế đẩy và giàn squat" loading="lazy" decoding="async" src="assets/photos/gym-class/strength-01.webp" data-bind="image">
+        <figcaption data-bind="caption">Ghế đẩy và giàn squat
+        </figcaption>
+      </figure>
+      <figure data-item="">
+        <img class="pic-img " data-photo="gym-class/studio-01.webp" alt="Khu cardio · tầng 1" loading="lazy" decoding="async" src="assets/photos/gym-class/studio-01.webp" data-bind="image">
+        <figcaption data-bind="caption">Khu cardio · tầng 1
+        </figcaption>
+      </figure>
+      <figure data-item="">
+        <img class="pic-img " data-photo="gym-class/studio-03.webp" alt="Sàn cao su chống ồn" loading="lazy" decoding="async" src="assets/photos/gym-class/studio-03.webp" data-bind="image">
+        <figcaption data-bind="caption">Sàn cao su chống ồn
+        </figcaption>
+      </figure>
+      <figure data-item="">
+        <img class="pic-img " data-photo="gym-class/mobility-04.webp" alt="Studio 3 · tầng 2" loading="lazy" decoding="async" src="assets/photos/gym-class/mobility-04.webp" data-bind="image">
+        <figcaption data-bind="caption">Studio 3 · tầng 2
+        </figcaption>
+      </figure>
+      <figure data-item="">
+        <img class="pic-img " data-photo="gym-class/coach-01.webp" alt="Buổi kèm 1-1" loading="lazy" decoding="async" src="assets/photos/gym-class/coach-01.webp" data-bind="image">
+        <figcaption data-bind="caption">Buổi kèm 1-1
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.6" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <h2 data-bind="$.blocks.6.title">Hội viên nói gì
+        </h2>
+        <p data-bind="$.blocks.6.description">Ba hội viên tập ở Lực từ năm ngoái.
+        </p>
+      </div>
+    </header>
+    <div class="st-quotes" data-each="$.blocks.6.items">
+      <figure class="st-quote" data-item="">
+        <blockquote data-bind="quote">Mình bắt đầu với thanh đòn rỗng 20 kg. Sau bốn tháng lớp Sức mạnh nền tảng, deadlift được 70 kg mà lưng không còn đau như trước.
+        </blockquote>
+        <figcaption>
+          <img class="pic-img st-face" data-photo="face/woman-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-06.webp" data-bind="image">
+          <span>
+            <b data-bind="name">Thu Trang
+            </b>
+            <small data-bind="role">Hội viên Studio · từ 03/2025
+            </small>
+          </span>
+        </figcaption>
+      </figure>
+      <figure class="st-quote" data-item="">
+        <blockquote data-bind="quote">Lớp 12:15 vừa đúng giờ nghỉ trưa. 35 phút, tắm xong vẫn kịp về văn phòng trước 13:30.
+        </blockquote>
+        <figcaption>
+          <img class="pic-img st-face" data-photo="face/man-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-02.webp" data-bind="image">
+          <span>
+            <b data-bind="name">Hoàng Nam
+            </b>
+            <small data-bind="role">Hội viên Studio · từ 08/2025
+            </small>
+          </span>
+        </figcaption>
+      </figure>
+      <figure class="st-quote" data-item="">
+        <blockquote data-bind="quote">Ngồi máy tính cả ngày nên mình chọn lớp giãn cơ tối thứ Hai và thứ Năm. Chị Linh chỉnh tư thế rất kỹ.
+        </blockquote>
+        <figcaption>
+          <img class="pic-img st-face" data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp" data-bind="image">
+          <span>
+            <b data-bind="name">Ngọc Ánh
+            </b>
+            <small data-bind="role">Hội viên Tập tự do · từ 01/2026
+            </small>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.7" style="display: contents;">
+  <section class="care-section">
+    <div class="care-section-head">
+      <div>
+        <h2 data-bind="$.blocks.7.title">Ghé Lực Studio
+        </h2>
+        <p data-bind="$.blocks.7.description">Cách Hồ Con Rùa 5 phút đi bộ. Buổi tập thử đầu tiên miễn phí.
+        </p>
+      </div>
+    </div>
+    <div class="fitness-visit">
+      <figure>
+        <img class="pic-img " data-photo="gym-map/luc-studio.webp" alt="Bản đồ: 142 Nguyễn Đình Chiểu, phường Xuân Hòa, TP. Hồ Chí Minh" loading="lazy" decoding="async" src="assets/photos/gym-map/luc-studio.webp" data-bind="$.blocks.7.map">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin fitness-pin" aria-hidden="true">
+          <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+        </path>
+        <circle cx="12" cy="10" r="3">
+      </circle>
+    </svg>
+    <figcaption>© OpenStreetMap contributors
+    </figcaption>
+  </figure>
+  <div>
+    <p class="fitness-address">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true">
+        <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+      </path>
+      <circle cx="12" cy="10" r="3">
+    </circle>
+  </svg>
+  <span data-bind="$.blocks.7.address">142 Nguyễn Đình Chiểu, phường Xuân Hòa, TP. Hồ Chí Minh
+  </span>
+</p>
+<table class="fitness-hours">
+  <caption>Giờ mở cửa
+  </caption>
+  <tbody data-each="$.blocks.7.hours">
+    <tr data-item="">
+      <th scope="row" data-bind="day">Thứ Hai – Thứ Sáu
+      </th>
+      <td data-bind="time">05:30 – 22:00
+      </td>
+    </tr>
+    <tr data-item="">
+      <th scope="row" data-bind="day">Thứ Bảy
+      </th>
+      <td data-bind="time">06:30 – 20:00
+      </td>
+    </tr>
+    <tr data-item="">
+      <th scope="row" data-bind="day">Chủ nhật
+      </th>
+      <td data-bind="time">07:00 – 18:00
+      </td>
+    </tr>
+  </tbody>
+</table>
+<dl class="fitness-contacts" data-each="$.blocks.7.contacts">
+  <div data-item="">
+    <dt data-bind="label">Hotline
+    </dt>
+    <dd data-bind="value">028 3930 1424
+    </dd>
+  </div>
+  <div data-item="">
+    <dt data-bind="label">Gửi xe
+    </dt>
+    <dd data-bind="value">Xe máy miễn phí, tầng hầm B1
+    </dd>
+  </div>
+</dl>
+<p class="fitness-note" data-bind="$.blocks.7.note">Mang giày sạch và khăn riêng. Tủ khóa dùng trong ngày, không cần mang ổ khóa.
+</p>
+</div>
+</div>
 </section>
 </div>
 </div>
@@ -406,8 +868,8 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Lực Studio","blocks":[{"kind":"iron-plates","block":"fx-stage","title":"Tập theo nhịp của bạn","description":"Lớp sức mạnh, cardio và phục hồi theo lịch cố định. Chọn buổi phù hợp với mục tiêu và thời gian của bạn.","actions":[{"label":"Xem lịch lớp","href":"gym-schedule","primary":true},{"label":"Khám phá hội viên","href":"gym-passes"}],"height":535},{"block":"fitness-schedule","title":"Lịch lớp · Thứ Hai, 07/12","items":[{"time":"06:30","duration":"45 phút","title":"Sức mạnh nền tảng","discipline":"STRENGTH","coach":"HLV Gia Hân","availability":"Còn 4 chỗ","href":"gym-strength"},{"time":"12:15","duration":"35 phút","title":"Cardio theo nhịp","discipline":"CONDITIONING","coach":"HLV Minh Quân","availability":"Còn 6 chỗ","href":"gym-cardio"},{"time":"18:30","duration":"50 phút","title":"Giãn cơ và phục hồi","discipline":"MOBILITY","coach":"HLV Bảo Linh","availability":"Còn 3 chỗ","href":"gym-mobility"}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald" selected>Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Lực Studio","blocks":[{"kind":"iron-plates","block":"fx-stage","title":"Tập theo nhịp của bạn","description":"Lớp sức mạnh, cardio và phục hồi theo lịch cố định. Chọn buổi phù hợp với mục tiêu và thời gian của bạn.","actions":[{"label":"Xem lịch lớp","href":"gym-schedule","primary":true},{"label":"Xem gói hội viên","href":"gym-passes"}],"height":535},{"block":"photo-cards","eyebrow":"Ba nhóm lớp","title":"Chọn lớp theo mục tiêu","description":"Mỗi lớp tối đa 12 người, có HLV chỉnh động tác từng lượt.","columns":3,"variant":"overlay","items":[{"image":"gym-class/coach-02.webp","title":"Sức mạnh nền tảng","text":"Squat, deadlift, kettlebell. Tăng tải theo tuần.","meta":"STRENGTH · 45 phút","href":"gym-strength"},{"image":"gym-coach/c9.webp","title":"Cardio theo nhịp","text":"Máy chèo, xe đạp và bước bục theo trạm.","meta":"CONDITIONING · 35 phút","href":"gym-cardio"},{"image":"gym-class/mobility-02.webp","title":"Giãn cơ và phục hồi","text":"Hông, lưng, vai. Phù hợp mọi cấp độ.","meta":"MOBILITY · 50 phút","href":"gym-mobility"}]},{"block":"fitness-schedule","title":"Lịch lớp hôm nay · Thứ Hai, 07/12","description":"Giữ chỗ trước tối đa 7 ngày. Hủy miễn phí trước giờ học 2 tiếng.","action":{"label":"Xem cả tuần","href":"gym-schedule"},"items":[{"time":"06:30","duration":"45 phút","title":"Sức mạnh nền tảng","discipline":"STRENGTH","coach":"HLV Gia Hân","availability":"Còn 4 chỗ","image":"gym-coach/c10.webp","href":"gym-strength","room":"Khu tạ"},{"time":"12:15","duration":"35 phút","title":"Cardio theo nhịp","discipline":"CONDITIONING","coach":"HLV Minh Quân","availability":"Còn 6 chỗ","image":"gym-coach/c2.webp","href":"gym-cardio","room":"Studio 2"},{"time":"18:30","duration":"50 phút","title":"Giãn cơ và phục hồi","discipline":"MOBILITY","coach":"HLV Bảo Linh","availability":"Còn 3 chỗ","image":"gym-coach/c5.webp","href":"gym-mobility","room":"Studio 3"}]},{"block":"fitness-coaches","title":"Huấn luyện viên","description":"Bốn HLV toàn thời gian, mỗi người phụ trách một nhóm lớp.","items":[{"name":"HLV Gia Hân","role":"Sức mạnh","image":"gym-coach/c10.webp","bio":"Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần.","classes":"Sức mạnh nền tảng · T2, T4, T6 · 06:30"},{"name":"HLV Minh Quân","role":"Conditioning","image":"gym-coach/c2.webp","bio":"Thiết kế bài cardio theo trạm: máy chèo, xe đạp, bước bục, nghỉ ngắn giữa lượt.","classes":"Cardio theo nhịp · T2 – T6 · 12:15"},{"name":"HLV Bảo Linh","role":"Mobility","image":"gym-coach/c5.webp","bio":"Giãn cơ hông, lưng, vai và nhịp thở cho dân văn phòng ngồi nhiều.","classes":"Giãn cơ và phục hồi · T2, T5 · 18:30"},{"name":"HLV Đức Anh","role":"Huấn luyện cá nhân","image":"gym-coach/c1.webp","bio":"Kèm 1-1 theo mục tiêu, đo tiến độ mỗi 4 tuần. Phụ trách hội viên Studio Plus.","classes":"Theo lịch hẹn · T2 – T7"}]},{"block":"fitness-passes","title":"Gói hội viên","description":"Không phí gia nhập. Đổi gói hoặc tạm dừng tối đa 30 ngày mỗi năm.","action":{"label":"So sánh các gói","href":"gym-passes"},"items":[{"name":"Tập tự do","price":"490.000₫","interval":"/ tháng","features":["Dùng khu tạ và cardio","Tủ khóa trong ngày"],"action":{"label":"Xem gói Tập tự do","href":"gym-pass-basic"}},{"name":"Studio","price":"790.000₫","interval":"/ tháng","features":["Dùng khu tạ và cardio","Tham gia các lớp nhóm","Một buổi định hướng với HLV"],"featured":true,"action":{"label":"Xem gói Studio","href":"gym-pass-studio"}},{"name":"Studio Plus","price":"1.290.000₫","interval":"/ tháng","features":["Toàn bộ quyền lợi Studio","Hai buổi huấn luyện cá nhân"],"action":{"label":"Xem gói Studio Plus","href":"gym-pass-plus"}}]},{"block":"fitness-gallery","title":"Bên trong studio","description":"Ba tầng, 600 m², mở cửa từ 05:30 mỗi sáng.","items":[{"image":"gym-class/studio-02.webp","caption":"Khu tạ tự do · tầng trệt"},{"image":"gym-class/strength-01.webp","caption":"Ghế đẩy và giàn squat"},{"image":"gym-class/studio-01.webp","caption":"Khu cardio · tầng 1"},{"image":"gym-class/studio-03.webp","caption":"Sàn cao su chống ồn"},{"image":"gym-class/mobility-04.webp","caption":"Studio 3 · tầng 2"},{"image":"gym-class/coach-01.webp","caption":"Buổi kèm 1-1"}]},{"block":"testimonials","title":"Hội viên nói gì","description":"Ba hội viên tập ở Lực từ năm ngoái.","items":[{"quote":"Mình bắt đầu với thanh đòn rỗng 20 kg. Sau bốn tháng lớp Sức mạnh nền tảng, deadlift được 70 kg mà lưng không còn đau như trước.","name":"Thu Trang","role":"Hội viên Studio · từ 03/2025","image":"face/woman-06.webp"},{"quote":"Lớp 12:15 vừa đúng giờ nghỉ trưa. 35 phút, tắm xong vẫn kịp về văn phòng trước 13:30.","name":"Hoàng Nam","role":"Hội viên Studio · từ 08/2025","image":"face/man-02.webp"},{"quote":"Ngồi máy tính cả ngày nên mình chọn lớp giãn cơ tối thứ Hai và thứ Năm. Chị Linh chỉnh tư thế rất kỹ.","name":"Ngọc Ánh","role":"Hội viên Tập tự do · từ 01/2026","image":"face/woman-08.webp"}]},{"block":"fitness-visit","title":"Ghé Lực Studio","description":"Cách Hồ Con Rùa 5 phút đi bộ. Buổi tập thử đầu tiên miễn phí.","map":"gym-map/luc-studio.webp","address":"142 Nguyễn Đình Chiểu, phường Xuân Hòa, TP. Hồ Chí Minh","hours":[{"day":"Thứ Hai – Thứ Sáu","time":"05:30 – 22:00"},{"day":"Thứ Bảy","time":"06:30 – 20:00"},{"day":"Chủ nhật","time":"07:00 – 18:00"}],"contacts":[{"label":"Hotline","value":"028 3930 1424"},{"label":"Gửi xe","value":"Xe máy miễn phí, tầng hầm B1"}],"note":"Mang giày sạch và khăn riêng. Tủ khóa dùng trong ngày, không cần mang ổ khóa."}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald" selected>Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
 <script src="assets/fx.js" defer></script>

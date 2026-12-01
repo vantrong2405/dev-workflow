@@ -2,18 +2,26 @@
   "app": "An Mạch",
   "blocks": [
     {
-      "block": "heading",
+      "block": "photo-hero",
+      "image": "clinic-care/peds-5.webp",
+      "eyebrow": "Chuyên khoa",
       "title": "Nhi khoa",
-      "description": "Lịch khám mẫu với BS. Trần Bảo Nhi. Chọn một khung giờ để xem bước xác nhận.",
-      "effect": {
-        "kind": "clinic-calendar",
-        "config": {
-          "year": 2026,
-          "month": 12,
-          "day": 10,
-          "time": "09:00"
+      "description": "Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng. Lịch sáng thứ 3, 5, 7 với BS. Trần Bảo Nhi.",
+      "stats": [
+        {
+          "value": "300.000 ₫",
+          "label": "phí khám"
+        },
+        {
+          "value": "20–30 phút",
+          "label": "mỗi lượt khám"
+        },
+        {
+          "value": "Phòng 204",
+          "label": "tầng 2 hoặc 3"
         }
-      }
+      ],
+      "height": 380
     },
     {
       "block": "steps",
@@ -25,22 +33,103 @@
       "current": 1
     },
     {
-      "block": "care-appointments",
-      "title": "Khung giờ có thể chọn",
-      "items": [
+      "block": "cx-slots",
+      "title": "Chọn ngày và giờ khám",
+      "description": "BS. Trần Bảo Nhi · Phòng 204 · 250.000₫/lượt",
+      "days": [
+        {
+          "day": "Thứ 3",
+          "date": "08/12",
+          "open": "Đã kín"
+        },
         {
           "day": "Thứ 5",
           "date": "10/12",
-          "time": "09:00",
-          "title": "Khám nhi khoa",
-          "detail": "BS. Trần Bảo Nhi · Phòng 204",
-          "status": "Còn lịch",
-          "action": {
-            "label": "Chọn giờ này",
-            "href": "clinic-pediatrics-confirmed"
-          }
+          "open": "4 giờ trống",
+          "current": true
+        },
+        {
+          "day": "Thứ 7",
+          "date": "12/12",
+          "open": "1 giờ trống"
+        },
+        {
+          "day": "Thứ 3",
+          "date": "15/12",
+          "open": "5 giờ trống"
         }
-      ]
+      ],
+      "groups": [
+        {
+          "label": "Buổi sáng",
+          "times": [
+            {
+              "time": "08:00",
+              "state": "full"
+            },
+            {
+              "time": "08:30",
+              "state": "full"
+            },
+            {
+              "time": "09:00",
+              "state": "picked",
+              "href": "clinic-pediatrics-confirmed"
+            },
+            {
+              "time": "09:30",
+              "state": "open",
+              "href": "clinic-pediatrics-confirmed"
+            },
+            {
+              "time": "10:00",
+              "state": "open",
+              "href": "clinic-pediatrics-confirmed"
+            },
+            {
+              "time": "10:30",
+              "state": "full"
+            },
+            {
+              "time": "11:00",
+              "state": "open",
+              "href": "clinic-pediatrics-confirmed"
+            }
+          ]
+        }
+      ],
+      "note": "Đã chọn: Thứ 5, 10/12 lúc 09:00. Lịch được giữ 10 phút.",
+      "action": {
+        "label": "Tiếp tục xác nhận",
+        "href": "clinic-pediatrics-confirmed"
+      }
+    },
+    {
+      "block": "cx-doctor",
+      "image": "clinic-doc/doc-04.webp",
+      "name": "BS. Trần Bảo Nhi",
+      "degree": "Bác sĩ chuyên khoa I Nhi · 9 năm kinh nghiệm",
+      "specialty": "Nhi khoa",
+      "bio": "Bác sĩ Nhi khám cho trẻ sơ sinh đến 15 tuổi: sốt, ho, tiêu hóa, theo dõi cân nặng và chiều cao. Phòng 204 có góc chơi để bé làm quen trước khi khám.",
+      "facts": [
+        {
+          "label": "Lịch khám",
+          "value": "Thứ 3, 5, 7 · 08:00–11:30"
+        },
+        {
+          "label": "Phòng",
+          "value": "Phòng 204, tầng 2"
+        },
+        {
+          "label": "Phí khám",
+          "value": "250.000₫"
+        },
+        {
+          "label": "Mang theo",
+          "value": "Sổ tiêm chủng của bé"
+        }
+      ],
+      "quote": "Bố mẹ cứ hỏi hết những gì lo lắng, không có câu hỏi nào là thừa."
     }
   ]
 }

@@ -52,16 +52,27 @@
       "blurb": "Căn hộ, nhà phố và biệt thự tại Đà Nẵng.",
       "footer": [
         {
-          "title": "Địa điểm",
+          "title": "Nhà đang mở bán",
           "links": [
-            "Ngũ Hành Sơn, Đà Nẵng"
+            "Biệt thự An Viên · Hòa Hải",
+            "Căn hộ Sông Hàn · An Hải",
+            "Nhà phố Gạch Nung · Hòa Cường"
           ]
         },
         {
-          "title": "Giờ tiếp khách",
+          "title": "Văn phòng",
           "links": [
+            "Ngũ Hành Sơn, Đà Nẵng",
             "Thứ Hai – Chủ Nhật",
             "09:00 – 18:00"
+          ]
+        },
+        {
+          "title": "Liên hệ",
+          "links": [
+            "Hotline 0236 3 777 268",
+            "Đặt lịch xem nhà",
+            "Lịch hẹn của tôi"
           ]
         }
       ]
@@ -190,27 +201,154 @@
             }
           },
           {
-            "block": "lst-collections",
-            "title": "Chọn loại nhà",
-            "style": "property",
+            "block": "photo-cards",
+            "eyebrow": "Khu vực",
+            "title": "Ba khu, ba nhịp sống",
+            "description": "Mỗi căn đang mở bán nằm ở một khu khác nhau của Đà Nẵng. Chọn nhịp sống trước, rồi chọn nhà.",
+            "columns": 3,
             "items": [
               {
-                "label": "Biệt thự có vườn",
-                "href": "hien-an-vien",
-                "icon": "Sprout",
-                "description": "Hòa Hải · 240 m²"
+                "image": "da-nang/dragon-bridge-01.webp",
+                "meta": "An Hải, Sơn Trà",
+                "title": "Ven sông Hàn",
+                "text": "Căn hộ Sông Hàn · 5 phút đến cầu Rồng, 10 phút ra biển Mỹ Khê.",
+                "href": "hien-song-han"
               },
               {
-                "label": "Căn hộ ven sông",
-                "href": "hien-song-han",
-                "icon": "Building",
-                "description": "An Hải · 86 m²"
+                "image": "hien-homes/townhouse.webp",
+                "meta": "Hòa Cường, Hải Châu",
+                "title": "Phố trong lòng thành phố",
+                "text": "Nhà phố Gạch Nung · gần chợ Hòa Cường, trường tiểu học trong bán kính 800 m.",
+                "href": "hien-gach-nung"
               },
               {
-                "label": "Nhà phố",
-                "href": "hien-gach-nung",
-                "icon": "House",
-                "description": "Hòa Cường · 105 m²"
+                "image": "hien-life/terrace.webp",
+                "meta": "Hòa Hải, Ngũ Hành Sơn",
+                "title": "Yên tĩnh gần biển",
+                "text": "Biệt thự An Viên · đường nội khu rợp cây, cách biển Non Nước khoảng 1 km.",
+                "href": "hien-an-vien"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "image": "hien-homes/villa-living.webp",
+            "images": [
+              "hien-homes/villa-bedroom.webp"
+            ],
+            "eyebrow": "Trước khi đi xem",
+            "title": "Thấy rõ từng phòng ngay trên trang",
+            "text": "Mỗi căn có ảnh từng phòng, diện tích, hướng nhà và tình trạng bàn giao. Biệt thự An Viên còn có mô hình 3D để xoay xem mái hiên và sân trong.",
+            "bullets": [
+              "Ảnh từng phòng: phòng khách, phòng ngủ, bếp, phòng tắm",
+              "Diện tích, hướng, số tầng và chỗ đỗ xe",
+              "Tình trạng nội thất khi bàn giao"
+            ],
+            "actions": [
+              {
+                "label": "Xem Biệt thự An Viên",
+                "href": "hien-an-vien"
+              }
+            ]
+          },
+          {
+            "block": "photo-cards",
+            "eyebrow": "Xem nhà",
+            "title": "Từ lịch hẹn đến chìa khóa",
+            "columns": 3,
+            "link": {
+              "label": "Đặt lịch xem",
+              "href": "hien-visit"
+            },
+            "items": [
+              {
+                "image": "hien-homes/apartment.webp",
+                "meta": "Bước 1",
+                "title": "Chọn căn và khung giờ",
+                "text": "Ba khung giờ mỗi cuối tuần. Chỉ cần tên và số điện thoại.",
+                "href": "hien-visit"
+              },
+              {
+                "image": "hien-life/living-set.webp",
+                "meta": "Bước 2 · khoảng 60 phút",
+                "title": "Đi xem cùng chuyên viên khu vực",
+                "text": "Xem nhà, đi một vòng quanh khu và hỏi về pháp lý, phí quản lý, tiến độ thanh toán.",
+                "href": "hien-visit"
+              },
+              {
+                "image": "hien-life/key-handover.webp",
+                "meta": "Bước 3",
+                "title": "Đặt cọc và nhận bàn giao",
+                "text": "Chuyên viên đi cùng bạn qua hợp đồng đặt cọc, công chứng và ngày nhận chìa khóa.",
+                "href": "hien-visit"
+              }
+            ]
+          },
+          {
+            "block": "testimonials",
+            "title": "Những gia đình đã tìm được nhà",
+            "items": [
+              {
+                "quote": "Chúng tôi đi xem ba căn trong một buổi sáng. Chị chuyên viên chỉ cả chỗ ngập khi mưa lớn, điều mà không ai nói trước.",
+                "name": "Nguyễn Thảo Vy",
+                "role": "Mua căn hộ ở An Hải · 2026",
+                "image": "face/woman-06.webp",
+                "rating": 5
+              },
+              {
+                "quote": "Được gửi bản vẽ hiện trạng từ hôm trước nên lúc đến chỉ việc đo lại phòng ngủ cho con.",
+                "name": "Đặng Văn Tùng",
+                "role": "Mua nhà phố ở Hòa Cường · 2026",
+                "image": "face/man-09.webp",
+                "rating": 5
+              },
+              {
+                "quote": "Giá chào bán rõ ràng, phần thuế và phí sang tên được tính sẵn trên một trang giấy.",
+                "name": "Hoàng Mai Anh",
+                "role": "Mua biệt thự ở Hòa Hải · 2025",
+                "image": "face/teacher-03.webp",
+                "rating": 4
+              }
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Câu hỏi thường gặp",
+            "description": "Cần hỏi thêm? Gọi 0236 3 777 268 trong giờ làm việc.",
+            "items": [
+              {
+                "q": "Tôi có được xem giấy tờ pháp lý trước khi đi xem nhà không?",
+                "a": "Có. Sau khi đặt lịch, chuyên viên gửi bản chụp giấy chứng nhận và bản vẽ hiện trạng của căn bạn chọn để bạn đọc trước."
+              },
+              {
+                "q": "Mức giá trên trang đã gồm những gì?",
+                "a": "Giá là giá chào bán của chủ nhà, chưa gồm phí công chứng, thuế trước bạ và phí sang tên. Chuyên viên sẽ tính giúp bạn tổng chi phí khi đi xem."
+              },
+              {
+                "q": "Một buổi xem nhà kéo dài bao lâu?",
+                "a": "Khoảng 60 phút: 30–40 phút trong nhà và thời gian còn lại đi quanh khu để xem đường, chợ, trường học gần đó."
+              },
+              {
+                "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
+                "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "hien-homes/villa-living.webp",
+            "eyebrow": "Xem nhà cuối tuần",
+            "title": "Cuối tuần này còn ba khung giờ xem nhà",
+            "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              },
+              {
+                "label": "Nhà đang mở bán",
+                "href": "hien-inventory"
               }
             ]
           }
@@ -315,15 +453,72 @@
             "description": "Xem hình ảnh, diện tích và mức giá của từng căn trước khi hẹn tham quan."
           },
           {
-            "block": "banner",
-            "tone": "accent",
-            "icon": "CalendarDays",
+            "block": "photo-cards",
+            "eyebrow": "Khu vực",
+            "title": "Ba khu, ba nhịp sống",
+            "description": "Mỗi căn đang mở bán nằm ở một khu khác nhau của Đà Nẵng. Chọn nhịp sống trước, rồi chọn nhà.",
+            "columns": 3,
+            "items": [
+              {
+                "image": "da-nang/dragon-bridge-01.webp",
+                "meta": "An Hải, Sơn Trà",
+                "title": "Ven sông Hàn",
+                "text": "Căn hộ Sông Hàn · 5 phút đến cầu Rồng, 10 phút ra biển Mỹ Khê.",
+                "href": "hien-song-han"
+              },
+              {
+                "image": "hien-homes/townhouse.webp",
+                "meta": "Hòa Cường, Hải Châu",
+                "title": "Phố trong lòng thành phố",
+                "text": "Nhà phố Gạch Nung · gần chợ Hòa Cường, trường tiểu học trong bán kính 800 m.",
+                "href": "hien-gach-nung"
+              },
+              {
+                "image": "hien-life/terrace.webp",
+                "meta": "Hòa Hải, Ngũ Hành Sơn",
+                "title": "Yên tĩnh gần biển",
+                "text": "Biệt thự An Viên · đường nội khu rợp cây, cách biển Non Nước khoảng 1 km.",
+                "href": "hien-an-vien"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "reverse": true,
+            "image": "hien-life/couple-keys.webp",
+            "eyebrow": "Chuyên viên khu vực",
+            "title": "Một người đi cùng bạn từ buổi xem đến ngày công chứng",
+            "text": "Chuyên viên sống và làm việc ở chính khu bạn quan tâm. Họ biết đường nào hay kẹt giờ tan tầm, chợ nào mở sớm và trường nào gần nhất.",
+            "bullets": [
+              "Gửi giấy tờ pháp lý và bản vẽ trước buổi xem",
+              "Tính tổng chi phí gồm thuế và phí sang tên",
+              "Đi cùng khi đặt cọc và công chứng"
+            ],
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "hien-homes/villa.webp",
+            "eyebrow": "Xem nhà cuối tuần",
             "title": "Muốn xem tận nơi?",
-            "description": "Chọn căn nhà và khung giờ, chúng tôi đưa bạn đi xem không gian và khu vực xung quanh.",
-            "action": "Đặt lịch xem",
-            "effect": {
-              "kind": "ui-waves"
-            }
+            "text": "Chọn căn nhà và khung giờ, chúng tôi đưa bạn đi xem không gian và khu vực xung quanh.",
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              },
+              {
+                "label": "Nhà đang mở bán",
+                "href": "hien-inventory"
+              }
+            ]
           }
         ]
       },
@@ -425,6 +620,44 @@
               "label": "Đặt lịch xem",
               "href": "hien-visit"
             }
+          },
+          {
+            "block": "split",
+            "reverse": true,
+            "image": "hien-life/terrace.webp",
+            "eyebrow": "Hòa Hải, Ngũ Hành Sơn",
+            "title": "Đường nội khu rợp cây, biển cách khoảng 1 km",
+            "text": "Biệt thự nằm cuối một con đường nội khu ít xe. Buổi sáng có thể đi bộ ra biển Non Nước, cuối tuần lên Ngũ Hành Sơn chỉ mất vài phút.",
+            "bullets": [
+              "Sân vườn 68 m² và hai chỗ đỗ ô tô",
+              "Hướng Đông Nam, đón gió biển buổi chiều",
+              "Bàn giao hoàn thiện nội thất"
+            ],
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "hien-homes/villa.webp",
+            "eyebrow": "Xem nhà cuối tuần",
+            "title": "Xem Biệt thự An Viên cuối tuần này",
+            "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              },
+              {
+                "label": "Nhà đang mở bán",
+                "href": "hien-inventory"
+              }
+            ]
           }
         ]
       },
@@ -490,7 +723,59 @@
             "back": {
               "label": "Nhà đang mở bán",
               "href": "hien-inventory"
-            }
+            },
+            "gallery": [
+              {
+                "image": "hien-life/kitchen-white.webp",
+                "caption": "Bếp mở nối với loggia"
+              },
+              {
+                "image": "hien-life/bathroom-wood.webp",
+                "caption": "Phòng tắm chính"
+              },
+              {
+                "image": "da-nang/dragon-bridge-01.webp",
+                "caption": "Sông Hàn, cách 5 phút đi bộ"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "reverse": true,
+            "image": "da-nang/dragon-bridge-03.webp",
+            "eyebrow": "An Hải, Sơn Trà",
+            "title": "Tối đi bộ ra cầu Rồng, sáng ra biển Mỹ Khê",
+            "text": "Căn góc tầng 12 nhìn về phía sông Hàn. Quanh tòa nhà có chợ An Hải, siêu thị và nhiều quán ăn mở đến khuya.",
+            "bullets": [
+              "Tầng 12 / 18, căn góc hai mặt thoáng",
+              "2 phòng ngủ, 2 phòng tắm, 86 m²",
+              "Bàn giao nội thất cơ bản"
+            ],
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "hien-homes/apartment.webp",
+            "eyebrow": "Xem nhà cuối tuần",
+            "title": "Xem Căn hộ Sông Hàn cuối tuần này",
+            "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              },
+              {
+                "label": "Nhà đang mở bán",
+                "href": "hien-inventory"
+              }
+            ]
           }
         ]
       },
@@ -556,7 +841,59 @@
             "back": {
               "label": "Nhà đang mở bán",
               "href": "hien-inventory"
-            }
+            },
+            "gallery": [
+              {
+                "image": "hien-life/apartment-studio.webp",
+                "caption": "Tường gạch trần ở tầng trệt"
+              },
+              {
+                "image": "hien-life/kitchen-balcony.webp",
+                "caption": "Bếp nhìn ra ban công"
+              },
+              {
+                "image": "hien-life/bathroom-rustic.webp",
+                "caption": "Phòng tắm tầng hai"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "reverse": true,
+            "image": "hien-homes/townhouse.webp",
+            "eyebrow": "Hòa Cường, Hải Châu",
+            "title": "Mặt tiền 5 m trên con đường có trường tiểu học",
+            "text": "Nhà ba tầng ở khu dân cư lâu năm. Trường tiểu học, chợ Hòa Cường và công viên nằm trong bán kính đi bộ.",
+            "bullets": [
+              "105 m², 3 phòng ngủ, hướng Nam",
+              "Mặt tiền gạch thông gió lấy sáng cầu thang",
+              "Ban công trồng cây ở mỗi phòng ngủ"
+            ],
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "hien-homes/townhouse.webp",
+            "eyebrow": "Xem nhà cuối tuần",
+            "title": "Xem Nhà phố Gạch Nung cuối tuần này",
+            "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
+            "actions": [
+              {
+                "label": "Đặt lịch xem",
+                "href": "hien-visit",
+                "primary": true
+              },
+              {
+                "label": "Nhà đang mở bán",
+                "href": "hien-inventory"
+              }
+            ]
           }
         ]
       },
@@ -595,6 +932,62 @@
               "label": "Xác nhận lịch",
               "href": "hien-confirmed"
             }
+          },
+          {
+            "block": "photo-cards",
+            "eyebrow": "Xem nhà",
+            "title": "Từ lịch hẹn đến chìa khóa",
+            "columns": 3,
+            "link": {
+              "label": "Đặt lịch xem",
+              "href": "hien-visit"
+            },
+            "items": [
+              {
+                "image": "hien-homes/apartment.webp",
+                "meta": "Bước 1",
+                "title": "Chọn căn và khung giờ",
+                "text": "Ba khung giờ mỗi cuối tuần. Chỉ cần tên và số điện thoại.",
+                "href": "hien-visit"
+              },
+              {
+                "image": "hien-life/living-set.webp",
+                "meta": "Bước 2 · khoảng 60 phút",
+                "title": "Đi xem cùng chuyên viên khu vực",
+                "text": "Xem nhà, đi một vòng quanh khu và hỏi về pháp lý, phí quản lý, tiến độ thanh toán.",
+                "href": "hien-visit"
+              },
+              {
+                "image": "hien-life/key-handover.webp",
+                "meta": "Bước 3",
+                "title": "Đặt cọc và nhận bàn giao",
+                "text": "Chuyên viên đi cùng bạn qua hợp đồng đặt cọc, công chứng và ngày nhận chìa khóa.",
+                "href": "hien-visit"
+              }
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Câu hỏi thường gặp",
+            "description": "Cần hỏi thêm? Gọi 0236 3 777 268 trong giờ làm việc.",
+            "items": [
+              {
+                "q": "Tôi có được xem giấy tờ pháp lý trước khi đi xem nhà không?",
+                "a": "Có. Sau khi đặt lịch, chuyên viên gửi bản chụp giấy chứng nhận và bản vẽ hiện trạng của căn bạn chọn để bạn đọc trước."
+              },
+              {
+                "q": "Mức giá trên trang đã gồm những gì?",
+                "a": "Giá là giá chào bán của chủ nhà, chưa gồm phí công chứng, thuế trước bạ và phí sang tên. Chuyên viên sẽ tính giúp bạn tổng chi phí khi đi xem."
+              },
+              {
+                "q": "Một buổi xem nhà kéo dài bao lâu?",
+                "a": "Khoảng 60 phút: 30–40 phút trong nhà và thời gian còn lại đi quanh khu để xem đường, chợ, trường học gần đó."
+              },
+              {
+                "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
+                "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
+              }
+            ]
           }
         ]
       },
@@ -613,25 +1006,46 @@
         "app": "Hiên Nhà",
         "blocks": [
           {
-            "block": "row",
-            "widths": "1:2",
-            "children": [
+            "block": "lst-booking",
+            "style": "property",
+            "status": "Đã xác nhận lịch xem nhà",
+            "title": "Xem Biệt thự An Viên",
+            "subtitle": "Hòa Hải, Ngũ Hành Sơn · 240 m² · 4 phòng ngủ",
+            "image": "hien-homes/villa.webp",
+            "rows": [
               {
-                "block": "fx-panel",
-                "kind": "ui-success",
-                "height": 486
+                "label": "Thời gian",
+                "value": "Thứ Sáu · 04/12 · 09:30"
               },
               {
-                "block": "lst-status",
-                "title": "Đã hoàn tất đặt lịch xem nhà",
-                "icon": "CalendarCheck",
-                "description": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại.",
-                "action": {
-                  "label": "Về trang chủ",
-                  "href": "hien-home"
-                }
+                "label": "Điểm hẹn",
+                "value": "Cổng Biệt thự An Viên"
+              },
+              {
+                "label": "Thời lượng",
+                "value": "Khoảng 60 phút"
+              },
+              {
+                "label": "Mã lịch hẹn",
+                "value": "HH-0412-0930"
               }
-            ]
+            ],
+            "notes": [
+              "Chuyên viên gửi giấy tờ pháp lý và bản vẽ hiện trạng qua tin nhắn trước buổi xem.",
+              "Mang theo thước dây nếu bạn muốn đo lại phòng.",
+              "Cần đổi giờ? Mở Lịch hẹn của tôi hoặc gọi 0236 3 777 268."
+            ],
+            "actions": [
+              {
+                "label": "Lịch hẹn của tôi",
+                "href": "hien-appointments"
+              },
+              {
+                "label": "Về trang chủ",
+                "href": "hien-home"
+              }
+            ],
+            "note": "Đây là bước xác nhận của bản mẫu. Dữ liệu đã nhập không được gửi đi hay lưu lại."
           }
         ]
       },
@@ -671,6 +1085,34 @@
                   "label": "Đặt lịch xem",
                   "href": "hien-visit"
                 }
+              }
+            ]
+          },
+          {
+            "block": "photo-cards",
+            "title": "Bắt đầu với một căn nhà",
+            "columns": 3,
+            "items": [
+              {
+                "image": "hien-homes/villa.webp",
+                "meta": "Biệt thự · 12,8 tỷ ₫",
+                "title": "Biệt thự An Viên",
+                "text": "240 m² · 4 phòng ngủ · Hòa Hải",
+                "href": "hien-an-vien"
+              },
+              {
+                "image": "hien-homes/apartment.webp",
+                "meta": "Căn hộ · 4,65 tỷ ₫",
+                "title": "Căn hộ Sông Hàn",
+                "text": "86 m² · 2 phòng ngủ · An Hải",
+                "href": "hien-song-han"
+              },
+              {
+                "image": "hien-homes/townhouse.webp",
+                "meta": "Nhà phố · 6,9 tỷ ₫",
+                "title": "Nhà phố Gạch Nung",
+                "text": "105 m² · 3 phòng ngủ · Hòa Cường",
+                "href": "hien-gach-nung"
               }
             ]
           }

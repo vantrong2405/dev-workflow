@@ -70,6 +70,37 @@
           ]
         }
       ]
+    },
+    {
+      "block": "banner",
+      "tone": "accent",
+      "icon": "Ticket",
+      "title": "Mã mới mở theo từng khung giờ vàng",
+      "description": "Săn mã lúc 09:00, 12:00, 15:00, 18:00 và 21:00 mỗi ngày, số lượng có hạn.",
+      "action": "Xem giờ vàng"
+    },
+    {
+      "block": "faq",
+      "title": "Dùng voucher thế nào?",
+      "description": "Mỗi đơn dùng được một mã Chợ Xinh, một mã FREESHIP và một mã của shop.",
+      "items": [
+        {
+          "q": "Tôi áp mã ở đâu?",
+          "a": "Ở bước Thanh toán, mở mục Voucher và chọn mã đã lưu. Mã không đủ điều kiện sẽ hiện màu xám kèm lý do."
+        },
+        {
+          "q": "Có dùng nhiều mã cho một đơn được không?",
+          "a": "Được, tối đa ba mã: một mã Chợ Xinh, một mã FREESHIP và một mã của shop bán sản phẩm đó."
+        },
+        {
+          "q": "Hủy đơn thì mã có được hoàn lại không?",
+          "a": "Mã còn hạn được hoàn vào Kho voucher sau khi đơn hủy thành công. Mã đã hết hạn sẽ không được hoàn."
+        },
+        {
+          "q": "Điểm thưởng từ mã HOÀN XU dùng thế nào?",
+          "a": "Điểm được cộng sau khi bạn bấm Đã nhận hàng, mỗi 1 điểm trừ 1 ₫ ở đơn tiếp theo."
+        }
+      ]
     }
   ]
 }

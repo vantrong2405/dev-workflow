@@ -69,10 +69,7 @@
       "tone": "success",
       "icon": "PiggyBank",
       "title": "Tháng này bạn đã tiết kiệm 126.000₫",
-      "description": "Dùng thêm 2 mã nữa để nhận huy hiệu Thực khách tiết kiệm.",
-      "effect": {
-        "kind": "savings-coins"
-      }
+      "description": "Dùng thêm 2 mã nữa để nhận huy hiệu Thực khách tiết kiệm."
     },
     {
       "block": "fd-collections",

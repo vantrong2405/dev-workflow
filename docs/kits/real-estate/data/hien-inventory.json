@@ -86,15 +86,72 @@
       ]
     },
     {
-      "block": "banner",
-      "tone": "accent",
-      "icon": "CalendarDays",
+      "block": "photo-cards",
+      "eyebrow": "Khu vực",
+      "title": "Ba khu, ba nhịp sống",
+      "description": "Mỗi căn đang mở bán nằm ở một khu khác nhau của Đà Nẵng. Chọn nhịp sống trước, rồi chọn nhà.",
+      "columns": 3,
+      "items": [
+        {
+          "image": "da-nang/dragon-bridge-01.webp",
+          "title": "Ven sông Hàn",
+          "text": "Căn hộ Sông Hàn · 5 phút đến cầu Rồng, 10 phút ra biển Mỹ Khê.",
+          "meta": "An Hải, Sơn Trà",
+          "href": "hien-song-han"
+        },
+        {
+          "image": "hien-homes/townhouse.webp",
+          "title": "Phố trong lòng thành phố",
+          "text": "Nhà phố Gạch Nung · gần chợ Hòa Cường, trường tiểu học trong bán kính 800 m.",
+          "meta": "Hòa Cường, Hải Châu",
+          "href": "hien-gach-nung"
+        },
+        {
+          "image": "hien-life/terrace.webp",
+          "title": "Yên tĩnh gần biển",
+          "text": "Biệt thự An Viên · đường nội khu rợp cây, cách biển Non Nước khoảng 1 km.",
+          "meta": "Hòa Hải, Ngũ Hành Sơn",
+          "href": "hien-an-vien"
+        }
+      ]
+    },
+    {
+      "block": "split",
+      "image": "hien-life/couple-keys.webp",
+      "eyebrow": "Chuyên viên khu vực",
+      "title": "Một người đi cùng bạn từ buổi xem đến ngày công chứng",
+      "text": "Chuyên viên sống và làm việc ở chính khu bạn quan tâm. Họ biết đường nào hay kẹt giờ tan tầm, chợ nào mở sớm và trường nào gần nhất.",
+      "bullets": [
+        "Gửi giấy tờ pháp lý và bản vẽ trước buổi xem",
+        "Tính tổng chi phí gồm thuế và phí sang tên",
+        "Đi cùng khi đặt cọc và công chứng"
+      ],
+      "actions": [
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit",
+          "primary": true
+        }
+      ],
+      "reverse": true
+    },
+    {
+      "block": "cta-band",
+      "image": "hien-homes/villa.webp",
+      "eyebrow": "Xem nhà cuối tuần",
       "title": "Muốn xem tận nơi?",
-      "description": "Chọn căn nhà và khung giờ, chúng tôi đưa bạn đi xem không gian và khu vực xung quanh.",
-      "action": "Đặt lịch xem",
-      "effect": {
-        "kind": "ui-waves"
-      }
+      "text": "Chọn căn nhà và khung giờ, chúng tôi đưa bạn đi xem không gian và khu vực xung quanh.",
+      "actions": [
+        {
+          "label": "Đặt lịch xem",
+          "href": "hien-visit",
+          "primary": true
+        },
+        {
+          "label": "Nhà đang mở bán",
+          "href": "hien-inventory"
+        }
+      ]
     }
   ]
 }

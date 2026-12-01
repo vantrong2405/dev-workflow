@@ -83,6 +83,6 @@ test/              mirrors src/: unit/, integration/, e2e/, factories/, support/
 - Run: `npm test`, `npm run test:e2e`, `npm run typecheck`, `npm run lint`.
 
 ## POC code
-Between plan approval and POC approval the backend returns real database rows built from fixed values. Mark
-every such line `// POC-HARDCODE`. The controller, DTOs, routes and response shapes are final from the start;
+In an isolated integration POC that needs storage, the demo may return rows built from fixed values. Mark
+every such line `// POC-HARDCODE`. The controller, DTOs, routes and response shapes follow the reviewed contract, including error responses;
 only the marked service code changes later. Find them with `grep -rn POC-HARDCODE src test`.

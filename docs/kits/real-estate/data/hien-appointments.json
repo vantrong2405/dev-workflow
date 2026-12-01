@@ -25,6 +25,34 @@
           }
         }
       ]
+    },
+    {
+      "block": "photo-cards",
+      "title": "Bắt đầu với một căn nhà",
+      "columns": 3,
+      "items": [
+        {
+          "image": "hien-homes/villa.webp",
+          "title": "Biệt thự An Viên",
+          "text": "240 m² · 4 phòng ngủ · Hòa Hải",
+          "meta": "Biệt thự · 12,8 tỷ ₫",
+          "href": "hien-an-vien"
+        },
+        {
+          "image": "hien-homes/apartment.webp",
+          "title": "Căn hộ Sông Hàn",
+          "text": "86 m² · 2 phòng ngủ · An Hải",
+          "meta": "Căn hộ · 4,65 tỷ ₫",
+          "href": "hien-song-han"
+        },
+        {
+          "image": "hien-homes/townhouse.webp",
+          "title": "Nhà phố Gạch Nung",
+          "text": "105 m² · 3 phòng ngủ · Hòa Cường",
+          "meta": "Nhà phố · 6,9 tỷ ₫",
+          "href": "hien-gach-nung"
+        }
+      ]
     }
   ]
 }

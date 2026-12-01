@@ -100,10 +100,7 @@
                 "cta": "Mua ngay",
                 "tone": "accent",
                 "href": "shop-flash",
-                "image": "banner-sale/banner-sale-02.webp",
-                "effect": {
-                  "kind": "parcel-stack"
-                }
+                "image": "banner-sale/banner-sale-02.webp"
               },
               {
                 "title": "Sale 12.12",
@@ -331,6 +328,61 @@
             ]
           },
           {
+            "block": "photo-cards",
+            "eyebrow": "Chợ Xinh Mall",
+            "title": "Gian hàng chính hãng tuần này",
+            "description": "Hàng do thương hiệu bán trực tiếp, đổi trả trong 30 ngày.",
+            "link": {
+              "label": "Xem tất cả gian hàng",
+              "href": "shop-store"
+            },
+            "columns": 4,
+            "variant": "overlay",
+            "items": [
+              {
+                "image": "sneakers/sneakers-03.webp",
+                "title": "Sneaker Việt",
+                "text": "Giày chạy bộ, giày đi học · giảm đến 35%",
+                "tag": "Mall",
+                "href": "shop-store"
+              },
+              {
+                "image": "skincare/skincare-04.webp",
+                "title": "Mộc Lan Skincare",
+                "text": "Serum, kem chống nắng · quà tặng từ 299.000₫",
+                "tag": "Mall",
+                "href": "shop-store"
+              },
+              {
+                "image": "headphones/headphones-04.webp",
+                "title": "Tai Nghe Zone",
+                "text": "Tai nghe chống ồn · trả góp 0%",
+                "tag": "Mall",
+                "href": "shop-store"
+              },
+              {
+                "image": "furniture/furniture-04.webp",
+                "title": "Nhà Gỗ Nhỏ",
+                "text": "Ghế, sofa, đèn bàn · giao lắp tại Hà Nội và TP.HCM",
+                "tag": "Mall",
+                "href": "shop-store"
+              }
+            ]
+          },
+          {
+            "block": "logo-strip",
+            "title": "Hơn 1.200 thương hiệu đang bán trên Chợ Xinh Mall",
+            "items": [
+              "Áo Thun Store",
+              "Sneaker Việt",
+              "Mộc Lan",
+              "Tai Nghe Zone",
+              "Nhà Gỗ Nhỏ",
+              "Bếp Xinh",
+              "Gấu Bông Nhà Mây"
+            ]
+          },
+          {
             "block": "market-products",
             "title": "Gợi ý hôm nay",
             "columns": 6,
@@ -513,6 +565,33 @@
               }
             ],
             "more": "Xem thêm"
+          },
+          {
+            "block": "split",
+            "image": "banner-delivery/banner-delivery-02.webp",
+            "images": [
+              "banner-delivery/banner-delivery-03.webp"
+            ],
+            "eyebrow": "Giao nhanh 2h",
+            "title": "Đặt trước 16:00, nhận hàng trong buổi chiều",
+            "text": "Hàng có nhãn Giao nhanh 2h nằm sẵn ở kho nội thành Hà Nội, TP. Hồ Chí Minh và Đà Nẵng, shipper nhận đơn ngay khi bạn thanh toán.",
+            "bullets": [
+              "Miễn phí giao cho đơn từ 299.000₫",
+              "Theo dõi shipper trong mục Đơn mua",
+              "Đổi trả trong 30 ngày, shipper đến lấy tận nơi"
+            ],
+            "actions": [
+              {
+                "label": "Xem hàng giao nhanh",
+                "href": "shop-category",
+                "primary": true
+              }
+            ],
+            "stat": {
+              "value": "1 giờ 46 phút",
+              "label": "thời gian giao trung bình tháng 11/2026"
+            },
+            "reverse": true
           }
         ]
       }
@@ -1922,10 +2001,7 @@
             "icon": "ShoppingCart",
             "title": "Giỏ hàng của bạn còn trống",
             "description": "Hãy chọn vài sản phẩm bạn thích rồi quay lại đây để thanh toán.",
-            "action": "Mua ngay",
-            "effect": {
-              "kind": "ui-empty-box"
-            }
+            "action": "Mua ngay"
           },
           {
             "block": "market-products",
@@ -2167,12 +2243,9 @@
           {
             "block": "banner",
             "tone": "accent",
-            "icon": "ShieldCheck",
-            "title": "Thanh toán an toàn",
-            "description": "Kiểm tra lại địa chỉ, phương thức thanh toán và mã giảm giá trước khi đặt hàng.",
-            "effect": {
-              "kind": "ui-lock"
-            }
+            "icon": "Info",
+            "title": "Kiểm tra lại trước khi đặt hàng",
+            "description": "Kiểm tra lại địa chỉ, phương thức thanh toán và mã giảm giá trước khi đặt hàng."
           }
         ]
       }
@@ -2445,10 +2518,7 @@
             "icon": "CircleCheck",
             "title": "Đơn hàng đã giao thành công",
             "description": "Giao đến Nguyễn Minh An lúc 09:12 ngày 28/11/2026. Kiểm tra hàng và đánh giá để giúp người mua khác.",
-            "action": "Đánh giá",
-            "effect": {
-              "kind": "ui-success"
-            }
+            "action": "Đánh giá"
           },
           {
             "block": "address",
@@ -2703,10 +2773,30 @@
             "icon": "Ticket",
             "title": "Mã mới mở theo từng khung giờ vàng",
             "description": "Săn mã lúc 09:00, 12:00, 15:00, 18:00 và 21:00 mỗi ngày, số lượng có hạn.",
-            "action": "Xem giờ vàng",
-            "effect": {
-              "kind": "ui-waves"
-            }
+            "action": "Xem giờ vàng"
+          },
+          {
+            "block": "faq",
+            "title": "Dùng voucher thế nào?",
+            "description": "Mỗi đơn dùng được một mã Chợ Xinh, một mã FREESHIP và một mã của shop.",
+            "items": [
+              {
+                "q": "Tôi áp mã ở đâu?",
+                "a": "Ở bước Thanh toán, mở mục Voucher và chọn mã đã lưu. Mã không đủ điều kiện sẽ hiện màu xám kèm lý do."
+              },
+              {
+                "q": "Có dùng nhiều mã cho một đơn được không?",
+                "a": "Được, tối đa ba mã: một mã Chợ Xinh, một mã FREESHIP và một mã của shop bán sản phẩm đó."
+              },
+              {
+                "q": "Hủy đơn thì mã có được hoàn lại không?",
+                "a": "Mã còn hạn được hoàn vào Kho voucher sau khi đơn hủy thành công. Mã đã hết hạn sẽ không được hoàn."
+              },
+              {
+                "q": "Điểm thưởng từ mã HOÀN XU dùng thế nào?",
+                "a": "Điểm được cộng sau khi bạn bấm Đã nhận hàng, mỗi 1 điểm trừ 1 ₫ ở đơn tiếp theo."
+              }
+            ]
           }
         ]
       }

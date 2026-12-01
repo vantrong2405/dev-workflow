@@ -59,16 +59,16 @@
         "app": "Bản Chiếu",
         "blocks": [
           {
-            "block": "fx-stage",
-            "kind": "film-prism",
-            "eyebrow": "Phim tuyển chọn",
-            "title": "Tần số cuối cùng",
-            "description": "Kỹ thuật viên trực ca đêm bắt được một tín hiệu lạ. Người ở đầu dây bên kia có giọng giống hệt cô.",
-            "height": 515,
+            "block": "photo-hero",
             "image": "film-stills/tan-so-cuoi-cung.webp",
+            "align": "bottom",
+            "height": 720,
+            "eyebrow": "Phim Việt độc quyền · Ra mắt 05/12",
+            "title": "Tần số cuối cùng",
+            "description": "Kỹ thuật viên trực ca đêm bắt được một tín hiệu lạ. Người ở đầu dây bên kia có giọng giống hệt cô. Khoa học viễn tưởng · 96 phút · T13.",
             "actions": [
               {
-                "label": "Xem trailer mẫu",
+                "label": "Xem trailer",
                 "href": "bc-trailer",
                 "primary": true
               },
@@ -80,7 +80,74 @@
           },
           {
             "block": "me-shelf",
-            "title": "Tuyển tập phim Việt",
+            "title": "Mới trên Bản Chiếu",
+            "description": "Sáu phim lên kệ trong tháng 12.",
+            "layout": "poster",
+            "items": [
+              {
+                "id": "anh-den-cho-lon",
+                "title": "Ánh đèn Chợ Lớn",
+                "image": "streaming-stills/neon-alley.webp",
+                "category": "Hình sự",
+                "meta": "Hình sự · 112 phút · 2026",
+                "rating": "T16",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "ngon-hai-dang-cuoi-mua",
+                "title": "Ngọn hải đăng cuối mùa",
+                "image": "streaming-stills/lighthouse-storm.webp",
+                "category": "Chính kịch",
+                "meta": "Chính kịch · 104 phút · 2026",
+                "rating": "T13",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "cat-khong-tra-loi",
+                "title": "Cát không trả lời",
+                "image": "streaming-stills/desert-walk.webp",
+                "category": "Phiêu lưu",
+                "meta": "Phiêu lưu · 118 phút · 2025",
+                "rating": "T13",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "rung-khong-ten",
+                "title": "Rừng không tên",
+                "image": "streaming-stills/fog-path.webp",
+                "category": "Kinh dị",
+                "meta": "Kinh dị · 91 phút · 2026",
+                "rating": "T18",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "chuyen-tau-thang-chap",
+                "title": "Chuyến tàu tháng Chạp",
+                "image": "streaming-stills/train-window.webp",
+                "category": "Tình cảm",
+                "meta": "Tình cảm · 99 phút · 2026",
+                "rating": "T13",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "can-phong-so-chin",
+                "title": "Căn phòng số 9",
+                "image": "streaming-stills/man-window-light.webp",
+                "category": "Giật gân",
+                "meta": "Giật gân · 6 tập · 2026",
+                "rating": "T16",
+                "href": "bc-kham-pha"
+              }
+            ],
+            "action": {
+              "label": "Xem tất cả",
+              "href": "bc-kham-pha"
+            }
+          },
+          {
+            "block": "me-shelf",
+            "title": "Tuyển tập phim Việt độc lập",
+            "description": "Phim truyện và tài liệu do ban biên tập chọn.",
             "items": [
               {
                 "id": "tan-so-cuoi-cung",
@@ -120,11 +187,178 @@
                 "href": "bc-binh-minh"
               }
             ],
-            "description": "Phim truyện và tài liệu độc lập chọn lọc.",
             "action": {
               "label": "Khám phá phim",
               "href": "bc-kham-pha"
             }
+          },
+          {
+            "block": "photo-cards",
+            "eyebrow": "Theo tâm trạng",
+            "title": "Tối nay bạn muốn xem gì?",
+            "columns": 4,
+            "variant": "overlay",
+            "items": [
+              {
+                "image": "streaming-stills/rain-night.webp",
+                "title": "Đêm thành phố",
+                "meta": "38 phim",
+                "text": "Hình sự, giật gân và những cuộc rượt đuổi dưới đèn neon.",
+                "href": "bc-kham-pha"
+              },
+              {
+                "image": "streaming-stills/fog-pines.webp",
+                "title": "Sương mù và bí ẩn",
+                "meta": "24 phim",
+                "text": "Kinh dị nhẹ, chuyện làng và những khu rừng không tên.",
+                "href": "bc-kham-pha"
+              },
+              {
+                "image": "streaming-stills/lighthouse-cloud.webp",
+                "title": "Biển và gió",
+                "meta": "19 phim",
+                "text": "Chuyện người ở lại ven biển, từ Cô Tô đến Cà Mau.",
+                "href": "bc-kham-pha"
+              },
+              {
+                "image": "streaming-stills/desert-sunset.webp",
+                "title": "Những chuyến đi xa",
+                "meta": "31 phim",
+                "text": "Phiêu lưu và tài liệu hành trình dài.",
+                "href": "bc-kham-pha"
+              }
+            ]
+          },
+          {
+            "block": "split",
+            "image": "streaming-stills/profile-woman.webp",
+            "images": [
+              "streaming-stills/train-man.webp"
+            ],
+            "eyebrow": "Ban biên tập",
+            "title": "Mỗi tháng một tuyển tập, chọn bởi người xem phim thật",
+            "text": "Năm biên tập viên xem trung bình 60 phim mỗi tháng để chọn ra khoảng 12 phim lên kệ. Mỗi phim có ghi chú ngắn vì sao nên xem và nên xem cùng ai.",
+            "bullets": [
+              "Phụ đề tiếng Việt và tiếng Anh cho mọi phim",
+              "Tải về xem ngoại tuyến trên điện thoại",
+              "Hồ sơ riêng cho trẻ em, chỉ hiện phim phân loại P"
+            ],
+            "stat": {
+              "value": "420+",
+              "label": "phim Việt và châu Á"
+            },
+            "actions": [
+              {
+                "label": "Xem tuyển tập tháng 12",
+                "href": "bc-kham-pha",
+                "primary": true
+              }
+            ]
+          },
+          {
+            "block": "fitness-passes",
+            "title": "Chọn gói xem",
+            "description": "Hủy bất cứ lúc nào trong phần Tài khoản. Giá đã gồm VAT.",
+            "items": [
+              {
+                "name": "Di động",
+                "price": "59.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "1 thiết bị: điện thoại hoặc máy tính bảng",
+                  "Chất lượng 720p",
+                  "Tải về 10 phim"
+                ],
+                "action": {
+                  "label": "Chọn Di động",
+                  "href": "bc-kham-pha"
+                }
+              },
+              {
+                "name": "Tiêu chuẩn",
+                "price": "109.000₫",
+                "interval": "/ tháng",
+                "featured": true,
+                "features": [
+                  "2 thiết bị xem cùng lúc",
+                  "Full HD 1080p",
+                  "Tải về 30 phim",
+                  "Hồ sơ trẻ em"
+                ],
+                "action": {
+                  "label": "Chọn Tiêu chuẩn",
+                  "href": "bc-kham-pha"
+                }
+              },
+              {
+                "name": "Gia đình",
+                "price": "169.000₫",
+                "interval": "/ tháng",
+                "features": [
+                  "4 thiết bị xem cùng lúc",
+                  "4K HDR khi phim hỗ trợ",
+                  "Tải về không giới hạn",
+                  "5 hồ sơ"
+                ],
+                "action": {
+                  "label": "Chọn Gia đình",
+                  "href": "bc-kham-pha"
+                }
+              }
+            ]
+          },
+          {
+            "block": "logo-strip",
+            "title": "Phim từ các hãng độc lập",
+            "items": [
+              "Mây Trắng Pictures",
+              "Xưởng Phim Mười Ba",
+              "Đèn Lồng Films",
+              "Hạt Cát Studio",
+              "Bãi Bồi Media",
+              "Nhà Phim Gác Mái"
+            ]
+          },
+          {
+            "block": "faq",
+            "title": "Câu hỏi thường gặp",
+            "description": "Không tìm thấy câu trả lời? Nhắn cho chúng tôi trong mục Hỗ trợ.",
+            "items": [
+              {
+                "q": "Bản Chiếu có những loại phim nào?",
+                "a": "Chủ yếu là phim truyện và tài liệu độc lập của Việt Nam và châu Á, cùng một số phim kinh điển đã phục chế. Kệ phim đổi mới vào ngày 5 hằng tháng."
+              },
+              {
+                "q": "Tôi xem được trên những thiết bị nào?",
+                "a": "Trình duyệt trên máy tính, ứng dụng iOS và Android, Smart TV Samsung và LG đời 2020 trở lên."
+              },
+              {
+                "q": "Có thể tải phim về xem ngoại tuyến không?",
+                "a": "Có, trên ứng dụng điện thoại và máy tính bảng. Số phim tải về tùy theo gói."
+              },
+              {
+                "q": "Hủy gói như thế nào?",
+                "a": "Vào Tài khoản, chọn Gói xem rồi Hủy gói. Bạn vẫn xem được đến hết kỳ đã thanh toán."
+              }
+            ]
+          },
+          {
+            "block": "cta-band",
+            "image": "streaming-stills/fog-road.webp",
+            "eyebrow": "Xem thử 7 ngày",
+            "title": "Tối nay xem phim gì?",
+            "text": "Bắt đầu với Tuyển tập tháng 12, mười hai phim đã chọn sẵn cho những tối cuối năm.",
+            "actions": [
+              {
+                "label": "Khám phá phim",
+                "href": "bc-kham-pha",
+                "primary": true
+              },
+              {
+                "label": "Phim đã lưu",
+                "href": "bc-da-luu"
+              }
+            ]
           }
         ]
       }
@@ -181,26 +415,100 @@
                 "meta": "Tài liệu · 54 phút · 2025",
                 "rating": "P",
                 "href": "bc-binh-minh"
+              },
+              {
+                "id": "anh-den-cho-lon",
+                "title": "Ánh đèn Chợ Lớn",
+                "image": "streaming-stills/neon-alley.webp",
+                "category": "Hình sự",
+                "meta": "Hình sự · 112 phút · 2026",
+                "rating": "T16",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "ngon-hai-dang-cuoi-mua",
+                "title": "Ngọn hải đăng cuối mùa",
+                "image": "streaming-stills/lighthouse-storm.webp",
+                "category": "Chính kịch",
+                "meta": "Chính kịch · 104 phút · 2026",
+                "rating": "T13",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "cat-khong-tra-loi",
+                "title": "Cát không trả lời",
+                "image": "streaming-stills/desert-walk.webp",
+                "category": "Phiêu lưu",
+                "meta": "Phiêu lưu · 118 phút · 2025",
+                "rating": "T13",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "rung-khong-ten",
+                "title": "Rừng không tên",
+                "image": "streaming-stills/fog-path.webp",
+                "category": "Kinh dị",
+                "meta": "Kinh dị · 91 phút · 2026",
+                "rating": "T18",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "chuyen-tau-thang-chap",
+                "title": "Chuyến tàu tháng Chạp",
+                "image": "streaming-stills/train-window.webp",
+                "category": "Tình cảm",
+                "meta": "Tình cảm · 99 phút · 2026",
+                "rating": "T13",
+                "href": "bc-kham-pha"
+              },
+              {
+                "id": "can-phong-so-chin",
+                "title": "Căn phòng số 9",
+                "image": "streaming-stills/man-window-light.webp",
+                "category": "Giật gân",
+                "meta": "Giật gân · 6 tập · 2026",
+                "rating": "T16",
+                "href": "bc-kham-pha"
               }
             ],
             "layout": "poster",
             "filters": [
               "Khoa học viễn tưởng",
               "Tâm lý",
-              "Tài liệu"
+              "Tài liệu",
+              "Hình sự",
+              "Kinh dị",
+              "Tình cảm"
             ],
             "description": "Phim độc lập và tài liệu từ những góc nhìn Việt Nam.",
             "pageTitle": true
           },
           {
-            "block": "banner",
-            "tone": "accent",
-            "icon": "Film",
-            "title": "Tuyển tập mới mỗi tháng",
-            "description": "Mỗi tháng, ban biên tập chọn vài phim truyện và tài liệu độc lập theo một chủ đề.",
-            "effect": {
-              "kind": "ui-waves"
-            }
+            "block": "photo-cards",
+            "eyebrow": "Tuyển tập",
+            "title": "Bộ sưu tập do ban biên tập chọn",
+            "columns": 3,
+            "variant": "overlay",
+            "items": [
+              {
+                "image": "streaming-stills/neon-street.webp",
+                "title": "Thành phố không ngủ",
+                "meta": "12 phim · cập nhật 05/12",
+                "href": "bc-kham-pha"
+              },
+              {
+                "image": "streaming-stills/window-light.webp",
+                "title": "Chân dung phụ nữ",
+                "meta": "9 phim",
+                "href": "bc-kham-pha"
+              },
+              {
+                "image": "da-lat/mist-01.webp",
+                "title": "Tài liệu Việt Nam",
+                "meta": "16 phim",
+                "href": "bc-kham-pha"
+              }
+            ]
           }
         ]
       }
@@ -455,10 +763,7 @@
             "tone": "success",
             "icon": "Bookmark",
             "title": "Đã lưu vào danh sách của bạn",
-            "description": "Sống dưới đèo sương nằm trong Phim đã lưu. Quay lại xem bất cứ khi nào bạn có thời gian.",
-            "effect": {
-              "kind": "ui-success"
-            }
+            "description": "Sống dưới đèo sương nằm trong Phim đã lưu. Quay lại xem bất cứ khi nào bạn có thời gian."
           }
         ]
       }

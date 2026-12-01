@@ -4,6 +4,8 @@
 |---|---|---|---|---|---|---|
 | FLOW-01 | | | | | AC-01 | Proposed / Confirmed / Open |
 
+For a rule already defined in a business spec, cite the scenario and AC in the row. Fill diagrams and controls only when applicable.
+
 ## Decisions
 
 | Flow or acceptance ID | Open question or decision | What changes based on the answer | Source or confirmation |

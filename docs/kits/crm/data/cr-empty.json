@@ -71,10 +71,7 @@
       "icon": "Contact",
       "title": "Chưa có liên hệ nào trong chiến dịch",
       "description": "Nhập danh sách từ Excel hoặc chọn từ 1.284 liên hệ hiện có để bắt đầu chăm sóc.",
-      "action": "Nhập liên hệ từ Excel",
-      "effect": {
-        "kind": "ui-empty-box"
-      }
+      "action": "Nhập liên hệ từ Excel"
     }
   ]
 }

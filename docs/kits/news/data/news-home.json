@@ -2,34 +2,15 @@
   "app": "Mạch Phố",
   "blocks": [
     {
-      "kind": "folded-edition",
-      "block": "fx-stage",
-      "eyebrow": "Ấn bản cuối tuần · 27/11/2026",
-      "title": "Đọc thành phố, từ những điều gần nhất",
-      "description": "Góc nhìn về đô thị, văn hóa và đời sống qua các câu chuyện quanh mình.",
-      "actions": [
-        {
-          "label": "Đọc câu chuyện chính",
-          "href": "news-river",
-          "primary": true
-        },
-        {
-          "label": "Xem chuyên mục đô thị",
-          "href": "news-urban"
-        }
-      ],
-      "height": 510
-    },
-    {
       "block": "press-edition",
-      "title": "Trong ấn bản",
+      "title": "Trang nhất",
       "date": "Thứ Sáu, 27/11/2026",
       "lead": {
         "title": "Thành phố gần hơn từ lối đi ven sông",
         "desk": "Đô thị",
         "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
         "time": "27/11/2026 · 6 phút đọc",
-        "image": "ho-chi-minh/skyline-02.webp",
+        "image": "news-photos/saigon-riverside.webp",
         "href": "news-river"
       },
       "items": [
@@ -56,6 +37,184 @@
           "time": "25/11/2026 · 6 phút đọc",
           "image": "da-nang/dragon-bridge-02.webp",
           "href": "news-bridges"
+        },
+        {
+          "title": "Sau cơn mưa chiều, phố nào ngập trước?",
+          "desk": "Đô thị",
+          "summary": "Ghi nhận ở 12 điểm trũng quen thuộc sau trận mưa 70 mm chiều 24/11 và những đoạn đường thoát nước nhanh hơn năm ngoái.",
+          "time": "25/11/2026 · 5 phút đọc",
+          "image": "news-photos/hanoi-after-rain.webp",
+          "href": "news-urban"
+        }
+      ]
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
+        {
+          "block": "press-list",
+          "title": "Mới cập nhật",
+          "items": [
+            {
+              "title": "Buýt đường sông thêm hai bến mới từ tháng 12",
+              "desk": "Đô thị",
+              "summary": "Tuyến Bạch Đằng đến Linh Đông mở thêm bến Thanh Đa và Bình An, giá vé giữ nguyên 15.000₫ mỗi lượt.",
+              "time": "24/11/2026 · 3 phút đọc",
+              "image": "news-photos/water-bus.webp",
+              "href": "news-urban"
+            },
+            {
+              "title": "Gánh hàng rong và chuyện giữ vỉa hè",
+              "desk": "Đời sống",
+              "summary": "Người bán, người đi bộ và cửa hàng mặt phố cùng chia nhau vài mét vỉa hè mỗi sáng.",
+              "time": "24/11/2026 · 7 phút đọc",
+              "image": "news-photos/street-market.webp",
+              "href": "news-life"
+            },
+            {
+              "title": "Xích lô còn chạy ở phố cổ, cho ai?",
+              "desk": "Văn hóa",
+              "summary": "Khoảng 300 chiếc xích lô còn hoạt động, phần lớn chở khách du lịch theo tuyến cố định quanh hồ Hoàn Kiếm.",
+              "time": "23/11/2026 · 6 phút đọc",
+              "image": "news-photos/cyclo-market.webp",
+              "href": "news-culture"
+            },
+            {
+              "title": "Chợ sớm và giá rau tuần cuối tháng 11",
+              "desk": "Đời sống",
+              "summary": "Giá rau ăn lá tăng 10 đến 15% sau đợt mưa, trong khi củ quả giữ ổn định ở các chợ đầu mối.",
+              "time": "26/11/2026 · 3 phút đọc",
+              "image": "news-photos/hanoi-market.webp",
+              "href": "news-life"
+            }
+          ]
+        },
+        {
+          "block": "press-list",
+          "title": "Đọc nhiều trong tuần",
+          "items": [
+            {
+              "title": "Thành phố gần hơn từ lối đi ven sông",
+              "desk": "Đô thị",
+              "summary": "Những khoảng dừng, lối dốc và bóng mát có thể thay đổi trải nghiệm đi bộ dọc bờ sông.",
+              "time": "27/11/2026 · 6 phút đọc",
+              "image": "news-photos/saigon-riverside.webp",
+              "href": "news-river"
+            },
+            {
+              "title": "Sau cơn mưa chiều, phố nào ngập trước?",
+              "desk": "Đô thị",
+              "summary": "Ghi nhận ở 12 điểm trũng quen thuộc sau trận mưa 70 mm chiều 24/11 và những đoạn đường thoát nước nhanh hơn năm ngoái.",
+              "time": "25/11/2026 · 5 phút đọc",
+              "image": "news-photos/hanoi-after-rain.webp",
+              "href": "news-urban"
+            },
+            {
+              "title": "Năm giờ sáng ở chợ nổi Cái Răng",
+              "desk": "Văn hóa",
+              "summary": "Những ghe hàng cắm cây bẹo từ đêm, người mua đến bằng xuồng trước khi trời sáng.",
+              "time": "22/11/2026 · 8 phút đọc",
+              "image": "news-photos/cai-rang.webp",
+              "href": "news-culture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "split",
+      "image": "news-photos/cai-rang.webp",
+      "images": [
+        "news-photos/water-bus.webp"
+      ],
+      "eyebrow": "Chuyên đề · 4 kỳ",
+      "title": "Sống cùng sông",
+      "text": "Từ bến buýt đường sông ở Sài Gòn đến chợ nổi miền Tây, chuyên đề đi theo những người sống, làm việc và di chuyển trên mặt nước.",
+      "bullets": [
+        "Kỳ 1 · Thành phố gần hơn từ lối đi ven sông",
+        "Kỳ 2 · Buýt đường sông thêm hai bến mới",
+        "Kỳ 3 · Năm giờ sáng ở chợ nổi Cái Răng",
+        "Kỳ 4 · Đà Nẵng qua những nhịp cầu"
+      ],
+      "actions": [
+        {
+          "label": "Đọc kỳ 1",
+          "href": "news-river",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "block": "photo-cards",
+      "eyebrow": "Phóng sự ảnh",
+      "title": "Thành phố qua ống kính tuần này",
+      "link": {
+        "label": "Xem tất cả",
+        "href": "news-culture"
+      },
+      "columns": 3,
+      "variant": "overlay",
+      "items": [
+        {
+          "image": "news-photos/boat-woman.webp",
+          "title": "Người chèo đò cuối cùng ở bến Phong Điền",
+          "meta": "18 ảnh · Văn hóa",
+          "href": "news-culture"
+        },
+        {
+          "image": "news-photos/rain-riders.webp",
+          "title": "Giờ tan tầm dưới mưa",
+          "meta": "12 ảnh · Đô thị",
+          "href": "news-urban"
+        },
+        {
+          "image": "news-photos/hanoi-market.webp",
+          "title": "Một ngày ở chợ Châu Long",
+          "meta": "15 ảnh · Đời sống",
+          "href": "news-life"
+        }
+      ]
+    },
+    {
+      "block": "testimonials",
+      "title": "Góc nhìn",
+      "description": "Ý kiến của các cây bút thường xuyên, không nhất thiết là quan điểm của tòa soạn.",
+      "items": [
+        {
+          "quote": "Một vỉa hè tốt không cần rộng hơn, chỉ cần không bị cắt ngang mỗi mười mét bởi một lối xe lên.",
+          "name": "Kiến trúc sư Đặng Hoài",
+          "role": "Chuyên mục Đô thị · thứ Ba",
+          "image": "portrait-man/portrait-man-06.webp"
+        },
+        {
+          "quote": "Phố cũ không giữ được bằng biển cấm. Nó giữ được khi người trẻ còn muốn thuê lại tầng một để mở tiệm.",
+          "name": "Nhà nghiên cứu Lý Thu Trang",
+          "role": "Chuyên mục Văn hóa · thứ Năm",
+          "image": "portrait-woman/portrait-woman-10.webp"
+        },
+        {
+          "quote": "Giá một ly cà phê ở quận 3 đã tăng 20% trong hai năm. Phần lớn nằm ở tiền thuê mặt bằng, không phải ở hạt.",
+          "name": "Nhà báo Hồ Quang Vinh",
+          "role": "Chuyên mục Đời sống · thứ Bảy",
+          "image": "portrait-man/portrait-man-02.webp"
+        }
+      ]
+    },
+    {
+      "block": "cta-band",
+      "eyebrow": "Bản tin",
+      "title": "Nhận ấn bản cuối tuần",
+      "text": "Năm bài đáng đọc nhất về đô thị, văn hóa và đời sống, gửi lúc 7 giờ sáng thứ Sáu.",
+      "actions": [
+        {
+          "label": "Đăng ký nhận bản tin",
+          "href": "news-home",
+          "primary": true
+        },
+        {
+          "label": "Bài đã lưu",
+          "href": "news-saved"
         }
       ]
     }

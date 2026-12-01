@@ -10,6 +10,20 @@
       "price": "1,28 tỷ ₫",
       "description": "SUV năm chỗ dành cho chuyến đi dài. Ghế hàng sau gập phẳng, cửa hậu mở cao và camera quan sát toàn cảnh để đỗ xe trong phố.",
       "image": "va-cars/suv.webp",
+      "gallery": [
+        {
+          "image": "va-life/cabin-sunroof.webp",
+          "caption": "Khoang lái hàng trước"
+        },
+        {
+          "image": "va-life/cabin-beige.webp",
+          "caption": "Hàng ghế sau rộng cho ba người lớn"
+        },
+        {
+          "image": "va-life/charging-indoor.webp",
+          "caption": "Sạc qua đêm tại nhà"
+        }
+      ],
       "facts": [
         {
           "label": "Tầm hoạt động",
@@ -50,6 +64,43 @@
         "label": "Dòng xe",
         "href": "va-inventory"
       }
+    },
+    {
+      "block": "split",
+      "image": "va-life/showroom-couple.webp",
+      "eyebrow": "Cho cả nhà",
+      "title": "Năm chỗ, cốp rộng, đỗ xe trong hẻm",
+      "text": "Tidal X dành cho những chuyến đi dài cuối tuần: ghế sau gập phẳng khi cần chở đồ, cửa hậu mở cao, camera toàn cảnh khi đỗ trong phố.",
+      "bullets": [
+        "Tầm hoạt động 480 km",
+        "Pin 74 kWh · sạc DC tối đa 150 kW",
+        "Dẫn động cầu sau"
+      ],
+      "actions": [
+        {
+          "label": "So sánh dòng xe",
+          "href": "va-compare"
+        }
+      ],
+      "reverse": true
+    },
+    {
+      "block": "cta-band",
+      "image": "va-cars/suv.webp",
+      "eyebrow": "Showroom Hải Châu",
+      "title": "Lái thử Tidal X cuối tuần này",
+      "text": "Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.",
+      "actions": [
+        {
+          "label": "Đặt lịch lái thử",
+          "href": "va-visit",
+          "primary": true
+        },
+        {
+          "label": "So sánh dòng xe",
+          "href": "va-compare"
+        }
+      ]
     }
   ]
 }

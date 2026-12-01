@@ -12,8 +12,8 @@
     },
     {
       "block": "bank-review",
-      "title": "Chuyển tiền mẫu",
-      "description": "Dùng thông tin minh họa để xem bước kiểm tra.",
+      "title": "Chuyển tiền",
+      "description": "Kiểm tra tên người nhận và nội dung trước khi tiếp tục.",
       "amount": "850.000₫",
       "recipient": "NGUYỄN MINH AN",
       "items": [
@@ -23,7 +23,7 @@
         },
         {
           "label": "Tài khoản nhận",
-          "value": "•••• 4206 · Ngân hàng mẫu"
+          "value": "•••• 4206 · Hải Đăng"
         },
         {
           "label": "Nội dung",

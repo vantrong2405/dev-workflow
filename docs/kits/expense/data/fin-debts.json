@@ -37,8 +37,6 @@
     },
     {
       "block": "table",
-      "icon": "HandCoins",
-      "hue": "red",
       "title": "Danh sách khoản vay",
       "primary": {
         "label": "Thêm khoản vay",
@@ -87,8 +85,6 @@
     },
     {
       "block": "progress-list",
-      "icon": "Scale",
-      "hue": "green",
       "title": "Tiến độ trả nợ",
       "items": [
         {

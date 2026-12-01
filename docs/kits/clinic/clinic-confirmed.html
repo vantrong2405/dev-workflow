@@ -75,104 +75,197 @@
   <div data-block="blocks.1" style="display: contents;">
     <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
       <div data-block="blocks.1.children.0" style="display: contents;">
-        <section class="care-notice">
-          <span class="care-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-check" aria-hidden="true">
-              <path d="M8 2v3">
+        <section class="cx-booking">
+          <header>
+            <span class="cx-booking-status">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5">
+              </path>
+            </svg>
+            <span data-bind="$.blocks.1.children.0.status">Đã đặt lịch
+            </span>
+          </span>
+          <small>Mã lịch hẹn
+            <b data-bind="$.blocks.1.children.0.code">AM-0712-0830
+            </b>
+          </small>
+        </header>
+        <div class="cx-booking-who">
+          <img class="pic-img " data-photo="clinic-doc/doc-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-doc/doc-03.webp" data-bind="$.blocks.1.children.0.image">
+          <div>
+            <h2 data-bind="$.blocks.1.children.0.title">Khám nội tổng quát
+            </h2>
+            <p data-bind="$.blocks.1.children.0.doctor">BS. Lê Minh Dung · Bác sĩ chuyên khoa I Nội
+            </p>
+          </div>
+        </div>
+        <dl data-each="$.blocks.1.children.0.rows">
+          <div data-item="">
+            <dt data-bind="label">Ngày khám
+            </dt>
+            <dd data-bind="value">Thứ 2, 07/12/2026
+            </dd>
+          </div>
+          <div data-item="">
+            <dt data-bind="label">Giờ khám
+            </dt>
+            <dd data-bind="value">08:30 · nên đến trước 10 phút
+            </dd>
+          </div>
+          <div data-item="">
+            <dt data-bind="label">Phòng
+            </dt>
+            <dd data-bind="value">Phòng 202, tầng 2
+            </dd>
+          </div>
+          <div data-item="">
+            <dt data-bind="label">Phí khám
+            </dt>
+            <dd data-bind="value">250.000₫ · trả tại quầy
+            </dd>
+          </div>
+          <div data-item="">
+            <dt data-bind="label">Người khám
+            </dt>
+            <dd data-bind="value">Nguyễn Thị Mai · 1988
+            </dd>
+          </div>
+          <div data-item="">
+            <dt data-bind="label">Địa chỉ
+            </dt>
+            <dd data-bind="value">45 Nguyễn Văn Trỗi, Phú Nhuận
+            </dd>
+          </div>
+        </dl>
+        <div class="cx-booking-notes">
+          <h3 data-bind="$.blocks.1.children.0.notesTitle">Chuẩn bị trước khi đến
+          </h3>
+          <ul data-each="$.blocks.1.children.0.notes">
+            <li data-bind="." data-item="">Nhịn ăn 8 tiếng nếu muốn xét nghiệm đường huyết, mỡ máu
+            </li>
+            <li data-bind="." data-item="">Mang CCCD và thẻ bảo hiểm sức khỏe nếu có
+            </li>
+            <li data-bind="." data-item="">Đổi hoặc hủy lịch trước 2 tiếng qua hotline 1900 2468
+            </li>
+          </ul>
+        </div>
+        <footer data-each="$.blocks.1.children.0.actions">
+          <a class="care-action" href="clinic-appointments.html" data-item="">
+            <span data-bind="label">Xem lịch của tôi
+            </span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+              <path d="M5 12h14">
             </path>
-            <path d="M16 2v3">
+            <path d="m12 5 7 7-7 7">
           </path>
-          <rect x="3" y="3" width="18" height="18" rx="2">
-        </rect>
-        <path d="M3 9h18">
+        </svg>
+      </a>
+      <a class="care-action" href="clinic-home.html" data-item="">
+        <span data-bind="label">Về trang chủ
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+          <path d="M5 12h14">
+        </path>
+        <path d="m12 5 7 7-7 7">
       </path>
-      <path d="m9 15 2 2 4-4">
-    </path>
-  </svg>
-</span>
-<h2 data-bind="$.blocks.1.children.0.title">Xác nhận lịch khám
-</h2>
-<p data-bind="$.blocks.1.children.0.description">Đây là thông tin minh họa của lịch vừa chọn.
-</p>
-<a class="care-action" href="clinic-appointments.html">
-  <span data-bind="$.blocks.1.children.0.action.label">Xem màn lịch của tôi
-  </span>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
-    <path d="M5 12h14">
-  </path>
-  <path d="m12 5 7 7-7 7">
-</path>
-</svg>
-</a>
+    </svg>
+  </a>
+</footer>
 </section>
 </div>
 <div data-block="blocks.1.children.1" style="display: contents;">
-  <section class="fx-panel">
-    <header>
-      <h3 data-bind="$.blocks.1.children.1.title">Đã giữ chỗ
-      </h3>
-      <p data-bind="$.blocks.1.children.1.description">Thứ 2 · 07/12 · 08:30
-      </p>
-    </header>
-    <div data-fx="ui-success" data-fx-config="{}" class="fx-panel-scene" aria-hidden="true" style="height: 200px;">
-      <div class="fx-host">
-      </div>
-    </div>
-    <ul class="fx-legend">
-      <li>
-        <i data-n="0">
-        </i>
-        <span data-bind="$.blocks.1.children.1.legend.0.label">Phòng khám
-        </span>
-        <b data-bind="$.blocks.1.children.1.legend.0.value">Phòng 202
-        </b>
-      </li>
-    </ul>
-  </section>
-</div>
-</div>
-</div>
-<div data-block="blocks.2" style="display: contents;">
-  <section class="care-section">
-    <div class="care-section-head">
-      <div>
-        <h2 data-bind="$.blocks.2.title">Thông tin lịch khám
-        </h2>
-      </div>
-    </div>
-    <ul class="care-appointments">
-      <li>
-        <span class="care-date">
-          <small data-bind="$.blocks.2.items.0.day">Thứ 2
-          </small>
-          <strong data-bind="$.blocks.2.items.0.date">07/12
-          </strong>
-        </span>
+  <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-2 py-4 shadow-none">
+    <div class="panel-head px-4">
+      <div class="panel-title">
         <div>
-          <h3 data-bind="$.blocks.2.items.0.title">Khám nội tổng quát
+          <h3 data-bind="$.blocks.1.children.1.title">Đã giữ chỗ
           </h3>
-          <p data-bind="$.blocks.2.items.0.detail">BS. Lê Minh Dung · Phòng 202
-          </p>
         </div>
-        <span class="care-time">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true">
-            <circle cx="12" cy="12" r="10">
-          </circle>
-          <path d="M12 6v6l4 2">
-        </path>
-      </svg>
-      <span data-bind="$.blocks.2.items.0.time">08:30
-      </span>
-    </span>
-    <span class="care-status" data-bind="$.blocks.2.items.0.status">Lịch mẫu
-    </span>
-  </li>
-</ul>
-</section>
+      </div>
+    </div>
+    <dl class="detail-fields px-4" data-each="$.blocks.1.children.1.items">
+      <div data-item="">
+        <dt data-bind="label">Địa chỉ
+        </dt>
+        <dd data-bind="value">128 Nguyễn Đình Chiểu, Quận 3
+        </dd>
+      </div>
+      <div data-item="">
+        <dt data-bind="label">Phòng
+        </dt>
+        <dd data-bind="value">Phòng 202 · Tầng 2
+        </dd>
+      </div>
+      <div data-item="">
+        <dt data-bind="label">Có mặt
+        </dt>
+        <dd data-bind="value">Trước giờ hẹn 10 phút
+        </dd>
+      </div>
+      <div data-item="">
+        <dt data-bind="label">Đổi lịch
+        </dt>
+        <dd data-bind="value">028 3930 6868
+        </dd>
+      </div>
+    </dl>
+  </div>
+</div>
+</div>
 </div>
 </div>
 </div>
 </main>
+<footer class="mk-footer">
+  <div class="mk-wrap">
+    <div class="mk-footer-brand">
+      <span class="logo logo-md " data-mark="pulse">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect class="l2" x="1" y="3" width="30" height="26" rx="8">
+        </rect>
+        <path d="M3 17h7l3-8 5 15 3.500-10 1.500 3H29" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      </path>
+    </svg>
+    <b class="logo-word">An Mạch
+    </b>
+  </span>
+  <p>Phòng khám đa khoa An Mạch · 45 Nguyễn Văn Trỗi, Phú Nhuận, TP.HCM · Hotline 1900 2468
+  </p>
+</div>
+<div>
+  <h4>Chuyên khoa
+  </h4>
+  <span>Nội tổng quát
+  </span>
+  <span>Tim mạch
+  </span>
+  <span>Nhi khoa
+  </span>
+  <span>Gói khám sức khỏe
+  </span>
+</div>
+<div>
+  <h4>Bệnh nhân
+  </h4>
+  <span>Đặt lịch khám
+  </span>
+  <span>Lịch của tôi
+  </span>
+  <span>Bảng giá
+  </span>
+  <span>Câu hỏi thường gặp
+  </span>
+</div>
+<div>
+  <h4>Giờ mở cửa
+  </h4>
+  <span>Thứ 2 – Thứ 7: 07:00–20:00
+  </span>
+  <span>Chủ nhật: 07:00–12:00
+  </span>
+</div>
+</div>
+</footer>
 </div>
 </div>
 </div>
@@ -420,10 +513,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"An Mạch","blocks":[{"block":"steps","items":["Chọn chuyên khoa","Chọn giờ","Xác nhận"],"current":2},{"block":"row","widths":"2:1","children":[{"block":"care-notice","title":"Xác nhận lịch khám","description":"Đây là thông tin minh họa của lịch vừa chọn.","icon":"CalendarCheck","action":{"label":"Xem màn lịch của tôi","href":"clinic-appointments"}},{"kind":"ui-success","block":"fx-panel","title":"Đã giữ chỗ","description":"Thứ 2 · 07/12 · 08:30","height":200,"legend":[{"label":"Phòng khám","value":"Phòng 202"}]}]},{"block":"care-appointments","title":"Thông tin lịch khám","items":[{"day":"Thứ 2","date":"07/12","time":"08:30","title":"Khám nội tổng quát","detail":"BS. Lê Minh Dung · Phòng 202","status":"Lịch mẫu"}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"An Mạch","blocks":[{"block":"steps","items":["Chọn chuyên khoa","Chọn giờ","Xác nhận"],"current":2},{"block":"row","widths":"2:1","children":[{"block":"cx-booking","status":"Đã đặt lịch","code":"AM-0712-0830","title":"Khám nội tổng quát","doctor":"BS. Lê Minh Dung · Bác sĩ chuyên khoa I Nội","image":"clinic-doc/doc-03.webp","rows":[{"label":"Ngày khám","value":"Thứ 2, 07/12/2026"},{"label":"Giờ khám","value":"08:30 · nên đến trước 10 phút"},{"label":"Phòng","value":"Phòng 202, tầng 2"},{"label":"Phí khám","value":"250.000₫ · trả tại quầy"},{"label":"Người khám","value":"Nguyễn Thị Mai · 1988"},{"label":"Địa chỉ","value":"45 Nguyễn Văn Trỗi, Phú Nhuận"}],"notesTitle":"Chuẩn bị trước khi đến","notes":["Nhịn ăn 8 tiếng nếu muốn xét nghiệm đường huyết, mỡ máu","Mang CCCD và thẻ bảo hiểm sức khỏe nếu có","Đổi hoặc hủy lịch trước 2 tiếng qua hotline 1900 2468"],"actions":[{"label":"Xem lịch của tôi","href":"clinic-appointments"},{"label":"Về trang chủ","href":"clinic-home"}]},{"block":"kv","title":"Đã giữ chỗ","items":[{"label":"Địa chỉ","value":"128 Nguyễn Đình Chiểu, Quận 3"},{"label":"Phòng","value":"Phòng 202 · Tầng 2"},{"label":"Có mặt","value":"Trước giờ hẹn 10 phút"},{"label":"Đổi lịch","value":"028 3930 6868"}]}]}]}</script>
+<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

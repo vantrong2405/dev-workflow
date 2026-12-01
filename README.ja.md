@@ -10,6 +10,8 @@
 
 **[操作デモとインストール手順](docs/catalog.html)**（ベトナム語）
 
+小さな変更には `/ak --quick`、作業記録を残す通常のチケットには `--standard`、厳格なゲートと独立レビューには `--strict` を使用します。P0 とリリース準備には Strict が適用されます。
+
 ## はじめに
 
 ```bash
@@ -32,9 +34,7 @@ bash install.sh --codex
 変更と検証結果の引き渡しまで進みます。リリース準備まで行う場合は `--ship` を
 指定してください。push、merge、deploy には明示的な権限が必要です。
 
-Next.js の機能で業務フロー図、モックアップ、レビュー済みの計画が必要な場合は `/ak:vibe` を使います。
-バックエンドがある場合は、計画の承認後にデータベースを設計し、`frontend/` と `backend/` の雛形を作り、
-実 API と実 DB で固定データの POC を動かします。業務ロジックは POC を承認した後に実装します。
+`/ak:vibe` は設計の引き渡し、既存機能の変更、新規アプリに対応します。既存テーマを活かし、判断が必要な画面を確認します。データ変更は計画時に設計し、仮説を検証する場合に POC を実施します。
 [Vibe の規約](references/vibe.md) · [カラーパレット集](docs/palettes.html)
 
 [利用ガイド](docs/USER-GUIDE.ja.md) · [インストールと更新](docs/INSTALL.md) · [構成](STRUCTURE.md) · [ステージ契約](references/stage-contract.md)

@@ -10,10 +10,7 @@
           "value": "18 / 23",
           "badge": "5 đang tắt",
           "icon": "Zap",
-          "hue": "violet",
-          "effect": {
-            "kind": "ui-orbit"
-          }
+          "hue": "violet"
         },
         {
           "label": "Ticket tự xử lý tuần này",

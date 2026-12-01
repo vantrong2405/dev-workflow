@@ -28,11 +28,11 @@
     <header class="vibe-page-heading">
       <p class="eyebrow"><code>/ak:vibe</code> React · Next.js · Tailwind</p>
       <h1>Từ ý tưởng đến bản demo</h1>
-      <p>Làm rõ nghiệp vụ, duyệt ảnh, thiết kế DB và chạy thử POC trước khi viết logic.</p>
+      <p>Chọn đầu ra: bàn giao thiết kế, sửa tính năng hiện có hoặc xây app mới.</p>
     </header>
     <div class="vibe-page-flow" id="vibe">
       <div class="vibe-process">
-        <h3>Một lệnh, bảy bước</h3>
+        <h3>Các bước theo phạm vi công việc</h3>
         <p class="vibe-prompt"><code>/ak:vibe</code> Cho nhân viên sửa và hủy đơn hàng</p>
         <ol class="vibe-steps">
           <li>
@@ -49,7 +49,7 @@
             <details class="skill" id="skill-vibe-plan">
               <summary><code>02</code> <span>Vẽ sơ đồ và lên kế hoạch</span></summary>
               <div class="skill-body">
-                <p>Agent dùng <code>diagram-design</code> để vẽ luồng và cập nhật mẫu kế hoạch song song. Mỗi nhánh nối với phần code cần xây và ca test tương ứng.</p>
+                <p>Vẽ sơ đồ khi có nhánh làm đổi quyền, trạng thái hoặc tác động bên ngoài. Với quy tắc tuyến tính, ghi điều kiện và kết quả theo mã AC. Mỗi nhánh nối với phần code cần xây và ca test tương ứng.</p>
                 <figure class="vibe-rule">
                   <figcaption>Ví dụ sơ đồ quyết định hủy đơn</figcaption>
                   <p class="vibe-rule-root">Nhân viên yêu cầu hủy đơn</p>
@@ -67,15 +67,25 @@
             <details class="skill" id="skill-vibe-render">
               <summary><code>03</code> <span>Chọn hướng thiết kế và duyệt mockup</span></summary>
               <div class="skill-body">
-                <p>Skill render chọn 3–5 hướng khác nhau rõ (bộ màu, font, khung trang) từ <a href="palettes.html">Kho bộ màu</a>. Mỗi hướng ra một ảnh gồm nhiều màn cùng bộ màu, thêm một ảnh so sánh các hướng để bạn chọn mã. Agent kiểm tra tương phản, nạp dữ liệu vào mẫu và chụp PNG bằng Playwright.</p>
-                <p class="skill-context"><strong>Bạn duyệt ảnh</strong> Chọn một hướng, sau đó duyệt phiên bản ảnh. Phiên bản được duyệt mới chuyển sang Stitch nếu dự án đã kết nối Stitch.</p>
+                <p>Nếu chưa chốt phong cách, so sánh các hướng khác nhau rõ (bộ màu, font, khung trang) từ <a href="palettes.html">Kho bộ màu</a>. So sánh trên một màn đại diện. Nếu có theme sẵn, chỉ render trạng thái cần duyệt. Agent kiểm tra tương phản, nạp dữ liệu vào mẫu và chụp PNG bằng Playwright.</p>
+                <p class="skill-context"><strong>Bạn duyệt ảnh</strong> Chọn một hướng, sau đó duyệt phiên bản ảnh. Chỉ gửi ảnh qua Stitch khi bạn cần và cho phép. Task thiết kế có thể kết thúc bằng ảnh, revision và tiêu chí kiểm tra cho dev.</p>
                 <p class="skill-outcome"><strong>Đầu ra</strong> Ảnh cùng phiên bản cấu hình và mã kiểm tra từng ảnh.</p>
               </div>
             </details>
           </li>
           <li>
+            <details class="skill" id="skill-vibe-db">
+              <summary><code>04</code> <span>Thiết kế database</span></summary>
+              <div class="skill-body">
+                <p>Trước khi chốt kế hoạch, nếu cần thay đổi dữ liệu, <code>vibe-db</code> lấy các bảng, khóa, quan hệ và chỉ mục từ luồng nghiệp vụ, soạn bản đề xuất schema và vẽ sơ đồ ERD. Phạm vi dựa trên các tiêu chí nghiệm thu, kể cả API và tác vụ nền.</p>
+                <p class="skill-context"><strong>Ví dụ cần bạn quyết</strong> Một đơn hàng có nhiều người nhận không? Câu trả lời quyết định có thêm bảng nối hay không.</p>
+                <p class="skill-outcome"><strong>Đầu ra</strong> Bản thiết kế DB để bạn duyệt trước khi có code backend.</p>
+              </div>
+            </details>
+          </li>
+          <li>
             <details class="skill" id="skill-vibe-redteam">
-              <summary><code>04</code> <span>Redteam phản biện kế hoạch</span></summary>
+              <summary><code>05</code> <span>Redteam phản biện kế hoạch</span></summary>
               <div class="skill-body">
                 <p>Reviewer thử tìm trường hợp làm quy tắc sai, luồng khác bị ảnh hưởng hoặc test có thể qua dù nghiệp vụ vẫn hỏng. Agent sửa phát hiện có căn cứ rồi đưa bản kế hoạch hiện tại đi review lại.</p>
                 <p class="skill-context"><strong>Ví dụ</strong> Hai lần gửi yêu cầu hủy liên tiếp có tạo hai yêu cầu xử lý cho cùng một đơn không?</p>
@@ -84,22 +94,11 @@
             </details>
           </li>
           <li>
-            <details class="skill" id="skill-vibe-db">
-              <summary><code>05</code> <span>Thiết kế database</span></summary>
-              <div class="skill-body">
-                <p>Sau khi bạn chốt kế hoạch, <code>vibe-db</code> lấy các bảng, khóa, quan hệ và chỉ mục từ luồng nghiệp vụ, viết <code>schema.prisma</code> và vẽ sơ đồ ERD. Chỉ thiết kế phần POC cần, phần còn lại ghi vào danh sách hoãn.</p>
-                <p class="skill-context"><strong>Ví dụ cần bạn quyết</strong> Một đơn hàng có nhiều người nhận không? Câu trả lời quyết định có thêm bảng nối hay không.</p>
-                <p class="skill-outcome"><strong>Đầu ra</strong> Bản thiết kế DB để bạn duyệt trước khi có code backend.</p>
-              </div>
-            </details>
-          </li>
-          <li>
             <details class="skill" id="skill-vibe-poc">
-              <summary><code>06</code> <span>Dựng khung và chạy thử POC</span></summary>
+              <summary><code>06</code> <span>Dựng phần hạ tầng còn thiếu; thử POC khi cần</span></summary>
               <div class="skill-body">
-                <p><code>vibe-core</code> tạo hai dự án tách riêng: <code>frontend/</code> (Next.js, Tailwind) và <code>backend/</code> (NestJS, Prisma, PostgreSQL), chia thư mục theo lớp, test nằm riêng, đã áp màu và khung trang. Sau đó <code>vibe-poc</code> nối màn hình với API thật: bấm Tạo thì backend ghi một dòng thật vào DB bằng dữ liệu cứng (Đơn hàng 1, rồi Đơn hàng 2…) và trả đúng dòng đó. Chưa có quy tắc nghiệp vụ.</p>
-                <p class="skill-context"><strong>Bạn bấm thử</strong> Chỉ khi bạn đồng ý, bước tiếp theo mới bắt đầu. Cần đổi màn hình hay API thì quay lại kế hoạch.</p>
-                <p class="skill-outcome"><strong>Đầu ra</strong> App chạy được, danh sách đoạn code tạm <code>POC-HARDCODE</code> và biên bản duyệt POC.</p>
+                <p><code>vibe-core</code> chuẩn bị các phần còn thiếu theo stack đã chọn. Khi đổi schema, tạo migration sau khi DB và công cụ đã sẵn sàng, kiểm trên DB sạch.</p>
+                <p class="skill-context"><strong>POC tùy chọn</strong> Chỉ chạy thử khi kết quả sẽ quyết định cách triển khai. Dùng dữ liệu giả trong môi trường cô lập. Nếu hành vi đã rõ, đi thẳng tới tính năng thật.</p>
               </div>
             </details>
           </li>

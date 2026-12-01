@@ -138,6 +138,95 @@
         "label": "Chọn suất chiếu",
         "href": "rh-lich"
       }
+    },
+    {
+      "block": "photo-cards",
+      "eyebrow": "Một vòng quanh rạp",
+      "title": "Từ sảnh đến hàng ghế cuối",
+      "columns": 3,
+      "items": [
+        {
+          "image": "film-stills/rap-hung.webp",
+          "title": "Sáu hàng ghế xếp bậc",
+          "text": "Lối đi có đèn dẫn ở mỗi bậc.",
+          "meta": "Phòng Vòm"
+        },
+        {
+          "image": "rh-cinema/popcorn-seat.webp",
+          "title": "Bắp rang bơ, trà và nước ép",
+          "text": "Mang vào phòng chiếu, có chỗ để cốc ở tay ghế.",
+          "meta": "Quầy sảnh"
+        },
+        {
+          "image": "rh-cinema/couples.webp",
+          "title": "Ở lại trò chuyện",
+          "text": "Sảnh nhỏ mở thêm 30 phút sau suất cuối.",
+          "meta": "Sau phim"
+        }
+      ]
+    },
+    {
+      "block": "cn-prices",
+      "title": "Giá vé và quầy sảnh",
+      "description": "Một mức giá cho mọi suất trong tuần. Chọn ghế trước, thanh toán ở bước sau.",
+      "groups": [
+        {
+          "title": "Vé xem phim",
+          "rows": [
+            {
+              "label": "Ghế thường",
+              "note": "Hàng A, B, C và F",
+              "price": "95.000 đ"
+            },
+            {
+              "label": "Ghế ưu tiên",
+              "note": "Hàng D và E, rộng hơn, giữa tầm màn chiếu",
+              "price": "125.000 đ"
+            }
+          ]
+        },
+        {
+          "title": "Quầy sảnh",
+          "rows": [
+            {
+              "label": "Bắp rang bơ",
+              "note": "Cỡ vừa",
+              "price": "45.000 đ"
+            },
+            {
+              "label": "Trà nóng hoặc nước ép",
+              "price": "35.000 đ"
+            },
+            {
+              "label": "Combo bắp và nước",
+              "price": "70.000 đ"
+            }
+          ]
+        }
+      ],
+      "note": "Đồ ăn từ quầy sảnh được mang vào phòng chiếu."
+    },
+    {
+      "block": "faq",
+      "title": "Trước khi đến rạp",
+      "items": [
+        {
+          "q": "Rạp mở cửa lúc mấy giờ?",
+          "a": "Sảnh mở 45 phút trước suất đầu tiên mỗi ngày. Phòng chiếu mở cửa 15 phút trước giờ chiếu."
+        },
+        {
+          "q": "Ký hiệu P, T13, T16 nghĩa là gì?",
+          "a": "P dành cho mọi lứa tuổi. T13 và T16 dành cho khán giả từ đủ 13 và 16 tuổi; nhân viên có thể hỏi giấy tờ khi soát vé."
+        },
+        {
+          "q": "Tôi đến muộn có được vào không?",
+          "a": "Được, nhân viên sẽ đưa bạn vào chỗ bằng đèn pin nhỏ. Hàng F gần lối vào nhất nếu bạn muốn ít làm phiền người khác."
+        },
+        {
+          "q": "Rạp có lối đi cho xe lăn không?",
+          "a": "Lối vào từ sảnh bằng phẳng. Hãy liên hệ rạp trước để chúng tôi giữ vị trí xe lăn phù hợp."
+        }
+      ]
     }
   ]
 }

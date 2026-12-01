@@ -90,15 +90,59 @@
       ]
     },
     {
-      "block": "banner",
-      "tone": "accent",
-      "icon": "Gauge",
+      "block": "split",
+      "image": "va-life/showroom-couple.webp",
+      "eyebrow": "Mua xe tại Vạch Đỏ",
+      "title": "Từ lái thử đến nhận xe trong bốn tuần",
+      "text": "Sau buổi lái thử, tư vấn viên gửi bảng giá lăn bánh, lịch giao xe theo màu bạn chọn và hướng dẫn lắp bộ sạc tại nhà.",
+      "bullets": [
+        "Tuần 1: lái thử và nhận bảng giá lăn bánh",
+        "Tuần 2: chọn màu, ký hợp đồng mua bán",
+        "Tuần 3–4: đăng ký, đăng kiểm và giao xe tại showroom"
+      ],
+      "actions": [
+        {
+          "label": "Đặt lịch lái thử",
+          "href": "va-visit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "block": "faq",
+      "title": "Về giá và màu xe",
+      "items": [
+        {
+          "q": "Giá trên trang có phải giá lăn bánh?",
+          "a": "Chưa. Đây là giá tham khảo của xe, chưa gồm lệ phí trước bạ, biển số và bảo hiểm."
+        },
+        {
+          "q": "Mỗi dòng có những màu nào?",
+          "a": "Xe trưng bày là Quartz GT đỏ núi lửa, Tidal X xanh băng và Lumen S bạc champagne. Bảng màu đầy đủ có tại showroom."
+        },
+        {
+          "q": "Tôi có thể lái thử hai mẫu trong một buổi không?",
+          "a": "Có. Ghi chú khi đặt lịch, tư vấn viên sẽ xếp khung giờ dài hơn để bạn lái lần lượt từng mẫu."
+        }
+      ]
+    },
+    {
+      "block": "cta-band",
+      "image": "va-life/charging-street.webp",
+      "eyebrow": "Showroom Hải Châu",
       "title": "Chưa chắc chọn dòng nào?",
-      "description": "Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.",
-      "action": "So sánh dòng xe",
-      "effect": {
-        "kind": "ui-waves"
-      }
+      "text": "Đặt Quartz GT, Tidal X và Lumen S cạnh nhau để so tầm hoạt động, công suất và giá.",
+      "actions": [
+        {
+          "label": "Đặt lịch lái thử",
+          "href": "va-visit",
+          "primary": true
+        },
+        {
+          "label": "So sánh dòng xe",
+          "href": "va-compare"
+        }
+      ]
     }
   ]
 }

@@ -62,11 +62,11 @@ new_home
 mkdir -p "$TEST_HOME/project-commands"
 touch "$TEST_HOME/project-commands/ak:audit.md" "$TEST_HOME/project-commands/keep-me.md"
 if run_uninstall_with_project_commands --claude &&
-   [[ ! -e "$TEST_HOME/project-commands/ak:audit.md" ]] &&
+   [[ -f "$TEST_HOME/project-commands/ak:audit.md" ]] &&
    [[ -f "$TEST_HOME/project-commands/keep-me.md" ]]; then
-  ok "Claude project commands are removed without touching neighbors"
+  ok "Uninstall preserves unowned project commands"
 else
-  bad "Claude project commands are removed without touching neighbors"
+  bad "Uninstall preserves unowned project commands"
 fi
 
 new_home

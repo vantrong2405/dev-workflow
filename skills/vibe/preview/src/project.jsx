@@ -339,7 +339,33 @@ export const PjSplit = ({ title, description, icon = 'ChartPie', total, segments
   );
 };
 
-export const PjProjects = ({ columns, items }) => (
+// layout "table": one dense row per project (Linear-style list) instead of a card wall.
+const PjProjectTable = ({ items, headers = ['Dự án', 'Trạng thái', 'Phụ trách', 'Tiến độ', 'Công việc', 'Hạn'] }) => (
+  <Panel className="pj-ptable-panel">
+    <div className="hr-table-wrap">
+      <table className="pj-ptable">
+        <thead><tr>{headers.map(h => <th key={h} scope="col">{h}</th>)}</tr></thead>
+        <tbody>
+          {items.map(item => (
+            <tr key={item.code}>
+              <td><Link href={item.href} className="pj-pt-name">
+                {item.image ? <span className="pj-pt-thumb has-photo"><Img image={item.image} alt="" /></span> : <IconTile icon={item.icon ?? 'Folder'} tone={item.tone} className="pj-pt-thumb" />}
+                <span><b>{item.name}</b><small><em>{item.code}</em>{item.description}</small></span>
+              </Link></td>
+              <td><Chip tone={item.statusTone}>{item.status}</Chip></td>
+              <td><div className="pj-stack"><Avatar initials={item.lead.initials} hue={item.lead.hue} size="sm" />{item.members.map((m, i) => <Avatar key={i} initials={m.initials} hue={m.hue} size="sm" />)}{item.extra && <span className="pj-av pj-more" data-size="sm">{item.extra}</span>}</div></td>
+              <td><span className="pj-pt-prog"><span className="pj-bar"><i style={{ width: `${item.percent}%` }} /></span><b>{item.percent}%</b></span></td>
+              <td className="pj-pt-num">{item.tasks}</td>
+              <td className="pj-pt-num">{item.due}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </Panel>
+);
+
+export const PjProjects = ({ columns, layout, items }) => (layout === 'table' ? <PjProjectTable items={items} /> :
   <div className="pj-projects" style={{ '--cols': columns }}>
     {items.map(item => (
       <Link key={item.code} href={item.href} className="pj-project" data-slot="card">
@@ -466,11 +492,13 @@ export const HrApprovals = ({ title, description, icon = 'ClipboardCheck', range
 export const HrBalances = ({ title, columns = 4, items }) => (
   <Panel>
     {title && <Head title={title} />}
-    <div className="hr-balances" style={{ '--cols': columns }}>
+    <div className="hr-balances" data-cols={columns} style={{ '--cols': columns }}>
       {items.map(item => (
+        // ponytail: a ledger row (label, remaining, used bar), no icon ring: balances read like a statement, not a tile wall.
         <div key={item.label} className="hr-bal" data-hue={item.hue}>
-          <div className="hr-ring" style={{ '--p': pct(item.total - item.used, item.total) }}><span><Icon name={item.icon} /></span></div>
-          <b>{item.label}</b><span className="hr-bal-n">{item.display}</span>{item.hint && <small>{item.hint}</small>}
+          <b>{item.label}</b><span className="hr-bal-n">{item.display}</span>
+          <span className="hr-bal-bar" role="img" aria-label={`${item.used} / ${item.total}`}><i style={{ width: `${pct(item.used, item.total)}%` }} /></span>
+          {item.hint && <small>{item.hint}</small>}
         </div>
       ))}
     </div>

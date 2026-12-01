@@ -2,14 +2,12 @@
   "app": "Lực Studio",
   "blocks": [
     {
-      "block": "heading",
+      "block": "fitness-class",
+      "image": "gym-class/coach-02.webp",
+      "discipline": "STRENGTH",
       "title": "Sức mạnh nền tảng",
-      "description": "Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn."
-    },
-    {
-      "block": "kv",
-      "title": "Chi tiết buổi tập",
-      "items": [
+      "description": "Tập sức mạnh cùng huấn luyện viên với tạ đơn và thanh đòn. Bốn bài chính mỗi buổi, HLV chỉnh động tác và gợi ý mức tạ cho từng người.",
+      "facts": [
         {
           "label": "Giờ tập",
           "value": "07/12 · 06:30 · 45 phút"
@@ -25,17 +23,30 @@
         {
           "label": "Cấp độ",
           "value": "Từ cơ bản"
+        },
+        {
+          "label": "Chỗ trống",
+          "value": "4 / 12"
+        },
+        {
+          "label": "Mang theo",
+          "value": "Giày đế bằng, khăn"
         }
-      ]
-    },
-    {
-      "block": "care-notice",
-      "title": "Giữ chỗ buổi tập",
-      "description": "Xem bước xác nhận với thông tin lớp vừa chọn.",
-      "icon": "CalendarDays",
-      "action": {
-        "label": "Xem xác nhận",
+      ],
+      "coach": {
+        "name": "HLV Gia Hân",
+        "role": "Sức mạnh",
+        "image": "gym-coach/c10.webp",
+        "bio": "Dạy kỹ thuật squat, deadlift và kettlebell cho người mới, tăng tải theo từng tuần."
+      },
+      "note": "Lần đầu tập tạ? Báo HLV khi vào lớp để được hướng dẫn mức tạ khởi điểm.",
+      "primary": {
+        "label": "Giữ chỗ buổi này",
         "href": "gym-strength-confirmed"
+      },
+      "secondary": {
+        "label": "Lịch cả tuần",
+        "href": "gym-schedule"
       }
     }
   ]

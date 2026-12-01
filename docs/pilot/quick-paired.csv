@@ -1,0 +1,21 @@
+ticket,base_sha,mode,seconds,tokens,interventions,review_defects,reworked,evidence
+badges,d3d192c87b9524ad979ca7574a0e8c791a5b6447,baseline,44,125903,0,1,1,quick-evidence.json / badges-baseline
+badges,d3d192c87b9524ad979ca7574a0e8c791a5b6447,ak,45,164229,0,0,0,quick-evidence.json / badges-ak
+ci-permissions,d3d192c87b9524ad979ca7574a0e8c791a5b6447,baseline,42,124180,0,0,0,quick-evidence.json / ci-permissions-baseline
+ci-permissions,d3d192c87b9524ad979ca7574a0e8c791a5b6447,ak,53,156629,0,0,0,quick-evidence.json / ci-permissions-ak
+pr-checklist,d3d192c87b9524ad979ca7574a0e8c791a5b6447,baseline,38,123870,0,0,0,quick-evidence.json / pr-checklist-baseline
+pr-checklist,d3d192c87b9524ad979ca7574a0e8c791a5b6447,ak,38,115118,0,0,0,quick-evidence.json / pr-checklist-ak
+bug-form,d3d192c87b9524ad979ca7574a0e8c791a5b6447,baseline,45,147275,0,0,0,quick-evidence.json / bug-form-baseline
+bug-form,d3d192c87b9524ad979ca7574a0e8c791a5b6447,ak,46,160908,0,0,0,quick-evidence.json / bug-form-ak
+audit-install,17c108b8db998c90d97eb818ffe22d0d7bbc1121,baseline,78,263966,0,0,0,quick-evidence.json / audit-install-baseline
+audit-install,17c108b8db998c90d97eb818ffe22d0d7bbc1121,ak,93,261759,0,0,0,quick-evidence.json / audit-install-ak
+feedback-table,4f4e05f928df49996a645b6dcd7d9ba23faec1ec,baseline,48,155879,0,0,0,quick-evidence.json / feedback-table-baseline
+feedback-table,4f4e05f928df49996a645b6dcd7d9ba23faec1ec,ak,50,168019,0,0,0,quick-evidence.json / feedback-table-ak
+stage-count,4c74a0e2755120908ca1bfe42c4d971d8c33005b,baseline,96,365174,0,0,0,quick-evidence.json / stage-count-baseline
+stage-count,4c74a0e2755120908ca1bfe42c4d971d8c33005b,ak,115,425527,0,0,0,quick-evidence.json / stage-count-ak
+optional-id,14612da8ff5b1dd04aa832d3ec0733fac06be9c5,baseline,56,176351,0,0,0,quick-evidence.json / optional-id-baseline
+optional-id,14612da8ff5b1dd04aa832d3ec0733fac06be9c5,ak,62,209295,0,0,0,quick-evidence.json / optional-id-ak
+fixture-language,3aed11c06784090cdc441052fe1980438a3c1be4,baseline,63,179301,0,0,0,quick-evidence.json / fixture-language-baseline
+fixture-language,3aed11c06784090cdc441052fe1980438a3c1be4,ak,58,194780,0,0,0,quick-evidence.json / fixture-language-ak
+adhoc-example,14612da8ff5b1dd04aa832d3ec0733fac06be9c5,baseline,50,193434,0,0,0,quick-evidence.json / adhoc-example-baseline
+adhoc-example,14612da8ff5b1dd04aa832d3ec0733fac06be9c5,ak,50,216304,0,0,0,quick-evidence.json / adhoc-example-ak
