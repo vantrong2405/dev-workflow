@@ -4,39 +4,42 @@
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · **日本語**
 
-複数のプロジェクトで同じワークフローを使えます。`ak` にタスクを渡すと、
-要件の理解、実装、検証、引き渡しまで進めます。初回はリポジトリを調べ、
-普段の作業ルールを確認します。次回以降は同じプロジェクトフォームを再利用します。
+日々の開発作業には `/ak`、UI の設計や実装には `/ak:vibe` を使います。実装後は変更内容と検証結果を確認できます。
 
-**[操作デモとインストール手順](docs/catalog.html)**（ベトナム語）
+## 1. AK をインストールする
 
-小さな変更には `/ak --quick`、作業記録を残す通常のチケットには `--standard`、厳格なゲートと独立レビューには `--strict` を使用します。P0 とリリース準備には Strict が適用されます。
-
-## はじめに
+Git、Bash、Python 3 を用意し、Codex の場合はターミナルで次を実行します。
 
 ```bash
-git clone https://github.com/vantrong2405/dev-workflow.git ak
+git clone --branch develop https://github.com/vantrong2405/dev-workflow.git ak
 cd ak
 bash install.sh --codex
 ```
 
-利用するホストに合わせて `--claude`、`--cursor`、`--codex`、`--agy` を選択します。
-対象のリポジトリを開き、`/ak` にタスクを渡すか、スキル選択画面で ak の start を選びます。
+Claude Code、Cursor、Antigravity では、それぞれ `--claude`、`--cursor`、`--agy` に置き換えます。グローバルインストールはクローンへのリンクを使うため、フォルダはその場所に残してください。[インストールと更新](docs/INSTALL.md)
+
+## 2. プロジェクトを開いて依頼する
+
+エージェントで**開発対象のリポジトリ**を開き、新しいセッションのチャットに依頼を入力します。スキル選択式のホストでは AK の `start` を選び、依頼内容を入力します。
 
 ```text
-/ak CSV エクスポートに現在のフィルターを反映する
-/ak TICKET-123 https://tracker.example/TICKET-123
-/ak TICKET-123 リリース準備 --ship
-/ak:vibe サポート担当向けの注文管理画面を追加する
+/ak CSV エクスポートに選択中のフィルターを反映し、絞り込んだ例で確認してください。
 ```
 
-初回は作業ルールの案を確認するか、質問をスキップできます。通常のタスクは
-変更と検証結果の引き渡しまで進みます。リリース準備まで行う場合は `--ship` を
-指定してください。push、merge、deploy には明示的な権限が必要です。
+検証の深さは自動で選ばれます。小さな修正には `--quick`、作業記録を残す場合は `--standard`、独立レビューが必要な場合は `--strict` を指定できます。P0 とリリース準備には Strict が適用されます。
 
-`/ak:vibe` は設計の引き渡し、既存機能の変更、新規アプリに対応します。既存テーマを活かし、判断が必要な画面を確認します。データ変更は計画時に設計し、仮説を検証する場合に POC を実施します。
-[Vibe の規約](references/vibe.md) · [カラーパレット集](docs/palettes.html)
+## 3. UI を設計する場合は Visualize で画面を選ぶ
 
-[利用ガイド](docs/USER-GUIDE.ja.md) · [インストールと更新](docs/INSTALL.md) · [構成](STRUCTURE.md) · [ステージ契約](references/stage-contract.md)
+クローンした AK の `docs/visualize.html` をブラウザで開き、キットと画面を選びます。例は **Hỗ Trợ Nhanh → Hộp thư**（サポート受信箱）です。既存のテーマを使う場合は、その旨を伝えて次に進めます。[Visualize](docs/visualize.html)
 
-[MIT ライセンス](LICENSE)
+プロジェクトのチャットで、参考画面、変更内容、希望する成果物を指定します。
+
+```text
+/ak:vibe Hỗ Trợ Nhanh の Hộp thư を参考に、絞り込み結果が0件の画面を設計してください。フィルター解除ボタンを付けてください。今回はモックアップのみです。
+```
+
+## 4. 結果を確認する
+
+設計では画像を確認し、修正点を伝え、採用する版を承認します。実装も必要ならビルドを依頼して計画を承認し、引き渡し時に差分と実際のアプリの検証結果を確認します。[Vibe の流れ](docs/vibe.html) · [利用ガイド](docs/USER-GUIDE.ja.md)
+
+[コマンド一覧](docs/catalog.html) · [ベンチマーク](docs/pilot/README.md) · [リポジトリ構成](STRUCTURE.md) · [MIT ライセンス](LICENSE)

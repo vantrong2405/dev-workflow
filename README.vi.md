@@ -4,49 +4,42 @@
 
 [English](README.md) · **Tiếng Việt** · [日本語](README.ja.md)
 
-Dùng một workflow cho nhiều dự án. Giao việc cho `ak`, agent sẽ hiểu yêu cầu, sửa,
-kiểm chứng và bàn giao. Khi gặp repo mới, agent đọc phần cần thiết và hỏi bạn muốn nó
-làm việc thế nào. Các task sau dùng lại cùng một form dự án.
+AK giúp bạn giao việc cho coding agent và nhận lại thay đổi kèm bằng chứng kiểm tra. Dùng `/ak` cho công việc hằng ngày hoặc `/ak:vibe` khi cần thiết kế giao diện.
 
-**[Xem demo và cách cài đặt ak](docs/catalog.html)**
+## 1. Cài AK
 
-Dùng `/ak --quick` cho thay đổi nhỏ có phép kiểm tra cụ thể, `--standard` cho ticket cần worklog, hoặc `--strict` để áp dụng đầy đủ gate và reviewer độc lập. P0 và chuẩn bị release luôn dùng Strict. [Benchmark 10 task](docs/pilot/README.md)
-
-## Bắt đầu
+Chuẩn bị Git, Bash và Python 3. Với Codex, chạy trong terminal:
 
 ```bash
-git clone https://github.com/vantrong2405/dev-workflow.git ak
+git clone --branch develop https://github.com/vantrong2405/dev-workflow.git ak
 cd ak
 bash install.sh --codex
 ```
 
-Chọn cờ cho host bạn dùng. Có `--claude`, `--cursor`, `--codex` và `--agy`.
-Mở repo sản phẩm rồi gõ `/ak` kèm việc cần làm hoặc chọn skill start của ak nếu
-host có danh sách skill.
+Nếu dùng Claude Code, Cursor hoặc Antigravity, thay `--codex` bằng `--claude`, `--cursor` hoặc `--agy`. Giữ thư mục `ak` ở vị trí đã cài vì bản cài toàn cục dùng liên kết tới đó. [Cách cài khác và cập nhật](docs/INSTALL.md)
+
+## 2. Mở dự án và giao việc
+
+Mở **repo sản phẩm** trong agent và bắt đầu phiên mới. Nhập yêu cầu trong chat. Nếu host dùng danh sách skill, chọn `start` của AK rồi nhập phần mô tả.
 
 ```text
-/ak Sửa export CSV để giữ lại bộ lọc đang chọn
-/ak TICKET-123 https://tracker.example/TICKET-123
-/ak TICKET-123 Chuẩn bị phát hành --ship
-/ak:vibe Thêm màn quản lý đơn hàng cho nhân viên hỗ trợ
+/ak Sửa export CSV để giữ bộ lọc đang chọn. Kiểm tra bằng một ví dụ có bộ lọc.
 ```
 
-## Một luồng hằng ngày
+AK tự chọn mức kiểm tra. Dùng `--quick` cho sửa nhỏ, `--standard` khi cần worklog hoặc `--strict` khi cần kiểm tra chặt và reviewer độc lập. Task P0 và chuẩn bị phát hành dùng Strict.
 
-- **Task đầu tiên.** Agent đọc repo, điền form và hỏi về quy ước. Bạn có thể kể một
-  task thường làm bằng lời bình thường. Duyệt các rule agent tóm lại hoặc bỏ qua
-  phần hỏi để tiếp tục task.
-- **Task sau.** Agent lấy mục liên quan từ form và chỉ đọc code cần cho việc đang làm.
-  Nó hỏi khi cần quyết định có ảnh hưởng hoặc cần bạn duyệt.
-- **Bàn giao.** Bạn nhận tóm tắt thay đổi và bằng chứng kiểm tra. Dùng `--ship` khi
-  muốn chuẩn bị phát hành và audit nếu áp dụng. Push, merge và deploy cần quyền rõ ràng.
+## 3. Nếu làm UI, chọn mẫu trong Visualize
 
-Các lệnh riêng vẫn có sẵn khi cần, ví dụ `/ak:learning` để cập nhật một mục và
-`/ak:status` để xem tiến độ. Checker và worklog dùng được cho thao tác thủ công và CI.
+Mở `docs/visualize.html` trong trình duyệt từ thư mục AK vừa clone. Chọn một bộ giao diện rồi bấm vào màn hình cần tham khảo. Ví dụ, chọn **Hỗ Trợ Nhanh → Hộp thư**. Nếu dự án đã có giao diện, có thể yêu cầu giữ theme hiện tại và bỏ qua việc chọn mẫu. [Visualize](docs/visualize.html)
 
-Dùng `/ak:vibe` để bàn giao thiết kế, sửa tính năng hoặc làm app mới. Agent dùng lại theme, mock phần cần quyết định và phản biện plan trước build. Nếu đổi dữ liệu, chốt schema và contract trong plan. Chỉ dựng POC khi còn giả thuyết cần thử.
-[Quy ước Vibe](references/vibe.md) · [Kho bộ màu](docs/palettes.html)
+Trở lại chat của dự án. Nêu màn tham khảo, thay đổi cần thấy và đầu ra mong muốn:
 
-[Hướng dẫn sử dụng](docs/USER-GUIDE.vi.md) · [Cài đặt và cập nhật](docs/INSTALL.md) · [Cấu trúc repo](STRUCTURE.md) · [Hợp đồng các stage](references/stage-contract.md)
+```text
+/ak:vibe Dùng màn Hộp thư của bộ Hỗ Trợ Nhanh. Thiết kế trạng thái khi bộ lọc không có ticket, có nút Xóa bộ lọc. Chỉ cần mockup.
+```
 
-[Giấy phép MIT](LICENSE)
+## 4. Duyệt và nhận kết quả
+
+Với task thiết kế, xem mockup và phản hồi cụ thể, ví dụ “Giữ bố cục, đổi nút thành Xóa tất cả bộ lọc”. Khi đúng ý, xác nhận phiên bản ảnh. Nếu muốn triển khai, yêu cầu build và duyệt kế hoạch; khi bàn giao, xem diff và kết quả kiểm tra trên app. [Luồng Vibe](docs/vibe.html) · [Hướng dẫn dùng AK](docs/USER-GUIDE.vi.md)
+
+[Catalog lệnh](docs/catalog.html) · [Benchmark 10 task](docs/pilot/README.md) · [Cấu trúc repo](STRUCTURE.md) · [Giấy phép MIT](LICENSE)
