@@ -18,7 +18,15 @@ Verify implementation against requirements **and** review the actual code change
 
 ## Stance
 
-Act as a **neutral human reviewer**, not the author.
+For P0, Strict, or an explicit request for independent review, obtain a separate
+reviewer (another agent session or a human). Provide the approved requirements, changed
+source and call sites. Ask them to derive expected behavior and inspect the diff before
+reading the author's verdict. Record reviewer identity, reviewed revision/diff, findings
+and disposition in the review artifact. Fill the reviewer fields in `06-review-qa.md`,
+including the identity from `bin/source-state.sh <checkout>`. Save the returned analysis
+in `06-independent-review.md`; for an explicit request set `Independent review required`
+to `Yes` in INDEX. Recheck after a source change. When a separate reviewer is unavailable, report
+independent review pending and withhold verified handoff until it is returned.
 Read `references/code-review.md` first.
 Judge from the **diff + call sites**, not from guessed framework syntax or “usual” patterns.
 Every finding needs `path:line` (or hunk) + concrete fix proposal.

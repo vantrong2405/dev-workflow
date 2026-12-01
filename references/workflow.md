@@ -1,6 +1,6 @@
 # Task workflow
 
-Start or resume with `/ak <task>`. The four phases are **Understand → Implement → Verify →
+Start or resume with `/ak <task>`. Quick delivery follows the short path in the start skill. For Standard and Strict the four phases are **Understand → Implement → Verify →
 Hand off**. Named commands are available for manual use and recovery. Stage requirements and
 ownership live in `stage-contract.md`.
 

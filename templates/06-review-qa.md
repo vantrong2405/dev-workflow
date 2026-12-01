@@ -3,6 +3,14 @@
 - **Touches UI?** ☐ Yes ☐ No (copy from `02-spec`)
 - **Diff basis:** [base…HEAD / PR url / commit range]
 
+For a separate review, save the reviewer's returned analysis in
+`06-independent-review.md`. Record each finding and disposition below.
+
+- **Reviewer kind:** [agent or human]
+- **Reviewer identity:** [agent session ID or human reviewer]
+- **Reviewed checkout:** [absolute path]
+- **Reviewed source:** [output of bin/source-state.sh for the reviewed checkout]
+
 ## Code review stance
 
 - [ ] Diff opened (not memory / not “framework usually…”)

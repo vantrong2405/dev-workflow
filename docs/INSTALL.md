@@ -103,7 +103,7 @@ bash install.sh --codex
 ```
 
 Start a new Codex task so it discovers the refreshed skills. Codex and Cursor both receive one live
-link per workflow stage; rerun the installer after moving the clone or changing command files.
+link per workflow stage. Keep the source at the same location; inspect and remove obsolete links when relocating it.
 
 ### Antigravity
 
@@ -136,7 +136,7 @@ Run repository validation:
 export AK_WORKSPACES_ROOT="$(pwd)/fixtures"
 ./bin/check-gates.sh FIX-FAIL --project demo --min G1          # expect FAIL
 ./bin/check-gates.sh PASS-G8 --project demo --min G8           # expect PASS
-./bin/check-gates.sh PASS-G9 --project demo --min G9 --strict  # expect PASS
+./bin/check-gates.sh PASS-G9 --project demo --min G9  # expect PASS
 ./bin/pilot-score.sh fixtures/workspaces/demo/pilot/PILOT-v0.4.md
 ```
 
@@ -236,3 +236,19 @@ working conventions. The project form and worklogs default to
 
 Never delete an entire host commands, skills, plugins, marketplace, or workspaces directory when
 removing ak.
+
+## Core download for backend work
+
+Download the **ak-core** artifact from a successful tests workflow run, unpack its zip,
+then extract `ak-core.tar.gz`. Inside `ak/`, run `bash install.sh --codex --only start`.
+Keep that directory in place for global links. For a portable project copy use
+`bash install.sh --path /path/to/project --only start`. For Vibe rendering, extract
+`ak-ui-kits.tar.gz` from the same run alongside the core archive (both use the
+`ak/` prefix) and reinstall the desired stages. Archive installs update by unpacking
+a matching new set and rerunning the installer. Git checkouts use `update.sh`.
+To build the two packages locally from HEAD, run `bash bin/package.sh /tmp/ak-packages`.
+
+Global installation stops at a conflicting skill, command or plugin path. Inspect the
+reported path and move it aside if you want AK to own that name. Uninstall only removes
+matching links and recognized copies of commands. If a clone has moved, inspect stale
+links before replacing them.

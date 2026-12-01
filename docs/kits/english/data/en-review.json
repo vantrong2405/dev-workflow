@@ -12,6 +12,7 @@
       "children": [
         {
           "block": "li-quiz",
+          "mascot": "be-mascot/be-vui.png",
           "title": "Gọi đồ uống mang đi",
           "prompt": "Chọn cụm từ để hoàn tất câu gọi món.",
           "sentence": "Could I have a coffee ___, please?",

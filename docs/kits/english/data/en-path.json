@@ -40,6 +40,7 @@
     },
     {
       "block": "li-week",
+      "mascot": "be-mascot/be-lo-trinh.png",
       "title": "Nhịp học tuần này",
       "description": "Bạn đã luyện tập 3 ngày. Dành 8 phút hôm nay để nối lại chuỗi.",
       "days": [

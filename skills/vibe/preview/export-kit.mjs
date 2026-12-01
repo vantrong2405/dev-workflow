@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
+import { hasAdminPages, writeAdminPages } from './admin-pages.mjs';
 import { build as viteBuild, createServer } from 'vite';
 import { mockupSchema } from './config.mjs';
 import { annotate } from './kit-annotate.mjs';
@@ -207,7 +208,7 @@ async function exportKit(inputPath, outputPath, previewPath, { browser, url, bui
     const title = config.workspace?.navigation?.[0] ? config.screens[0].data.app : 'Kit';
     const dense = config.workspace?.style === 'dense';
     const lookSelect = dense ? `<label>Phong cách <select data-kit="look">${Object.entries(looks).map(([name, value]) => `<option value="${name}"${name === (config.workspace?.look ?? 'classic') ? ' selected' : ''}>${value.title}</option>`).join('')}</select></label>` : '';
-    const toolbar = `<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><label>Theme <select data-kit="theme">${themes.map(name => `<option value="${name}"${name === config.theme ? ' selected' : ''}>${escapeHtml(themeMeta[name].title ?? name)}</option>`).join('')}</select></label>${lookSelect}<button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>`;
+    const toolbar = `<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a>${hasAdminPages(inputPath) ? '<a href="login.html">Quản trị</a>' : ''}<label>Theme <select data-kit="theme">${themes.map(name => `<option value="${name}"${name === config.theme ? ' selected' : ''}>${escapeHtml(themeMeta[name].title ?? name)}</option>`).join('')}</select></label>${lookSelect}<button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>`;
     await mkdir(join(out, 'data'), { recursive: true });
     for (const { screen, body, data, sprite } of pages) {
       if (data) await writeFile(join(out, 'data', `${screen.id}.json`), `${JSON.stringify(data, null, 2)}\n`);
@@ -271,6 +272,7 @@ fit(); addEventListener('resize', fit);
 </html>
 `);
     await writeFile(join(out, 'screens.json'), `${JSON.stringify({ theme: config.theme, mode, font, shell: config.workspace?.shell, style: config.workspace?.style, screens: config.screens.map(({ id, label, acceptance, currentNavigation }) => ({ id, label, acceptance, currentNavigation, file: `${id}.html` })) }, null, 2)}\n`);
+    await writeAdminPages(inputPath, out, config);
     console.log(join(out, 'index.html'));
   } catch (error) {
     await rm(out, { recursive: true, force: true });

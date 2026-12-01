@@ -1,5 +1,7 @@
 # Vibe design decisions
 
+For an existing look, link the approved project tokens and describe only the changed state. Complete palette research only when choosing a new direction.
+
 | Item | Decision |
 |---|---|
 | Screen IDs and business flows | |

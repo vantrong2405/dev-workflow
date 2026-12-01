@@ -1,35 +1,24 @@
 ---
 name: vibe-poc
 description: >-
-  Build the proof of concept for an approved Vibe plan, database design and core. Real screens call a real
-  API that writes to the real database with fixed values and returns real rows. No business rules. Ends with
-  the user trying the app and approving it before any logic is written.
+  Test a named UX or integration hypothesis before committing to the real implementation.
 disable-model-invocation: false
 ---
 
-# Build the POC
+# Try a scoped proof of concept
 
-Use `references/vibe-fullstack.md` (What the POC is), `references/vibe-backend.md`,
-`references/vibe-frontend.md` and `templates/vibe/poc-approval.md`. The goal is the fastest working
-end-to-end slice that the user can click through.
+Before writing or resuming code, run the installed `bin/check-gates.sh <ticket> --project <slug> --min G5 --require-plan-review` and resolve stale inputs, required approvals or missing UI reproduction.
 
-1. **List the slice.** For each screen in the approved mockups, name the API calls it needs
-   (`index`, `show`, `create`, ...). Keep the contract the plan approved: routes, status codes, DTOs and
-   the error shape. Only the screens and calls in the plan are built.
-2. **Backend, per resource.** Add the DTOs, repository, service and controller (one file per layer plus a
-   line in each `index.ts`). Reads query the database. `create` ignores the body, inserts one row from fixed
-   values numbered by count (`Đơn hàng 1`, `Đơn hàng 2`), and returns that real row with `201` and
-   `Location`. Mark every fixed value or skipped rule `// POC-HARDCODE`. Add unit and e2e tests that prove
-   the contract. Add no validation beyond the DTO shape, no permissions and no side effects.
-3. **Frontend.** Service, hook, components and page per resource, from the approved mockups and shell.
-   Handle loading, error (show the problem `title` and `detail`), empty and success states. Run
-   `npm run openapi` in the backend and `npm run api:types` in the frontend so types come from the API.
-4. **Verify like a user.** Start Postgres, backend and frontend. Click the main path in a browser
-   (Playwright or the repo's runner): create twice and confirm two different real rows. Apply
-   `references/ui-verification.md` when it is required. Capture the evidence.
-5. **Hand over for approval.** Tell the user the three commands to run and what to try. Fill
-   `templates/vibe/poc-approval.md` with the flows tried, the `grep -rn POC-HARDCODE` list, the hash of
-   `openapi.json` and each marker's replacing spec scenario. Ask for a decision. Changes to screens or
-   contract return to the plan and the design record; do not edit around them here.
+Use this stage only when the reviewed plan identifies a question, a representative flow,
+who will try it and which outcome changes the decision. A design-only handoff can end at
+the mockup. An existing feature with known behavior can go directly to `vibe-live`.
 
-Stop after the decision. Business rules are written by `vibe-live`, never in this stage.
+1. Implement the smallest slice that can answer the question. A clickable UI suffices for
+   navigation; test a real API or database only when the hypothesis depends on it.
+2. Use an isolated demo environment and synthetic data; preserve required access controls.
+   Record each temporary assumption or fixed value as `POC-HARDCODE` and map it to the
+   scenario that must replace it. Keep external side effects isolated.
+3. Run the trial, capture the observed result and record the user's decision in
+   `templates/vibe/poc-approval.md`. A changed contract, scope or visual decision returns
+   to the relevant plan, approval and Redteam steps. Continue from this POC only after
+   the user approves its outcome.

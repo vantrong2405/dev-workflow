@@ -245,5 +245,23 @@ else
   ok "conflicting shorthand targets are rejected"
 fi
 
+new_home
+mkdir -p "$TEST_HOME/.codex/skills/ak-start"
+echo private >"$TEST_HOME/.codex/skills/ak-start/custom"
+if run_install --codex || [[ "$(cat "$TEST_HOME/.codex/skills/ak-start/custom")" != private ]]; then
+  bad "global installation refuses a colliding skill directory"
+else
+  ok "global installation refuses a colliding skill directory"
+fi
+
+new_home
+mkdir -p "$TEST_HOME/.cursor/commands"
+echo private >"$TEST_HOME/.cursor/commands/ak.md"
+if run_install --cursor || [[ "$(cat "$TEST_HOME/.cursor/commands/ak.md")" != private ]]; then
+  bad "global installation preserves an unowned command"
+else
+  ok "global installation preserves an unowned command"
+fi
+
 printf 'RESULT: %s passed, %s failed\n' "$PASS" "$FAIL"
 [[ "$FAIL" -eq 0 ]]

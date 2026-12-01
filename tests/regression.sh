@@ -142,9 +142,26 @@ cp "$FIXTURES/workspaces/demo/worklogs/PASS-G9/junit-PASS-G9.xml" "$current/veri
 report="$current/06b-test-evidence.md"
 sed -i.bak "s@junit-CURRENT-STATE.xml@verification/result.xml@g" "$report"
 printf '\n| Tested source | commit:%s |\n| Evidence checkout | %s |\n' "$sha" "$checkout" >>"$report"
+record_fixture_review() {
+  local worklog="$1" source="$2" revision="$3"
+  cat >>"$worklog/06-review-qa.md" <<EOF
+- **Reviewer kind:** agent
+- **Reviewer identity:** fixture-review-session
+- **Reviewed checkout:** $source
+- **Reviewed source:** commit:$revision
+EOF
+  echo "Fixture reviewer inspected the change, verified AC-01 and found no open issues." >"$worklog/06-independent-review.md"
+}
+assert_failure_output "strict G7 rejects an author-only review" 'separate reviewer' \
+  "$CHECK" CURRENT-STATE --project demo --min G7 --strict
+record_fixture_review "$current" "$checkout" "$sha"
 assert_success "strict G8 verifies current committed evidence against its checkout" \
   "$CHECK" CURRENT-STATE --project demo --min G8 --strict
+assert_success "strict G9 requires review and tests of the current release revision" \
+  "$CHECK" CURRENT-STATE --project demo --min G9 --strict
 printf 'modified\n' >"$checkout/source.txt"
+assert_failure_output "strict G7 rejects a stale independent review" 'review must match the current source' \
+  "$CHECK" CURRENT-STATE --project demo --min G7 --strict
 assert_failure_output "strict G8 rejects evidence for a modified checkout" 'tested source does not match' \
   "$CHECK" CURRENT-STATE --project demo --min G8 --strict
 local_state="$(bash "$source_state" "$checkout")"
@@ -375,6 +392,67 @@ sed -i.bak '/^| RT-01 |/d' "$review_plan"
 printf '| RT-01 | Other callers reuse submit | AC-01 and form handler | Duplicate confirmation on retry | P1 | FIXED | Plan now includes one confirmation assertion on retry. |\n' >>"$review_plan"
 assert_success "G4 accepts resolved counterexamples for the reviewed plan" \
   "$CHECK" REDTEAM --project demo --min G4
+# A selected Vibe design must still be the exact material reviewed for implementation.
+cp "$redteam/04-plan.md" "$tmp_root/pre-visual-plan"
+cp "$review_plan" "$tmp_root/pre-visual-review"
+images="$redteam/evidence/vibe/v1"
+mkdir -p "$images"
+manifest="$images/manifest.json"
+digest() { python3 -c 'import hashlib, sys; print(hashlib.sha256(open(sys.argv[1], "rb").read()).hexdigest())' "$1"; }
+printf 'renderer fixture' >"$images/dialog.png"
+image_sha="$(digest "$images/dialog.png")"
+printf '{"version":1,"screens":[{"file":"dialog.png","sha256":"%s"}],"sheet":{"file":"dialog.png","sha256":"%s"}}\n' "$image_sha" "$image_sha" >"$manifest"
+cat >>"$redteam/04-plan.md" <<EOF
+## Vibe implementation mapping
+- **Vibe mockup manifest:** evidence/vibe/v1/manifest.json
+- **Vibe mockup SHA-256:** $(digest "$manifest")
+- **Vibe mockup direction:** none
+- **Vibe schema draft:** none
+- **Vibe schema SHA-256:** none
+EOF
+rebind_review() {
+  local state
+  state="$(bash "$ROOT/bin/plan-review-state.sh" "$redteam")" || return 1
+  sed -i.bak "s/^| Plan review state |.*$/| Plan review state | $state |/" "$review_plan"
+}
+rebind_review
+assert_success "G4 accepts the reviewed Vibe visual files" "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+printf 'changed' >>"$images/dialog.png"
+assert_failure_output "G4 detects image replacement with an unchanged manifest" 'SHA-256 differs.*dialog.png' "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+printf 'renderer fixture' >"$images/dialog.png"
+printf ' ' >>"$manifest"
+assert_failure_output "G4 detects manifest replacement at the same path" 'SHA-256 differs.*manifest.json' "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+cp "$tmp_root/pre-visual-plan" "$redteam/04-plan.md"
+printf '\n## Vibe implementation mapping\n' >>"$redteam/04-plan.md"
+legacy_state="$(bash "$ROOT/bin/plan-review-state.sh" --historical "$redteam")"
+sed -i.bak "s/^| Plan review state |.*$/| Plan review state | $legacy_state |/" "$review_plan"
+assert_success "read-only check recognizes historical Vibe plan state" "$CHECK" REDTEAM --project demo --min G4
+assert_failure_output "resuming legacy Vibe build needs visual binding" 'expected one Vibe' "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+assert_failure "active legacy Vibe plan needs explicit visual inputs" bash "$ROOT/bin/plan-review-state.sh" "$redteam"
+cat >>"$redteam/04-plan.md" <<EOF
+- **Vibe mockup manifest:** none
+- **Vibe mockup SHA-256:** none
+- **Vibe mockup direction:** none
+- **Vibe mockup rationale:** Background job retry, no changed screen
+- **Vibe schema draft:** none
+- **Vibe schema SHA-256:** none
+EOF
+rebind_review
+assert_success "G4 accepts a reviewed backend-only Vibe plan" "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+sed -i.bak 's/Background job retry, no changed screen/[decision placeholder]/' "$redteam/04-plan.md"
+assert_failure_output "template rationale cannot justify skipping Vibe mockups" 'rationale placeholder' "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+sed -i.bak 's/\[decision placeholder\]/Audit log storage, no changed screen/' "$redteam/04-plan.md"
+sed -i.bak '/^- \*\*Vibe schema /d' "$redteam/04-plan.md"
+assert_failure_output "active Vibe plan must declare its schema scope" 'expected one Vibe schema draft' "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+printf 'create table audit_log;' >"$redteam/schema.sql"
+printf '\n- **Vibe schema draft:** schema.sql\n- **Vibe schema SHA-256:** %s\n' "$(digest "$redteam/schema.sql")" >>"$redteam/04-plan.md"
+rebind_review
+assert_success "schema-only Vibe plan binds its draft without a mockup" "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+printf 'changed draft' >>"$redteam/schema.sql"
+assert_failure_output "G4 detects stale Vibe schema before build" 'SHA-256 differs.*schema.sql' "$CHECK" REDTEAM --project demo --min G4 --require-plan-review
+cp "$tmp_root/pre-visual-plan" "$redteam/04-plan.md"
+cp "$tmp_root/pre-visual-review" "$review_plan"
+
 printf '\nCheck the revised retry case.\n' >>"$redteam/04-plan.md"
 assert_failure_output "G4 rejects an older review after the plan changes" 'G4 FAIL:.*does not match the current plan' \
   "$CHECK" REDTEAM --project demo --min G5 --require-plan-review
@@ -524,6 +602,12 @@ for pattern, repl in fills.items():
 open(dst, 'w').write(text)
 PY
 
+template_log="$tmp_root/workspaces/demo/worklogs/TEMPLATE-CONFORMANCE"
+template_checkout="$tmp_root/template-checkout"
+git clone -q "$checkout" "$template_checkout"
+template_sha="$(git -C "$template_checkout" rev-parse HEAD)"
+sed -i.bak "s/abcdef1234567890/$template_sha/g" "$template_log/06b-test-evidence.md"
+record_fixture_review "$template_log" "$template_checkout" "$template_sha"
 assert_success "template-conformance: 06b-test-evidence.md's own shape reaches G8 PASS" \
   "$CHECK" TEMPLATE-CONFORMANCE --project demo --min G8 --strict
 
@@ -535,6 +619,29 @@ if grep -q 'case.*Bug\|Bug)' "$ROOT/references/clarify-check.md" &&
 else
   bad "clarify-check dispatches all four ticket types"
 fi
+
+rails="$tmp_root/my-rails-app"
+mkdir -p "$rails/config" "$rails/bin"
+touch "$rails/config/application.rb" "$rails/bin/rubocop"
+printf 'gem "rspec-rails"\n' >"$rails/Gemfile"
+printf 'GEM\n  specs:\n    brakeman (6.2.0)\n' >"$rails/Gemfile.lock"
+commands="$(python3 "$ROOT/bin/lib/rails-checks.py" "$rails")"
+if [[ "$commands" == $'bundle exec rspec\nbin/rubocop\nbundle exec brakeman' ]] &&
+   [[ -z "$(python3 "$ROOT/bin/lib/rails-checks.py" "$tmp_root")" ]]; then
+  ok "Rails discovery detects declared, locked and binstub tools at the module root"
+else
+  bad "Rails discovery detects declared, locked and binstub tools at the module root"
+fi
+
+paired="$tmp_root/cost.csv"
+cp "$ROOT/templates/paired-pilot.csv" "$paired"
+echo "one,$sha,baseline,25,120,1,2,1,baseline.log" >>"$paired"
+assert_failure "paired pilot rejects an incomplete comparison" "$ROOT/bin/pilot-score.sh" --compare "$paired"
+echo "one,$sha,ak,30,90,0,1,0,ak.log" >>"$paired"
+assert_output "paired pilot computes actual token delta" '^tokens,120,90,-30$' \
+  "$ROOT/bin/pilot-score.sh" --compare "$paired"
+echo "one,$sha,ak,30,90,0,1,0,another.log" >>"$paired"
+assert_failure "paired pilot rejects duplicate observations" "$ROOT/bin/pilot-score.sh" --compare "$paired"
 
 printf 'RESULT: %s passed, %s failed\n' "$PASS" "$FAIL"
 [[ "$FAIL" -eq 0 ]]

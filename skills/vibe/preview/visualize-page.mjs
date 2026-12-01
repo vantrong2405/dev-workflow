@@ -59,6 +59,7 @@ const section = name => {
           <p>${esc(blurb)}</p>
           <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs ${esc(name)} ./site --theme fin-violet --look soft</code></p>
         </div>
+        <a class="vz-button" href="kits/${esc(name)}/login.html" target="_blank" rel="noopener">Đăng nhập quản trị ↗</a>
         <a class="vz-button" href="kits/${esc(name)}/index.html" target="_blank" rel="noopener">Xem cả ${data.screens.length} màn, đổi màu live ↗</a>
       </div>
       <div class="vz-grid">${data.screens.map((screen, index) => `

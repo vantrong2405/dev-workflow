@@ -15,6 +15,8 @@ Apply `references/skill-quality.md`; filenames and logs count only when tied to 
 Use the project locale from `references/locale.md`.
 
 1. Resolve checks from the plan, acceptance criteria, and relevant project form entries.
+   For a Rails app missing command entries, run the Rails discovery step in
+   `references/project-form.md` from its module root. Prefer existing CI wrappers.
    If P0/P1 review findings are still open, route to `:fix`.
 2. Review the shared ledger in `06b-test-evidence.md`. Follow
    `references/execution-evidence.md` to reuse runs only when they still prove the current

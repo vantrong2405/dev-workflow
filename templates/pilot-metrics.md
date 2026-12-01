@@ -4,6 +4,8 @@ Store at: `workspaces/<slug>/pilot/PILOT-v0.4.md`
 Score with: `./bin/pilot-score.sh workspaces/<slug>/pilot/PILOT-v0.4.md`  
 Success bar: miss-spec / reopen / escape each ≤ 50% of baseline; gate_blocks ≥ 1.
 
+For paired time, token and rework measurements on the same ten tasks, follow `references/pilot.md` and use `templates/paired-pilot.csv`.
+
 ## Setup
 
 1. Baseline = last 10 tickets before workflow.

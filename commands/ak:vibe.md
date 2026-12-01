@@ -4,5 +4,4 @@ argument-hint: "<rough feature request or existing Vibe task ID>"
 arguments: [input]
 ---
 
-Invoke `skills/vibe` with the user's input. Keep discovery, business diagram, mockup review,
-plan challenge and delivery in the same conversation. Resume the same task on replies.
+Invoke `skills/vibe` with the user's input. Choose design handoff, existing feature or new app. Carry applicable discovery, visual decisions, plan review and delivery in the same worklog. Resume the same task on replies.

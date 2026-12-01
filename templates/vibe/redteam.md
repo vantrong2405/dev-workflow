@@ -1,12 +1,7 @@
-## Vibe challenges
+## Vibe review prompts
 
-| Area | Flow / acceptance ID | Concrete counterexample and impact | Severity | Evidence or required plan revision | Status |
-|---|---|---|---|---|---|
-| Business rule or permission | | | | | OPEN / CLEARED / FIXED |
-| State change, retry or downstream effect | | | | | OPEN / CLEARED / FIXED |
-| Diagram, controls and approved mockup | | | | | OPEN / CLEARED / FIXED |
-| Design source, color roles or viewport behavior | | | | | OPEN / CLEARED / FIXED |
-| Test assertion and missed branch | | | | | OPEN / CLEARED / FIXED |
-
-Remove inapplicable example rows. Record supported findings in the standard review table
-for the gate checker and cite the flow and mockup revision challenged.
+Record findings and resolutions once in the standard Counterexamples table.
+Which AC can fail despite a correct image? Check role, retry, side effects,
+retained form state and error contracts where applicable. Does the selected
+manifest match the approved revision? Which assertion proves the behavior on
+the real app? For a POC, what decision would justify changing the plan?

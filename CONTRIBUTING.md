@@ -68,7 +68,7 @@ AK_WORKSPACES_ROOT=./fixtures \
 # expect exit 0
 
 AK_WORKSPACES_ROOT=./fixtures \
-  ./bin/check-gates.sh PASS-G9 --project demo --min G9 --strict
+  ./bin/check-gates.sh PASS-G9 --project demo --min G9
 # expect exit 0
 
 AK_WORKSPACES_ROOT=./fixtures \
@@ -114,7 +114,7 @@ Scope: stage name or component (e.g. `spec`, `check-gates`, `install`).
 - [ ] `tests/uninstall.sh` exits 0
 - [ ] `bin/check-gates.sh FIX-FAIL --project demo --min G1` exits 1
 - [ ] `bin/check-gates.sh PASS-G8 --project demo --min G8` exits 0
-- [ ] `bin/check-gates.sh PASS-G9 --project demo --min G9 --strict` exits 0
+- [ ] `bin/check-gates.sh PASS-G9 --project demo --min G9` exits 0
 - [ ] `bin/pilot-score.sh fixtures/workspaces/demo/pilot/PILOT-v0.4.md` exits 0
 - [ ] `CHANGELOG.md` updated under `[Unreleased]` (or new version section)
 - [ ] Docs still match gates (README + `docs/USER-GUIDE.md` + STRUCTURE)

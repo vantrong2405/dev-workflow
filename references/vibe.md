@@ -6,10 +6,12 @@ fingerprints in the worklog so an approval refers to a specific set of images.
 For lasting business behavior, read [Vibe business specifications](vibe-specs.md). Use the
 change's checklist for progress and the linked worklog for review and test evidence.
 
-For features with a backend and a database, the stages after plan approval (database design, core, POC,
-live logic) are in [Vibe fullstack flow](vibe-fullstack.md).
+For features with a backend and a database, schema planning, infrastructure setup and the optional trial are in [Vibe fullstack flow](vibe-fullstack.md).
 
 ## Files in the worklog
+
+Use the rows applicable to the requested deliverable. A design handoff can end with the
+selected visuals, pending behavior checks and the user’s decision.
 
 | Artifact | Source template | Convention |
 |---|---|---|
@@ -29,7 +31,7 @@ which behavior, scope or test would change. Routine defaults such as a dialog ve
 belong to the agent and can be revised after the user sees the preview. Keep project-wide
 rules in the existing project form and task decisions in this worklog.
 
-Use `diagram-design` for the actual business flow. Keep the happy path easy to follow and
+For a simple linear rule, record condition and outcome against its AC. Use `diagram-design` when material branches change actors, permissions, states or side effects, and for required UI reproduction diagrams. Keep the happy path easy to follow and
 show meaningful branches for permission, state, failure or retry when applicable. A node
 identifies a business action or outcome. Put each branch's condition on its connector. Carry
 the same IDs into the implementation and test mapping. Show the diagram alongside the draft
@@ -46,8 +48,7 @@ split on ` / `. On a phone the sidebar becomes a sheet.
 
 ## Kits
 
-For common domains start from a complete kit instead of the four templates below: `shop` and `expense`
-today, as real HTML pages built from framework-neutral blocks. See [Mockup kits](vibe-kits.md).
+When several screens need a common domain layout, consult the matching kit as real HTML pages built from framework-neutral blocks. See [Mockup kits](vibe-kits.md).
 
 ## Mockup catalog
 
@@ -108,14 +109,12 @@ feedback against the current revision and confirm which revision was accepted be
 
 ## Stitch and Redteam
 
-After explicit approval, use the configured Stitch integration to import the approved PNGs
-and request the agreed visual refinements. Retain the original local image manifest and
-record uploaded and returned screen references. If the integration is unavailable, keep the
-approved local images and report the missing setup. Continue without Stitch only if the user
-chooses to use the approved local images for implementation.
+Use Stitch only when external refinement or handoff was requested and the user explicitly
+authorized the approved synthetic PNGs for upload. Keep local delivery available. If Stitch
+is required for the requested deliverable but unavailable, identify that specific blocker.
+Record returned revisions and review any material changes.
 
-Use `:plan` and `:redteam` with the same spec and worklog. Link the relevant flow and image
-manifest from the plan. A change to a business rule, acceptance case or approved design that
+Use `:plan` and `:redteam` with the same spec and worklog. Link the relevant flow and pin visual inputs using the fields in `templates/vibe/plan.md`. For a previously reviewed legacy Vibe mapping, add these fields and rerun Redteam before resuming build. A change to a business rule, acceptance case or approved design that
 affects implementation requires a revised plan and fresh review before building. Apply
 `references/ui-verification.md` to evidence from the running feature. A mockup approval records
 design intent. Approve a runtime golden baseline separately when the project requires one.

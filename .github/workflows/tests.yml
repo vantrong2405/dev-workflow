@@ -46,3 +46,34 @@ jobs:
           persist-credentials: false
       - name: update.sh acceptance tests
         run: bash tests/update.sh
+
+  packages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package core and optional UI resources
+        run: bash bin/package.sh "$RUNNER_TEMP/packages"
+      - name: Verify backend-only installation and optional renderer
+        run: |
+          mkdir "$RUNNER_TEMP/unpacked"
+          cd "$RUNNER_TEMP/unpacked"
+          tar -xzf "$RUNNER_TEMP/packages/ak-core.tar.gz"
+          test ! -e ak/docs/kits
+          test ! -e ak/docs/vibe-previews
+          test ! -e ak/skills/vibe/preview
+          bash ak/install.sh --path "$RUNNER_TEMP/app" --only start
+          AK_PLUGIN="$RUNNER_TEMP/app/.claude" AK_WORKSPACES_ROOT="$PWD/ak/fixtures" \
+            "$RUNNER_TEMP/app/.claude/bin/check-gates.sh" PASS-G8 --project demo --min G8
+          tar -xzf "$RUNNER_TEMP/packages/ak-ui-kits.tar.gz"
+          test -f ak/skills/vibe/preview/render.mjs
+          test -f ak/docs/kits/bank/bank-home.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ak-core
+          path: ${{ runner.temp }}/packages/ak-core.tar.gz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ak-ui-kits
+          path: ${{ runner.temp }}/packages/ak-ui-kits.tar.gz

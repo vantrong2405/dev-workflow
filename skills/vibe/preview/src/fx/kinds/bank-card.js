@@ -79,12 +79,12 @@ export default {
         // config.centered: card centered and filling a small card scene (fx-panel), not offset beside hero copy.
         if (config.centered) { stack.position.set(0, -.05, 0); stack.scale.setScalar(.88 * Math.min(1, w / h / 1.6)); return; }
         const wide = w > 720;
-        stack.position.set(wide ? clamp(w / h, 1.3, 2.8) * .94 : 0, wide ? .12 : .88, 0);
+        stack.position.set(wide ? clamp(w / h, 1.3, 2.8) * -.98 : 0, wide ? .12 : .88, 0);
         stack.scale.setScalar(wide ? 1 : Math.min(.7, w / h * .83));
       },
       update(t, _dt, { pointer }) {
-        card.rotation.set(.12 + Math.cos(t * .7) * .13 - pointer.y * .12, -.24 + Math.sin(t * .8) * .2 + pointer.x * .15, -.15);
-        card.position.y = Math.sin(t * .85) * .16;
+        card.rotation.set(.05 - pointer.y * .025, -.16 + pointer.x * .035, 0);
+        card.position.y = Math.sin(t * .45) * .045;
         sweep.rotation.z = 1.4 + t * .12;
       },
       onTheme(next) {

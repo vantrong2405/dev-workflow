@@ -4,6 +4,7 @@ set -euo pipefail
 
 PLUGIN_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$PLUGIN_DIR/bin/lib/stages.sh"
+source "$PLUGIN_DIR/bin/lib/install-ownership.sh"
 START_STAGES=(decompose learning spec clarify flow-diagram confirm plan redteam build review fix test check ship audit)
 STAGES=("${ALL_STAGES[@]}")
 VENDORED_SKILLS=(grilling tdd)
@@ -168,7 +169,7 @@ if [[ -z "$INSTALL_PATH" && ( "$TARGET_HOST" == "antigravity" || "$TARGET_HOST" 
 fi
 
 prepare_source() {
-  local s local_dest
+  local s local_dest entry
   for _bin in check-gates.sh check-workspace.sh clean-worklog.sh pilot-score.sh source-state.sh plan-review-state.sh vibe-specs.sh; do
     if [[ -f "$PLUGIN_DIR/bin/$_bin" ]]; then
       chmod +x "$PLUGIN_DIR/bin/$_bin"
@@ -179,26 +180,23 @@ prepare_source() {
     local_dest="$PLUGIN_DIR/skills/$s"
     [[ -d "$local_dest" ]] || { echo "ERROR: missing skill directory $local_dest" >&2; exit 1; }
     [[ -f "$local_dest/SKILL.md" ]] || { echo "ERROR: missing $local_dest/SKILL.md" >&2; exit 1; }
-    rm -rf "$local_dest/references" "$local_dest/templates"
-    ln -sfn ../../references "$local_dest/references"
-    ln -sfn ../../templates "$local_dest/templates"
+    for entry in references templates; do
+      ensure_link "$local_dest/$entry" "../../$entry"
+    done
   done
 }
 
 install_stage_links() {
   local dest_root="$1" label="$2" s src dest
   mkdir -p "$dest_root"
-  # Remove every possible stage link first (both current names and the pre-rebrand
-  # dev-workflow-* names) so a stage deselected via --only, or a leftover from the
-  # old plugin name, doesn't linger as an orphaned symlink.
   for s in "${ALL_STAGES[@]}"; do
-    rm -rf "$dest_root/ak-$s" "$dest_root/dev-workflow-$s"
-  done
-  rm -rf "$dest_root/ak-qa" "$dest_root/dev-workflow-qa" "$dest_root/dev-workflow"
-  for s in "${STAGES[@]}"; do
-    src="$PLUGIN_DIR/skills/$s"
     dest="$dest_root/ak-$s"
-    ln -sfn "$src" "$dest"
+    src="$PLUGIN_DIR/skills/$s"
+    if ! stage_selected "$s"; then
+      remove_link "$dest" "$src"
+      continue
+    fi
+    ensure_link "$dest" "$src"
     echo "  [$label] ak-$s -> $src"
   done
 }
@@ -212,17 +210,9 @@ stage_selected() {
 }
 
 install_colon_commands() {
-  local dest="$1" label="$2" src f base stage
+  local dest="$1" label="$2" src base stage
   mkdir -p "$dest"
   shopt -s nullglob
-  # Clear every possible command file first — both current names and pre-rebrand
-  # dev-workflow names — so a stage deselected via --only, or a leftover from the
-  # old plugin name, doesn't linger once this runs.
-  for f in "$dest"/ak.md "$dest"/ak:*.md "$dest"/ak-*.md \
-           "$dest"/dev-workflow.md "$dest"/dev-workflow:*.md "$dest"/dev-workflow-*.md; do
-    [[ -e "$f" ]] || continue
-    rm -f "$f"
-  done
   for src in "$PLUGIN_DIR"/commands/ak.md "$PLUGIN_DIR"/commands/ak:*.md; do
     [[ -f "$src" ]] || continue
     base="$(basename "$src")"
@@ -231,8 +221,19 @@ install_colon_commands() {
     else
       stage="${base#ak:}"; stage="${stage%.md}"
     fi
-    stage_selected "$stage" || continue
-    cp "$src" "$dest/$base"
+    if ! stage_selected "$stage"; then
+      remove_command "$dest/$base" "$src"
+      continue
+    fi
+    if [[ -e "$dest/$base" || -L "$dest/$base" ]]; then
+      owned_command "$dest/$base" "$src" || collision "$dest/$base"
+      rm -f "$dest/$base"
+    fi
+    if [[ -n "$INSTALL_PATH" ]]; then
+      cp "$src" "$dest/$base"
+    else
+      ensure_link "$dest/$base" "$src"
+    fi
     echo "  [$label] $base"
   done
   shopt -u nullglob
@@ -263,10 +264,11 @@ install_vendored_skills_if_missing() {
 
 install_claude() {
   echo "==> Claude Code"
+  remove_link "$HOME/.claude/skills/dev-workflow-plugin" "$PLUGIN_DIR"
+  remove_link "$HOME/.claude/plugins/dev-workflow" "$PLUGIN_DIR"
   mkdir -p "$HOME/.claude/skills" "$HOME/.claude/plugins" "$HOME/.claude/commands"
-  rm -rf "$HOME/.claude/skills/dev-workflow-plugin" "$HOME/.claude/plugins/dev-workflow"
-  ln -sfn "$PLUGIN_DIR" "$HOME/.claude/skills/ak-plugin"
-  ln -sfn "$PLUGIN_DIR" "$HOME/.claude/plugins/ak"
+  ensure_link "$HOME/.claude/skills/ak-plugin" "$PLUGIN_DIR"
+  ensure_link "$HOME/.claude/plugins/ak" "$PLUGIN_DIR"
   install_colon_commands "$HOME/.claude/commands" "claude-command"
   if [[ -n "$PROJECT_CLAUDE_CMDS" ]]; then
     install_colon_commands "$PROJECT_CLAUDE_CMDS" "project-claude-command"
@@ -277,9 +279,9 @@ install_claude() {
 
 install_cursor() {
   echo "==> Cursor"
+  remove_legacy_stage_links "$HOME/.cursor/skills"
   mkdir -p "$HOME/.cursor/commands" "$HOME/.cursor/skills"
   install_colon_commands "$HOME/.cursor/commands" "cursor-command"
-  rm -rf "$HOME/.cursor/skills/ak" "$HOME/.cursor/skills/dev-workflow"
   install_stage_links "$HOME/.cursor/skills" "cursor-skill"
   install_vendored_skills_if_missing "$HOME/.cursor/skills" "cursor-skill"
   echo "  Restart/reload Cursor, then run /ak with a task"
@@ -289,8 +291,8 @@ install_codex_marketplace_seed() {
   local marketplace_root="$HOME/.agents/plugins"
   local marketplace="$marketplace_root/marketplace.json"
   mkdir -p "$marketplace_root/plugins"
-  ln -sfn "$PLUGIN_DIR" "$marketplace_root/plugins/ak"
-  if [[ ! -f "$marketplace" ]]; then
+  ensure_link "$marketplace_root/plugins/ak" "$PLUGIN_DIR"
+  if [[ ! -e "$marketplace" && ! -L "$marketplace" ]]; then
     cat >"$marketplace" <<'EOF'
 {
   "name": "personal",
@@ -313,11 +315,13 @@ EOF
 
 install_codex() {
   echo "==> Codex"
+  remove_link "$HOME/.agents/plugins/plugins/dev-workflow" "$PLUGIN_DIR"
+  remove_legacy_stage_links "$HOME/.codex/skills"
+  remove_link "$HOME/.codex/plugins/dev-workflow" "$PLUGIN_DIR"
   mkdir -p "$HOME/.codex/skills" "$HOME/.codex/plugins"
   install_stage_links "$HOME/.codex/skills" "codex-skill"
   install_vendored_skills_if_missing "$HOME/.codex/skills" "codex-skill"
-  rm -rf "$HOME/.codex/plugins/dev-workflow" "$HOME/.agents/plugins/plugins/dev-workflow"
-  ln -sfn "$PLUGIN_DIR" "$HOME/.codex/plugins/ak"
+  ensure_link "$HOME/.codex/plugins/ak" "$PLUGIN_DIR"
   install_codex_marketplace_seed
   echo "  Start a new Codex task so the refreshed skills are discovered"
 }

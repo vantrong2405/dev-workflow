@@ -1,4 +1,4 @@
-import { THREE } from '../kit.js';
+import { THREE, canvasTexture } from '../kit.js';
 
 export default {
   options: { fov: 36, cameraZ: 5.5, stillTime: 1.7 },
@@ -8,6 +8,15 @@ export default {
     const gold = new THREE.MeshStandardMaterial({ color: '#ffdb8e', roughness: .38, metalness: .29 });
     const darkGold = new THREE.MeshStandardMaterial({ color: '#bd7d36', roughness: .44, metalness: .37 });
     const disc = new THREE.CylinderGeometry(.72, .72, .13, 48);
+    const stamp = canvasTexture(256, 256, (ctx, w, h) => {
+      ctx.fillStyle = '#d99b48';
+      ctx.fillRect(0, 0, w, h);
+      ctx.strokeStyle = '#8f5925'; ctx.lineWidth = 5;
+      ctx.beginPath(); ctx.arc(128, 128, 105, 0, Math.PI * 2); ctx.stroke();
+      ctx.fillStyle = '#765025'; ctx.textAlign = 'center';
+      ctx.font = 'bold 105px Georgia'; ctx.fillText('₫', 128, 164);
+      ctx.font = 'bold 17px sans-serif'; ctx.fillText('TIẾT KIỆM', 128, 65);
+    });
     const rim = new THREE.TorusGeometry(.624, .023, 8, 58);
 
     function coin() {
@@ -18,10 +27,10 @@ export default {
       ring.rotation.x = -Math.PI / 2;
       ring.position.y = .073;
       item.add(ring);
-      const mark = new THREE.Mesh(new THREE.BoxGeometry(.29, .022, .29), darkGold);
-      mark.rotation.y = Math.PI / 4;
-      mark.position.y = .074;
-      item.add(mark);
+      const face = new THREE.Mesh(new THREE.CircleGeometry(.59, 64), new THREE.MeshStandardMaterial({ map: stamp, metalness: .35, roughness: .44 }));
+      face.rotation.x = -Math.PI / 2;
+      face.position.y = .079;
+      item.add(face);
       return item;
     }
 
@@ -40,10 +49,10 @@ export default {
     return {
       resize(w, h) { coins.scale.setScalar(Math.min(.93, w / h * 1.3)); },
       update(t, _dt, { pointer }) {
-        coins.rotation.x = .3;
-        coins.rotation.y = t * .28 + pointer.x * .12;
-        floating.rotation.set(1.06 + Math.sin(t * .81) * .19, -.2, .21);
-        floating.position.y = .39 + Math.sin(t * 1.5) * .14;
+        coins.rotation.x = .48;
+        coins.rotation.y = -.25 + pointer.x * .035;
+        floating.rotation.set(.95, -.1, 0);
+        floating.position.y = .39 + Math.sin(t * .65) * .035;
       },
     };
   },

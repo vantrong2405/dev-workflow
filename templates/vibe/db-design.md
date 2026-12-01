@@ -2,7 +2,7 @@
 
 Plan / ticket: 
 Spec change: 
-Scope: tables the POC needs now. Everything else is listed under Deferred.
+Scope: tables required by the affected scenarios. Everything else is listed under Deferred.
 
 ## Entities and why
 | Table | Purpose and the flow or AC that needs it | Key columns (type, null, default) |
@@ -36,4 +36,4 @@ table or column it affects.
 |---|---|
 | Design approved by | |
 | Date | |
-| Revision (hash of schema.prisma) | |
+| Revision (SHA-256 of the proposed schema draft) | |

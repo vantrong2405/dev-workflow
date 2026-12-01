@@ -76,37 +76,87 @@
         "app": "Nói Mỗi Ngày",
         "blocks": [
           {
-            "block": "photo-hero",
-            "image": "english-people/friends-talk.webp",
-            "align": "left",
-            "height": 600,
-            "inset": "english-people/learner-laptop.webp",
-            "eyebrow": "Lộ trình giao tiếp A1–B1",
-            "title": "Tiếng Anh cho chuyện mỗi ngày.",
-            "description": "Tập nói bằng tình huống thật: gọi món, hỏi đường, chào đồng nghiệp. Mỗi bài 8 đến 12 phút, có hội thoại, thẻ từ và câu hỏi ôn.",
-            "actions": [
+            "block": "li-welcome",
+            "eyebrow": "Tiếng Anh giao tiếp · Học từ những điều quen thuộc",
+            "title": "Tự tin nói tiếng Anh mỗi ngày.",
+            "description": "Luyện những cuộc trò chuyện bạn thực sự cần, từ làm quen, hỏi đường đến công việc. Mỗi bài chỉ 8–12 phút.",
+            "mascot": "be-mascot/be-chao.png",
+            "image": "english-people/online-lesson.webp",
+            "prompt": "Hi! Nice to meet you.",
+            "reply": "Nice to meet you, too!",
+            "action": {
+              "label": "Học thử bài đầu",
+              "href": "en-lesson"
+            },
+            "secondary": {
+              "label": "Xem lộ trình",
+              "href": "en-path"
+            },
+            "mascotWave": "be-mascot/be-vay.png"
+          },
+          {
+            "block": "li-steps",
+            "title": "Một cuộc trò chuyện, từng bước nhỏ",
+            "description": "Bắt đầu từ tình huống quen thuộc và luyện câu bạn sẽ dùng ngoài đời.",
+            "action": {
+              "label": "Xem bài học",
+              "href": "en-lesson"
+            },
+            "items": [
               {
-                "label": "Học bài hôm nay",
-                "href": "en-lesson",
-                "primary": true
+                "title": "Hiểu tình huống",
+                "text": "Đọc đoạn hội thoại ngắn và xem nghĩa tiếng Việt ngay dưới từng câu.",
+                "screen": {
+                  "title": "Ở quán cà phê",
+                  "sub": "Bài 1 · Giao tiếp A1",
+                  "rows": [
+                    {
+                      "text": "Hi! What can I get for you?",
+                      "sub": "Bạn muốn dùng gì?",
+                      "side": "left"
+                    },
+                    {
+                      "text": "Could I have an iced latte?",
+                      "sub": "Cho mình ly latte đá nhé.",
+                      "side": "right"
+                    }
+                  ]
+                }
               },
               {
-                "label": "Xem lộ trình",
-                "href": "en-path"
-              }
-            ],
-            "stats": [
-              {
-                "value": "36",
-                "label": "tình huống giao tiếp"
+                "title": "Ghi nhớ cụm từ",
+                "text": "Lật thẻ, xem phiên âm và thử đặt cụm từ vào một câu.",
+                "screen": {
+                  "title": "Thẻ từ hôm nay",
+                  "sub": "Lật để xem nghĩa",
+                  "rows": [
+                    {
+                      "text": "to go",
+                      "sub": "mang đi"
+                    },
+                    {
+                      "text": "for here",
+                      "sub": "dùng tại đây"
+                    }
+                  ],
+                  "button": "Xem thẻ từ"
+                }
               },
               {
-                "value": "8 phút",
-                "label": "mỗi bài ngắn"
-              },
-              {
-                "value": "420",
-                "label": "từ và cụm từ"
+                "title": "Dùng lại ngay",
+                "text": "Chọn câu trả lời phù hợp và xem lời giải trước khi qua bài tiếp theo.",
+                "screen": {
+                  "title": "Thử một câu nhé",
+                  "sub": "Bài 1 · Câu hỏi ngắn",
+                  "rows": [
+                    {
+                      "text": "A coffee to go, please.",
+                      "state": "correct",
+                      "sub": "Một ly cà phê mang đi nhé."
+                    }
+                  ],
+                  "button": "Tiếp tục"
+                }
               }
             ]
           },
@@ -416,7 +466,8 @@
             "action": {
               "label": "Luyện tập hôm nay",
               "href": "en-lesson"
-            }
+            },
+            "mascot": "be-mascot/be-lo-trinh.png"
           }
         ]
       }
@@ -602,7 +653,8 @@
                 "action": {
                   "label": "Xem tiến độ",
                   "href": "en-progress"
-                }
+                },
+                "mascot": "be-mascot/be-vui.png"
               },
               {
                 "block": "kv",
@@ -714,7 +766,8 @@
                 "action": {
                   "label": "Luyện tập hôm nay",
                   "href": "en-lesson"
-                }
+                },
+                "mascot": "be-mascot/be-tim-hieu.png"
               },
               {
                 "block": "progress-list",

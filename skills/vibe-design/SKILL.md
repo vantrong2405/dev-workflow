@@ -15,9 +15,9 @@ flows and acceptance criteria already gathered by Vibe.
    the states the interface needs to communicate. Find existing project brand tokens and
    design assets first. For a new direction, inspect a credible reference for a similar
    product or screen and a published source for the palette.
-2. Compare the reference with this screen. Record what transfers and why. Choose a single
-   visual direction, a display hierarchy, one primary action per screen, and semantic roles
-   for color. Keep the brand and interaction conventions the user has already chosen.
+2. For a known brand, reuse its direction, hierarchy and semantic colors. For an open
+   visual decision, compare candidates on one representative screen through `vibe-render`.
+   Record the selected direction once and carry it into related screens.
 3. Map the references and decisions to the Vibe input: theme, color overrides if needed,
    template, viewport, states and controls. Give Vibe the design record and source links.
    When the renderer returns, check the browser output for hierarchy, contrast, responsive

@@ -17,6 +17,8 @@ Câu hỏi chỉ đọc được trả lời trực tiếp. Nếu agent cần b�
 trong hội thoại. Với việc lớn có nhiều phần giao độc lập, agent đề xuất cách chia,
 chờ bạn chốt rồi xử lý các task con theo thứ tự phụ thuộc.
 
+Chế độ Quick (`--quick`) chạy kiểm tra phù hợp rồi báo kết quả trong chat. AK tự chọn Quick cho thay đổi P2 nhỏ, độc lập. Phần bên dưới mô tả Standard (`--standard`) và Strict (`--strict`). P0 và yêu cầu chuẩn bị release dùng Strict với reviewer độc lập.
+
 ## Lần đầu dùng ở một dự án
 
 Agent đọc phần có liên quan trong hướng dẫn repo, manifest, script, CI và điểm vào.

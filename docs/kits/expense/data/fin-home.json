@@ -12,6 +12,9 @@
           "delta": "+4,2% so với tháng trước",
           "deltaTone": "up",
           "note": "Cập nhật 08:15 hôm nay",
+          "effect": {
+            "kind": "savings-coins"
+          },
           "spark": [
             96,
             98,

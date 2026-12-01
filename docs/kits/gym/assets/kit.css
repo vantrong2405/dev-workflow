@@ -6095,6 +6095,18 @@ a.pj-card, a.pj-project, a.pj-row, a.pj-g-label, a.hr-who, a.hr-card, a.hr-node,
 .fx-panel-action { justify-self: start; color: var(--accent-ink); font-size: .85rem; font-weight: 650; text-decoration: none; }
 @media (max-width: 720px) { .screen-heading[data-effect] { padding-right: 0; } .heading-fx { display: none; } .banner[data-effect] { padding-right: 1rem; } .banner-fx { opacity: .35; } .hero-fx { width: 100%; opacity: .35; } }
 
+
+/* Place the product and its copy independently for each hero. */
+@media (min-width: 721px) {
+  .fx-stage[data-fx="bank-card"] .fx-content,
+  .fx-stage[data-fx="cinema-marquee"] .fx-content { margin-left: auto; }
+  .fx-stage[data-fx="bank-card"]::after,
+  .fx-stage[data-fx="cinema-marquee"]::after {
+    background: linear-gradient(270deg, color-mix(in oklab, var(--fx-base) 80%, transparent), transparent 65%);
+  }
+  .fx-stage[data-fx="showroom"] .fx-content { justify-content: flex-start; padding-top: 3rem; }
+}
+
 /* Website sections. Editorial spacing, real photos, restrained color: tokens only so every theme and dark mode work. */
 .st-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.35rem; border: 1px solid color-mix(in oklab, currentColor 30%, transparent); border-radius: 999px; color: inherit; font-weight: 650; text-decoration: none; white-space: nowrap; transition: transform .15s, background .15s; }
 .st-btn:hover { transform: translateY(-1px); }
@@ -6106,14 +6118,6 @@ a.pj-card, a.pj-project, a.pj-row, a.pj-g-label, a.hr-who, a.hr-card, a.hr-node,
 .st-link svg { width: 1rem; height: 1rem; }
 
 /* Photo hero */
-@media (prefers-reduced-motion: no-preference) {
-  .st-hero-bg { animation: st-camera-settle 3.2s ease-out both; }
-  .st-hero-inset { animation: st-print-settle .85s ease-out both; }
-  .press-edition:first-child .press-masthead { animation: press-masthead-arrive .6s ease-out both; }
-}
-@keyframes st-camera-settle { from { transform: scale(1.055); } to { transform: scale(1); } }
-@keyframes st-print-settle { from { transform: translateY(12px) rotate(-2deg); } to { transform: rotate(2deg); } }
-@keyframes press-masthead-arrive { from { transform: translateY(6px); opacity: .65; } to { transform: translateY(0); opacity: 1; } }
 
 .st-hero { position: relative; isolation: isolate; display: grid; min-height: var(--st-h, 600px); overflow: hidden; border-radius: 1.25rem; color: #fff; }
 .st-hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
@@ -7113,6 +7117,11 @@ a.mu-card:hover .mu-card-play { transform: translateY(-3px); }
 .fx-stage[data-fx="cinema-marquee"] .fx-poster { opacity: .57; object-position: 68% center; }
 :is(.fx-stage[data-fx="film-prism"], .fx-stage[data-fx="cinema-marquee"])::after {
   background: linear-gradient(90deg, var(--fx-base), color-mix(in oklab, var(--fx-base) 92%, transparent) 27%, transparent 72%);
+}
+@media (min-width: 721px) {
+  .fx-stage[data-fx="cinema-marquee"]::after {
+    background: linear-gradient(270deg, var(--fx-base), color-mix(in oklab, var(--fx-base) 85%, transparent) 25%, transparent 72%);
+  }
 }
 :is(.fx-stage[data-fx="film-prism"], .fx-stage[data-fx="cinema-marquee"]) .fx-content h1 { max-width: 12ch; }
 .fx-stage[data-fx="cinema-marquee"] .fx-content h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; letter-spacing: -.045em; }

@@ -3,9 +3,13 @@
 # Exit 0 = meets expert success bar. Exit 1 = miss. Exit 2 = usage.
 set -euo pipefail
 
+if [[ "${1:-}" == "--compare" && $# == 2 ]]; then
+  exec python3 "$(dirname "$0")/lib/paired-pilot.py" "$2"
+fi
+
 FILE="${1:-}"
 if [[ -z "$FILE" || ! -f "$FILE" ]]; then
-  echo "Usage: $0 <path/to/PILOT-v0.4.md>" >&2
+  echo "Usage: $0 <path/to/PILOT-v0.4.md> | --compare <paired.csv>" >&2
   exit 2
 fi
 

@@ -10,6 +10,8 @@ làm việc thế nào. Các task sau dùng lại cùng một form dự án.
 
 **[Xem demo và cách cài đặt ak](docs/catalog.html)**
 
+Dùng `/ak --quick` cho thay đổi nhỏ có phép kiểm tra cụ thể, `--standard` cho ticket cần worklog, hoặc `--strict` để áp dụng đầy đủ gate và reviewer độc lập. P0 và chuẩn bị release luôn dùng Strict. [Benchmark 10 task](docs/pilot/README.md)
+
 ## Bắt đầu
 
 ```bash
@@ -42,9 +44,7 @@ host có danh sách skill.
 Các lệnh riêng vẫn có sẵn khi cần, ví dụ `/ak:learning` để cập nhật một mục và
 `/ak:status` để xem tiến độ. Checker và worklog dùng được cho thao tác thủ công và CI.
 
-Dùng `/ak:vibe` cho tính năng Next.js cần sơ đồ nghiệp vụ, mockup và kế hoạch đã được phản biện trước khi code.
-Nếu cần backend, sau khi bạn chốt kế hoạch nó thiết kế database, dựng khung `frontend/` và `backend/`,
-chạy thử POC trên API và DB thật với dữ liệu cứng, và chỉ viết logic nghiệp vụ sau khi bạn đồng ý.
+Dùng `/ak:vibe` để bàn giao thiết kế, sửa tính năng hoặc làm app mới. Agent dùng lại theme, mock phần cần quyết định và phản biện plan trước build. Nếu đổi dữ liệu, chốt schema và contract trong plan. Chỉ dựng POC khi còn giả thuyết cần thử.
 [Quy ước Vibe](references/vibe.md) · [Kho bộ màu](docs/palettes.html)
 
 [Hướng dẫn sử dụng](docs/USER-GUIDE.vi.md) · [Cài đặt và cập nhật](docs/INSTALL.md) · [Cấu trúc repo](STRUCTURE.md) · [Hợp đồng các stage](references/stage-contract.md)

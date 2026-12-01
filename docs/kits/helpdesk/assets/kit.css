@@ -6178,14 +6178,6 @@ a.pj-card, a.pj-project, a.pj-row, a.pj-g-label, a.hr-who, a.hr-card, a.hr-node,
 .st-link svg { width: 1rem; height: 1rem; }
 
 /* Photo hero */
-@media (prefers-reduced-motion: no-preference) {
-  .st-hero-bg { animation: st-camera-settle 3.2s ease-out both; }
-  .st-hero-inset { animation: st-print-settle .85s ease-out both; }
-  .press-edition:first-child .press-masthead { animation: press-masthead-arrive .6s ease-out both; }
-}
-@keyframes st-camera-settle { from { transform: scale(1.055); } to { transform: scale(1); } }
-@keyframes st-print-settle { from { transform: translateY(12px) rotate(-2deg); } to { transform: rotate(2deg); } }
-@keyframes press-masthead-arrive { from { transform: translateY(6px); opacity: .65; } to { transform: translateY(0); opacity: 1; } }
 
 .st-hero { position: relative; isolation: isolate; display: grid; min-height: var(--st-h, 600px); overflow: hidden; border-radius: 1.25rem; color: #fff; }
 .st-hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }

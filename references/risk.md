@@ -11,6 +11,8 @@ Set exactly one Risk in the ticket INDEX and spec. Choose in this order:
 Inspect touched paths/contracts before classification. Auth/payment/PII or migration paths can
 make a small diff P0. When uncertain after checking the relevant sources, default to P1.
 
+Quick delivery ends with focused evidence in chat. The following checker rules apply to formal tickets.
+
 ## Fast lane
 
 The checker softens G2/G3/G4/G5/G7 for P1 and P2 without `--strict`. G0/G1/G6/G8/G9
@@ -50,3 +52,7 @@ a reason in the ship record unless the user or project requires it. If AUDIT is 
 requested, check all C1–C8 and require human sign-off regardless of risk.
 Preserve the evidence and explain any blocked release requirement. Preparation does not confer
 permission to commit, push, merge or deploy.
+
+At G7, Strict, P0 and explicitly requested independent reviews require a separate reviewer
+and their returned analysis for the current source. G8 compares that review with the
+tested revision. See the reviewer fields in `templates/06-review-qa.md`.

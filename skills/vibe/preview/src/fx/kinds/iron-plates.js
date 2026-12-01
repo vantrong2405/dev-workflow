@@ -50,15 +50,16 @@ export default {
     cylinder(.095, 1.65, metal, -.15);
     cylinder(.15, .06, metal, .69);
 
-    const sweep = new THREE.Group();
-    for (const [index, radius] of [1.55, 1.7, 1.86].entries()) {
-      const ring = new THREE.Mesh(new THREE.TorusGeometry(radius, .012, 6, 64, Math.PI * 1.38), new THREE.MeshBasicMaterial({
-        color: '#d1ffd1', transparent: true, opacity: .36 - index * .09,
-      }));
-      ring.rotation.z = 1 + index * .42;
-      sweep.add(ring);
+    // Recessed finger grips make the plate legible as real gym equipment.
+    const grip = new THREE.MeshStandardMaterial({ color: '#141a19', roughness: .9 });
+    for (let i = 0; i < 3; i++) {
+      const angle = i * Math.PI * 2 / 3 + Math.PI / 2;
+      const opening = new THREE.Mesh(new THREE.CapsuleGeometry(.045, .15, 6, 12), grip);
+      opening.position.set(Math.cos(angle) * .94, Math.sin(angle) * .94, .213);
+      opening.rotation.z = angle - Math.PI / 2;
+      plates.add(opening);
     }
-    sweep.rotation.set(-.3, .56, .24);
+    const sweep = new THREE.Group();
     rack.add(sweep);
     scene.add(new THREE.HemisphereLight('#ebffef', '#3c404b', 1.9));
     const lamp = new THREE.DirectionalLight('#e5ffe4', 3.4);
@@ -72,7 +73,7 @@ export default {
         rack.scale.setScalar(wide ? 1.12 : Math.min(.72, w / h * .84));
       },
       update(t, _dt, { pointer }) {
-        plates.rotation.set(-.17 + .11 * Math.cos(t), -.5 + .22 * Math.sin(.77 * t) + pointer.x * .15, -.17 + .08 * Math.sin(t * .4));
+        plates.rotation.set(-.05, -.35 + pointer.x * .04, 0);
         sweep.rotation.z = .24 + t * .18;
       },
       onTheme(next) { accent.color.copy(next.accent); },
