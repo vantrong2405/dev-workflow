@@ -10,14 +10,7 @@
       "block": "empty",
       "icon": "Ticket",
       "title": "Không còn ghế trống",
-      "description": "Suất bạn chọn đã kín chỗ. Các suất bên dưới vẫn còn vé.",
-      "effect": {
-        "kind": "cinema-seats",
-        "config": {
-          "soldOut": true,
-          "tag": "Hết vé"
-        }
-      }
+      "description": "Suất bạn chọn đã kín chỗ. Các suất bên dưới vẫn còn vé."
     },
     {
       "block": "me-showtimes",

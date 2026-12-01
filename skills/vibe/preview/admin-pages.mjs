@@ -29,7 +29,7 @@ const domains = {
 export const hasAdminPages = inputPath => Boolean(domains[basename(inputPath, '.json')]);
 
 const identity = {
- english: ['english-people/cafe-chat.webp', 'Mỗi cuộc trò chuyện là một bước tiến.', 'Học tiếng Anh qua những tình huống gần gũi mỗi ngày.'],
+ english: ['english-people/online-lesson.webp', 'Mở lời dễ hơn mỗi ngày.', 'Nói Mỗi Ngày'],
  learn: ['classroom/classroom-01.webp', 'Học điều bạn cần, theo cách của bạn.', 'Quản lý khóa học và đồng hành cùng học viên.'],
  streaming: ['film-stills/tan-so-cuoi-cung.webp', 'Những câu chuyện đáng để dừng lại.', 'Quản lý thư viện phim và trải nghiệm của khán giả.'],
  cinema: ['film-stills/rap-hung.webp', 'Hẹn nhau ở buổi chiếu tiếp theo.', 'Một nơi cho lịch chiếu, vé và những bộ phim hay.'],
@@ -82,7 +82,11 @@ body.auth-page{background:#fff;color:#202b3a}.auth{min-height:100vh;display:grid
 .auth-submit { transition:transform .2s ease,filter .2s ease,box-shadow .2s ease; }
 .auth-submit:hover { filter:brightness(1.08); transform:translateY(-2px); box-shadow:0 8px 20px color-mix(in srgb,var(--auth-accent) 28%,transparent); }
 @media (prefers-reduced-motion:reduce) { .auth-submit { transition:none; } }
-.auth[data-layout="learning"] .auth-main { border-radius:1rem; box-shadow:0 22px 70px rgba(46,26,78,.2); }
+.auth[data-layout="learning"] .auth-main { background:#f9f4eb; color:#27203e; border:1px solid #e9dfce; border-radius:.8rem; box-shadow:0 20px 60px #1b122766; }
+.auth[data-layout="learning"] .auth-art img { object-position:70% 45%; }
+.auth[data-layout="learning"] .auth-art:after { background:linear-gradient(90deg,#231733ad,transparent 65%),linear-gradient(0deg,#231733ca,transparent 70%); }
+.auth[data-layout="learning"] .auth-story span { display:none; }
+.auth[data-layout="learning"] .auth-story p { margin-top:1rem; }
 .auth[data-layout="learning"] .auth-story h2 { max-width:11ch; }
 @media(max-width:760px) {
   .auth,.auth[data-layout="editorial"] { display:flex; flex-direction:column; justify-content:flex-start; align-items:stretch; min-height:100vh; padding:0 16px 24px; overflow:visible; }
@@ -99,14 +103,27 @@ body.auth-page{background:#fff;color:#202b3a}.auth{min-height:100vh;display:grid
 const escape = value => String(value).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const css = `
 *{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#17243a;font:15px/1.5 system-ui,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button,.button{border:0;border-radius:9px;background:#2255ce;color:white;padding:11px 16px;cursor:pointer}input{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:8px;background:white}label{display:grid;gap:6px;font-weight:600}small,.muted{color:#64748b}h1,h2,p{margin:0}h1{font-size:27px;letter-spacing:-.03em}h2{font-size:17px} .login{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 20% 10%,#d9e9ff,transparent 45%),#f4f7fb}.login-card{width:min(100%,440px);background:white;padding:36px;border:1px solid #e2e8f0;border-radius:18px;box-shadow:0 18px 50px #152f5812}.brand{display:flex;align-items:center;gap:10px;font-weight:750;font-size:18px}.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#2255ce;color:white}.login form{display:grid;gap:17px;margin:26px 0}.login .intro{margin-top:30px}.login .intro p{margin-top:8px}.shell{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}.side{min-width:0;background:#14233d;color:#d5e1f4;padding:24px 16px}.side .brand{padding:0 10px;color:white}.side nav{display:grid;gap:4px;margin-top:32px}.side nav a{padding:10px 12px;border-radius:8px}.side nav a[aria-current],.side nav a:hover{background:#304767;color:white}.side .back{display:block;margin:36px 12px;color:#b9c9de}.main{min-width:0}.top{height:70px;background:white;border-bottom:1px solid #e3eaf2;display:flex;align-items:center;justify-content:space-between;padding:0 32px;gap:12px}.content{padding:32px;max-width:1500px;margin:auto}.heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}.heading p{margin-top:6px}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{min-width:0;background:white;border:1px solid #e2e8f0;border-radius:12px;padding:20px}.metric b{display:block;font-size:26px;margin:10px 0 2px}.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:16px;margin-top:18px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:580px;text-align:left}th,td{padding:13px 10px;border-bottom:1px solid #edf1f6}th{font-size:12px;color:#64748b;text-transform:uppercase}td small{display:block}.tag{padding:4px 9px;border-radius:999px;background:#e7f7ed;color:#16713d;font-size:12px}.activity{display:grid;gap:17px}.activity div{border-bottom:1px solid #edf1f6;padding-bottom:13px}.activity small{display:block}.actions{display:flex;gap:10px;flex-wrap:wrap}.notice{margin-top:14px;color:#64748b;font-size:13px}@media(max-width:800px){.shell{grid-template-columns:1fr}.side{padding:14px}.side nav{display:flex;overflow:auto;margin-top:14px}.side nav a{white-space:nowrap}.side .back{margin:14px 10px 0}.top{padding:0 16px}.content{padding:20px 16px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.heading{align-items:start;flex-direction:column}}`;
-const wrap = (title, body) => `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)}</title><style>${css}</style></head><body>${body}</body></html>`;
+const learningAdminCss = `
+.shell[data-kit="english"] { background:#f9f4eb; color:#27203e; }
+[data-kit="english"] .side { background:#302347; color:#efe6ff; }
+[data-kit="english"] .side nav a[aria-current], [data-kit="english"] .side nav a:hover { background:#52406d; }
+[data-kit="english"] .brand small { color:#e1d5f0; }
+.learning-mark { width:1.7rem; flex:none; fill:#e4d0ff; }
+.learning-mark .l2 { opacity:.55; }
+[data-kit="english"] .button { background:#663abd; }
+[data-kit="english"] .metric { border-radius:.5rem; border-top:3px solid #ddc8f5; }
+`;
+const wrap = (title, body) => `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)}</title><style>${css}${body.includes('data-kit="english"') ? learningAdminCss : ''}</style></head><body>${body}</body></html>`;
 
 export async function writeAdminPages(inputPath, out, config) {
   const key = basename(inputPath, '.json');
   const items = domains[key];
   if (!items) return;
   const app = config.screens[0].data.app;
-  const brand = `<a class="brand" href="admin.html"><span class="mark">${escape(app.slice(0,1))}</span>${escape(app)} <small>Quản trị</small></a>`;
+  const mark = key === 'english'
+    ? `<svg class="learning-mark" viewBox="0 0 32 32" aria-hidden="true">${logoMarks.speech}</svg>`
+    : `<span class="mark">${escape(app.slice(0,1))}</span>`;
+  const brand = `<a class="brand" href="admin.html">${mark}${escape(app)} <small>Quản trị</small></a>`;
   const nav = ['Tổng quan', ...items];
   const navLink = (label, index, current) => `<a href="${index ? `admin-${index}.html` : 'admin.html'}"${current === index ? ' aria-current="page"' : ''}>${escape(label)}</a>`;
   const [photo, headline, caption] = identity[key];
@@ -135,7 +152,7 @@ export async function writeAdminPages(inputPath, out, config) {
     const subject = items[index ? index - 1 : 0];
     const metrics = [[items[0], '1.248', 'Đang theo dõi'], [items[1], '86', 'Đang hoạt động'], [items[2], '32', 'Cập nhật gần đây'], [items[3], '18', 'Cần xử lý']];
     const rows = Array.from({length:5}, (_, i) => `<tr><td><b>${escape(subject)} #${String(241-i).padStart(4,'0')}</b><small>Cập nhật bởi nhóm vận hành</small></td><td>${['Nguyễn Minh An','Trần Thu Hà','Lê Hoàng Nam','Phạm Gia Linh','Vũ Mai Anh'][i]}</td><td>${['29/11/2026','28/11/2026','27/11/2026','26/11/2026','25/11/2026'][i]}</td><td><span class="tag">${i === 2 ? 'Đang xử lý' : 'Đang hoạt động'}</span></td></tr>`).join('');
-    const body = `<div class="shell"><aside class="side">${brand}<nav aria-label="Quản trị">${nav.map((n,i)=>navLink(n,i,index)).join('')}</nav><a class="back" href="${escape(config.screens[0].id)}.html">← Trang khách hàng</a></aside><main class="main"><header class="top"><b>Không gian quản trị</b><div class="actions"><span>Quản trị viên</span><a href="login.html">Đăng xuất</a></div></header><div class="content"><div class="heading"><div><h1>${escape(title)}</h1><p class="muted">${index ? `Theo dõi và quản lý ${escape(subject.toLowerCase())}.` : `Tình hình hoạt động của ${escape(app)} trong tháng này.`}</p></div><a class="button" href="${index ? 'admin.html' : 'admin-1.html'}">${index ? 'Xem tổng quan' : 'Xem '+escape(items[0].toLowerCase())}</a></div>${index ? '' : `<div class="metrics">${metrics.map(([name,n,desc])=>`<article class="card metric"><small>${escape(name)}</small><b>${n}</b><small>${desc}</small></article>`).join('')}</div>`}<div class="grid"><section class="card"><div class="panel-head"><h2>${escape(subject)} gần đây</h2><small>5 mục gần nhất</small></div><div class="table-wrap"><table><thead><tr><th>Mục</th><th>Phụ trách</th><th>Ngày cập nhật</th><th>Trạng thái</th></tr></thead><tbody>${rows}</tbody></table></div></section><section class="card"><div class="panel-head"><h2>Hoạt động gần đây</h2></div><div class="activity"><div><b>Đã cập nhật ${escape(items[0].toLowerCase())}</b><small>Hôm nay · 09:30</small></div><div><b>Đã rà soát ${escape(items[1].toLowerCase())}</b><small>Hôm qua · 16:20</small></div><div><b>Đã tạo báo cáo tháng</b><small>27/11/2026 · 10:15</small></div></div><p class="notice">Dữ liệu minh họa cho giao diện.</p></section></div></div></main></div>`;
+    const body = `<div class="shell"${key === 'english' ? ' data-kit="english"' : ''}><aside class="side">${brand}<nav aria-label="Quản trị">${nav.map((n,i)=>navLink(n,i,index)).join('')}</nav><a class="back" href="${escape(config.screens[0].id)}.html">← Trang khách hàng</a></aside><main class="main"><header class="top"><b>Không gian quản trị</b><div class="actions"><span>Quản trị viên</span><a href="login.html">Đăng xuất</a></div></header><div class="content"><div class="heading"><div><h1>${escape(title)}</h1><p class="muted">${index ? `Theo dõi và quản lý ${escape(subject.toLowerCase())}.` : `Tình hình hoạt động của ${escape(app)} trong tháng này.`}</p></div><a class="button" href="${index ? 'admin.html' : 'admin-1.html'}">${index ? 'Xem tổng quan' : 'Xem '+escape(items[0].toLowerCase())}</a></div>${index ? '' : `<div class="metrics">${metrics.map(([name,n,desc])=>`<article class="card metric"><small>${escape(name)}</small><b>${n}</b><small>${desc}</small></article>`).join('')}</div>`}<div class="grid"><section class="card"><div class="panel-head"><h2>${escape(subject)} gần đây</h2><small>5 mục gần nhất</small></div><div class="table-wrap"><table><thead><tr><th>Mục</th><th>Phụ trách</th><th>Ngày cập nhật</th><th>Trạng thái</th></tr></thead><tbody>${rows}</tbody></table></div></section><section class="card"><div class="panel-head"><h2>Hoạt động gần đây</h2></div><div class="activity"><div><b>Đã cập nhật ${escape(items[0].toLowerCase())}</b><small>Hôm nay · 09:30</small></div><div><b>Đã rà soát ${escape(items[1].toLowerCase())}</b><small>Hôm qua · 16:20</small></div><div><b>Đã tạo báo cáo tháng</b><small>27/11/2026 · 10:15</small></div></div><p class="notice">Dữ liệu minh họa cho giao diện.</p></section></div></div></main></div>`;
     await writeFile(join(out, index ? `admin-${index}.html` : 'admin.html'), wrap(title+' · '+app, body));
   }
 }

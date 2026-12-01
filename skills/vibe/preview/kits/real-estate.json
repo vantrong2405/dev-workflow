@@ -594,31 +594,13 @@
             "back": {
               "label": "Nhà đang mở bán",
               "href": "hien-inventory"
-            }
-          },
-          {
-            "block": "fx-panel",
-            "kind": "real-estate-model",
-            "title": "Mô hình Biệt thự An Viên",
-            "description": "Nếp nhà hai tầng ôm lấy sân trong. Kéo để xoay và nhìn mái hiên từ mọi phía.",
-            "height": 360,
-            "legend": [
-              {
-                "label": "Diện tích",
-                "value": "240 m²"
-              },
-              {
-                "label": "Sân vườn",
-                "value": "68 m²"
-              },
-              {
-                "label": "Phòng ngủ",
-                "value": "4"
+            },
+            "effect": {
+              "kind": "real-estate-model",
+              "config": {
+                "scale": 1.48,
+                "y": -0.84
               }
-            ],
-            "action": {
-              "label": "Đặt lịch xem",
-              "href": "hien-visit"
             }
           },
           {
@@ -1064,29 +1046,14 @@
         "app": "Hiên Nhà",
         "blocks": [
           {
-            "block": "row",
-            "widths": "1:2",
-            "children": [
-              {
-                "block": "fx-panel",
-                "kind": "real-estate-model",
-                "height": 418,
-                "config": {
-                  "scale": 1.25,
-                  "y": -0.4
-                }
-              },
-              {
-                "block": "lst-status",
-                "title": "Bạn chưa có lịch xem nhà",
-                "description": "Khi chọn được một căn ưng ý, hãy đặt lịch để xem không gian và khu vực xung quanh.",
-                "icon": "CalendarDays",
-                "action": {
-                  "label": "Đặt lịch xem",
-                  "href": "hien-visit"
-                }
-              }
-            ]
+            "block": "lst-status",
+            "title": "Bạn chưa có lịch xem nhà",
+            "description": "Khi chọn được một căn ưng ý, hãy đặt lịch để xem không gian và khu vực xung quanh.",
+            "icon": "CalendarDays",
+            "action": {
+              "label": "Đặt lịch xem",
+              "href": "hien-visit"
+            }
           },
           {
             "block": "photo-cards",

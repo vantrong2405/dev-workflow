@@ -86,9 +86,9 @@
           {
             "block": "fx-stage",
             "kind": "cinema-marquee",
-            "title": "Một tối ở Rạp Hừng",
-            "description": "Ghé rạp nhỏ, chọn một bộ phim Việt và dành trọn buổi tối cho màn ảnh rộng.",
-            "height": 485,
+            "title": "Cuối tuần ở Rạp Hừng",
+            "description": "Chọn suất phim Việt cuối tuần, xem sơ đồ phòng và giữ chỗ trước khi đến rạp.",
+            "height": 430,
             "image": "film-stills/rap-hung.webp",
             "config": {
               "brand": "Rạp Hừng"
@@ -102,6 +102,68 @@
               {
                 "label": "Về rạp",
                 "href": "rh-rap"
+              }
+            ]
+          },
+          {
+            "block": "me-showtimes",
+            "title": "Chọn suất chiếu",
+            "description": "Chọn suất để xem vị trí ghế còn trống.",
+            "checkout": "rh-ghe",
+            "soldOut": "rh-het-ve",
+            "days": [
+              {
+                "label": "Thứ bảy",
+                "date": "28/11/2026",
+                "shows": [
+                  {
+                    "id": "sb-1700",
+                    "title": "Bờ sông tháng ba",
+                    "date": "28/11/2026",
+                    "time": "17:00",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "sb-1930",
+                    "title": "Tần số cuối cùng",
+                    "date": "28/11/2026",
+                    "time": "19:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "sb-2130",
+                    "title": "Tần số cuối cùng",
+                    "date": "28/11/2026",
+                    "time": "21:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt",
+                    "soldOut": true
+                  }
+                ]
+              },
+              {
+                "label": "Chủ nhật",
+                "date": "29/11/2026",
+                "shows": [
+                  {
+                    "id": "cn-1530",
+                    "title": "Sống dưới đèo sương",
+                    "date": "29/11/2026",
+                    "time": "15:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  },
+                  {
+                    "id": "cn-1830",
+                    "title": "Tần số cuối cùng",
+                    "date": "29/11/2026",
+                    "time": "18:30",
+                    "room": "Phòng Vòm",
+                    "format": "2D · Tiếng Việt"
+                  }
+                ]
               }
             ]
           },
@@ -157,68 +219,6 @@
                   {
                     "id": "cn-1530",
                     "time": "15:30"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "block": "me-showtimes",
-            "title": "Lịch chiếu cuối tuần",
-            "description": "Chọn suất để xem vị trí ghế còn trống.",
-            "checkout": "rh-ghe",
-            "soldOut": "rh-het-ve",
-            "days": [
-              {
-                "label": "Thứ bảy",
-                "date": "28/11/2026",
-                "shows": [
-                  {
-                    "id": "sb-1700",
-                    "title": "Bờ sông tháng ba",
-                    "date": "28/11/2026",
-                    "time": "17:00",
-                    "room": "Phòng Vòm",
-                    "format": "2D · Tiếng Việt"
-                  },
-                  {
-                    "id": "sb-1930",
-                    "title": "Tần số cuối cùng",
-                    "date": "28/11/2026",
-                    "time": "19:30",
-                    "room": "Phòng Vòm",
-                    "format": "2D · Tiếng Việt"
-                  },
-                  {
-                    "id": "sb-2130",
-                    "title": "Tần số cuối cùng",
-                    "date": "28/11/2026",
-                    "time": "21:30",
-                    "room": "Phòng Vòm",
-                    "format": "2D · Tiếng Việt",
-                    "soldOut": true
-                  }
-                ]
-              },
-              {
-                "label": "Chủ nhật",
-                "date": "29/11/2026",
-                "shows": [
-                  {
-                    "id": "cn-1530",
-                    "title": "Sống dưới đèo sương",
-                    "date": "29/11/2026",
-                    "time": "15:30",
-                    "room": "Phòng Vòm",
-                    "format": "2D · Tiếng Việt"
-                  },
-                  {
-                    "id": "cn-1830",
-                    "title": "Tần số cuối cùng",
-                    "date": "29/11/2026",
-                    "time": "18:30",
-                    "room": "Phòng Vòm",
-                    "format": "2D · Tiếng Việt"
                   }
                 ]
               }
@@ -332,24 +332,6 @@
               {
                 "q": "Rạp có lối đi cho xe lăn không?",
                 "a": "Lối vào từ sảnh bằng phẳng. Hãy liên hệ rạp trước để chúng tôi giữ vị trí xe lăn phù hợp."
-              }
-            ]
-          },
-          {
-            "block": "cta-band",
-            "image": "rh-cinema/seats.webp",
-            "eyebrow": "Phòng Vòm · 60 ghế",
-            "title": "Tối thứ Bảy, suất 19:30 vẫn còn ghế ưu tiên",
-            "text": "Tần số cuối cùng · Phòng Vòm · ghế hàng D và E giá 125.000 đ.",
-            "actions": [
-              {
-                "label": "Xem lịch chiếu",
-                "href": "rh-lich",
-                "primary": true
-              },
-              {
-                "label": "Về rạp",
-                "href": "rh-rap"
               }
             ]
           }
@@ -566,22 +548,7 @@
           {
             "block": "heading",
             "title": "Chọn ghế",
-            "description": "Hàng A gần màn chiếu nhất. Hàng D và E là ghế ưu tiên.",
-            "effect": {
-              "kind": "cinema-seats",
-              "config": {
-                "selected": [
-                  [
-                    3,
-                    3
-                  ],
-                  [
-                    3,
-                    4
-                  ]
-                ]
-              }
-            }
+            "description": "Hàng A gần màn chiếu nhất. Hàng D và E là ghế ưu tiên."
           },
           {
             "block": "me-seats",
@@ -717,10 +684,7 @@
           {
             "block": "heading",
             "title": "Vé xem phim mẫu",
-            "description": "Kiểm tra suất chiếu, ghế và giá trước khi đặt.",
-            "effect": {
-              "kind": "ui-success"
-            }
+            "description": "Kiểm tra suất chiếu, ghế và giá trước khi đặt."
           },
           {
             "block": "me-ticket",
@@ -1112,14 +1076,7 @@
             "block": "empty",
             "icon": "Ticket",
             "title": "Không còn ghế trống",
-            "description": "Suất bạn chọn đã kín chỗ. Các suất bên dưới vẫn còn vé.",
-            "effect": {
-              "kind": "cinema-seats",
-              "config": {
-                "soldOut": true,
-                "tag": "Hết vé"
-              }
-            }
+            "description": "Suất bạn chọn đã kín chỗ. Các suất bên dưới vẫn còn vé."
           },
           {
             "block": "me-showtimes",

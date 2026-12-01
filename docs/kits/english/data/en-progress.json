@@ -31,7 +31,7 @@
     },
     {
       "block": "row",
-      "widths": "1:1",
+      "widths": "2:1",
       "children": [
         {
           "block": "li-week",
@@ -105,42 +105,15 @@
       ]
     },
     {
-      "block": "row",
-      "widths": "2:1",
-      "children": [
-        {
-          "block": "li-flashcards",
-          "title": "Từ đã thành thạo",
-          "description": "Từ sẽ xuất hiện tại đây sau ba lần ôn đúng.",
-          "items": [],
-          "empty": "Chưa có từ nào đến mốc thành thạo.",
-          "action": {
-            "label": "Ôn thẻ từ",
-            "href": "en-cards"
-          }
-        },
-        {
-          "kind": "ui-bars",
-          "config": {
-            "values": [
-              33,
-              25,
-              20
-            ],
-            "labels": [
-              "Đọc hiểu",
-              "Từ vựng",
-              "Nói"
-            ],
-            "unit": "%",
-            "highlight": 0
-          },
-          "block": "fx-panel",
-          "title": "Mức hoàn thành kỹ năng",
-          "description": "Phần trăm mục tiêu A1 đã đạt.",
-          "height": 240
-        }
-      ]
+      "block": "li-flashcards",
+      "title": "Từ đã thành thạo",
+      "description": "Từ sẽ xuất hiện tại đây sau ba lần ôn đúng.",
+      "items": [],
+      "empty": "Chưa có từ nào đến mốc thành thạo.",
+      "action": {
+        "label": "Ôn thẻ từ",
+        "href": "en-cards"
+      }
     }
   ]
 }

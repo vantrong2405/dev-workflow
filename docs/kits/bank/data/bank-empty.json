@@ -2,25 +2,14 @@
   "app": "Hải Đăng",
   "blocks": [
     {
-      "block": "row",
-      "widths": "1:2",
-      "children": [
-        {
-          "kind": "ui-empty-box",
-          "block": "fx-panel",
-          "height": 220
-        },
-        {
-          "block": "press-notice",
-          "title": "Chưa phát sinh giao dịch",
-          "description": "Lịch sử sẽ hiển thị khi tài khoản có giao dịch đầu tiên.",
-          "icon": "Receipt",
-          "action": {
-            "label": "Về tài khoản",
-            "href": "bank-accounts"
-          }
-        }
-      ]
+      "block": "press-notice",
+      "title": "Chưa phát sinh giao dịch",
+      "description": "Lịch sử sẽ hiển thị khi tài khoản có giao dịch đầu tiên.",
+      "icon": "Receipt",
+      "action": {
+        "label": "Về tài khoản",
+        "href": "bank-accounts"
+      }
     }
   ]
 }

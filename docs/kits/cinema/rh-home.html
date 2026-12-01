@@ -53,14 +53,14 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <section data-fx="cinema-marquee" data-fx-config="{&quot;brand&quot;:&quot;Rạp Hừng&quot;}" class="fx-stage" data-align="left" data-tone="dark" style="--fx-h: 485px;">
+        <section data-fx="cinema-marquee" data-fx-config="{&quot;brand&quot;:&quot;Rạp Hừng&quot;}" class="fx-stage" data-align="left" data-tone="dark" style="--fx-h: 430px;">
           <img class="pic-img fx-poster" data-photo="film-stills/rap-hung.webp" alt="" loading="lazy" decoding="async" src="assets/photos/film-stills/rap-hung.webp" data-bind="$.blocks.0.image">
           <div class="fx-host" aria-hidden="true">
           </div>
           <div class="fx-content">
-            <h1 data-bind="$.blocks.0.title">Một tối ở Rạp Hừng
+            <h1 data-bind="$.blocks.0.title">Cuối tuần ở Rạp Hừng
             </h1>
-            <p class="fx-desc" data-bind="$.blocks.0.description">Ghé rạp nhỏ, chọn một bộ phim Việt và dành trọn buổi tối cho màn ảnh rộng.
+            <p class="fx-desc" data-bind="$.blocks.0.description">Chọn suất phim Việt cuối tuần, xem sơ đồ phòng và giữ chỗ trước khi đến rạp.
             </p>
             <div class="fx-actions" data-each="$.blocks.0.actions">
               <a class="fx-btn" data-primary="true" href="rh-lich.html" data-bind="label" data-item="">Xem lịch chiếu
@@ -72,121 +72,16 @@
         </section>
       </div>
       <div data-block="blocks.1" style="display: contents;">
-        <section class="cn-films">
-          <header class="me-section-head">
-            <div>
-              <h2 data-bind="$.blocks.1.title">Đang chiếu cuối tuần này
-              </h2>
-              <p data-bind="$.blocks.1.description">Ba phim Việt, một phòng chiếu. Bấm vào giờ chiếu để chọn ghế.
-              </p>
-            </div>
-          </header>
-          <div class="cn-film-list" data-each="$.blocks.1.items">
-            <article class="cn-film" data-item="">
-              <div class="cn-film-poster">
-                <img class="pic-img " data-photo="film-stills/tan-so-cuoi-cung.webp" alt="Tần số cuối cùng" loading="lazy" decoding="async" src="assets/photos/film-stills/tan-so-cuoi-cung.webp" data-bind="image">
-                <span data-bind="tag">Suất tối
-                </span>
-              </div>
-              <div class="cn-film-copy">
-                <h3 data-bind="title">Tần số cuối cùng
-                </h3>
-                <p class="cn-film-meta" data-bind="meta">Bí ẩn · 118 phút · T16
-                </p>
-                <p class="cn-film-synopsis" data-bind="synopsis">Một nhân viên trực đài phát thanh nhận được cùng một tín hiệu mỗi đêm, từ tần số đã ngừng phát ba mươi năm trước.
-                </p>
-                <p class="cn-film-credit" data-bind="credit">Đạo diễn Trần Hoài Nam
-                </p>
-                <p class="cn-film-day" data-bind="day">Thứ bảy 28/11
-                </p>
-                <ul class="cn-film-times" data-each="shows">
-                  <li data-item="">
-                    <a class="me-time" href="rh-ghe.html?show=sb-1930">
-                      <b data-bind="time">19:30
-                      </b>
-                      <span>Chọn ghế
-                      </span>
-                    </a>
-                  </li>
-                  <li data-item="">
-                    <a class="me-time" data-sold-out="true" href="rh-het-ve.html?show=sb-2130">
-                      <b data-bind="time">21:30
-                      </b>
-                      <span>Hết vé
-                      </span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-            <article class="cn-film" data-item="">
-              <div class="cn-film-poster">
-                <img class="pic-img " data-photo="rh-cinema/bo-song-lanterns.webp" alt="Bờ sông tháng ba" loading="lazy" decoding="async" src="assets/photos/rh-cinema/bo-song-lanterns.webp" data-bind="image">
-              </div>
-              <div class="cn-film-copy">
-                <h3 data-bind="title">Bờ sông tháng ba
-                </h3>
-                <p class="cn-film-meta" data-bind="meta">Tâm lý · 104 phút · T13
-                </p>
-                <p class="cn-film-synopsis" data-bind="synopsis">Ba chị em về Hội An mùa nước lên để bán căn nhà của mẹ, rồi lần lượt tìm ra lý do chưa ai muốn rời đi.
-                </p>
-                <p class="cn-film-credit" data-bind="credit">Đạo diễn Lê Bảo Ngọc
-                </p>
-                <p class="cn-film-day" data-bind="day">Thứ bảy 28/11
-                </p>
-                <ul class="cn-film-times">
-                  <li>
-                    <a class="me-time" href="rh-ghe.html?show=sb-1700">
-                      <b data-bind="shows.0.time">17:00
-                      </b>
-                      <span>Chọn ghế
-                      </span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-            <article class="cn-film" data-item="">
-              <div class="cn-film-poster">
-                <img class="pic-img " data-photo="rh-cinema/deo-suong.webp" alt="Sống dưới đèo sương" loading="lazy" decoding="async" src="assets/photos/rh-cinema/deo-suong.webp" data-bind="image">
-              </div>
-              <div class="cn-film-copy">
-                <h3 data-bind="title">Sống dưới đèo sương
-                </h3>
-                <p class="cn-film-meta" data-bind="meta">Gia đình · 96 phút · P
-                </p>
-                <p class="cn-film-synopsis" data-bind="synopsis">Cô giáo trẻ nhận dạy ở điểm trường dưới chân đèo, nơi sương xuống từ ba giờ chiều và học trò đi bộ hai tiếng mới tới lớp.
-                </p>
-                <p class="cn-film-credit" data-bind="credit">Đạo diễn Vũ Minh Thư
-                </p>
-                <p class="cn-film-day" data-bind="day">Chủ nhật 29/11
-                </p>
-                <ul class="cn-film-times">
-                  <li>
-                    <a class="me-time" href="rh-ghe.html?show=cn-1530">
-                      <b data-bind="shows.0.time">15:30
-                      </b>
-                      <span>Chọn ghế
-                      </span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-          </div>
-        </section>
-      </div>
-      <div data-block="blocks.2" style="display: contents;">
         <section class="me-showtimes" data-media-kit="">
           <header class="me-section-head">
             <div>
-              <h2 data-bind="$.blocks.2.title">Lịch chiếu cuối tuần
+              <h2 data-bind="$.blocks.1.title">Chọn suất chiếu
               </h2>
-              <p data-bind="$.blocks.2.description">Chọn suất để xem vị trí ghế còn trống.
+              <p data-bind="$.blocks.1.description">Chọn suất để xem vị trí ghế còn trống.
               </p>
             </div>
           </header>
-          <div class="me-daylist" data-each="$.blocks.2.days">
+          <div class="me-daylist" data-each="$.blocks.1.days">
             <details name="_r_0_" open="" data-item="">
               <summary>
                 <span data-bind="label">Thứ bảy
@@ -311,6 +206,111 @@
     </details>
   </div>
 </section>
+</div>
+<div data-block="blocks.2" style="display: contents;">
+  <section class="cn-films">
+    <header class="me-section-head">
+      <div>
+        <h2 data-bind="$.blocks.2.title">Đang chiếu cuối tuần này
+        </h2>
+        <p data-bind="$.blocks.2.description">Ba phim Việt, một phòng chiếu. Bấm vào giờ chiếu để chọn ghế.
+        </p>
+      </div>
+    </header>
+    <div class="cn-film-list" data-each="$.blocks.2.items">
+      <article class="cn-film" data-item="">
+        <div class="cn-film-poster">
+          <img class="pic-img " data-photo="film-stills/tan-so-cuoi-cung.webp" alt="Tần số cuối cùng" loading="lazy" decoding="async" src="assets/photos/film-stills/tan-so-cuoi-cung.webp" data-bind="image">
+          <span data-bind="tag">Suất tối
+          </span>
+        </div>
+        <div class="cn-film-copy">
+          <h3 data-bind="title">Tần số cuối cùng
+          </h3>
+          <p class="cn-film-meta" data-bind="meta">Bí ẩn · 118 phút · T16
+          </p>
+          <p class="cn-film-synopsis" data-bind="synopsis">Một nhân viên trực đài phát thanh nhận được cùng một tín hiệu mỗi đêm, từ tần số đã ngừng phát ba mươi năm trước.
+          </p>
+          <p class="cn-film-credit" data-bind="credit">Đạo diễn Trần Hoài Nam
+          </p>
+          <p class="cn-film-day" data-bind="day">Thứ bảy 28/11
+          </p>
+          <ul class="cn-film-times" data-each="shows">
+            <li data-item="">
+              <a class="me-time" href="rh-ghe.html?show=sb-1930">
+                <b data-bind="time">19:30
+                </b>
+                <span>Chọn ghế
+                </span>
+              </a>
+            </li>
+            <li data-item="">
+              <a class="me-time" data-sold-out="true" href="rh-het-ve.html?show=sb-2130">
+                <b data-bind="time">21:30
+                </b>
+                <span>Hết vé
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </article>
+      <article class="cn-film" data-item="">
+        <div class="cn-film-poster">
+          <img class="pic-img " data-photo="rh-cinema/bo-song-lanterns.webp" alt="Bờ sông tháng ba" loading="lazy" decoding="async" src="assets/photos/rh-cinema/bo-song-lanterns.webp" data-bind="image">
+        </div>
+        <div class="cn-film-copy">
+          <h3 data-bind="title">Bờ sông tháng ba
+          </h3>
+          <p class="cn-film-meta" data-bind="meta">Tâm lý · 104 phút · T13
+          </p>
+          <p class="cn-film-synopsis" data-bind="synopsis">Ba chị em về Hội An mùa nước lên để bán căn nhà của mẹ, rồi lần lượt tìm ra lý do chưa ai muốn rời đi.
+          </p>
+          <p class="cn-film-credit" data-bind="credit">Đạo diễn Lê Bảo Ngọc
+          </p>
+          <p class="cn-film-day" data-bind="day">Thứ bảy 28/11
+          </p>
+          <ul class="cn-film-times">
+            <li>
+              <a class="me-time" href="rh-ghe.html?show=sb-1700">
+                <b data-bind="shows.0.time">17:00
+                </b>
+                <span>Chọn ghế
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </article>
+      <article class="cn-film" data-item="">
+        <div class="cn-film-poster">
+          <img class="pic-img " data-photo="rh-cinema/deo-suong.webp" alt="Sống dưới đèo sương" loading="lazy" decoding="async" src="assets/photos/rh-cinema/deo-suong.webp" data-bind="image">
+        </div>
+        <div class="cn-film-copy">
+          <h3 data-bind="title">Sống dưới đèo sương
+          </h3>
+          <p class="cn-film-meta" data-bind="meta">Gia đình · 96 phút · P
+          </p>
+          <p class="cn-film-synopsis" data-bind="synopsis">Cô giáo trẻ nhận dạy ở điểm trường dưới chân đèo, nơi sương xuống từ ba giờ chiều và học trò đi bộ hai tiếng mới tới lớp.
+          </p>
+          <p class="cn-film-credit" data-bind="credit">Đạo diễn Vũ Minh Thư
+          </p>
+          <p class="cn-film-day" data-bind="day">Chủ nhật 29/11
+          </p>
+          <ul class="cn-film-times">
+            <li>
+              <a class="me-time" href="rh-ghe.html?show=cn-1530">
+                <b data-bind="shows.0.time">15:30
+                </b>
+                <span>Chọn ghế
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
 </div>
 <div data-block="blocks.3" style="display: contents;">
   <section class="st-split" data-reverse="false">
@@ -584,25 +584,6 @@
 </details>
 </div>
 </section>
-</div>
-<div data-block="blocks.7" style="display: contents;">
-  <section class="st-cta" data-photo="yes">
-    <img class="pic-img st-cta-bg" data-photo="rh-cinema/seats.webp" alt="" loading="lazy" decoding="async" src="assets/photos/rh-cinema/seats.webp" data-bind="$.blocks.7.image">
-    <div>
-      <p class="st-eyebrow" data-bind="$.blocks.7.eyebrow">Phòng Vòm · 60 ghế
-      </p>
-      <h2 data-bind="$.blocks.7.title">Tối thứ Bảy, suất 19:30 vẫn còn ghế ưu tiên
-      </h2>
-      <p data-bind="$.blocks.7.text">Tần số cuối cùng · Phòng Vòm · ghế hàng D và E giá 125.000 đ.
-      </p>
-      <div class="st-actions" data-each="$.blocks.7.actions">
-        <a class="st-btn" data-primary="true" href="rh-lich.html" data-bind="label" data-item="">Xem lịch chiếu
-        </a>
-        <a class="st-btn" data-primary="false" href="rh-rap.html" data-bind="label" data-item="">Về rạp
-        </a>
-      </div>
-    </div>
-  </section>
 </div>
 </div>
 </div>
@@ -900,7 +881,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Rạp Hừng","blocks":[{"kind":"cinema-marquee","config":{"brand":"Rạp Hừng"},"block":"fx-stage","title":"Một tối ở Rạp Hừng","description":"Ghé rạp nhỏ, chọn một bộ phim Việt và dành trọn buổi tối cho màn ảnh rộng.","actions":[{"label":"Xem lịch chiếu","href":"rh-lich","primary":true},{"label":"Về rạp","href":"rh-rap"}],"height":485,"image":"film-stills/rap-hung.webp"},{"block":"cn-films","title":"Đang chiếu cuối tuần này","description":"Ba phim Việt, một phòng chiếu. Bấm vào giờ chiếu để chọn ghế.","checkout":"rh-ghe","soldOut":"rh-het-ve","items":[{"title":"Tần số cuối cùng","image":"film-stills/tan-so-cuoi-cung.webp","meta":"Bí ẩn · 118 phút · T16","synopsis":"Một nhân viên trực đài phát thanh nhận được cùng một tín hiệu mỗi đêm, từ tần số đã ngừng phát ba mươi năm trước.","credit":"Đạo diễn Trần Hoài Nam","tag":"Suất tối","day":"Thứ bảy 28/11","shows":[{"id":"sb-1930","time":"19:30"},{"id":"sb-2130","time":"21:30","soldOut":true}]},{"title":"Bờ sông tháng ba","image":"rh-cinema/bo-song-lanterns.webp","meta":"Tâm lý · 104 phút · T13","synopsis":"Ba chị em về Hội An mùa nước lên để bán căn nhà của mẹ, rồi lần lượt tìm ra lý do chưa ai muốn rời đi.","credit":"Đạo diễn Lê Bảo Ngọc","day":"Thứ bảy 28/11","shows":[{"id":"sb-1700","time":"17:00"}]},{"title":"Sống dưới đèo sương","image":"rh-cinema/deo-suong.webp","meta":"Gia đình · 96 phút · P","synopsis":"Cô giáo trẻ nhận dạy ở điểm trường dưới chân đèo, nơi sương xuống từ ba giờ chiều và học trò đi bộ hai tiếng mới tới lớp.","credit":"Đạo diễn Vũ Minh Thư","day":"Chủ nhật 29/11","shows":[{"id":"cn-1530","time":"15:30"}]}]},{"block":"me-showtimes","title":"Lịch chiếu cuối tuần","description":"Chọn suất để xem vị trí ghế còn trống.","checkout":"rh-ghe","soldOut":"rh-het-ve","days":[{"label":"Thứ bảy","date":"28/11/2026","shows":[{"id":"sb-1700","title":"Bờ sông tháng ba","date":"28/11/2026","time":"17:00","room":"Phòng Vòm","format":"2D · Tiếng Việt"},{"id":"sb-1930","title":"Tần số cuối cùng","date":"28/11/2026","time":"19:30","room":"Phòng Vòm","format":"2D · Tiếng Việt"},{"id":"sb-2130","title":"Tần số cuối cùng","date":"28/11/2026","time":"21:30","room":"Phòng Vòm","format":"2D · Tiếng Việt","soldOut":true}]},{"label":"Chủ nhật","date":"29/11/2026","shows":[{"id":"cn-1530","title":"Sống dưới đèo sương","date":"29/11/2026","time":"15:30","room":"Phòng Vòm","format":"2D · Tiếng Việt"},{"id":"cn-1830","title":"Tần số cuối cùng","date":"29/11/2026","time":"18:30","room":"Phòng Vòm","format":"2D · Tiếng Việt"}]}]},{"block":"split","image":"film-stills/rap-hung.webp","images":["rh-cinema/popcorn-seat.webp"],"eyebrow":"Phòng Vòm","title":"Một phòng chiếu, 60 ghế, ai cũng nhìn rõ màn","text":"Sáu hàng ghế xếp bậc trước màn chiếu rộng. Sau phim, sảnh nhỏ vẫn mở để bạn ngồi lại trò chuyện.","bullets":["Máy chiếu số 2K, âm thanh 5.1","Hàng D và E là ghế ưu tiên, ngay giữa tầm nhìn","Sảnh mở 45 phút trước suất đầu tiên"],"actions":[{"label":"Xem phòng chiếu","href":"rh-rap"}]},{"block":"cn-prices","title":"Giá vé và quầy sảnh","description":"Một mức giá cho mọi suất trong tuần. Chọn ghế trước, thanh toán ở bước sau.","groups":[{"title":"Vé xem phim","rows":[{"label":"Ghế thường","note":"Hàng A, B, C và F","price":"95.000 đ"},{"label":"Ghế ưu tiên","note":"Hàng D và E, rộng hơn, giữa tầm màn chiếu","price":"125.000 đ"}]},{"title":"Quầy sảnh","rows":[{"label":"Bắp rang bơ","note":"Cỡ vừa","price":"45.000 đ"},{"label":"Trà nóng hoặc nước ép","price":"35.000 đ"},{"label":"Combo bắp và nước","price":"70.000 đ"}]}],"note":"Đồ ăn từ quầy sảnh được mang vào phòng chiếu."},{"block":"testimonials","title":"Khán giả nói về Rạp Hừng","items":[{"quote":"Ngồi hàng D xem Tần số cuối cùng, âm thanh đủ lớn mà không chói. Sau phim cả nhóm ở lại sảnh thêm nửa tiếng.","name":"Ngô Thanh Tâm","role":"Xem suất 19:30 thứ bảy","image":"face/woman-01.webp","rating":5},{"quote":"Rạp nhỏ nên ai cũng im lặng xem. Đúng kiểu rạp tôi muốn đưa mẹ đi xem phim Việt.","name":"Huỳnh Gia Bảo","role":"Xem Bờ sông tháng ba","image":"face/man-03.webp","rating":5},{"quote":"Chọn ghế trên trang rất nhanh. Mong rạp có thêm suất trưa chủ nhật.","name":"Lâm Ngọc Diệp","role":"Xem Sống dưới đèo sương","image":"face/woman-03.webp","rating":4}]},{"block":"faq","title":"Trước khi đến rạp","items":[{"q":"Rạp mở cửa lúc mấy giờ?","a":"Sảnh mở 45 phút trước suất đầu tiên mỗi ngày. Phòng chiếu mở cửa 15 phút trước giờ chiếu."},{"q":"Ký hiệu P, T13, T16 nghĩa là gì?","a":"P dành cho mọi lứa tuổi. T13 và T16 dành cho khán giả từ đủ 13 và 16 tuổi; nhân viên có thể hỏi giấy tờ khi soát vé."},{"q":"Tôi đến muộn có được vào không?","a":"Được, nhân viên sẽ đưa bạn vào chỗ bằng đèn pin nhỏ. Hàng F gần lối vào nhất nếu bạn muốn ít làm phiền người khác."},{"q":"Rạp có lối đi cho xe lăn không?","a":"Lối vào từ sảnh bằng phẳng. Hãy liên hệ rạp trước để chúng tôi giữ vị trí xe lăn phù hợp."}]},{"block":"cta-band","image":"rh-cinema/seats.webp","eyebrow":"Phòng Vòm · 60 ghế","title":"Tối thứ Bảy, suất 19:30 vẫn còn ghế ưu tiên","text":"Tần số cuối cùng · Phòng Vòm · ghế hàng D và E giá 125.000 đ.","actions":[{"label":"Xem lịch chiếu","href":"rh-lich","primary":true},{"label":"Về rạp","href":"rh-rap"}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Rạp Hừng","blocks":[{"kind":"cinema-marquee","config":{"brand":"Rạp Hừng"},"block":"fx-stage","title":"Cuối tuần ở Rạp Hừng","description":"Chọn suất phim Việt cuối tuần, xem sơ đồ phòng và giữ chỗ trước khi đến rạp.","actions":[{"label":"Xem lịch chiếu","href":"rh-lich","primary":true},{"label":"Về rạp","href":"rh-rap"}],"height":430,"image":"film-stills/rap-hung.webp"},{"block":"me-showtimes","title":"Chọn suất chiếu","description":"Chọn suất để xem vị trí ghế còn trống.","checkout":"rh-ghe","soldOut":"rh-het-ve","days":[{"label":"Thứ bảy","date":"28/11/2026","shows":[{"id":"sb-1700","title":"Bờ sông tháng ba","date":"28/11/2026","time":"17:00","room":"Phòng Vòm","format":"2D · Tiếng Việt"},{"id":"sb-1930","title":"Tần số cuối cùng","date":"28/11/2026","time":"19:30","room":"Phòng Vòm","format":"2D · Tiếng Việt"},{"id":"sb-2130","title":"Tần số cuối cùng","date":"28/11/2026","time":"21:30","room":"Phòng Vòm","format":"2D · Tiếng Việt","soldOut":true}]},{"label":"Chủ nhật","date":"29/11/2026","shows":[{"id":"cn-1530","title":"Sống dưới đèo sương","date":"29/11/2026","time":"15:30","room":"Phòng Vòm","format":"2D · Tiếng Việt"},{"id":"cn-1830","title":"Tần số cuối cùng","date":"29/11/2026","time":"18:30","room":"Phòng Vòm","format":"2D · Tiếng Việt"}]}]},{"block":"cn-films","title":"Đang chiếu cuối tuần này","description":"Ba phim Việt, một phòng chiếu. Bấm vào giờ chiếu để chọn ghế.","checkout":"rh-ghe","soldOut":"rh-het-ve","items":[{"title":"Tần số cuối cùng","image":"film-stills/tan-so-cuoi-cung.webp","meta":"Bí ẩn · 118 phút · T16","synopsis":"Một nhân viên trực đài phát thanh nhận được cùng một tín hiệu mỗi đêm, từ tần số đã ngừng phát ba mươi năm trước.","credit":"Đạo diễn Trần Hoài Nam","tag":"Suất tối","day":"Thứ bảy 28/11","shows":[{"id":"sb-1930","time":"19:30"},{"id":"sb-2130","time":"21:30","soldOut":true}]},{"title":"Bờ sông tháng ba","image":"rh-cinema/bo-song-lanterns.webp","meta":"Tâm lý · 104 phút · T13","synopsis":"Ba chị em về Hội An mùa nước lên để bán căn nhà của mẹ, rồi lần lượt tìm ra lý do chưa ai muốn rời đi.","credit":"Đạo diễn Lê Bảo Ngọc","day":"Thứ bảy 28/11","shows":[{"id":"sb-1700","time":"17:00"}]},{"title":"Sống dưới đèo sương","image":"rh-cinema/deo-suong.webp","meta":"Gia đình · 96 phút · P","synopsis":"Cô giáo trẻ nhận dạy ở điểm trường dưới chân đèo, nơi sương xuống từ ba giờ chiều và học trò đi bộ hai tiếng mới tới lớp.","credit":"Đạo diễn Vũ Minh Thư","day":"Chủ nhật 29/11","shows":[{"id":"cn-1530","time":"15:30"}]}]},{"block":"split","image":"film-stills/rap-hung.webp","images":["rh-cinema/popcorn-seat.webp"],"eyebrow":"Phòng Vòm","title":"Một phòng chiếu, 60 ghế, ai cũng nhìn rõ màn","text":"Sáu hàng ghế xếp bậc trước màn chiếu rộng. Sau phim, sảnh nhỏ vẫn mở để bạn ngồi lại trò chuyện.","bullets":["Máy chiếu số 2K, âm thanh 5.1","Hàng D và E là ghế ưu tiên, ngay giữa tầm nhìn","Sảnh mở 45 phút trước suất đầu tiên"],"actions":[{"label":"Xem phòng chiếu","href":"rh-rap"}]},{"block":"cn-prices","title":"Giá vé và quầy sảnh","description":"Một mức giá cho mọi suất trong tuần. Chọn ghế trước, thanh toán ở bước sau.","groups":[{"title":"Vé xem phim","rows":[{"label":"Ghế thường","note":"Hàng A, B, C và F","price":"95.000 đ"},{"label":"Ghế ưu tiên","note":"Hàng D và E, rộng hơn, giữa tầm màn chiếu","price":"125.000 đ"}]},{"title":"Quầy sảnh","rows":[{"label":"Bắp rang bơ","note":"Cỡ vừa","price":"45.000 đ"},{"label":"Trà nóng hoặc nước ép","price":"35.000 đ"},{"label":"Combo bắp và nước","price":"70.000 đ"}]}],"note":"Đồ ăn từ quầy sảnh được mang vào phòng chiếu."},{"block":"testimonials","title":"Khán giả nói về Rạp Hừng","items":[{"quote":"Ngồi hàng D xem Tần số cuối cùng, âm thanh đủ lớn mà không chói. Sau phim cả nhóm ở lại sảnh thêm nửa tiếng.","name":"Ngô Thanh Tâm","role":"Xem suất 19:30 thứ bảy","image":"face/woman-01.webp","rating":5},{"quote":"Rạp nhỏ nên ai cũng im lặng xem. Đúng kiểu rạp tôi muốn đưa mẹ đi xem phim Việt.","name":"Huỳnh Gia Bảo","role":"Xem Bờ sông tháng ba","image":"face/man-03.webp","rating":5},{"quote":"Chọn ghế trên trang rất nhanh. Mong rạp có thêm suất trưa chủ nhật.","name":"Lâm Ngọc Diệp","role":"Xem Sống dưới đèo sương","image":"face/woman-03.webp","rating":4}]},{"block":"faq","title":"Trước khi đến rạp","items":[{"q":"Rạp mở cửa lúc mấy giờ?","a":"Sảnh mở 45 phút trước suất đầu tiên mỗi ngày. Phòng chiếu mở cửa 15 phút trước giờ chiếu."},{"q":"Ký hiệu P, T13, T16 nghĩa là gì?","a":"P dành cho mọi lứa tuổi. T13 và T16 dành cho khán giả từ đủ 13 và 16 tuổi; nhân viên có thể hỏi giấy tờ khi soát vé."},{"q":"Tôi đến muộn có được vào không?","a":"Được, nhân viên sẽ đưa bạn vào chỗ bằng đèn pin nhỏ. Hàng F gần lối vào nhất nếu bạn muốn ít làm phiền người khác."},{"q":"Rạp có lối đi cho xe lăn không?","a":"Lối vào từ sảnh bằng phẳng. Hãy liên hệ rạp trước để chúng tôi giữ vị trí xe lăn phù hợp."}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange" selected>Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 <script src="assets/media.js" defer></script>

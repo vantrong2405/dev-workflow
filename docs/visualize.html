@@ -58,13 +58,15 @@
     <header class="vibe-page-heading">
       <p class="eyebrow">Xem trước giao diện</p>
       <h1>Visualize</h1>
-      <p>Chọn lĩnh vực và mở bản HTML offline. Xem hiệu ứng trên trang chủ, đổi theme sáng hoặc tối và thử đi qua các màn của từng kit.</p>
+      <p>Dùng một màn hình mẫu để chỉ cho agent bố cục bạn muốn. Nếu đã có giao diện, bạn có thể yêu cầu giữ theme hiện tại.</p>
     </header>
     <ol class="vz-steps">
-      <li><strong>Chọn mẫu</strong><span>Bấm một mẫu, xem từng màn, mở trang thật.</span></li>
-      <li><strong>Đổi giao diện</strong><span>Thanh dưới góc phải: theme, phong cách, sáng/tối.</span></li>
-      <li><strong>Dùng lại</strong><span><code>remix-kit.mjs</code> đổi tên, màu, phong cách, bố cục rồi xuất site. AI dựng lại bằng React, Vue hay Nuxt.</span></li>
+      <li><strong>Chọn màn hình</strong><span>Chọn một bộ bên dưới, rồi bấm ảnh để mở màn HTML. Thử ngay <a href="kits/helpdesk/hd-inbox.html">Hỗ Trợ Nhanh → Hộp thư</a>.</span></li>
+      <li><strong>Giao việc trong chat</strong><span>Mở repo sản phẩm trong agent. Nhập <code>/ak:vibe</code>, tên màn mẫu, thay đổi cần làm và đầu ra bạn muốn.</span></li>
+      <li><strong>Duyệt kết quả</strong><span>Chỉ cần thiết kế? Duyệt bản mockup. Muốn làm tính năng? Yêu cầu build, duyệt kế hoạch rồi xem kết quả kiểm tra trên app.</span></li>
     </ol>
+    <p class="vibe-prompt"><code>/ak:vibe</code> Dùng màn Hộp thư của bộ Hỗ Trợ Nhanh. Thiết kế trạng thái khi bộ lọc không có ticket, có nút Xóa bộ lọc. Chỉ cần mockup.</p>
+    <p><a href="catalog.html">Cài AK và chọn agent</a> · <a href="vibe.html">Xem quy trình Vibe</a></p>
     <h2 class="vz-pick-title">Chọn một mẫu <small>20 mẫu</small></h2>
     <div class="vz-picker" role="list">
         <a class="vz-pick" href="#english" data-kit="english">
@@ -152,7 +154,7 @@
       <div class="vz-kit-head">
         <div>
           <h2 id="english-title">Nói Mỗi Ngày <small>Học tiếng Anh</small></h2>
-          <p>Luyện tiếng Anh qua hội thoại, mục tiêu học theo ngày và thẻ từ. Các cụm từ xoay quanh quả cầu 3D ở trang chủ.</p>
+          <p>Luyện tiếng Anh qua hội thoại, mục tiêu học theo ngày và thẻ từ. Thử hội thoại gọi món cùng Be trước khi vào bài.</p>
           <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs english ./site --theme fin-violet --look soft</code></p>
         </div>
         <a class="vz-button" href="kits/english/login.html" target="_blank" rel="noopener">Đăng nhập quản trị ↗</a>
@@ -451,7 +453,7 @@
       <div class="vz-kit-head">
         <div>
           <h2 id="clinic-title">An Mạch <small>Phòng khám</small></h2>
-          <p>Xem chuyên khoa, đội ngũ và chọn giờ khám mẫu. Trái tim 3D hiển thị đường nhịp ngay khi mở trang.</p>
+          <p>Xem chuyên khoa, đội ngũ và chọn giờ khám mẫu. Trang đặt lịch hiển thị bác sĩ, ngày và khung giờ khám.</p>
           <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs clinic ./site --theme fin-violet --look soft</code></p>
         </div>
         <a class="vz-button" href="kits/clinic/login.html" target="_blank" rel="noopener">Đăng nhập quản trị ↗</a>
@@ -569,7 +571,7 @@
       <div class="vz-kit-head">
         <div>
           <h2 id="news-title">Mạch Phố <small>Báo &amp; tạp chí</small></h2>
-          <p>Bố cục báo điện tử với ấn bản, chuyên mục và bài dài. Tờ báo 3D chuyển động trên trang chủ.</p>
+          <p>Bố cục báo điện tử với ấn bản, chuyên mục và bài dài. Chọn bài từ ảnh bìa và các tiêu đề của ấn bản.</p>
           <p class="vz-cmd">Dùng lại: <code>node remix-kit.mjs news ./site --theme fin-violet --look soft</code></p>
         </div>
         <a class="vz-button" href="kits/news/login.html" target="_blank" rel="noopener">Đăng nhập quản trị ↗</a>

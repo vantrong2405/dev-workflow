@@ -1,6 +1,5 @@
 import { ArrowRight, BookOpen, Check, Clock, Flame, Languages, RotateCcw, Sparkles } from 'lucide-react';
 import { Img } from './pic.jsx';
-import { FxBackdrop } from './fx.jsx';
 
 function LingoLink({ href, label, primary = false }) {
   return <a className="li-link" data-primary={primary} href={href + '.html'}>{label}<ArrowRight aria-hidden="true" /></a>;
@@ -17,15 +16,14 @@ function Welcome({ eyebrow, title, description, mascot, mascotWave, image, promp
         <p className="li-welcome-note">Bài đầu tiên · 8 phút · Không cần đăng ký</p>
       </div>
       <div className="li-welcome-scene">
-        <div className="li-scene-photo"><Img image={image} alt="" /><FxBackdrop kind="lingo-dialogue" className="li-welcome-fx" /></div>
-        <div className="li-conversation" aria-label="Ví dụ hội thoại">
-          <small>THỬ MỘT CÂU NHÉ</small>
+        <Img image={image} alt="" className="li-scene-photo" loading="eager" />
+        <div className="li-be-portrait">
+          <Img image={mascot} alt="Be, bạn dê đồng hành học tiếng Anh" className="li-be-still" loading="eager" />
+          {mascotWave && <Img image={mascotWave} alt="" className="li-be-wave" loading="eager" />}
+        </div>
+        <div className="li-conversation" role="group" aria-label="Hội thoại trong bài học đầu">
           <p lang="en">{prompt}</p>
           <p lang="en">{reply}</p>
-        </div>
-        <div className="li-be-portrait">
-          <Img image={mascot} alt="Be, bạn dê đồng hành học tiếng Anh" className="li-be-still" />
-          {mascotWave && <Img image={mascotWave} alt="" className="li-be-wave" />}
         </div>
       </div>
     </section>
@@ -147,15 +145,18 @@ function Steps({ title, description, action, items }) {
   return (
     <section className="li-section">
       <header className="li-section-head"><div><h2>{title}</h2>{description && <p>{description}</p>}</div>{action && <LingoLink {...action} />}</header>
-      <ol className="li-steps">{items.map(({ title: label, text, screen }, index) => (
+      <ol className="li-steps">{items.map(({ title: label, text, screen, action: stepAction }, index) => (
         <li key={label}>
           <div className="li-phone" aria-hidden="true">
             <header><b>{screen.title}</b>{screen.sub && <small>{screen.sub}</small>}</header>
             <ul>{screen.rows.map(row => <li key={row.text} data-side={row.side} data-state={row.state}><span lang="en">{row.text}</span>{row.sub && <small>{row.sub}</small>}</li>)}</ul>
             {screen.button && <span className="li-phone-button">{screen.button}</span>}
           </div>
-          <span className="li-step-n">{String(index + 1).padStart(2, '0')}</span>
-          <h3>{label}</h3><p>{text}</p>
+          <div className="li-step-copy">
+            <span className="li-step-n">Bước {index + 1}</span>
+            <h3>{label}</h3><p>{text}</p>
+            {stepAction && <LingoLink {...stepAction} />}
+          </div>
         </li>
       ))}</ol>
     </section>

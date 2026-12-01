@@ -6,6 +6,7 @@ const link = z.strictObject({ label: text, href: text });
 export const musicBlocks = [
   z.strictObject({
     block: z.literal('mu-collection'),
+    layout: z.enum(['editorial']).optional(),
     title: text,
     description: text.optional(),
     action: link.optional(),

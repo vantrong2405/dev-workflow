@@ -119,10 +119,7 @@
           "tone": "success",
           "icon": "ShieldCheck",
           "title": "Thanh toán an toàn",
-          "description": "Kiểm tra khóa học, mã giảm giá và tổng tiền trước khi thanh toán.",
-          "effect": {
-            "kind": "ui-lock"
-          }
+          "description": "Kiểm tra khóa học, mã giảm giá và tổng tiền trước khi thanh toán."
         }
       ]
     },

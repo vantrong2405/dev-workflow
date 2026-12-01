@@ -177,3 +177,70 @@
 .cn-price-groups dd { margin: 0; font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .cn-price-note { margin: 0; color: var(--muted); font-size: .85rem; }
 @media (max-width: 30rem) { .cn-film { grid-template-columns: 1fr; } .cn-film-poster { aspect-ratio: 16 / 10; } }
+
+/* Bản Chiếu uses a projected still, with the live finder above the film. */
+.fx-stage[data-fx="film-prism"] {
+  align-items: flex-end;
+  border-radius: .6rem;
+  background: #07181c;
+}
+.fx-stage[data-fx="film-prism"] .fx-poster {
+  opacity: 1;
+  object-position: 60% 43%;
+}
+.fx-stage[data-fx="film-prism"] .fx-content {
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+}
+.fx-stage[data-fx="film-prism"]::after {
+  background: linear-gradient(0deg, #050d11eb, transparent 72%), linear-gradient(90deg, #050d11cf, transparent 74%);
+}
+.fx-stage[data-fx="film-prism"] h1 {
+  max-width: 14ch;
+  font-size: clamp(2.75rem, 6vw, 5.25rem);
+}
+.me-grid[data-layout="featured"] {
+  grid-template-columns: 1.6fr repeat(3, minmax(0, 1fr));
+}
+.me-grid[data-layout="featured"] .me-film:first-child {
+  grid-row: span 2;
+}
+.me-grid[data-layout="featured"] .me-film:first-child .me-film-art {
+  aspect-ratio: 1.35;
+}
+.me-grid[data-layout="featured"] .me-film:not(:first-child) .me-film-art {
+  aspect-ratio: 1.75;
+}
+.me-controls { border-radius: 0; }
+
+/* Rạp Hừng reads like a printed programme, with showtimes up front. */
+.shell-market:has(.mk-logo [data-mark="ticket"]) .me-showtimes {
+  grid-template-columns: minmax(12rem, .55fr) minmax(0, 1.45fr);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2.75rem);
+  padding-block: 1rem;
+  border-block: 1px solid var(--rule);
+}
+.shell-market:has(.mk-logo [data-mark="ticket"]) .me-showtimes .me-section-head :is(h1,h2) {
+  font-family: Georgia, serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+  font-weight: 500;
+}
+.shell-market:has(.mk-logo [data-mark="ticket"]) .me-daylist details {
+  border-radius: 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+}
+.shell-market:has(.mk-logo [data-mark="ticket"]) .me-daylist details[open] summary {
+  background: var(--accent-soft);
+}
+.shell-market:has(.mk-logo [data-mark="ticket"]) .me-time {
+  border-radius: .15rem;
+}
+@media (max-width: 720px) {
+  .fx-stage[data-fx="film-prism"] .fx-content { padding-top: 12rem; }
+  .fx-stage[data-fx="film-prism"]::after { background: linear-gradient(0deg, #050d11, #050d11a0 47%, transparent 95%); }
+  .me-grid[data-layout="featured"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .me-grid[data-layout="featured"] .me-film:first-child { grid-row: auto; grid-column: 1 / -1; }
+  .me-grid[data-layout="featured"] .me-film:first-child .me-film-art { aspect-ratio: 1.8; }
+  .shell-market:has(.mk-logo [data-mark="ticket"]) .me-showtimes { grid-template-columns: 1fr; }
+}

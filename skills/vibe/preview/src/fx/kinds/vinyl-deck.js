@@ -133,7 +133,7 @@ export default {
         const halfWidth = halfHeight * width / height;
         const compact = width < 730;
         const scale = compact ? clamp(halfWidth / 2.3, .48, .78) : clamp(halfWidth / 4.55, .65, 1.02);
-        group.position.set(compact ? 0 : halfWidth * .46, compact ? halfHeight * .5 : 0, 0);
+        group.position.set(compact ? 0 : halfWidth * (config.featureLeft ? -.46 : .46), compact ? halfHeight * .5 : 0, 0);
         group.scale.setScalar(scale);
       },
       update(time, _elapsed, { pointer }) {

@@ -3,14 +3,14 @@
   "blocks": [
     {
       "block": "li-welcome",
-      "eyebrow": "Tiếng Anh giao tiếp · Học từ những điều quen thuộc",
-      "title": "Tự tin nói tiếng Anh mỗi ngày.",
-      "description": "Luyện những cuộc trò chuyện bạn thực sự cần, từ làm quen, hỏi đường đến công việc. Mỗi bài chỉ 8–12 phút.",
+      "eyebrow": "Tiếng Anh giao tiếp · A1–B1",
+      "title": "Mở lời dễ hơn mỗi ngày.",
+      "description": "Luyện tiếng Anh qua những việc bạn sẽ gặp ngoài đời, từ làm quen, hỏi đường đến trò chuyện nơi làm việc.",
       "mascot": "be-mascot/be-chao.png",
       "mascotWave": "be-mascot/be-vay.png",
-      "image": "english-people/online-lesson.webp",
-      "prompt": "Hi! Nice to meet you.",
-      "reply": "Nice to meet you, too!",
+      "image": "english-people/cafe-chat.webp",
+      "prompt": "Hi! What can I get for you?",
+      "reply": "Could I have an iced latte, please?",
       "action": {
         "label": "Học thử bài đầu",
         "href": "en-lesson"
@@ -22,12 +22,8 @@
     },
     {
       "block": "li-steps",
-      "title": "Một cuộc trò chuyện, từng bước nhỏ",
-      "description": "Bắt đầu từ tình huống quen thuộc và luyện câu bạn sẽ dùng ngoài đời.",
-      "action": {
-        "label": "Xem bài học",
-        "href": "en-lesson"
-      },
+      "title": "Thử một bài học",
+      "description": "Đọc hội thoại, ôn cụm từ, rồi tự chọn câu trả lời.",
       "items": [
         {
           "title": "Hiểu tình huống",
@@ -47,6 +43,10 @@
                 "side": "right"
               }
             ]
+          },
+          "action": {
+            "label": "Đọc hội thoại",
+            "href": "en-lesson"
           }
         },
         {
@@ -66,6 +66,10 @@
               }
             ],
             "button": "Xem thẻ từ"
+          },
+          "action": {
+            "label": "Mở thẻ từ",
+            "href": "en-cards"
           }
         },
         {
@@ -82,6 +86,10 @@
               }
             ],
             "button": "Tiếp tục"
+          },
+          "action": {
+            "label": "Làm bài ôn",
+            "href": "en-review"
           }
         }
       ]

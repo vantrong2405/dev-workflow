@@ -1773,29 +1773,7 @@
                 "value": "41 điểm",
                 "badge": "+3 so với TB",
                 "icon": "Gauge",
-                "hue": "violet",
-                "effect": {
-                  "kind": "ui-bars",
-                  "config": {
-                    "values": [
-                      34,
-                      37,
-                      36,
-                      40,
-                      38,
-                      41
-                    ],
-                    "labels": [
-                      "",
-                      "",
-                      "",
-                      "",
-                      "",
-                      ""
-                    ],
-                    "highlight": 5
-                  }
-                }
+                "hue": "violet"
               },
               {
                 "label": "Hoàn thành cam kết",

@@ -132,10 +132,7 @@
                     "label": "Chia hóa đơn",
                     "icon": "Receipt"
                   }
-                ],
-                "effect": {
-                  "kind": "savings-coins"
-                }
+                ]
               },
               {
                 "block": "rank-bars",

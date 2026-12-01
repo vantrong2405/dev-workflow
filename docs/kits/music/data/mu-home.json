@@ -2,88 +2,27 @@
   "app": "Sóng Âm",
   "blocks": [
     {
-      "block": "photo-hero",
-      "image": "music-art/balcony-listen.webp",
-      "eyebrow": "Tuyển tập tháng 12",
+      "kind": "vinyl-deck",
+      "config": {
+        "featureLeft": true
+      },
+      "block": "fx-stage",
+      "eyebrow": "Sài Gòn sau 10 giờ",
       "title": "Thành phố chậm lại.",
-      "description": "Lo-fi, ambient và vài bản không lời cho những giờ muộn. Bắt đầu với tuyển tập Sài Gòn sau 10 giờ, 4 bài, 12 phút 41 giây.",
+      "description": "Bốn bản lo-fi và ambient cho những giờ muộn. Nghe thử một bản rồi mở trọn tuyển tập.",
       "actions": [
         {
-          "label": "Mở tuyển tập",
-          "href": "mu-playlist",
+          "label": "Nghe thử",
+          "href": "mu-player",
           "primary": true
         },
         {
-          "label": "Khám phá",
-          "href": "mu-discover"
-        }
-      ],
-      "stats": [
-        {
-          "value": "3.200+",
-          "label": "nghệ sĩ độc lập"
-        },
-        {
-          "value": "48.000",
-          "label": "bản thu"
-        },
-        {
-          "value": "Thứ Sáu",
-          "label": "phát hành mới"
-        }
-      ],
-      "align": "left",
-      "height": 620
-    },
-    {
-      "block": "mu-collection",
-      "title": "Chọn một nhịp để nghe",
-      "action": {
-        "label": "Xem bộ sưu tập",
-        "href": "mu-discover"
-      },
-      "items": [
-        {
-          "title": "Sài Gòn sau 10 giờ",
-          "detail": "4 bài · Nhạc cho đường về muộn",
-          "image": "music-art/headphones-night.webp",
-          "genre": "Lo-fi",
+          "label": "Mở tuyển tập",
           "href": "mu-playlist"
-        },
-        {
-          "title": "Chạm vào sương",
-          "detail": "Lam Vũ · EP",
-          "image": "da-lat/mist-01.webp",
-          "genre": "Ambient",
-          "href": "mu-album"
-        },
-        {
-          "title": "Đèn qua hiên",
-          "detail": "Guitar và tiếng phố nhỏ",
-          "image": "music-art/guitar-hat.webp",
-          "genre": "Acoustic"
-        },
-        {
-          "title": "Gió đổi chiều",
-          "detail": "Không lời cho giờ tập trung",
-          "image": "music-art/piano-keys.webp",
-          "genre": "Chillhop"
-        },
-        {
-          "title": "Sân khấu nhỏ",
-          "detail": "Thu trực tiếp tại các phiên live thứ Sáu",
-          "image": "music-art/stage-smoke.webp",
-          "genre": "Live",
-          "href": "mu-discover"
-        },
-        {
-          "title": "Giọng hát phòng thu",
-          "detail": "Vocal mộc, ít nhạc cụ",
-          "image": "music-art/studio-singer.webp",
-          "genre": "Indie pop",
-          "href": "mu-discover"
         }
-      ]
+      ],
+      "height": 490,
+      "image": "music-art/balcony-listen.webp"
     },
     {
       "block": "row",
@@ -151,6 +90,57 @@
               "value": "Piano không lời"
             }
           ]
+        }
+      ]
+    },
+    {
+      "block": "mu-collection",
+      "layout": "editorial",
+      "title": "Chọn nhạc theo tâm trạng",
+      "action": {
+        "label": "Xem bộ sưu tập",
+        "href": "mu-discover"
+      },
+      "items": [
+        {
+          "title": "Sài Gòn sau 10 giờ",
+          "detail": "4 bài · Nhạc cho đường về muộn",
+          "image": "music-art/headphones-night.webp",
+          "genre": "Lo-fi",
+          "href": "mu-playlist"
+        },
+        {
+          "title": "Chạm vào sương",
+          "detail": "Lam Vũ · EP",
+          "image": "da-lat/mist-01.webp",
+          "genre": "Ambient",
+          "href": "mu-album"
+        },
+        {
+          "title": "Đèn qua hiên",
+          "detail": "Guitar và tiếng phố nhỏ",
+          "image": "music-art/guitar-hat.webp",
+          "genre": "Acoustic"
+        },
+        {
+          "title": "Gió đổi chiều",
+          "detail": "Không lời cho giờ tập trung",
+          "image": "music-art/piano-keys.webp",
+          "genre": "Chillhop"
+        },
+        {
+          "title": "Sân khấu nhỏ",
+          "detail": "Thu trực tiếp tại các phiên live thứ Sáu",
+          "image": "music-art/stage-smoke.webp",
+          "genre": "Live",
+          "href": "mu-discover"
+        },
+        {
+          "title": "Giọng hát phòng thu",
+          "detail": "Vocal mộc, ít nhạc cụ",
+          "image": "music-art/studio-singer.webp",
+          "genre": "Indie pop",
+          "href": "mu-discover"
         }
       ]
     },
@@ -245,35 +235,6 @@
           "role": "Giáo viên, Hà Nội",
           "image": "portrait-woman/portrait-woman-05.webp",
           "rating": 4
-        }
-      ]
-    },
-    {
-      "block": "logo-strip",
-      "title": "Phát hành cùng các hãng đĩa độc lập",
-      "items": [
-        "Gác Xép Records",
-        "Nhà Thu Âm Sương",
-        "Đĩa Than Mộc",
-        "Hẻm Nhỏ Music",
-        "Phòng 302"
-      ]
-    },
-    {
-      "block": "cta-band",
-      "image": "music-art/crowd-wide.webp",
-      "eyebrow": "Nghe thử miễn phí",
-      "title": "Lưu một tuyển tập, mở lại khi cần chậm lại",
-      "text": "Thư viện của bạn đang trống. Bắt đầu với một nhịp bạn thích.",
-      "actions": [
-        {
-          "label": "Khám phá âm nhạc",
-          "href": "mu-discover",
-          "primary": true
-        },
-        {
-          "label": "Thư viện",
-          "href": "mu-library"
         }
       ]
     }

@@ -4,13 +4,7 @@
     {
       "block": "heading",
       "title": "Tim mạch",
-      "description": "Tư vấn tăng huyết áp, rối loạn nhịp tim, đo điện tim và siêu âm tim. Lịch chiều thứ 3, 5 với BS. Nguyễn Trần An.",
-      "effect": {
-        "kind": "heart-signal",
-        "config": {
-          "centered": true
-        }
-      }
+      "description": "Tư vấn tăng huyết áp, rối loạn nhịp tim, đo điện tim và siêu âm tim. Lịch chiều thứ 3, 5 với BS. Nguyễn Trần An."
     },
     {
       "block": "steps",

@@ -4,48 +4,42 @@
 
 **English** · [Tiếng Việt](README.vi.md) · [日本語](README.ja.md)
 
-Use one workflow across projects. Give `ak` a task and it takes it from understanding
-through implementation, verification, and handoff. On first use it learns the relevant
-repo setup and asks how you like to work. Future tasks reuse the same project form.
+Use `/ak` to give a coding agent a task and get the changes with verification evidence. Use `/ak:vibe` for UI design or implementation.
 
-**[See the workflow demo and install commands](docs/catalog.html)** (Vietnamese)
+## 1. Install AK
 
-Use `/ak --quick` for a bounded edit with a focused check, `--standard` for a formal ticket, or `--strict` for hard gates and separate review. P0 and release preparation require Strict. [Ten-task Quick benchmark](docs/pilot/README.md)
-
-## Get started
+With Git, Bash and Python 3 available, run these commands for Codex:
 
 ```bash
-git clone https://github.com/vantrong2405/dev-workflow.git ak
+git clone --branch develop https://github.com/vantrong2405/dev-workflow.git ak
 cd ak
 bash install.sh --codex
 ```
 
-Pick the flag for your host. Use `--claude`, `--cursor`, `--codex`, or `--agy`.
-Open your product repo and invoke `/ak` with a task, or select ak's start skill in
-a host that uses a skill picker.
+For Claude Code, Cursor or Antigravity, replace `--codex` with `--claude`, `--cursor` or `--agy`. Keep the clone in place because global installs link to it. [Installation and updates](docs/INSTALL.md)
+
+## 2. Open your project and give AK a task
+
+Open the **product repository** in your agent and start a fresh session. Enter the request in chat. If your host uses a skill picker, select AK’s `start` skill and enter the description.
 
 ```text
-/ak Fix the CSV export so it retains the selected filters
-/ak TICKET-123 https://tracker.example/TICKET-123
-/ak TICKET-123 Prepare for release --ship
-/ak:vibe Add an order management screen for support staff
+/ak Fix CSV export so it retains the selected filters. Verify with a filtered example.
 ```
 
-## What to expect
+AK chooses the review level. Use `--quick` for a small edit, `--standard` for a ticket with a worklog, or `--strict` for hard gates and independent review. P0 and release preparation require Strict.
 
-- **First task.** The agent reads relevant repo files, fills the project form and asks about
-  conventions. Describe an example in your own words if that is easier. Confirm the proposed
-  rules or skip the conversation to continue the task.
-- **Later tasks.** The agent reads the relevant form entries and checks only the code and
-  setup it needs. It asks when a decision changes the work or approval is required.
-- **Handoff.** See the diff summary and evidence for what was checked. Request `--ship`
-  to include release checks and applicable audit. Push, merge, and deploy require explicit authority.
+## 3. For UI work, pick a reference in Visualize
 
-Named commands, including `/ak:learning` for a targeted refresh and `/ak:status` for progress,
-are also available. The checker and worklogs support manual operation and CI.
+From the AK clone, open `docs/visualize.html` in a browser. Pick a kit, then open a screen. For example, choose **Hỗ Trợ Nhanh → Hộp thư** (helpdesk inbox). If your product already has a theme, ask Vibe to reuse it and skip the gallery. [Visualize gallery](docs/visualize.html)
 
-Use `/ak:vibe` for a design handoff, an existing feature or a new app. Reuse the project theme, preview unresolved UI decisions and review implementation plans. For data changes, settle schema and contracts before building. Use a POC when a trial will change a decision. [Vibe conventions](references/vibe.md)
+In your project chat, name the reference, the change and the deliverable:
 
-[Daily guide](docs/USER-GUIDE.md) · [Install and update](docs/INSTALL.md) · [Repository layout](STRUCTURE.md) · [Stage contract](references/stage-contract.md)
+```text
+/ak:vibe Use the Hộp thư screen from Hỗ Trợ Nhanh. Design the empty state when filters match no tickets, with a Clear filters button. Mockup only.
+```
 
-[MIT License](LICENSE)
+## 4. Review the result
+
+For design work, review the image, request any changes and approve the chosen revision. To implement it, request a build and approve the plan. At handoff, inspect the diff and the checks run on the actual app. [Vibe walkthrough](docs/vibe.html) · [Daily guide](docs/USER-GUIDE.md)
+
+[Command catalog](docs/catalog.html) · [Ten-task benchmark](docs/pilot/README.md) · [Repository layout](STRUCTURE.md) · [MIT license](LICENSE)

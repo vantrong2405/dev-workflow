@@ -1,5 +1,6 @@
 // Listing block renderers. Links and forms work on static offline pages.
 import { ArrowLeft, ArrowRight, ArrowUpRight, CircleCheck, icons } from "lucide-react";
+import { FxBackdrop } from "./fx.jsx";
 import { Img } from "./pic.jsx";
 
 const Icon = ({ name }) => {
@@ -70,30 +71,46 @@ const Inventory = ({ title, description, lead, style, action, items }) => {
   );
 };
 
-const ListingDetail = ({ style, title, subtitle, tag, image, gallery, price, description, facts, primary, back }) => (
-  <article className="lst-detail" data-listing={style}>
-    <a className="lst-link lst-back" href={`${back.href}.html`}><ArrowLeft aria-hidden="true" />{back.label}</a>
-    <div className="lst-detail-layout">
-      <div className="lst-gallery">
-        <Img image={image} alt={title} loading="eager" />
-        {gallery && (
-          <div className="lst-gallery-strip">
-            {gallery.map(({ image, caption }) => <figure key={image}><Img image={image} /><figcaption>{caption}</figcaption></figure>)}
-          </div>
-        )}
+const ListingDetail = ({ style, title, subtitle, tag, image, gallery, effect, price, description, facts, primary, back }) => {
+  const identity = (
+    <>
+      <span className="lst-tag">{tag}</span>
+      <h1>{title}</h1>
+      <p className="lst-subtitle">{subtitle}</p>
+      <p className="lst-price">{price}</p>
+    </>
+  );
+  return (
+    <article className="lst-detail" data-listing={style}>
+      <a className="lst-link lst-back" href={`${back.href}.html`}><ArrowLeft aria-hidden="true" />{back.label}</a>
+      <div className="lst-detail-layout" data-model={effect ? true : undefined}>
+        {effect && <header className="lst-model-heading">{identity}</header>}
+        <div className="lst-gallery">
+          {effect ? (
+            <div className="lst-model-media">
+              <Img image={image} alt={title} loading="eager" />
+              <details open>
+                <summary><span>Xem ảnh</span><span>Xem mô hình 3D</span></summary>
+                <FxBackdrop {...effect} className="lst-model-view" />
+              </details>
+            </div>
+          ) : <Img image={image} alt={title} loading="eager" />}
+          {gallery && (
+            <div className="lst-gallery-strip">
+              {gallery.map(({ image, caption }) => <figure key={image}><Img image={image} /><figcaption>{caption}</figcaption></figure>)}
+            </div>
+          )}
+        </div>
+        <div className="lst-detail-copy">
+          {!effect && identity}
+          <p className="lst-detail-description">{description}</p>
+          <Facts items={facts} />
+          <Action action={primary} className="lst-button" />
+        </div>
       </div>
-      <div className="lst-detail-copy">
-        <span className="lst-tag">{tag}</span>
-        <h1>{title}</h1>
-        <p className="lst-subtitle">{subtitle}</p>
-        <p className="lst-price">{price}</p>
-        <p className="lst-detail-description">{description}</p>
-        <Facts items={facts} />
-        <Action action={primary} className="lst-button" />
-      </div>
-    </div>
-  </article>
-);
+    </article>
+  );
+};
 
 const Compare = ({ title, description, rows, items }) => (
   <section className="lst-compare" data-listing="vehicle">

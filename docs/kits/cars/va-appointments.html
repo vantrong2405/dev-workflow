@@ -63,47 +63,37 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <div class="block-row" style="--tracks: minmax(0, 1fr) minmax(0, 2fr);">
-          <div data-block="blocks.0.children.0" style="display: contents;">
-            <section class="fx-panel">
-              <div data-fx="cars-turntable" data-fx-config="{&quot;scale&quot;:1.6,&quot;y&quot;:-1}" class="fx-panel-scene" aria-hidden="true" style="height: 420px;">
-                <div class="fx-host">
-                </div>
-              </div>
-            </section>
-          </div>
-          <div data-block="blocks.0.children.1" style="display: contents;">
-            <section class="lst-status">
-              <div class="lst-status-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true">
-                  <path d="M8 2v3">
-                </path>
-                <path d="M16 2v3">
-              </path>
-              <rect x="3" y="3" width="18" height="18" rx="2">
-            </rect>
-            <path d="M3 9h18">
+        <section class="lst-status">
+          <div class="lst-status-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true">
+              <path d="M8 2v3">
+            </path>
+            <path d="M16 2v3">
           </path>
-          <path d="M8 13h.01">
-        </path>
-        <path d="M12 13h.01">
+          <rect x="3" y="3" width="18" height="18" rx="2">
+        </rect>
+        <path d="M3 9h18">
       </path>
-      <path d="M16 13h.01">
+      <path d="M8 13h.01">
     </path>
-    <path d="M8 17h.01">
+    <path d="M12 13h.01">
   </path>
-  <path d="M12 17h.01">
+  <path d="M16 13h.01">
+</path>
+<path d="M8 17h.01">
+</path>
+<path d="M12 17h.01">
 </path>
 <path d="M16 17h.01">
 </path>
 </svg>
 </div>
-<h1 data-bind="$.blocks.0.children.1.title">Bạn chưa có lịch lái thử
+<h1 data-bind="$.blocks.0.title">Bạn chưa có lịch lái thử
 </h1>
-<p data-bind="$.blocks.0.children.1.description">Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.
+<p data-bind="$.blocks.0.description">Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.
 </p>
 <a class="lst-button" href="va-visit.html">
-  <span data-bind="$.blocks.0.children.1.action.label">Lái thử
+  <span data-bind="$.blocks.0.action.label">Lái thử
   </span>
   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true">
     <path d="M7 7h10v10">
@@ -114,8 +104,6 @@
 </a>
 </section>
 </div>
-</div>
-</div>
 <div data-block="blocks.1" style="display: contents;">
   <section class="st-section">
     <header class="st-head">
@@ -124,7 +112,7 @@
         </h2>
       </div>
     </header>
-    <div class="st-cards" data-variant="card" style="--st-cols: 3;" data-each="$.blocks.1.items">
+    <div class="st-cards" data-variant="card" data-each="$.blocks.1.items" style="--st-cols: 3;">
       <a class="st-card" href="va-quartz.html" data-item="">
         <span class="st-card-media">
           <img class="pic-img " data-photo="va-cars/coupe.webp" alt="Quartz GT" loading="lazy" decoding="async" src="assets/photos/va-cars/coupe.webp" data-bind="image">
@@ -469,10 +457,9 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"row","widths":"1:2","children":[{"kind":"cars-turntable","config":{"scale":1.6,"y":-1},"block":"fx-panel","height":420},{"block":"lst-status","title":"Bạn chưa có lịch lái thử","description":"Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.","icon":"CalendarDays","action":{"label":"Lái thử","href":"va-visit"}}]},{"block":"photo-cards","title":"Bắt đầu với một mẫu xe","columns":3,"items":[{"image":"va-cars/coupe.webp","title":"Quartz GT","text":"520 km · 0–100 km/h trong 4,2 giây","meta":"Fastback · 1,49 tỷ ₫","href":"va-quartz"},{"image":"va-cars/suv.webp","title":"Tidal X","text":"480 km · năm chỗ, ghế sau gập phẳng","meta":"SUV · 1,28 tỷ ₫","href":"va-tidal"},{"image":"va-cars/sedan.webp","title":"Lumen S","text":"560 km · kính cách âm, hàng sau rộng","meta":"Sedan · 1,19 tỷ ₫","href":"va-lumen"}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-status","title":"Bạn chưa có lịch lái thử","description":"Khám phá các phiên bản hoặc đặt lịch lái thử để xem chiếc nào hợp với bạn.","icon":"CalendarDays","action":{"label":"Lái thử","href":"va-visit"}},{"block":"photo-cards","title":"Bắt đầu với một mẫu xe","columns":3,"items":[{"image":"va-cars/coupe.webp","title":"Quartz GT","text":"520 km · 0–100 km/h trong 4,2 giây","meta":"Fastback · 1,49 tỷ ₫","href":"va-quartz"},{"image":"va-cars/suv.webp","title":"Tidal X","text":"480 km · năm chỗ, ghế sau gập phẳng","meta":"SUV · 1,28 tỷ ₫","href":"va-tidal"},{"image":"va-cars/sedan.webp","title":"Lumen S","text":"560 km · kính cách âm, hàng sau rộng","meta":"Sedan · 1,19 tỷ ₫","href":"va-lumen"}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 
-<script src="assets/fx.js" defer></script>
 </body>
 </html>

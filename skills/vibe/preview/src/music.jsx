@@ -9,14 +9,14 @@ function Cover({ image, className = '' }) {
   return <div className={`mu-cover ${className}`}><Img image={image} /></div>;
 }
 
-function Collection({ title, description, action, items }) {
+function Collection({ title, description, action, items, layout }) {
   return (
     <section className="mu-section">
       <header className="mu-section-head">
         <div><h2>{title}</h2>{description && <p>{description}</p>}</div>
         {action && <MusicLink {...action} />}
       </header>
-      <div className="mu-collection">
+      <div className="mu-collection" data-layout={layout}>
         {items.map(({ title, detail, image, genre, href }) => {
           const content = (
             <>

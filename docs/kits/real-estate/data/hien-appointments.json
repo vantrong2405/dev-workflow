@@ -2,29 +2,14 @@
   "app": "Hiên Nhà",
   "blocks": [
     {
-      "block": "row",
-      "widths": "1:2",
-      "children": [
-        {
-          "kind": "real-estate-model",
-          "config": {
-            "scale": 1.25,
-            "y": -0.4
-          },
-          "block": "fx-panel",
-          "height": 418
-        },
-        {
-          "block": "lst-status",
-          "title": "Bạn chưa có lịch xem nhà",
-          "description": "Khi chọn được một căn ưng ý, hãy đặt lịch để xem không gian và khu vực xung quanh.",
-          "icon": "CalendarDays",
-          "action": {
-            "label": "Đặt lịch xem",
-            "href": "hien-visit"
-          }
-        }
-      ]
+      "block": "lst-status",
+      "title": "Bạn chưa có lịch xem nhà",
+      "description": "Khi chọn được một căn ưng ý, hãy đặt lịch để xem không gian và khu vực xung quanh.",
+      "icon": "CalendarDays",
+      "action": {
+        "label": "Đặt lịch xem",
+        "href": "hien-visit"
+      }
     },
     {
       "block": "photo-cards",

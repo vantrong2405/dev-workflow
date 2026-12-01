@@ -7,8 +7,8 @@
         "brand": "Rạp Hừng"
       },
       "block": "fx-stage",
-      "title": "Một tối ở Rạp Hừng",
-      "description": "Ghé rạp nhỏ, chọn một bộ phim Việt và dành trọn buổi tối cho màn ảnh rộng.",
+      "title": "Cuối tuần ở Rạp Hừng",
+      "description": "Chọn suất phim Việt cuối tuần, xem sơ đồ phòng và giữ chỗ trước khi đến rạp.",
       "actions": [
         {
           "label": "Xem lịch chiếu",
@@ -20,69 +20,12 @@
           "href": "rh-rap"
         }
       ],
-      "height": 485,
+      "height": 430,
       "image": "film-stills/rap-hung.webp"
     },
     {
-      "block": "cn-films",
-      "title": "Đang chiếu cuối tuần này",
-      "description": "Ba phim Việt, một phòng chiếu. Bấm vào giờ chiếu để chọn ghế.",
-      "checkout": "rh-ghe",
-      "soldOut": "rh-het-ve",
-      "items": [
-        {
-          "title": "Tần số cuối cùng",
-          "image": "film-stills/tan-so-cuoi-cung.webp",
-          "meta": "Bí ẩn · 118 phút · T16",
-          "synopsis": "Một nhân viên trực đài phát thanh nhận được cùng một tín hiệu mỗi đêm, từ tần số đã ngừng phát ba mươi năm trước.",
-          "credit": "Đạo diễn Trần Hoài Nam",
-          "tag": "Suất tối",
-          "day": "Thứ bảy 28/11",
-          "shows": [
-            {
-              "id": "sb-1930",
-              "time": "19:30"
-            },
-            {
-              "id": "sb-2130",
-              "time": "21:30",
-              "soldOut": true
-            }
-          ]
-        },
-        {
-          "title": "Bờ sông tháng ba",
-          "image": "rh-cinema/bo-song-lanterns.webp",
-          "meta": "Tâm lý · 104 phút · T13",
-          "synopsis": "Ba chị em về Hội An mùa nước lên để bán căn nhà của mẹ, rồi lần lượt tìm ra lý do chưa ai muốn rời đi.",
-          "credit": "Đạo diễn Lê Bảo Ngọc",
-          "day": "Thứ bảy 28/11",
-          "shows": [
-            {
-              "id": "sb-1700",
-              "time": "17:00"
-            }
-          ]
-        },
-        {
-          "title": "Sống dưới đèo sương",
-          "image": "rh-cinema/deo-suong.webp",
-          "meta": "Gia đình · 96 phút · P",
-          "synopsis": "Cô giáo trẻ nhận dạy ở điểm trường dưới chân đèo, nơi sương xuống từ ba giờ chiều và học trò đi bộ hai tiếng mới tới lớp.",
-          "credit": "Đạo diễn Vũ Minh Thư",
-          "day": "Chủ nhật 29/11",
-          "shows": [
-            {
-              "id": "cn-1530",
-              "time": "15:30"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "block": "me-showtimes",
-      "title": "Lịch chiếu cuối tuần",
+      "title": "Chọn suất chiếu",
       "description": "Chọn suất để xem vị trí ghế còn trống.",
       "checkout": "rh-ghe",
       "soldOut": "rh-het-ve",
@@ -137,6 +80,63 @@
               "time": "18:30",
               "room": "Phòng Vòm",
               "format": "2D · Tiếng Việt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": "cn-films",
+      "title": "Đang chiếu cuối tuần này",
+      "description": "Ba phim Việt, một phòng chiếu. Bấm vào giờ chiếu để chọn ghế.",
+      "checkout": "rh-ghe",
+      "soldOut": "rh-het-ve",
+      "items": [
+        {
+          "title": "Tần số cuối cùng",
+          "image": "film-stills/tan-so-cuoi-cung.webp",
+          "meta": "Bí ẩn · 118 phút · T16",
+          "synopsis": "Một nhân viên trực đài phát thanh nhận được cùng một tín hiệu mỗi đêm, từ tần số đã ngừng phát ba mươi năm trước.",
+          "credit": "Đạo diễn Trần Hoài Nam",
+          "tag": "Suất tối",
+          "day": "Thứ bảy 28/11",
+          "shows": [
+            {
+              "id": "sb-1930",
+              "time": "19:30"
+            },
+            {
+              "id": "sb-2130",
+              "time": "21:30",
+              "soldOut": true
+            }
+          ]
+        },
+        {
+          "title": "Bờ sông tháng ba",
+          "image": "rh-cinema/bo-song-lanterns.webp",
+          "meta": "Tâm lý · 104 phút · T13",
+          "synopsis": "Ba chị em về Hội An mùa nước lên để bán căn nhà của mẹ, rồi lần lượt tìm ra lý do chưa ai muốn rời đi.",
+          "credit": "Đạo diễn Lê Bảo Ngọc",
+          "day": "Thứ bảy 28/11",
+          "shows": [
+            {
+              "id": "sb-1700",
+              "time": "17:00"
+            }
+          ]
+        },
+        {
+          "title": "Sống dưới đèo sương",
+          "image": "rh-cinema/deo-suong.webp",
+          "meta": "Gia đình · 96 phút · P",
+          "synopsis": "Cô giáo trẻ nhận dạy ở điểm trường dưới chân đèo, nơi sương xuống từ ba giờ chiều và học trò đi bộ hai tiếng mới tới lớp.",
+          "credit": "Đạo diễn Vũ Minh Thư",
+          "day": "Chủ nhật 29/11",
+          "shows": [
+            {
+              "id": "cn-1530",
+              "time": "15:30"
             }
           ]
         }
@@ -250,24 +250,6 @@
         {
           "q": "Rạp có lối đi cho xe lăn không?",
           "a": "Lối vào từ sảnh bằng phẳng. Hãy liên hệ rạp trước để chúng tôi giữ vị trí xe lăn phù hợp."
-        }
-      ]
-    },
-    {
-      "block": "cta-band",
-      "image": "rh-cinema/seats.webp",
-      "eyebrow": "Phòng Vòm · 60 ghế",
-      "title": "Tối thứ Bảy, suất 19:30 vẫn còn ghế ưu tiên",
-      "text": "Tần số cuối cùng · Phòng Vòm · ghế hàng D và E giá 125.000 đ.",
-      "actions": [
-        {
-          "label": "Xem lịch chiếu",
-          "href": "rh-lich",
-          "primary": true
-        },
-        {
-          "label": "Về rạp",
-          "href": "rh-rap"
         }
       ]
     }

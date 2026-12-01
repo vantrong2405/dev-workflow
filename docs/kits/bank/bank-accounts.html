@@ -97,60 +97,52 @@
     </section>
   </div>
   <div data-block="blocks.1" style="display: contents;">
-    <div class="block-row" style="--tracks: minmax(0, 1fr) minmax(0, 1fr);">
-      <div data-block="blocks.1.children.0" style="display: contents;">
-        <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-2 py-4 shadow-none">
-          <div class="panel-head px-4">
-            <div class="panel-title">
-              <div>
-                <h3 data-bind="$.blocks.1.children.0.title">Thẻ ghi nợ
-                </h3>
-              </div>
-            </div>
-          </div>
-          <dl class="detail-fields px-4" data-each="$.blocks.1.children.0.items">
-            <div data-item="">
-              <dt data-bind="label">Số thẻ
-              </dt>
-              <dd data-bind="value">•••• •••• •••• 0864
-              </dd>
-            </div>
-            <div data-item="">
-              <dt data-bind="label">Loại thẻ
-              </dt>
-              <dd data-bind="value">Thẻ ghi nợ nội địa
-              </dd>
-            </div>
-            <div data-item="">
-              <dt data-bind="label">Trạng thái
-              </dt>
-              <dd data-bind="value">Đang hoạt động
-              </dd>
-            </div>
-            <div data-item="">
-              <dt data-bind="label">Hạn mức chi tiêu ngày
-              </dt>
-              <dd data-bind="value">50.000.000₫
-              </dd>
-            </div>
-          </dl>
+    <section class="fx-panel">
+      <header>
+        <h3 data-bind="$.blocks.1.title">Thẻ ghi nợ Hải Đăng
+        </h3>
+        <p data-bind="$.blocks.1.description">Thẻ nội địa gắn với tài khoản •••• 0864.
+        </p>
+      </header>
+      <div data-fx="bank-card" data-fx-config="{&quot;centered&quot;:true}" class="fx-panel-scene" aria-hidden="true" style="height: 265px;">
+        <div class="fx-host">
         </div>
       </div>
-      <div data-block="blocks.1.children.1" style="display: contents;">
-        <section class="fx-panel">
-          <header>
-            <h3 data-bind="$.blocks.1.children.1.title">Thẻ ghi nợ Hải Đăng
-            </h3>
-            <p data-bind="$.blocks.1.children.1.description">Thẻ nội địa gắn với tài khoản •••• 0864.
-            </p>
-          </header>
-          <div data-fx="bank-card" data-fx-config="{&quot;centered&quot;:true}" class="fx-panel-scene" aria-hidden="true" style="height: 170px;">
-            <div class="fx-host">
-            </div>
-          </div>
-        </section>
-      </div>
-    </div>
+      <ul class="fx-legend" data-each="$.blocks.1.legend">
+        <li data-item="">
+          <i data-n="0">
+          </i>
+          <span data-bind="label">Số thẻ
+          </span>
+          <b data-bind="value">•••• •••• •••• 0864
+          </b>
+        </li>
+        <li data-item="">
+          <i data-n="1">
+          </i>
+          <span data-bind="label">Loại thẻ
+          </span>
+          <b data-bind="value">Thẻ ghi nợ nội địa
+          </b>
+        </li>
+        <li data-item="">
+          <i data-n="2">
+          </i>
+          <span data-bind="label">Trạng thái
+          </span>
+          <b data-bind="value">Đang hoạt động
+          </b>
+        </li>
+        <li data-item="">
+          <i data-n="3">
+          </i>
+          <span data-bind="label">Hạn mức chi tiêu ngày
+          </span>
+          <b data-bind="value">50.000.000₫
+          </b>
+        </li>
+      </ul>
+    </section>
   </div>
   <div data-block="blocks.2" style="display: contents;">
     <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
@@ -592,7 +584,7 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Hải Đăng","blocks":[{"block":"bank-accounts","title":"Tài khoản của bạn","description":"Cập nhật lúc 09:41, 27/11/2026","action":{"label":"Chuyển tiền","href":"bank-transfer"},"items":[{"title":"Tài khoản thanh toán","number":"•••• 0864","balance":"24.380.500₫","detail":"Khả dụng · VND"},{"title":"Tiết kiệm 6 tháng","number":"•••• 6123","balance":"60.000.000₫","detail":"Đáo hạn 15/02/2027"}]},{"block":"row","widths":"1:1","children":[{"block":"kv","title":"Thẻ ghi nợ","items":[{"label":"Số thẻ","value":"•••• •••• •••• 0864"},{"label":"Loại thẻ","value":"Thẻ ghi nợ nội địa"},{"label":"Trạng thái","value":"Đang hoạt động"},{"label":"Hạn mức chi tiêu ngày","value":"50.000.000₫"}]},{"kind":"bank-card","config":{"centered":true},"block":"fx-panel","title":"Thẻ ghi nợ Hải Đăng","description":"Thẻ nội địa gắn với tài khoản •••• 0864.","height":170}]},{"block":"row","widths":"2:1","children":[{"block":"table","title":"Giao dịch gần đây","columns":["Ngày","Nội dung","Số tiền","Trạng thái"],"rows":[["27/11/2026","Chia tiền bữa tối","−850.000₫","Hoàn tất"],["25/11/2026","Lương tháng 11","+18.500.000₫","Hoàn tất"],["24/11/2026","Cà phê Cây Me","−72.000₫","Hoàn tất"],["22/11/2026","Cước Internet tháng 11","−255.000₫","Hoàn tất"]],"statusColumn":3,"statusTones":{"Hoàn tất":"success"},"amountColumn":2},{"block":"kv","title":"Tiết kiệm 6 tháng •••• 6123","items":[{"label":"Tiền gốc","value":"60.000.000₫"},{"label":"Lãi suất","value":"5,20%/năm"},{"label":"Ngày gửi","value":"15/08/2026"},{"label":"Đáo hạn","value":"15/02/2027"},{"label":"Lãi dự kiến","value":"1.560.000₫"},{"label":"Khi đáo hạn","value":"Tự động gia hạn gốc"}]}]}]}</script>
+<script type="application/json" id="kit-data">{"app":"Hải Đăng","blocks":[{"block":"bank-accounts","title":"Tài khoản của bạn","description":"Cập nhật lúc 09:41, 27/11/2026","action":{"label":"Chuyển tiền","href":"bank-transfer"},"items":[{"title":"Tài khoản thanh toán","number":"•••• 0864","balance":"24.380.500₫","detail":"Khả dụng · VND"},{"title":"Tiết kiệm 6 tháng","number":"•••• 6123","balance":"60.000.000₫","detail":"Đáo hạn 15/02/2027"}]},{"kind":"bank-card","config":{"centered":true},"block":"fx-panel","title":"Thẻ ghi nợ Hải Đăng","description":"Thẻ nội địa gắn với tài khoản •••• 0864.","height":265,"legend":[{"label":"Số thẻ","value":"•••• •••• •••• 0864"},{"label":"Loại thẻ","value":"Thẻ ghi nợ nội địa"},{"label":"Trạng thái","value":"Đang hoạt động"},{"label":"Hạn mức chi tiêu ngày","value":"50.000.000₫"}]},{"block":"row","widths":"2:1","children":[{"block":"table","title":"Giao dịch gần đây","columns":["Ngày","Nội dung","Số tiền","Trạng thái"],"rows":[["27/11/2026","Chia tiền bữa tối","−850.000₫","Hoàn tất"],["25/11/2026","Lương tháng 11","+18.500.000₫","Hoàn tất"],["24/11/2026","Cà phê Cây Me","−72.000₫","Hoàn tất"],["22/11/2026","Cước Internet tháng 11","−255.000₫","Hoàn tất"]],"statusColumn":3,"statusTones":{"Hoàn tất":"success"},"amountColumn":2},{"block":"kv","title":"Tiết kiệm 6 tháng •••• 6123","items":[{"label":"Tiền gốc","value":"60.000.000₫"},{"label":"Lãi suất","value":"5,20%/năm"},{"label":"Ngày gửi","value":"15/08/2026"},{"label":"Đáo hạn","value":"15/02/2027"},{"label":"Lãi dự kiến","value":"1.560.000₫"},{"label":"Khi đáo hạn","value":"Tự động gia hạn gốc"}]}]}]}</script>
 <div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
 <script src="assets/kit.js"></script>
 

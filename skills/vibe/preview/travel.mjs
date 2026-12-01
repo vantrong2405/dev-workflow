@@ -79,7 +79,7 @@ export const travelBlocks = [
   z.strictObject({ block: z.literal('fl-fares'), title: text, description: text.optional(), columns: z.array(fare).min(2).max(4) }),
   z.strictObject({
     block: z.literal('fl-itinerary'), compact: z.boolean().optional(), title: text.optional(), tag: text.optional(), price: text.optional(), priceLabel: text.optional(),
-    legs: z.array(leg).min(1).max(3),
+    legs: z.array(leg).min(1).max(3), effect: fxBackdropSchema.optional(),
   }),
   z.strictObject({
     block: z.literal('fl-seatmap'),

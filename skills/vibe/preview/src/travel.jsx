@@ -151,7 +151,7 @@ const Fares = ({ title, description, columns }) => (
   </section>
 );
 
-const Itinerary = ({ compact, title, tag, price, priceLabel, legs }) => (compact ? (
+const Itinerary = ({ compact, title, tag, price, priceLabel, legs, effect }) => (compact ? (
   <section className="tr-card tr-trip-bar">
     {legs.map(l => (
       <div key={l.flight} className="tr-bar-leg">
@@ -163,8 +163,9 @@ const Itinerary = ({ compact, title, tag, price, priceLabel, legs }) => (compact
     {price && <div className="tr-bar-price">{priceLabel && <small>{priceLabel}</small>}<strong>{price}</strong></div>}
   </section>
 ) : (
-  <section className="tr-card tr-itinerary">
+  <section className="tr-card tr-itinerary" data-route-map={effect ? true : undefined}>
     {(title || tag) && <header>{title && <h2>{title}</h2>}{tag && <span className="tr-pill">{tag}</span>}</header>}
+    {effect && <FxBackdrop {...effect} className="tr-itinerary-map" />}
     {legs.map(l => (
       <div key={l.flight + l.date} className="tr-leg-block">
         <div className="tr-leg-head"><span className="tr-mark" data-image="accent"><Plane aria-hidden="true" /></span><b>{l.airline}</b><small><span>{l.flight}</span>{l.cabin && <> · <span>{l.cabin}</span></>}{l.aircraft && <> · <span>{l.aircraft}</span></>}</small><time>{l.date}</time></div>

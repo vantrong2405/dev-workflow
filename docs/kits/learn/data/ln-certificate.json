@@ -6,10 +6,7 @@
       "tone": "success",
       "icon": "Award",
       "title": "Chúc mừng bạn đã hoàn thành khóa học!",
-      "description": "Chứng chỉ được cấp ngày 27/11/2026 và có thể xác minh công khai.",
-      "effect": {
-        "kind": "ui-success"
-      }
+      "description": "Chứng chỉ được cấp ngày 27/11/2026 và có thể xác minh công khai."
     },
     {
       "block": "row",

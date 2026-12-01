@@ -4,22 +4,7 @@
     {
       "block": "heading",
       "title": "Chọn ghế",
-      "description": "Hàng A gần màn chiếu nhất. Hàng D và E là ghế ưu tiên.",
-      "effect": {
-        "kind": "cinema-seats",
-        "config": {
-          "selected": [
-            [
-              3,
-              3
-            ],
-            [
-              3,
-              4
-            ]
-          ]
-        }
-      }
+      "description": "Hàng A gần màn chiếu nhất. Hàng D và E là ghế ưu tiên."
     },
     {
       "block": "me-seats",

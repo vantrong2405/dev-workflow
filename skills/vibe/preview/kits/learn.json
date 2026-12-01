@@ -1757,10 +1757,7 @@
                 "tone": "success",
                 "icon": "ShieldCheck",
                 "title": "Thanh toán an toàn",
-                "description": "Kiểm tra khóa học, mã giảm giá và tổng tiền trước khi thanh toán.",
-                "effect": {
-                  "kind": "ui-lock"
-                }
+                "description": "Kiểm tra khóa học, mã giảm giá và tổng tiền trước khi thanh toán."
               }
             ]
           },
@@ -1808,10 +1805,7 @@
             "tone": "success",
             "icon": "Award",
             "title": "Chúc mừng bạn đã hoàn thành khóa học!",
-            "description": "Chứng chỉ được cấp ngày 27/11/2026 và có thể xác minh công khai.",
-            "effect": {
-              "kind": "ui-success"
-            }
+            "description": "Chứng chỉ được cấp ngày 27/11/2026 và có thể xác minh công khai."
           },
           {
             "block": "row",
@@ -2141,10 +2135,7 @@
             "icon": "GraduationCap",
             "title": "Bạn chưa đăng ký khóa học nào",
             "description": "Chọn một lộ trình phù hợp hoặc học thử miễn phí hai bài đầu của bất kỳ khóa nào.",
-            "action": "Khám phá khóa học",
-            "effect": {
-              "kind": "ui-empty-box"
-            }
+            "action": "Khám phá khóa học"
           },
           {
             "block": "ln-paths",
