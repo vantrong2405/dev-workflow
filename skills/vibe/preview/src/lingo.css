@@ -156,6 +156,7 @@ a.li-path-card:hover { border-color: var(--accent); }
 }
 .li-scene-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 37%; z-index: -2; }
 .li-welcome-scene::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, #332138ed, #38233666 35%, transparent 70%); }
+.li-welcome-fx { inset: .3rem auto auto 1rem; width: 60%; height: 47%; pointer-events: auto; }
 .li-conversation { display: grid; align-self: end; gap: .75rem; padding: 1.2rem 1.2rem 1.4rem 0; }
 .li-conversation p { position: relative; margin: 0; padding: .75rem 1rem; width: fit-content; border-radius: 1rem 1rem 1rem .15rem; background: #fff9ee; color: #312439; box-shadow: 0 3px 0 #d9c7ae; font-weight: 600; line-height: 1.4; }
 .li-conversation p:last-child { margin-left: .85rem; justify-self: end; background: #e9ddff; color: #37235a; border-radius: 1rem 1rem .15rem 1rem; box-shadow: 0 3px 0 #b79ad9; }
@@ -199,6 +200,7 @@ a.li-path-card:hover { border-color: var(--accent); }
   .li-welcome { grid-template-columns: 1fr; padding: 1.4rem; }
   .li-welcome h1 { font-size: clamp(2.5rem, 9vw, 4rem); max-width: 12ch; }
   .li-welcome-scene { min-height: clamp(17rem, 70vw, 24rem); border-top-left-radius: 3rem; grid-template-columns: minmax(0, .54fr) minmax(0, 1fr); }
+  .li-welcome-fx { inset: .2rem auto auto .55rem; height: 46%; }
   .li-conversation { padding: .8rem .7rem 1rem 0; font-size: .9rem; }
   .li-conversation p { padding: .55rem .7rem; }
   .li-be-portrait { height: clamp(9rem, 34vw, 13rem); }

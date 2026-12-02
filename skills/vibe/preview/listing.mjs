@@ -1,6 +1,6 @@
 // Residential and vehicle listing blocks. All links point to screens in the current kit.
 import { z } from "zod";
-import { fxBackdropSchema } from "./fx.mjs";
+import { fxBackdropSchema, modelViewerSchema } from "./fx.mjs";
 import { iconNames } from "./shells.mjs";
 
 const text = z.string().trim().min(1);
@@ -21,6 +21,15 @@ const listing = z.strictObject({
 
 export const listingBlocks = [
   z.strictObject({
+    block: z.literal("lst-property-cover"),
+    title: text,
+    description: text,
+    image: text,
+    caption: action,
+    primary: action,
+    secondary: action.optional(),
+  }),
+  z.strictObject({
     block: z.literal("lst-collections"),
     title: text,
     style,
@@ -32,6 +41,7 @@ export const listingBlocks = [
     title: text,
     description: text.optional(),
     lead: z.boolean().optional(),
+    featured: z.boolean().optional(),
     action: action.optional(),
     items: z.array(listing).min(2).max(9),
   }),
@@ -45,6 +55,7 @@ export const listingBlocks = [
     description: text,
     image: text,
     effect: fxBackdropSchema.optional(),
+    viewer: modelViewerSchema.optional(),
     gallery: z.array(z.strictObject({ image: text, caption: text })).min(2).max(4).optional(),
     facts: z.array(fact).min(2).max(8),
     primary: action,

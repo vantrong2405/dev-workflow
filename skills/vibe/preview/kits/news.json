@@ -125,6 +125,37 @@
             ]
           },
           {
+            "block": "press-dossier",
+            "eyebrow": "Chuyên đề · 4 kỳ",
+            "title": "Sống cùng sông",
+            "description": "Từ bến buýt đường sông ở Sài Gòn đến chợ nổi miền Tây, chuyên đề đi theo những người sống, làm việc và di chuyển trên mặt nước.",
+            "image": "news-photos/cai-rang.webp",
+            "effect": {
+              "kind": "folded-edition",
+              "config": {
+                "centered": true
+              }
+            },
+            "items": [
+              {
+                "label": "Thành phố gần hơn từ lối đi ven sông",
+                "href": "news-river"
+              },
+              {
+                "label": "Buýt đường sông thêm hai bến mới",
+                "href": "news-water-bus"
+              },
+              {
+                "label": "Năm giờ sáng ở chợ nổi Cái Răng",
+                "href": "news-floating-market"
+              },
+              {
+                "label": "Đà Nẵng qua những nhịp cầu",
+                "href": "news-bridges"
+              }
+            ]
+          },
+          {
             "block": "row",
             "widths": "2:1",
             "children": [
@@ -138,7 +169,7 @@
                     "summary": "Tuyến Bạch Đằng đến Linh Đông mở thêm bến Thanh Đa và Bình An, giá vé giữ nguyên 15.000₫ mỗi lượt.",
                     "time": "24/11/2026 · 3 phút đọc",
                     "image": "news-photos/water-bus.webp",
-                    "href": "news-urban"
+                    "href": "news-water-bus"
                   },
                   {
                     "title": "Gánh hàng rong và chuyện giữ vỉa hè",
@@ -164,7 +195,8 @@
                     "image": "news-photos/hanoi-market.webp",
                     "href": "news-life"
                   }
-                ]
+                ],
+                "layout": "briefs"
               },
               {
                 "block": "press-list",
@@ -192,32 +224,10 @@
                     "summary": "Những ghe hàng cắm cây bẹo từ đêm, người mua đến bằng xuồng trước khi trời sáng.",
                     "time": "22/11/2026 · 8 phút đọc",
                     "image": "news-photos/cai-rang.webp",
-                    "href": "news-culture"
+                    "href": "news-floating-market"
                   }
-                ]
-              }
-            ]
-          },
-          {
-            "block": "split",
-            "image": "news-photos/cai-rang.webp",
-            "images": [
-              "news-photos/water-bus.webp"
-            ],
-            "eyebrow": "Chuyên đề · 4 kỳ",
-            "title": "Sống cùng sông",
-            "text": "Từ bến buýt đường sông ở Sài Gòn đến chợ nổi miền Tây, chuyên đề đi theo những người sống, làm việc và di chuyển trên mặt nước.",
-            "bullets": [
-              "Kỳ 1 · Thành phố gần hơn từ lối đi ven sông",
-              "Kỳ 2 · Buýt đường sông thêm hai bến mới",
-              "Kỳ 3 · Năm giờ sáng ở chợ nổi Cái Răng",
-              "Kỳ 4 · Đà Nẵng qua những nhịp cầu"
-            ],
-            "actions": [
-              {
-                "label": "Đọc kỳ 1",
-                "href": "news-river",
-                "primary": true
+                ],
+                "layout": "ranking"
               }
             ]
           },
@@ -230,7 +240,7 @@
               "href": "news-culture"
             },
             "columns": 3,
-            "variant": "overlay",
+            "variant": "editorial",
             "items": [
               {
                 "image": "news-photos/boat-woman.webp",
@@ -275,7 +285,8 @@
                 "role": "Chuyên mục Đời sống · thứ Bảy",
                 "image": "portrait-man/portrait-man-02.webp"
               }
-            ]
+            ],
+            "layout": "editorial"
           },
           {
             "block": "cta-band",
@@ -340,7 +351,7 @@
                     "summary": "Tuyến Bạch Đằng đến Linh Đông mở thêm bến Thanh Đa và Bình An, giá vé giữ nguyên 15.000₫ mỗi lượt.",
                     "time": "24/11/2026 · 3 phút đọc",
                     "image": "news-photos/water-bus.webp",
-                    "href": "news-urban"
+                    "href": "news-water-bus"
                   },
                   {
                     "title": "Đà Nẵng qua những nhịp cầu",
@@ -410,7 +421,7 @@
                 "summary": "Những ghe hàng cắm cây bẹo từ đêm, người mua đến bằng xuồng trước khi trời sáng.",
                 "time": "22/11/2026 · 8 phút đọc",
                 "image": "news-photos/cai-rang.webp",
-                "href": "news-culture"
+                "href": "news-floating-market"
               },
               {
                 "title": "Xích lô còn chạy ở phố cổ, cho ai?",
@@ -619,6 +630,76 @@
             "back": {
               "label": "Về chuyên mục Đô thị",
               "href": "news-urban"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-water-bus",
+      "label": "Buýt đường sông thêm hai bến mới từ tháng 12",
+      "currentNavigation": "Đô thị",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-10"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "block": "press-story",
+            "author": "Ban biên tập Mạch Phố",
+            "title": "Buýt đường sông thêm hai bến mới từ tháng 12",
+            "desk": "Đô thị",
+            "summary": "Tuyến Bạch Đằng đến Linh Đông có thêm điểm dừng ở Thanh Đa và Bình An trong ấn bản minh họa.",
+            "time": "24/11/2026 · 3 phút đọc",
+            "image": "news-photos/water-bus.webp",
+            "caption": "Bến buýt đường sông ở Sài Gòn.",
+            "paragraphs": [
+              "Khi có thêm điểm dừng, người ở gần Thanh Đa và Bình An có thể ra bến mà không phải vòng qua trung tâm. Hai bến nằm trên tuyến từ Bạch Đằng đến Linh Đông.",
+              "Ở mỗi bến, bảng chỉ dẫn nên cho biết giờ tàu, điểm nối với đường bộ và khoảng cách từ cổng vào đến cầu lên tàu. Những thông tin đó giúp hành khách tự tính thời gian, đặc biệt khi mang hành lý hoặc đi cùng trẻ nhỏ.",
+              "Lịch trong bài chỉ là dữ liệu minh họa cho ấn bản Mạch Phố."
+            ],
+            "back": {
+              "label": "Về chuyên mục Đô thị",
+              "href": "news-urban"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "news-floating-market",
+      "label": "Năm giờ sáng ở chợ nổi Cái Răng",
+      "currentNavigation": "Văn hóa",
+      "template": "page",
+      "variant": "default",
+      "scene": "default",
+      "acceptance": [
+        "AC-11"
+      ],
+      "data": {
+        "app": "Mạch Phố",
+        "blocks": [
+          {
+            "block": "press-story",
+            "author": "Ban biên tập Mạch Phố",
+            "title": "Năm giờ sáng ở chợ nổi Cái Răng",
+            "desk": "Văn hóa",
+            "summary": "Theo chân những ghe hàng cắm cây bẹo và người mua lên chuyến đò đầu ngày.",
+            "time": "22/11/2026 · 8 phút đọc",
+            "image": "news-photos/cai-rang.webp",
+            "caption": "Những ghe hàng buổi sớm ở chợ nổi Cái Răng.",
+            "paragraphs": [
+              "Trời còn mờ, vài chiếc ghe đã nối đuôi vào chỗ neo. Trên những cây bẹo, người bán treo thứ có sẵn trên ghe để khách nhận ra từ xa. Người mua gọi nhau từ mũi thuyền trước khi hai ghe ghé sát.",
+              "Khi phiên chợ đông, người chèo xuồng phải để ý khoảng trống giữa những ghe lớn. Từ bờ nhìn ra, công việc có vẻ thong thả. Trên mặt nước, mọi người liên tục đổi hướng để nhường nhau.",
+              "Đến lúc nắng lên, nhiều ghe bắt đầu rời bến. Người bán thu cây bẹo xuống. Những chuyến hàng đầu ngày đã theo các nhánh sông đi xa hơn."
+            ],
+            "back": {
+              "label": "Về chuyên mục Văn hóa",
+              "href": "news-culture"
             }
           }
         ]

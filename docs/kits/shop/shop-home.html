@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trang chủ · Chợ Xinh</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -117,15 +118,19 @@
           <div class="mk-slides">
             <a class="mk-slide has-photo mk-on-photo" href="shop-flash.html">
               <img class="pic-img " data-photo="banner-sale/banner-sale-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/banner-sale/banner-sale-02.webp" data-bind="$.blocks.0.slides.0.image">
+              <div data-fx="parcel-stack" data-fx-config="{}" class="fx-backdrop mk-slide-fx" aria-hidden="true">
+                <div class="fx-host">
+                </div>
+              </div>
               <div class="mk-slide-text">
-                <em data-bind="$.blocks.0.slides.0.eyebrow">Mega Sale 11.11
+                <em data-bind="$.blocks.0.slides.0.eyebrow">Chợ Xinh Mall
                 </em>
-                <h2 data-bind="$.blocks.0.slides.0.title">Giảm đến 50% toàn sàn
+                <h2 data-bind="$.blocks.0.slides.0.title">Giờ vàng tại Chợ Xinh
                 </h2>
-                <p data-bind="$.blocks.0.slides.0.description">Mã giảm 100k cho đơn từ 0Đ. Giao nhanh mọi đơn.
+                <p data-bind="$.blocks.0.slides.0.description">Xem các mặt hàng đang giảm giá và số lượng ưu đãi còn lại.
                 </p>
                 <span class="mk-cta">
-                  <span data-bind="$.blocks.0.slides.0.cta">Mua ngay
+                  <span data-bind="$.blocks.0.slides.0.cta">Mở giờ vàng
                   </span>
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
                     <path d="m9 18 6-6-6-6">
@@ -134,14 +139,6 @@
               </span>
             </div>
           </a>
-          <div class="mk-dots">
-            <i data-on="true">
-            </i>
-            <i data-on="false">
-            </i>
-            <i data-on="false">
-            </i>
-          </div>
         </div>
         <div class="mk-side" data-each="$.blocks.0.side">
           <a class="mk-side-item has-photo mk-on-photo" href="shop-vouchers.html" data-item="">
@@ -153,167 +150,19 @@
               </small>
             </div>
           </a>
-          <div class="mk-side-item has-photo mk-on-photo" data-item="">
+          <a class="mk-side-item has-photo mk-on-photo" href="shop-orders.html" data-item="">
             <img class="pic-img " data-photo="banner-delivery/banner-delivery-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/banner-delivery/banner-delivery-02.webp" data-bind="image">
             <div>
-              <b data-bind="title">Giao nhanh 2h
+              <b data-bind="title">Theo dõi đơn hàng
               </b>
-              <small data-bind="subtitle">Không giới hạn đơn
+              <small data-bind="subtitle">Xem tiến độ giao hàng
               </small>
             </div>
-          </div>
+          </a>
         </div>
       </div>
     </div>
     <div data-block="blocks.1" style="display: contents;">
-      <section class="mk-card mk-categories">
-        <h2 class="mk-section-title" data-bind="$.blocks.1.title">Danh mục
-        </h2>
-        <div class="mk-category-grid" data-each="$.blocks.1.items">
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="polo/polo-06.webp" alt="" loading="eager" decoding="sync" src="assets/photos/polo/polo-06.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Thời Trang Nam
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="smartphone/smartphone-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/smartphone/smartphone-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Điện Thoại &amp; Phụ Kiện
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="earbuds-speaker/earbuds-speaker-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/earbuds-speaker/earbuds-speaker-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Thiết Bị Điện Tử
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="laptop/laptop-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/laptop/laptop-03.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Máy Tính &amp; Laptop
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="camera/camera-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/camera/camera-03.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Máy Ảnh &amp; Quay Phim
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="watch/watch-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/watch/watch-02.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Đồng Hồ
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="sneakers/sneakers-06.webp" alt="" loading="eager" decoding="sync" src="assets/photos/sneakers/sneakers-06.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Giày Dép Nam
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="cookware/cookware-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/cookware/cookware-02.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Thiết Bị Gia Dụng
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="sport/sport-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/sport/sport-03.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Thể Thao &amp; Du Lịch
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="courier/courier-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/courier/courier-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Ô Tô &amp; Xe Máy
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="dress/dress-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/dress/dress-02.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Thời Trang Nữ
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="baby/baby-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/baby/baby-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Mẹ &amp; Bé
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="furniture/furniture-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/furniture/furniture-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Nhà Cửa &amp; Đời Sống
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="skincare/skincare-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/skincare/skincare-02.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Sắc Đẹp
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="sport/sport-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/sport/sport-04.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Sức Khỏe
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="shoes-women/shoes-women-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/shoes-women/shoes-women-02.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Giày Dép Nữ
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="handbag/handbag-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/handbag/handbag-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Túi Ví Nữ
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="ring-jewelry/ring-jewelry-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/ring-jewelry/ring-jewelry-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Phụ Kiện &amp; Trang Sức
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="salad/salad-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/salad/salad-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Bách Hóa Online
-            </b>
-          </a>
-          <a class="mk-category" href="shop-category.html" data-item="">
-            <span class="mk-cat-photo has-photo">
-              <img class="pic-img " data-photo="book/book-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/book/book-01.webp" data-bind="image">
-            </span>
-            <b data-bind="label">Nhà Sách Online
-            </b>
-          </a>
-        </div>
-      </section>
-    </div>
-    <div data-block="blocks.2" style="display: contents;">
       <section class="mk-flash">
         <header>
           <h2>
@@ -323,23 +172,23 @@
               </path>
             </svg>
           </span>
-          <span data-bind="$.blocks.2.title">Giờ vàng giá sốc
+          <span data-bind="$.blocks.1.title">Giờ vàng giá sốc
           </span>
         </h2>
         <div class="mk-countdown" aria-label="Kết thúc sau">
-          <b data-bind="$.blocks.2.endsIn.h">02
+          <b data-bind="$.blocks.1.endsIn.h">02
           </b>
           <i>:
           </i>
-          <b data-bind="$.blocks.2.endsIn.m">15
+          <b data-bind="$.blocks.1.endsIn.m">15
           </b>
           <i>:
           </i>
-          <b data-bind="$.blocks.2.endsIn.s">09
+          <b data-bind="$.blocks.1.endsIn.s">09
           </b>
         </div>
         <span class="mk-more">
-          <span data-bind="$.blocks.2.link">Xem tất cả
+          <span data-bind="$.blocks.1.link">Xem tất cả
           </span>
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
             <path d="m9 18 6-6-6-6">
@@ -347,7 +196,7 @@
         </svg>
       </span>
     </header>
-    <div class="mk-flash-row" data-each="$.blocks.2.items" style="--n: 6;">
+    <div class="mk-flash-row" style="--n: 6;" data-each="$.blocks.1.items">
       <a class="mk-flash-item" href="shop-product.html" data-item="">
         <div class="mk-art-wrap">
           <div class="mk-art pic ">
@@ -513,113 +362,161 @@
     </div>
   </section>
 </div>
-<div data-block="blocks.3" style="display: contents;">
-  <section class="st-section">
-    <header class="st-head">
-      <div>
-        <p class="st-kicker" data-bind="$.blocks.3.eyebrow">Chợ Xinh Mall
-        </p>
-        <h2 data-bind="$.blocks.3.title">Gian hàng chính hãng tuần này
-        </h2>
-        <p data-bind="$.blocks.3.description">Hàng do thương hiệu bán trực tiếp, đổi trả trong 30 ngày.
-        </p>
-      </div>
-      <a class="st-link" href="shop-store.html">
-        <span data-bind="$.blocks.3.link.label">Xem tất cả gian hàng
+<div data-block="blocks.2" style="display: contents;">
+  <section class="mk-card mk-categories">
+    <h2 class="mk-section-title" data-bind="$.blocks.2.title">Danh mục
+    </h2>
+    <div class="mk-category-grid" data-each="$.blocks.2.items">
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="polo/polo-06.webp" alt="" loading="eager" decoding="sync" src="assets/photos/polo/polo-06.webp" data-bind="image">
         </span>
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
-          <path d="M5 12h14">
-        </path>
-        <path d="m12 5 7 7-7 7">
-      </path>
-    </svg>
-  </a>
-</header>
-<div class="st-cards" data-variant="overlay" data-each="$.blocks.3.items" style="--st-cols: 4;">
-  <a class="st-card" href="shop-store.html" data-item="">
-    <span class="st-card-media">
-      <img class="pic-img " data-photo="sneakers/sneakers-03.webp" alt="Sneaker Việt" loading="lazy" decoding="async" src="assets/photos/sneakers/sneakers-03.webp" data-bind="image">
-      <em data-bind="tag">Mall
-      </em>
-    </span>
-    <span class="st-card-body">
-      <b data-bind="title">Sneaker Việt
-      </b>
-      <span data-bind="text">Giày chạy bộ, giày đi học · giảm đến 35%
-      </span>
-    </span>
-  </a>
-  <a class="st-card" href="shop-store.html" data-item="">
-    <span class="st-card-media">
-      <img class="pic-img " data-photo="skincare/skincare-04.webp" alt="Mộc Lan Skincare" loading="lazy" decoding="async" src="assets/photos/skincare/skincare-04.webp" data-bind="image">
-      <em data-bind="tag">Mall
-      </em>
-    </span>
-    <span class="st-card-body">
-      <b data-bind="title">Mộc Lan Skincare
-      </b>
-      <span data-bind="text">Serum, kem chống nắng · quà tặng từ 299.000₫
-      </span>
-    </span>
-  </a>
-  <a class="st-card" href="shop-store.html" data-item="">
-    <span class="st-card-media">
-      <img class="pic-img " data-photo="headphones/headphones-04.webp" alt="Tai Nghe Zone" loading="lazy" decoding="async" src="assets/photos/headphones/headphones-04.webp" data-bind="image">
-      <em data-bind="tag">Mall
-      </em>
-    </span>
-    <span class="st-card-body">
-      <b data-bind="title">Tai Nghe Zone
-      </b>
-      <span data-bind="text">Tai nghe chống ồn · trả góp 0%
-      </span>
-    </span>
-  </a>
-  <a class="st-card" href="shop-store.html" data-item="">
-    <span class="st-card-media">
-      <img class="pic-img " data-photo="furniture/furniture-04.webp" alt="Nhà Gỗ Nhỏ" loading="lazy" decoding="async" src="assets/photos/furniture/furniture-04.webp" data-bind="image">
-      <em data-bind="tag">Mall
-      </em>
-    </span>
-    <span class="st-card-body">
-      <b data-bind="title">Nhà Gỗ Nhỏ
-      </b>
-      <span data-bind="text">Ghế, sofa, đèn bàn · giao lắp tại Hà Nội và TP.HCM
-      </span>
-    </span>
-  </a>
-</div>
-</section>
-</div>
-<div data-block="blocks.4" style="display: contents;">
-  <section class="st-logos">
-    <p data-bind="$.blocks.4.title">Hơn 1.200 thương hiệu đang bán trên Chợ Xinh Mall
-    </p>
-    <ul data-each="$.blocks.4.items">
-      <li data-style="0" data-bind="." data-item="">Áo Thun Store
-      </li>
-      <li data-style="1" data-bind="." data-item="">Sneaker Việt
-      </li>
-      <li data-style="2" data-bind="." data-item="">Mộc Lan
-      </li>
-      <li data-style="3" data-bind="." data-item="">Tai Nghe Zone
-      </li>
-      <li data-style="0" data-bind="." data-item="">Nhà Gỗ Nhỏ
-      </li>
-      <li data-style="1" data-bind="." data-item="">Bếp Xinh
-      </li>
-      <li data-style="2" data-bind="." data-item="">Gấu Bông Nhà Mây
-      </li>
-    </ul>
+        <b data-bind="label">Thời Trang Nam
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="smartphone/smartphone-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/smartphone/smartphone-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Điện Thoại &amp; Phụ Kiện
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="earbuds-speaker/earbuds-speaker-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/earbuds-speaker/earbuds-speaker-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Thiết Bị Điện Tử
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="laptop/laptop-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/laptop/laptop-03.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Máy Tính &amp; Laptop
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="camera/camera-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/camera/camera-03.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Máy Ảnh &amp; Quay Phim
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="watch/watch-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/watch/watch-02.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Đồng Hồ
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="sneakers/sneakers-06.webp" alt="" loading="eager" decoding="sync" src="assets/photos/sneakers/sneakers-06.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Giày Dép Nam
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="cookware/cookware-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/cookware/cookware-02.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Thiết Bị Gia Dụng
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="sport/sport-03.webp" alt="" loading="eager" decoding="sync" src="assets/photos/sport/sport-03.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Thể Thao &amp; Du Lịch
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="courier/courier-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/courier/courier-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Ô Tô &amp; Xe Máy
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="dress/dress-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/dress/dress-02.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Thời Trang Nữ
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="baby/baby-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/baby/baby-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Mẹ &amp; Bé
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="furniture/furniture-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/furniture/furniture-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Nhà Cửa &amp; Đời Sống
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="skincare/skincare-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/skincare/skincare-02.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Sắc Đẹp
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="sport/sport-04.webp" alt="" loading="eager" decoding="sync" src="assets/photos/sport/sport-04.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Sức Khỏe
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="shoes-women/shoes-women-02.webp" alt="" loading="eager" decoding="sync" src="assets/photos/shoes-women/shoes-women-02.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Giày Dép Nữ
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="handbag/handbag-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/handbag/handbag-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Túi Ví Nữ
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="ring-jewelry/ring-jewelry-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/ring-jewelry/ring-jewelry-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Phụ Kiện &amp; Trang Sức
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="salad/salad-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/salad/salad-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Bách Hóa Online
+        </b>
+      </a>
+      <a class="mk-category" href="shop-category.html" data-item="">
+        <span class="mk-cat-photo has-photo">
+          <img class="pic-img " data-photo="book/book-01.webp" alt="" loading="eager" decoding="sync" src="assets/photos/book/book-01.webp" data-bind="image">
+        </span>
+        <b data-bind="label">Nhà Sách Online
+        </b>
+      </a>
+    </div>
   </section>
 </div>
-<div data-block="blocks.5" style="display: contents;">
+<div data-block="blocks.3" style="display: contents;">
   <section class="mk-products">
     <header class="mk-products-head">
-      <h2 data-bind="$.blocks.5.title">Gợi ý hôm nay
+      <h2 data-bind="$.blocks.3.title">Gợi ý hôm nay
       </h2>
     </header>
-    <div class="mk-grid" data-each="$.blocks.5.items" style="--cols: 6;">
+    <div class="mk-grid" style="--cols: 6;" data-each="$.blocks.3.items">
       <a class="mk-product" href="shop-product.html" data-item="">
         <div class="mk-art-wrap">
           <div class="mk-art pic ">
@@ -1314,31 +1211,109 @@
 </a>
 </div>
 <div class="mk-loadmore">
-  <span data-bind="$.blocks.5.more">Xem thêm
+  <span data-bind="$.blocks.3.more">Xem thêm
   </span>
 </div>
 </section>
 </div>
-<div data-block="blocks.6" style="display: contents;">
+<div data-block="blocks.4" style="display: contents;">
+  <section class="st-section">
+    <header class="st-head">
+      <div>
+        <p class="st-kicker" data-bind="$.blocks.4.eyebrow">Chợ Xinh Mall
+        </p>
+        <h2 data-bind="$.blocks.4.title">Gian hàng chính hãng tuần này
+        </h2>
+        <p data-bind="$.blocks.4.description">Hàng do thương hiệu bán trực tiếp, đổi trả trong 30 ngày.
+        </p>
+      </div>
+      <a class="st-link" href="shop-store.html">
+        <span data-bind="$.blocks.4.link.label">Xem tất cả gian hàng
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+          <path d="M5 12h14">
+        </path>
+        <path d="m12 5 7 7-7 7">
+      </path>
+    </svg>
+  </a>
+</header>
+<div class="st-cards" data-variant="index" style="--st-cols: 4;" data-each="$.blocks.4.items">
+  <a class="st-card" href="shop-store.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="sneakers/sneakers-03.webp" alt="" loading="eager" fetchpriority="high" decoding="async" src="assets/photos/sneakers/sneakers-03.webp" data-bind="image">
+      <em data-bind="tag">Mall
+      </em>
+    </span>
+    <span class="st-card-body">
+      <b data-bind="title">Sneaker Việt
+      </b>
+      <span data-bind="text">Giày chạy bộ, giày đi học · giảm đến 35%
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="shop-store.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="skincare/skincare-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/skincare/skincare-04.webp" data-bind="image">
+      <em data-bind="tag">Mall
+      </em>
+    </span>
+    <span class="st-card-body">
+      <b data-bind="title">Mộc Lan Skincare
+      </b>
+      <span data-bind="text">Serum, kem chống nắng · quà tặng từ 299.000₫
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="shop-store.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="headphones/headphones-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/headphones/headphones-04.webp" data-bind="image">
+      <em data-bind="tag">Mall
+      </em>
+    </span>
+    <span class="st-card-body">
+      <b data-bind="title">Tai Nghe Zone
+      </b>
+      <span data-bind="text">Tai nghe chống ồn · trả góp 0%
+      </span>
+    </span>
+  </a>
+  <a class="st-card" href="shop-store.html" data-item="">
+    <span class="st-card-media">
+      <img class="pic-img " data-photo="furniture/furniture-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/furniture/furniture-04.webp" data-bind="image">
+      <em data-bind="tag">Mall
+      </em>
+    </span>
+    <span class="st-card-body">
+      <b data-bind="title">Nhà Gỗ Nhỏ
+      </b>
+      <span data-bind="text">Ghế, sofa, đèn bàn · giao lắp tại Hà Nội và TP.HCM
+      </span>
+    </span>
+  </a>
+</div>
+</section>
+</div>
+<div data-block="blocks.5" style="display: contents;">
   <section class="st-split" data-reverse="true">
     <div class="st-split-media" data-count="2">
-      <img class="pic-img " data-photo="banner-delivery/banner-delivery-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/banner-delivery/banner-delivery-02.webp" data-bind="$.blocks.6.image">
-      <img class="pic-img " data-photo="banner-delivery/banner-delivery-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/banner-delivery/banner-delivery-03.webp" data-bind="$.blocks.6.images.0">
+      <img class="pic-img " data-photo="banner-delivery/banner-delivery-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/banner-delivery/banner-delivery-02.webp" data-bind="$.blocks.5.image">
+      <img class="pic-img " data-photo="banner-delivery/banner-delivery-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/banner-delivery/banner-delivery-03.webp" data-bind="$.blocks.5.images.0">
       <div class="st-split-stat">
-        <b data-bind="$.blocks.6.stat.value">1 giờ 46 phút
+        <b data-bind="$.blocks.5.stat.value">1 giờ 46 phút
         </b>
-        <span data-bind="$.blocks.6.stat.label">thời gian giao trung bình tháng 11/2026
+        <span data-bind="$.blocks.5.stat.label">thời gian giao trung bình tháng 11/2026
         </span>
       </div>
     </div>
     <div class="st-split-copy">
-      <p class="st-kicker" data-bind="$.blocks.6.eyebrow">Giao nhanh 2h
+      <p class="st-kicker" data-bind="$.blocks.5.eyebrow">Giao nhanh 2h
       </p>
-      <h2 data-bind="$.blocks.6.title">Đặt trước 16:00, nhận hàng trong buổi chiều
+      <h2 data-bind="$.blocks.5.title">Đặt trước 16:00, nhận hàng trong buổi chiều
       </h2>
-      <p data-bind="$.blocks.6.text">Hàng có nhãn Giao nhanh 2h nằm sẵn ở kho nội thành Hà Nội, TP. Hồ Chí Minh và Đà Nẵng, shipper nhận đơn ngay khi bạn thanh toán.
+      <p data-bind="$.blocks.5.text">Hàng có nhãn Giao nhanh 2h nằm sẵn ở kho nội thành Hà Nội, TP. Hồ Chí Minh và Đà Nẵng, shipper nhận đơn ngay khi bạn thanh toán.
       </p>
-      <ul data-each="$.blocks.6.bullets">
+      <ul data-each="$.blocks.5.bullets">
         <li data-bind="." data-item="">Miễn phí giao cho đơn từ 299.000₫
         </li>
         <li data-bind="." data-item="">Theo dõi shipper trong mục Đơn mua
@@ -1347,7 +1322,7 @@
         </li>
       </ul>
       <div class="st-actions">
-        <a class="st-btn" data-primary="true" href="shop-category.html" data-bind="$.blocks.6.actions.0.label">Xem hàng giao nhanh
+        <a class="st-btn" data-primary="true" href="shop-category.html" data-bind="$.blocks.5.actions.0.label">Xem hàng giao nhanh
         </a>
       </div>
     </div>
@@ -1659,9 +1634,10 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Chợ Xinh","blocks":[{"block":"carousel","slides":[{"eyebrow":"Mega Sale 11.11","title":"Giảm đến 50% toàn sàn","description":"Mã giảm 100k cho đơn từ 0Đ. Giao nhanh mọi đơn.","cta":"Mua ngay","image":"banner-sale/banner-sale-02.webp","tone":"accent","href":"shop-flash"},{"title":"Sale 12.12","image":"banner-sale/banner-sale-03.webp","tone":"chart"},{"title":"Hàng mới","image":"banner-sale/banner-sale-04.webp","tone":"success"}],"side":[{"title":"Tặng mã 100K","subtitle":"Cho khách hàng mới","image":"banner-sale/banner-sale-01.webp","tone":"warning","href":"shop-vouchers"},{"title":"Giao nhanh 2h","subtitle":"Không giới hạn đơn","image":"banner-delivery/banner-delivery-02.webp","tone":"success"}]},{"block":"category-grid","title":"Danh mục","items":[{"label":"Thời Trang Nam","image":"polo/polo-06.webp","tone":"accent","href":"shop-category"},{"label":"Điện Thoại & Phụ Kiện","image":"smartphone/smartphone-01.webp","tone":"chart","href":"shop-category"},{"label":"Thiết Bị Điện Tử","image":"earbuds-speaker/earbuds-speaker-01.webp","tone":"success","href":"shop-category"},{"label":"Máy Tính & Laptop","image":"laptop/laptop-03.webp","tone":"warning","href":"shop-category"},{"label":"Máy Ảnh & Quay Phim","image":"camera/camera-03.webp","tone":"accent","href":"shop-category"},{"label":"Đồng Hồ","image":"watch/watch-02.webp","tone":"chart","href":"shop-category"},{"label":"Giày Dép Nam","image":"sneakers/sneakers-06.webp","tone":"success","href":"shop-category"},{"label":"Thiết Bị Gia Dụng","image":"cookware/cookware-02.webp","tone":"warning","href":"shop-category"},{"label":"Thể Thao & Du Lịch","image":"sport/sport-03.webp","tone":"accent","href":"shop-category"},{"label":"Ô Tô & Xe Máy","image":"courier/courier-01.webp","tone":"chart","href":"shop-category"},{"label":"Thời Trang Nữ","image":"dress/dress-02.webp","tone":"success","href":"shop-category"},{"label":"Mẹ & Bé","image":"baby/baby-01.webp","tone":"warning","href":"shop-category"},{"label":"Nhà Cửa & Đời Sống","image":"furniture/furniture-01.webp","tone":"accent","href":"shop-category"},{"label":"Sắc Đẹp","image":"skincare/skincare-02.webp","tone":"chart","href":"shop-category"},{"label":"Sức Khỏe","image":"sport/sport-04.webp","tone":"success","href":"shop-category"},{"label":"Giày Dép Nữ","image":"shoes-women/shoes-women-02.webp","tone":"warning","href":"shop-category"},{"label":"Túi Ví Nữ","image":"handbag/handbag-01.webp","tone":"accent","href":"shop-category"},{"label":"Phụ Kiện & Trang Sức","image":"ring-jewelry/ring-jewelry-01.webp","tone":"chart","href":"shop-category"},{"label":"Bách Hóa Online","image":"salad/salad-01.webp","tone":"success","href":"shop-category"},{"label":"Nhà Sách Online","image":"book/book-01.webp","tone":"warning","href":"shop-category"}]},{"block":"flash-sale","title":"Giờ vàng giá sốc","endsIn":{"h":"02","m":"15","s":"09"},"link":"Xem tất cả","items":[{"price":"89.000","oldPrice":"199.000","discount":"-55%","sold":210,"total":300,"image":"tshirt/tshirt-02.webp","tone":"accent","href":"shop-product"},{"price":"259.000","oldPrice":"790.000","discount":"-67%","sold":295,"total":300,"image":"headphones/headphones-03.webp","tone":"success","href":"shop-product"},{"price":"39.000","oldPrice":"89.000","discount":"-56%","sold":120,"total":300,"image":"smartphone/smartphone-04.webp","tone":"chart","href":"shop-product"},{"price":"149.000","oldPrice":"359.000","discount":"-58%","sold":180,"total":300,"image":"sneakers/sneakers-04.webp","tone":"warning","href":"shop-product"},{"price":"119.000","oldPrice":"299.000","discount":"-60%","sold":270,"total":300,"image":"backpack/backpack-03.webp","tone":"neutral","href":"shop-product"},{"price":"49.000","oldPrice":"99.000","discount":"-50%","sold":90,"total":300,"image":"cap/cap-05.webp","tone":"accent","href":"shop-product"}]},{"block":"photo-cards","eyebrow":"Chợ Xinh Mall","title":"Gian hàng chính hãng tuần này","description":"Hàng do thương hiệu bán trực tiếp, đổi trả trong 30 ngày.","link":{"label":"Xem tất cả gian hàng","href":"shop-store"},"columns":4,"variant":"overlay","items":[{"image":"sneakers/sneakers-03.webp","title":"Sneaker Việt","text":"Giày chạy bộ, giày đi học · giảm đến 35%","tag":"Mall","href":"shop-store"},{"image":"skincare/skincare-04.webp","title":"Mộc Lan Skincare","text":"Serum, kem chống nắng · quà tặng từ 299.000₫","tag":"Mall","href":"shop-store"},{"image":"headphones/headphones-04.webp","title":"Tai Nghe Zone","text":"Tai nghe chống ồn · trả góp 0%","tag":"Mall","href":"shop-store"},{"image":"furniture/furniture-04.webp","title":"Nhà Gỗ Nhỏ","text":"Ghế, sofa, đèn bàn · giao lắp tại Hà Nội và TP.HCM","tag":"Mall","href":"shop-store"}]},{"block":"logo-strip","title":"Hơn 1.200 thương hiệu đang bán trên Chợ Xinh Mall","items":["Áo Thun Store","Sneaker Việt","Mộc Lan","Tai Nghe Zone","Nhà Gỗ Nhỏ","Bếp Xinh","Gấu Bông Nhà Mây"]},{"block":"market-products","title":"Gợi ý hôm nay","columns":6,"items":[{"name":"Áo thun nam cotton cổ tròn basic form rộng unisex","price":"189.000","oldPrice":"249.000","discount":"-24%","image":"tshirt/tshirt-01.webp","tone":"accent","favorite":true,"sold":"Đã bán 12,4k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h"],"rating":4.8,"href":"shop-product"},{"name":"Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ","price":"359.000","oldPrice":"520.000","discount":"-31%","image":"sneakers/sneakers-02.webp","tone":"chart","mall":true,"sold":"Đã bán 8,1k","location":"Hà Nội","tags":["Mã -20k"],"rating":4.9,"href":"shop-product"},{"name":"Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ","price":"429.000","oldPrice":"790.000","discount":"-46%","image":"headphones/headphones-02.webp","tone":"success","favorite":true,"sold":"Đã bán 25,3k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h","Hoàn điểm"],"rating":4.7,"href":"shop-product"},{"name":"Đồng hồ nam dây da mặt tròn chống nước 3ATM","price":"289.000","oldPrice":"450.000","discount":"-36%","image":"watch/watch-05.webp","tone":"warning","sold":"Đã bán 3,2k","location":"Đà Nẵng","rating":4.6,"href":"shop-product"},{"name":"Balo laptop 15.6 inch chống nước nhiều ngăn có cổng USB","price":"245.000","oldPrice":"329.000","discount":"-26%","image":"backpack/backpack-02.webp","tone":"neutral","mall":true,"sold":"Đã bán 6,7k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h"],"rating":4.8,"href":"shop-product"},{"name":"Kính mát gọng tròn chống tia UV400 thời trang","price":"99.000","oldPrice":"159.000","discount":"-38%","image":"sunglasses/sunglasses-04.webp","tone":"chart","sold":"Đã bán 1,9k","location":"Hà Nội","rating":4.5,"href":"shop-product"},{"name":"Bình giữ nhiệt inox 304 500ml nắp bật tiện lợi","price":"139.000","oldPrice":"199.000","discount":"-30%","image":"bottle-cup/bottle-cup-02.webp","tone":"warning","favorite":true,"sold":"Đã bán 15,6k","location":"TP. Hồ Chí Minh","tags":["Mã -10k"],"rating":4.9,"href":"shop-product"},{"name":"Đèn bàn LED chống cận 3 chế độ sáng cảm ứng","price":"175.000","oldPrice":"260.000","discount":"-33%","image":"lamp/lamp-01.webp","tone":"success","sold":"Đã bán 4,4k","location":"Hà Nội","rating":4.7,"href":"shop-product"},{"name":"Ốp lưng iPhone 15 Pro Max trong suốt chống sốc","price":"45.000","oldPrice":"89.000","discount":"-49%","image":"phone-case/phone-case-03.webp","tone":"chart","sold":"Đã bán 31,2k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h"],"rating":4.8,"href":"shop-product"},{"name":"Nồi chiên không dầu 6L điện tử màn hình cảm ứng","price":"1.190.000","oldPrice":"1.990.000","discount":"-40%","image":"airfryer/airfryer-01.webp","tone":"accent","mall":true,"sold":"Đã bán 9,8k","location":"Hà Nội","tags":["Hoàn điểm"],"rating":4.9,"href":"shop-product"},{"name":"Son kem lì mịn môi lâu trôi bộ 12 màu","price":"79.000","oldPrice":"149.000","discount":"-47%","image":"lipstick/lipstick-03.webp","tone":"accent","favorite":true,"sold":"Đã bán 18,9k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h"],"rating":4.8,"href":"shop-product"},{"name":"Gấu bông Teddy cao cấp mềm mịn 80cm","price":"165.000","oldPrice":"250.000","discount":"-34%","image":"toy/toy-01.webp","tone":"warning","sold":"Đã bán 7,5k","location":"Đà Nẵng","rating":4.9,"href":"shop-product"}],"more":"Xem thêm"},{"block":"split","image":"banner-delivery/banner-delivery-02.webp","images":["banner-delivery/banner-delivery-03.webp"],"eyebrow":"Giao nhanh 2h","title":"Đặt trước 16:00, nhận hàng trong buổi chiều","text":"Hàng có nhãn Giao nhanh 2h nằm sẵn ở kho nội thành Hà Nội, TP. Hồ Chí Minh và Đà Nẵng, shipper nhận đơn ngay khi bạn thanh toán.","bullets":["Miễn phí giao cho đơn từ 299.000₫","Theo dõi shipper trong mục Đơn mua","Đổi trả trong 30 ngày, shipper đến lấy tận nơi"],"actions":[{"label":"Xem hàng giao nhanh","href":"shop-category","primary":true}],"stat":{"value":"1 giờ 46 phút","label":"thời gian giao trung bình tháng 11/2026"},"reverse":true}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo" selected>Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Chợ Xinh","blocks":[{"block":"carousel","slides":[{"eyebrow":"Chợ Xinh Mall","title":"Giờ vàng tại Chợ Xinh","description":"Xem các mặt hàng đang giảm giá và số lượng ưu đãi còn lại.","cta":"Mở giờ vàng","image":"banner-sale/banner-sale-02.webp","tone":"accent","href":"shop-flash","effect":{"kind":"parcel-stack"}}],"side":[{"title":"Tặng mã 100K","subtitle":"Cho khách hàng mới","image":"banner-sale/banner-sale-01.webp","tone":"warning","href":"shop-vouchers"},{"title":"Theo dõi đơn hàng","subtitle":"Xem tiến độ giao hàng","image":"banner-delivery/banner-delivery-02.webp","tone":"success","href":"shop-orders"}]},{"block":"flash-sale","title":"Giờ vàng giá sốc","endsIn":{"h":"02","m":"15","s":"09"},"link":"Xem tất cả","items":[{"price":"89.000","oldPrice":"199.000","discount":"-55%","sold":210,"total":300,"image":"tshirt/tshirt-02.webp","tone":"accent","href":"shop-product"},{"price":"259.000","oldPrice":"790.000","discount":"-67%","sold":295,"total":300,"image":"headphones/headphones-03.webp","tone":"success","href":"shop-product"},{"price":"39.000","oldPrice":"89.000","discount":"-56%","sold":120,"total":300,"image":"smartphone/smartphone-04.webp","tone":"chart","href":"shop-product"},{"price":"149.000","oldPrice":"359.000","discount":"-58%","sold":180,"total":300,"image":"sneakers/sneakers-04.webp","tone":"warning","href":"shop-product"},{"price":"119.000","oldPrice":"299.000","discount":"-60%","sold":270,"total":300,"image":"backpack/backpack-03.webp","tone":"neutral","href":"shop-product"},{"price":"49.000","oldPrice":"99.000","discount":"-50%","sold":90,"total":300,"image":"cap/cap-05.webp","tone":"accent","href":"shop-product"}]},{"block":"category-grid","title":"Danh mục","items":[{"label":"Thời Trang Nam","image":"polo/polo-06.webp","tone":"accent","href":"shop-category"},{"label":"Điện Thoại & Phụ Kiện","image":"smartphone/smartphone-01.webp","tone":"chart","href":"shop-category"},{"label":"Thiết Bị Điện Tử","image":"earbuds-speaker/earbuds-speaker-01.webp","tone":"success","href":"shop-category"},{"label":"Máy Tính & Laptop","image":"laptop/laptop-03.webp","tone":"warning","href":"shop-category"},{"label":"Máy Ảnh & Quay Phim","image":"camera/camera-03.webp","tone":"accent","href":"shop-category"},{"label":"Đồng Hồ","image":"watch/watch-02.webp","tone":"chart","href":"shop-category"},{"label":"Giày Dép Nam","image":"sneakers/sneakers-06.webp","tone":"success","href":"shop-category"},{"label":"Thiết Bị Gia Dụng","image":"cookware/cookware-02.webp","tone":"warning","href":"shop-category"},{"label":"Thể Thao & Du Lịch","image":"sport/sport-03.webp","tone":"accent","href":"shop-category"},{"label":"Ô Tô & Xe Máy","image":"courier/courier-01.webp","tone":"chart","href":"shop-category"},{"label":"Thời Trang Nữ","image":"dress/dress-02.webp","tone":"success","href":"shop-category"},{"label":"Mẹ & Bé","image":"baby/baby-01.webp","tone":"warning","href":"shop-category"},{"label":"Nhà Cửa & Đời Sống","image":"furniture/furniture-01.webp","tone":"accent","href":"shop-category"},{"label":"Sắc Đẹp","image":"skincare/skincare-02.webp","tone":"chart","href":"shop-category"},{"label":"Sức Khỏe","image":"sport/sport-04.webp","tone":"success","href":"shop-category"},{"label":"Giày Dép Nữ","image":"shoes-women/shoes-women-02.webp","tone":"warning","href":"shop-category"},{"label":"Túi Ví Nữ","image":"handbag/handbag-01.webp","tone":"accent","href":"shop-category"},{"label":"Phụ Kiện & Trang Sức","image":"ring-jewelry/ring-jewelry-01.webp","tone":"chart","href":"shop-category"},{"label":"Bách Hóa Online","image":"salad/salad-01.webp","tone":"success","href":"shop-category"},{"label":"Nhà Sách Online","image":"book/book-01.webp","tone":"warning","href":"shop-category"}]},{"block":"market-products","title":"Gợi ý hôm nay","columns":6,"items":[{"name":"Áo thun nam cotton cổ tròn basic form rộng unisex","price":"189.000","oldPrice":"249.000","discount":"-24%","image":"tshirt/tshirt-01.webp","tone":"accent","favorite":true,"sold":"Đã bán 12,4k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h"],"rating":4.8,"href":"shop-product"},{"name":"Giày sneaker trắng nam nữ đế cao su êm chân siêu nhẹ","price":"359.000","oldPrice":"520.000","discount":"-31%","image":"sneakers/sneakers-02.webp","tone":"chart","mall":true,"sold":"Đã bán 8,1k","location":"Hà Nội","tags":["Mã -20k"],"rating":4.9,"href":"shop-product"},{"name":"Tai nghe Bluetooth 5.3 chống ồn chủ động pin 40 giờ","price":"429.000","oldPrice":"790.000","discount":"-46%","image":"headphones/headphones-02.webp","tone":"success","favorite":true,"sold":"Đã bán 25,3k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h","Hoàn điểm"],"rating":4.7,"href":"shop-product"},{"name":"Đồng hồ nam dây da mặt tròn chống nước 3ATM","price":"289.000","oldPrice":"450.000","discount":"-36%","image":"watch/watch-05.webp","tone":"warning","sold":"Đã bán 3,2k","location":"Đà Nẵng","rating":4.6,"href":"shop-product"},{"name":"Balo laptop 15.6 inch chống nước nhiều ngăn có cổng USB","price":"245.000","oldPrice":"329.000","discount":"-26%","image":"backpack/backpack-02.webp","tone":"neutral","mall":true,"sold":"Đã bán 6,7k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h"],"rating":4.8,"href":"shop-product"},{"name":"Kính mát gọng tròn chống tia UV400 thời trang","price":"99.000","oldPrice":"159.000","discount":"-38%","image":"sunglasses/sunglasses-04.webp","tone":"chart","sold":"Đã bán 1,9k","location":"Hà Nội","rating":4.5,"href":"shop-product"},{"name":"Bình giữ nhiệt inox 304 500ml nắp bật tiện lợi","price":"139.000","oldPrice":"199.000","discount":"-30%","image":"bottle-cup/bottle-cup-02.webp","tone":"warning","favorite":true,"sold":"Đã bán 15,6k","location":"TP. Hồ Chí Minh","tags":["Mã -10k"],"rating":4.9,"href":"shop-product"},{"name":"Đèn bàn LED chống cận 3 chế độ sáng cảm ứng","price":"175.000","oldPrice":"260.000","discount":"-33%","image":"lamp/lamp-01.webp","tone":"success","sold":"Đã bán 4,4k","location":"Hà Nội","rating":4.7,"href":"shop-product"},{"name":"Ốp lưng iPhone 15 Pro Max trong suốt chống sốc","price":"45.000","oldPrice":"89.000","discount":"-49%","image":"phone-case/phone-case-03.webp","tone":"chart","sold":"Đã bán 31,2k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h"],"rating":4.8,"href":"shop-product"},{"name":"Nồi chiên không dầu 6L điện tử màn hình cảm ứng","price":"1.190.000","oldPrice":"1.990.000","discount":"-40%","image":"airfryer/airfryer-01.webp","tone":"accent","mall":true,"sold":"Đã bán 9,8k","location":"Hà Nội","tags":["Hoàn điểm"],"rating":4.9,"href":"shop-product"},{"name":"Son kem lì mịn môi lâu trôi bộ 12 màu","price":"79.000","oldPrice":"149.000","discount":"-47%","image":"lipstick/lipstick-03.webp","tone":"accent","favorite":true,"sold":"Đã bán 18,9k","location":"TP. Hồ Chí Minh","tags":["Giao nhanh 2h"],"rating":4.8,"href":"shop-product"},{"name":"Gấu bông Teddy cao cấp mềm mịn 80cm","price":"165.000","oldPrice":"250.000","discount":"-34%","image":"toy/toy-01.webp","tone":"warning","sold":"Đã bán 7,5k","location":"Đà Nẵng","rating":4.9,"href":"shop-product"}],"more":"Xem thêm"},{"block":"photo-cards","eyebrow":"Chợ Xinh Mall","title":"Gian hàng chính hãng tuần này","description":"Hàng do thương hiệu bán trực tiếp, đổi trả trong 30 ngày.","link":{"label":"Xem tất cả gian hàng","href":"shop-store"},"columns":4,"variant":"index","items":[{"image":"sneakers/sneakers-03.webp","title":"Sneaker Việt","text":"Giày chạy bộ, giày đi học · giảm đến 35%","tag":"Mall","href":"shop-store"},{"image":"skincare/skincare-04.webp","title":"Mộc Lan Skincare","text":"Serum, kem chống nắng · quà tặng từ 299.000₫","tag":"Mall","href":"shop-store"},{"image":"headphones/headphones-04.webp","title":"Tai Nghe Zone","text":"Tai nghe chống ồn · trả góp 0%","tag":"Mall","href":"shop-store"},{"image":"furniture/furniture-04.webp","title":"Nhà Gỗ Nhỏ","text":"Ghế, sofa, đèn bàn · giao lắp tại Hà Nội và TP.HCM","tag":"Mall","href":"shop-store"}]},{"block":"split","image":"banner-delivery/banner-delivery-02.webp","images":["banner-delivery/banner-delivery-03.webp"],"eyebrow":"Giao nhanh 2h","title":"Đặt trước 16:00, nhận hàng trong buổi chiều","text":"Hàng có nhãn Giao nhanh 2h nằm sẵn ở kho nội thành Hà Nội, TP. Hồ Chí Minh và Đà Nẵng, shipper nhận đơn ngay khi bạn thanh toán.","bullets":["Miễn phí giao cho đơn từ 299.000₫","Theo dõi shipper trong mục Đơn mua","Đổi trả trong 30 ngày, shipper đến lấy tận nơi"],"actions":[{"label":"Xem hàng giao nhanh","href":"shop-category","primary":true}],"stat":{"value":"1 giờ 46 phút","label":"thời gian giao trung bình tháng 11/2026"},"reverse":true}]}</script>
+<details class="kit-toolbar" data-kit="toolbar"><summary>Tùy chọn mẫu</summary><div class="kit-toolbar-controls"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo" selected>Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div></details>
 <script src="assets/kit.js"></script>
 
+<script src="assets/fx.js" defer></script>
 </body>
 </html>

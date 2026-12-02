@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Biên nhận mẫu · Hải Đăng</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -79,61 +80,73 @@
     </ol>
   </div>
   <div data-block="blocks.1" style="display: contents;">
-    <section class="bank-review">
-      <h2 data-bind="$.blocks.1.title">Biên nhận mẫu
-      </h2>
-      <p data-bind="$.blocks.1.description">Giao dịch minh họa HD-271126-0042 · Không có tiền được chuyển.
-      </p>
-      <div class="bank-transfer">
-        <span data-bind="$.blocks.1.recipient">NGUYỄN MINH AN
-        </span>
-        <strong data-bind="$.blocks.1.amount">850.000₫
-        </strong>
-      </div>
-      <dl data-each="$.blocks.1.items">
-        <div data-item="">
-          <dt data-bind="label">Ngày giao dịch
-          </dt>
-          <dd data-bind="value">27/11/2026
-          </dd>
-        </div>
-        <div data-item="">
-          <dt data-bind="label">Tài khoản nguồn
-          </dt>
-          <dd data-bind="value">Thanh toán · •••• 0864
-          </dd>
-        </div>
-        <div data-item="">
-          <dt data-bind="label">Tài khoản nhận
-          </dt>
-          <dd data-bind="value">•••• 4206 · Hải Đăng
-          </dd>
-        </div>
-        <div data-item="">
-          <dt data-bind="label">Nội dung
-          </dt>
-          <dd data-bind="value">Chia tiền bữa tối
-          </dd>
-        </div>
-        <div data-item="">
-          <dt data-bind="label">Phí
-          </dt>
-          <dd data-bind="value">0₫
-          </dd>
-        </div>
-      </dl>
-      <div class="press-actions">
-        <a class="press-action" data-primary="true" href="bank-home.html">
-          <span data-bind="$.blocks.1.action.label">Về tổng quan
-          </span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
-            <path d="M5 12h14">
-          </path>
-          <path d="m12 5 7 7-7 7">
+    <section class="bank-review" data-receipt="true">
+      <header>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-receipt-text" aria-hidden="true">
+          <path d="M13 16H8">
         </path>
-      </svg>
-    </a>
+        <path d="M14 8H8">
+      </path>
+      <path d="M16 12H8">
+    </path>
+    <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z">
+  </path>
+</svg>
+<h1 data-bind="$.blocks.1.title">Biên nhận mẫu
+</h1>
+<p data-bind="$.blocks.1.description">Giao dịch minh họa HD-271126-0042 · Không có tiền được chuyển.
+</p>
+</header>
+<div class="bank-transfer">
+  <span data-bind="$.blocks.1.recipient">NGUYỄN MINH AN
+  </span>
+  <strong data-bind="$.blocks.1.amount">850.000₫
+  </strong>
+</div>
+<dl data-each="$.blocks.1.items">
+  <div data-item="">
+    <dt data-bind="label">Ngày giao dịch
+    </dt>
+    <dd data-bind="value">27/11/2026
+    </dd>
   </div>
+  <div data-item="">
+    <dt data-bind="label">Tài khoản nguồn
+    </dt>
+    <dd data-bind="value">Thanh toán · •••• 0864
+    </dd>
+  </div>
+  <div data-item="">
+    <dt data-bind="label">Tài khoản nhận
+    </dt>
+    <dd data-bind="value">•••• 4206 · Hải Đăng
+    </dd>
+  </div>
+  <div data-item="">
+    <dt data-bind="label">Nội dung
+    </dt>
+    <dd data-bind="value">Chia tiền bữa tối
+    </dd>
+  </div>
+  <div data-item="">
+    <dt data-bind="label">Phí
+    </dt>
+    <dd data-bind="value">0₫
+    </dd>
+  </div>
+</dl>
+<div class="press-actions">
+  <a class="press-action" data-primary="true" href="bank-home.html">
+    <span data-bind="$.blocks.1.action.label">Về tổng quan
+    </span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+      <path d="M5 12h14">
+    </path>
+    <path d="m12 5 7 7-7 7">
+  </path>
+</svg>
+</a>
+</div>
 </section>
 </div>
 </div>
@@ -444,8 +457,8 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Hải Đăng","blocks":[{"block":"steps","items":["Thông tin","Kiểm tra","Biên nhận"],"current":2},{"block":"bank-review","title":"Biên nhận mẫu","description":"Giao dịch minh họa HD-271126-0042 · Không có tiền được chuyển.","amount":"850.000₫","recipient":"NGUYỄN MINH AN","items":[{"label":"Ngày giao dịch","value":"27/11/2026"},{"label":"Tài khoản nguồn","value":"Thanh toán · •••• 0864"},{"label":"Tài khoản nhận","value":"•••• 4206 · Hải Đăng"},{"label":"Nội dung","value":"Chia tiền bữa tối"},{"label":"Phí","value":"0₫"}],"action":{"label":"Về tổng quan","href":"bank-home"}}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Hải Đăng","blocks":[{"block":"steps","items":["Thông tin","Kiểm tra","Biên nhận"],"current":2},{"block":"bank-review","title":"Biên nhận mẫu","description":"Giao dịch minh họa HD-271126-0042 · Không có tiền được chuyển.","amount":"850.000₫","recipient":"NGUYỄN MINH AN","receipt":true,"items":[{"label":"Ngày giao dịch","value":"27/11/2026"},{"label":"Tài khoản nguồn","value":"Thanh toán · •••• 0864"},{"label":"Tài khoản nhận","value":"•••• 4206 · Hải Đăng"},{"label":"Nội dung","value":"Chia tiền bữa tối"},{"label":"Phí","value":"0₫"}],"action":{"label":"Về tổng quan","href":"bank-home"}}]}</script>
+<details class="kit-toolbar" data-kit="toolbar"><summary>Tùy chọn mẫu</summary><div class="kit-toolbar-controls"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div></details>
 <script src="assets/kit.js"></script>
 
 </body>

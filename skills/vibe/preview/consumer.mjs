@@ -70,6 +70,7 @@ export const consumerBlocks = [
   z.strictObject({
     block: z.literal('ln-hero'),
     eyebrow: text.optional(), title: text, description: text, search: text, searchHref: href, popularLabel: text.optional(), popular: z.array(text).max(6).optional(),
+    layout: z.enum(['studio']).optional(),
     stats: z.array(z.strictObject({ value: text, label: text })).max(4).optional(), ...art,
     floats: z.array(z.strictObject({ icon: icon.optional(), emoji: text.optional(), image: text.optional(), title: text, subtitle: text })).max(3).optional(),
     effect: fxBackdropSchema.optional(),

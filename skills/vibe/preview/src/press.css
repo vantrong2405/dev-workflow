@@ -1,6 +1,6 @@
 .bank-section, .press-edition { display: grid; gap: 1rem; padding-block: .8rem; }
-.bank-section h2, .bank-review h2, .press-notice h2 { font-size: clamp(1.35rem, 2.4vw, 2rem); letter-spacing: -.04em; }
-.bank-section :is(h2,h3,p), .bank-review :is(h2,p), .press-notice :is(h2,p) { margin: 0; }
+.bank-section h2, .bank-review h1, .press-notice h2 { font-size: clamp(1.35rem, 2.4vw, 2rem); letter-spacing: -.04em; }
+.bank-section :is(h2,h3,p), .bank-review :is(h1,p), .press-notice :is(h2,p) { margin: 0; }
 .bank-section h3 { font-size: 1.02rem; margin-top: .5rem; }
 .bank-section p, .bank-review p, .press-notice p { color: var(--muted); }
 .bank-heading { display: flex; align-items: end; justify-content: space-between; gap: .65rem; flex-wrap: wrap; }
@@ -8,9 +8,13 @@
 .bank-services a, .bank-accounts article, .bank-review, .press-notice {
   background: var(--panel); border: 1px solid var(--rule); border-radius: 1rem;
 }
-.bank-services a { position: relative; padding: 1.15rem 2rem 1.15rem 1.15rem; color: var(--ink); text-decoration: none; }
-.bank-services a:hover { border-color: var(--accent); }
-.bank-services a > svg { position: absolute; bottom: 1.2rem; right: .95rem; color: var(--accent-ink); width: 1rem; height: 1rem; }
+.bank-services { gap: 0; border-block: 1px solid var(--rule); }
+.bank-services a { position: relative; min-height: 5rem; padding: .9rem 2.25rem .9rem 3.75rem; color: var(--ink); border: 0; border-radius: 0; text-decoration: none; }
+.bank-services a + a { border-left: 1px solid var(--rule); }
+.bank-services a:hover { background: var(--accent-soft); }
+.bank-services a > svg { position: absolute; top: 1.2rem; right: .8rem; color: var(--accent-ink); width: 1rem; height: 1rem; }
+.bank-services a .bank-icon { position: absolute; top: .85rem; left: .65rem; width: 2.45rem; height: 2.45rem; border-radius: .4rem; }
+.bank-services a h3 { margin-top: .1rem; }
 .bank-services p { font-size: .85rem; margin-top: .25rem; }
 .bank-icon { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border-radius: .75rem; color: var(--accent-ink); background: var(--accent-soft); }
 .bank-icon svg { width: 1.25rem; height: 1.25rem; }
@@ -20,7 +24,11 @@
 .bank-accounts article strong, .bank-transfer strong { font-size: clamp(1.4rem, 3.6vw, 2.5rem); letter-spacing: -.055em; }
 .bank-accounts article p { font-size: .86rem; }
 .bank-review, .press-notice { padding: clamp(1.2rem, 4vw, 2.5rem); }
-.bank-review { max-width: 48rem; width: 100%; margin-inline: auto; }
+.bank-review { max-width: 42rem; width: 100%; margin-inline: auto; border-radius: .45rem; }
+.bank-review header { display: grid; gap: .4rem; }
+.bank-review[data-receipt] { border-top: 3px solid var(--success); }
+.bank-review[data-receipt] header > svg { width: 2rem; height: 2rem; margin-bottom: .35rem; color: var(--success); }
+.bank-review[data-receipt] .bank-transfer { border-block: 1px dashed var(--rule); background: transparent; border-radius: 0; padding-inline: 0; }
 .bank-review dl { display: grid; margin-block: 1rem; }
 .bank-review dl div { display: flex; justify-content: space-between; gap: .75rem; padding-block: .6rem; border-bottom: 1px solid var(--rule); }
 .bank-review dt { color: var(--muted); }
@@ -31,29 +39,63 @@
 .press-action[data-primary] { background: var(--accent); color: var(--on-accent); border: 0; border-radius: .7rem; }
 .press-action:hover { background: var(--accent-soft); color: var(--accent-ink); }
 .press-action svg { width: 1rem; height: 1rem; }
+@media (max-width: 49rem) {
+  .bank-services { grid-template-columns: minmax(0, 1fr); }
+  .bank-services a + a { border-left: 0; border-top: 1px solid var(--rule); }
+}
 .press-masthead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; border-block: 1px solid var(--ink); padding: .6rem 0; }
-.press-masthead h2, .press-masthead p, .press-card :is(h3,p), .press-story :is(h2,p,figure), .press-story blockquote { margin: 0; }
-.press-masthead h2, .press-card h3, .press-story h2 { font-family: Georgia, 'Times New Roman', serif; line-height: 1.13; }
-.press-masthead h2 { font-size: 1.6rem; }
+.press-masthead h2, .press-masthead p, .press-card :is(h1,h2,h3,p), .press-story :is(h1,p,figure), .press-story blockquote { margin: 0; }
+.press-masthead :is(b,h2), .press-card :is(h1,h2,h3), .press-story h1 { font-family: var(--font-family), Georgia, serif; line-height: 1.13; }
+.press-masthead :is(b,h2) { font-size: 1.44rem; }
 .press-masthead p, .press-card span, .press-story header div, .press-story figcaption { color: var(--muted); font-size: .8rem; }
-.press-edition-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 1.2rem; }
-.press-lead { padding-right: 1.2rem; border-right: 1px solid var(--rule); }
+.press-edition-grid { display: grid; grid-template-columns: minmax(0, 2.45fr) minmax(0, 1fr); gap: clamp(1rem, 3.4vw, 3rem); }
+.press-lead { padding-right: clamp(1rem, 3.4vw, 3rem); border-right: 1px solid var(--rule); }
 .press-card { display: grid; gap: .65rem; color: var(--ink); text-decoration: none; }
-.press-card:hover h3 { text-decoration: underline; text-underline-offset: .12em; }
-.press-card img { aspect-ratio: 16 / 8; }
+.press-card:hover :is(h1,h2,h3) { text-decoration: underline; text-underline-offset: .12em; }
+.press-card img { width: 100%; aspect-ratio: 16 / 8; grid-row: 1; }
 .press-card h3 { font-size: 1.35rem; }
 .press-card div { display: grid; align-content: start; gap: .35rem; }
 .press-card small, .press-story header small { color: var(--accent-ink); font-size: .75rem; font-weight: 750; text-transform: uppercase; letter-spacing: .055em; }
 .press-card p { color: var(--muted); font-size: .9rem; line-height: 1.48; }
-.press-lead h3 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
-.press-column { display: grid; align-content: start; gap: .7rem; }
-.press-column .press-card { grid-template-columns: 1fr minmax(0, 1.8fr); padding-bottom: .7rem; border-bottom: 1px solid var(--rule); }
-.press-column img { aspect-ratio: 5 / 4; }
+.press-lead h1 { max-width: 21ch; font-size: clamp(2.15rem, 5.1vw, 4.4rem); line-height: 1.06; letter-spacing: -.055em; text-wrap: balance; }
+.press-lead p { max-width: 55ch; font-size: clamp(.96rem, 1.35vw, 1.12rem); }
+.press-lead img { grid-row: auto; aspect-ratio: 2.15; }
+.press-lead > .press-card { gap: 1rem; }
+.press-column { display: grid; align-content: start; gap: .8rem; }
+.press-column .press-card { padding-bottom: .8rem; border-bottom: 1px solid var(--rule); }
+.press-column .press-card h2 { font-size: clamp(1.02rem, 1.7vw, 1.36rem); }
+.press-column .press-card:first-child img { aspect-ratio: 2.05; }
+.press-column .press-card:not(:first-child) img { display: none; }
 .press-column .press-card p { display: none; }
 .press-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.press-list[data-layout="briefs"] { grid-template-columns: 1fr; gap: 0; }
+.press-list[data-layout="briefs"] .press-card { grid-template-columns: minmax(6.2rem,.65fr) minmax(0,2fr); padding-block: .65rem; border-bottom: 1px solid var(--rule); }
+.press-list[data-layout="briefs"] img { grid-column: 1; aspect-ratio: 1.6; }
+.press-list[data-layout="briefs"] .press-card > div { grid-column: 2; grid-row: 1; }
+.press-ranking { margin: 0; padding-left: 1.5rem; list-style: decimal-leading-zero; }
+.press-ranking li { padding: .7rem 0 .7rem .38rem; border-bottom: 1px solid var(--rule); }
+.press-ranking li::marker, .press-ranking small { color: var(--accent-ink); font-size: .75rem; font-weight: 700; }
+.press-ranking small { display: block; }
+.press-ranking a { color: var(--ink); font-family: var(--font-family), Georgia, serif; font-weight: 700; text-decoration: none; }
+.press-ranking a:hover { text-decoration: underline; }
+.press-dossier { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); background: #301722; color: #fff4e7; }
+.press-dossier-art { position: relative; isolation: isolate; min-height: 18rem; }
+.press-dossier-art > img, .press-dossier-fx { position: absolute; inset: 0; width: 100%; height: 100%; }
+.press-dossier-art > img { opacity: .65; }
+.press-dossier-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(270deg, #301722, transparent 75%); z-index: 0; }
+.press-dossier-fx { z-index: 1; pointer-events: auto; }
+.press-dossier-copy { padding: clamp(1.35rem, 4.25vw, 3.65rem); }
+.press-dossier-copy p, .press-dossier-copy h2 { margin: .45rem 0 0; }
+.press-dossier-copy h2 { font: 700 clamp(1.8rem, 4.3vw, 3.5rem)/1.12 var(--font-family), Georgia, serif; letter-spacing: -.035em; }
+.press-dossier-copy p { max-width: 46ch; color: #f0daca; line-height: 1.52; }
+.press-dossier-copy .press-dossier-label { color: #f2c8ad; font-size: .75rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.press-dossier-copy ol { padding-left: 1.3rem; }
+.press-dossier-copy li + li { margin-top: .3rem; }
+.press-dossier-copy .press-action { color: #fff4e7; min-height: 2.2rem; padding-inline: 0; }
+.press-dossier-copy .press-action:hover { background: transparent; color: #f2c8ad; }
 .press-story { max-width: 56rem; margin-inline: auto; display: grid; gap: 1.5rem; }
 .press-story header, .press-body { display: grid; gap: .9rem; max-width: 44rem; width: 100%; margin-inline: auto; }
-.press-story h2 { font-size: clamp(1.75rem, 5vw, 3.4rem); }
+.press-story h1 { font-size: clamp(1.75rem, 5vw, 3.4rem); letter-spacing: -.035em; }
 .press-story header p { font-size: 1.15rem; }
 .press-story header div { display: flex; flex-wrap: wrap; gap: .75rem; }
 .press-story img { width: 100%; aspect-ratio: 2 / 1; }
@@ -65,6 +107,15 @@
 @media (max-width: 48rem) {
   .press-edition-grid { grid-template-columns: 1fr; }
   .press-lead { border: 0; padding: 0; }
+  .press-column { grid-template-columns: minmax(0,1fr) minmax(0,1fr); border-top: 1px solid var(--rule); padding-top: 1rem; }
+  .press-column .press-card:first-child { grid-row: span 3; align-content: start; }
+  .press-column .press-card:first-child img { aspect-ratio: 1.2; }
+}
+@media (max-width: 34rem) {
+  .press-dossier { grid-template-columns: minmax(0, 1fr); }
+  .press-dossier-art { min-height: 14rem; }
+  .press-dossier-art::after { background: linear-gradient(0deg, #301722, transparent 77%); }
+  .press-list[data-layout="briefs"] .press-card p { display: none; }
 }
 
 /* ---------- bk-: bank marketing sections ---------- */

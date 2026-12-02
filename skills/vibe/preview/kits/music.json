@@ -232,7 +232,7 @@
               "href": "mu-discover"
             },
             "columns": 4,
-            "variant": "tall",
+            "variant": "index",
             "items": [
               {
                 "image": "music-art/guitar-dark.webp",
@@ -315,7 +315,8 @@
                 "image": "portrait-woman/portrait-woman-05.webp",
                 "rating": 4
               }
-            ]
+            ],
+            "layout": "editorial"
           }
         ]
       }

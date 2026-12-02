@@ -19,6 +19,19 @@ chờ bạn chốt rồi xử lý các task con theo thứ tự phụ thuộc.
 
 Chế độ Quick (`--quick`) chạy kiểm tra phù hợp rồi báo kết quả trong chat. AK tự chọn Quick cho thay đổi P2 nhỏ, độc lập. Phần bên dưới mô tả Standard (`--standard`) và Strict (`--strict`). P0 và yêu cầu chuẩn bị release dùng Strict với reviewer độc lập.
 
+## Chọn team khi dùng Vibe
+
+Ví dụ, gõ `/ak:vibe Thiết kế lại bước xác nhận đặt lịch trên điện thoại`. Vibe đọc
+luồng hiện có, đề xuất đầu ra và hỏi những điểm còn ảnh hưởng đến công việc. Nếu
+bạn chưa chọn cách làm, Vibe sẽ hỏi một lần: “Bạn muốn mình làm một mình, dùng
+subagent của nền tảng này, hay lập team nhiều nền tảng?”
+
+Bạn có thể trả lời “Bạn tự chọn”, hoặc nói ngay trong yêu cầu: “Claude điều phối,
+Codex kiểm tra trường hợp đặt trùng, Antigravity xem giao diện mobile. Mỗi bên
+được dùng subagent riêng.” Team nhiều nền tảng cần công cụ điều phối đã cấu hình
+và các nền tảng tương ứng khả dụng. Khi tiếp tục cùng ticket, Vibe dùng lại lựa chọn
+đã ghi. [Cách giao việc và nhận kết quả](../references/vibe.md#agent-teams)
+
 ## Lần đầu dùng ở một dự án
 
 Agent đọc phần có liên quan trong hướng dẫn repo, manifest, script, CI và điểm vào.

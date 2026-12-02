@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>03</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2>1. Kỹ thuật đã dùng (Techniques used)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi buổi hoặc nguồn thu thập một dòng: phỏng vấn, phân tích tài liệu, quan sát, workshop, khảo sát, review bản mẫu.</p>
+</div>
+<table>
+  <tr><th>Mã (ID)</th><th>Kỹ thuật (Technique)</th><th>Nguồn / với ai (Source)</th><th>Ngày (Date)</th><th>Thu được gì (Outcome)</th></tr>
+  <tr><td><span class="id">EL-1</span></td><td>Phỏng vấn (Interview)</td><td>SH-01</td><td>2026-11-10</td><td>Mục tiêu, vấn đề đơn giao nhầm, ngân sách, mốc Tết</td></tr>
+  <tr><td><span class="id">EL-2</span></td><td>Quan sát (Observation)</td><td>Ca sáng tại kho, SH-03, SH-04</td><td>2026-11-12</td><td>Luồng thực tế từ nhận đơn đến bàn giao; giờ làm việc; mọi việc dồn vào trưởng kho</td></tr>
+  <tr><td><span class="id">EL-3</span></td><td>Phân tích tài liệu (Document analysis)</td><td>File Excel đơn hàng 3 tháng, nhóm Zalo kho</td><td>2026-11-13</td><td>Các trạng thái đơn thực tế; 41 lần nhắn "đừng giao" trong 3 tháng</td></tr>
+  <tr><td><span class="id">EL-4</span></td><td>Khảo sát (Survey)</td><td>12 nhân viên showroom (SH-05)</td><td>2026-11-15</td><td>Khách hỏi nhiều nhất "đơn đang ở đâu"; khách đổi địa chỉ hoặc hủy đều gọi showroom</td></tr>
+  <tr><td><span class="id">EL-5</span></td><td>Workshop</td><td>SH-01, SH-02, SH-03</td><td>2026-11-18</td><td>Chốt quy tắc giữ / bỏ giữ / hủy, thứ tự trạng thái, người dự phòng trưởng kho, ưu tiên MoSCoW</td></tr>
+</table>
+
+<h2>2. Phát hiện chính (Key findings)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi phát hiện ghi nguồn. Đây là đầu vào cho 04 và 05.</p>
+</div>
+<ol>
+  <li>Sự cố thường phát hiện <b>sau</b> khi đơn đã vào danh sách giao, nhưng không có cách rút lại (EL-2, EL-3).</li>
+  <li>Lý do giữ đơn lặp lại vài loại: sai sản phẩm, thiếu phụ kiện, khách đổi thông tin, khách xin hủy (EL-3, EL-4).</li>
+  <li>Đơn bị "quên" sau khi giữ: 9 đơn nằm im quá 3 ngày trong tháng 10 (EL-3).</li>
+  <li>Chỉ trưởng kho nên được hủy đơn; nhân viên kho được giữ và bỏ giữ (EL-2, EL-5).</li>
+  <li>Trưởng kho là một người; khi vắng thì không ai hủy được đơn hay xử lý đơn quá hạn (EL-2). Tổ trưởng kho làm dự phòng (EL-5).</li>
+  <li>Showroom cần xem trạng thái đơn và báo kho nhanh khi khách đổi ý (EL-4).</li>
+  <li>Showroom chỉ chốt đơn khi khách đã thanh toán đủ hoặc đặt cọc; kho không cần biết chuyện thanh toán (EL-4, EL-5).</li>
+  <li>Bỏ giữ phải trả đơn về đúng bước đang làm dở (EL-5).</li>
+  <li>Kho làm 7:00–19:00, thứ Hai đến thứ Bảy (EL-2).</li>
+</ol>
+
+<h2>3. Câu hỏi mở (Open questions log)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mọi điểm còn vướng, kèm người trả lời và hạn. Câu hỏi đóng chỉ ghi mã quyết định (D-xx ở 12), không chép lại nội dung. Không viết SRS khi còn câu hỏi <b>chặn</b> chưa đóng.</p>
+</div>
+<table>
+  <tr><th>Mã (ID)</th><th>Câu hỏi (Question)</th><th>Người trả lời (Owner)</th><th>Hạn (Due)</th><th>Mức (Severity)</th><th>Kết luận (Resolution)</th></tr>
+  <tr><td><span class="id">Q-01</span></td><td>Đơn bị giữ quá lâu thì xử lý thế nào?</td><td>SH-01</td><td>2026-11-20</td><td><span class="b b-red">Chặn (Blocking)</span></td><td><span class="b b-green">Đã đóng (Closed)</span> D-03</td></tr>
+  <tr><td><span class="id">Q-02</span></td><td>Đối tác vận chuyển có cần tài khoản để xác nhận nhận hàng?</td><td>SH-01</td><td>2026-11-20</td><td><span class="b b-amber">Thường (Normal)</span></td><td><span class="b b-green">Đã đóng (Closed)</span> D-02</td></tr>
+  <tr><td><span class="id">Q-03</span></td><td>Có cần lý do khi giữ đơn? Gồm những lý do nào?</td><td>SH-03</td><td>2026-11-22</td><td><span class="b b-amber">Thường (Normal)</span></td><td><span class="b b-green">Đã đóng (Closed)</span> D-05</td></tr>
+  <tr><td><span class="id">Q-04</span></td><td>Kho mất mạng thì có cần làm việc offline?</td><td>SH-03</td><td>2027-01-09</td><td><span class="b b-amber">Thường (Normal)</span></td><td><span class="b b-gray">Đang mở (Open)</span> hoãn — mục 4</td></tr>
+</table>
+
+<h2 id="hoan-lai">4. Quyết định hoãn lại (Deferred decisions)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Điều chưa cần chốt ngay, kèm thời điểm sẽ quyết và điều kiện kích hoạt. Thời điểm trỏ về mốc ở 01.</p>
+</div>
+<table>
+  <tr><th>Chủ đề (Topic)</th><th>Vì sao hoãn (Why deferred)</th><th>Quyết khi nào (Decide by)</th><th>Điều kiện kích hoạt (Trigger)</th></tr>
+  <tr><td>Làm việc offline (Q-04)</td><td>Chưa có số liệu mất mạng thực tế</td><td>Cuối mốc chạy thử (<a href="01-project-charter.html#moc-chinh">01 · Mốc chính</a>)</td><td>Mất mạng quá 30 phút trong lúc chạy thử</td></tr>
+  <tr><td>Quét mã vạch khi bàn giao</td><td>Sản phẩm chưa dán mã vạch</td><td>Khi lập kế hoạch đợt 2</td><td>Kho dán mã cho toàn bộ hàng</td></tr>
+</table>
+
+<h2 id="thuat-ngu">5. Thuật ngữ (Glossary)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mở cùng lúc với buổi thu thập đầu tiên; mọi tài liệu sau dùng đúng các từ này. Ghi nghĩa; ngưỡng và con số nằm ở quy tắc nghiệp vụ (05), ở đây chỉ liên kết tới đó. Mục này cập nhật liên tục.</p>
+</div>
+<table>
+  <tr><th>Thuật ngữ (Term)</th><th>Nghĩa (Meaning)</th></tr>
+  <tr><td>Đơn (Order)</td><td>Một phiếu bán từ showroom, gồm một hoặc nhiều sản phẩm, giao đến một địa chỉ</td></tr>
+  <tr><td>Giữ đơn (Hold)</td><td>Tạm chặn đơn khỏi danh sách giao và khỏi bàn giao, có lý do</td></tr>
+  <tr><td>Bỏ giữ (Release)</td><td>Kết thúc việc giữ; đơn về trạng thái trước khi giữ</td></tr>
+  <tr><td>Quá hạn giữ (Overdue hold)</td><td>Đơn bị giữ lâu hơn ngưỡng ở <a href="05-brd.html#quy-tac">quy tắc nghiệp vụ</a>; vẫn đang giữ</td></tr>
+  <tr><td>Bàn giao (Hand-over)</td><td>Thời điểm đơn rời kho, được đối tác vận chuyển nhận; xác nhận theo lô</td></tr>
+  <tr><td>Danh sách giao (Delivery list)</td><td>Các đơn "Chờ giao" không bị giữ</td></tr>
+  <tr><td>Ngày làm việc (Working day)</td><td>Giờ làm việc của kho, giá trị ở <a href="05-brd.html#quy-tac">quy tắc nghiệp vụ</a></td></tr>
+  <tr><td>Vai trò trưởng kho (Lead role)</td><td>Vai trò trong hệ thống gán cho trưởng kho và người dự phòng (SH-03, SH-08)</td></tr>
+</table>
+
+<h2>6. Lịch sử phiên bản &amp; phê duyệt (Revision history &amp; approval)</h2>
+<table class="history">
+  <tr><th>Phiên bản (Version)</th><th>Ngày (Date)</th><th>Thay đổi (Change)</th><th>Người duyệt (Approver)</th><th>Kết quả (Result)</th></tr>
+  <tr><td>1.1</td><td>2026-11-22</td><td>Đóng Q-03; bổ sung thuật ngữ</td><td>SH-01 Chị Lan</td><td><span class="b b-green">Duyệt (Approved)</span></td></tr>
+  <tr><td>1.0</td><td>2026-11-20</td><td>Sau workshop EL-5; đóng Q-01, Q-02</td><td>SH-01 Chị Lan</td><td><span class="b b-green">Duyệt (Approved)</span></td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

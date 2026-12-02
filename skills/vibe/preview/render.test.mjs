@@ -196,6 +196,7 @@ test('a kit exports as real, offline HTML with themes, dark mode and fonts', asy
     assert.match(html, /data-look="soft"/);
     assert.match(html, /data-kit="look"/);
     assert.match(css, /Merriweather/);
+    assert.doesNotMatch(css, /kit-enter|kit-progress/);
     assert.match(await readFile(join(directory, 'out', 'index.html'), 'utf8'), new RegExp(kit.screens[1].id));
 
     // Fill data: the page is a function of its data. Replace the rows and the title, rows repeat and cells follow.
@@ -209,6 +210,11 @@ test('a kit exports as real, offline HTML with themes, dark mode and fonts', asy
     try {
       const page = await browser.newPage({ viewport: kit.viewport, reducedMotion: 'reduce', offline: true });
       await page.goto(`file://${join(directory, 'out', 'fin-home.html')}`);
+      const preview = page.locator('details[data-kit="toolbar"]');
+      await preview.locator('summary').click();
+      assert.equal(await preview.locator('[data-kit="theme"]').isVisible(), true);
+      await preview.locator('summary').click();
+      assert.equal(await preview.locator('[data-kit="theme"]').isVisible(), false);
       const stage = page.locator('[data-fx="savings-coins"][data-fx-ready="1"]');
       await stage.waitFor();
       const bitmap = () => stage.locator('canvas').evaluate(canvas => canvas.toDataURL());

@@ -4,8 +4,9 @@
     {
       "kind": "iron-plates",
       "block": "fx-stage",
-      "title": "Tập theo nhịp của bạn",
-      "description": "Lớp sức mạnh, cardio và phục hồi theo lịch cố định. Chọn buổi phù hợp với mục tiêu và thời gian của bạn.",
+      "eyebrow": "Sức mạnh · Cardio · Phục hồi",
+      "title": "Lực Studio",
+      "description": "Nhóm tối đa 12 người. Xem giờ tập còn chỗ và chọn buổi phù hợp với bạn.",
       "actions": [
         {
           "label": "Xem lịch lớp",
@@ -17,43 +18,13 @@
           "href": "gym-passes"
         }
       ],
-      "height": 535
-    },
-    {
-      "block": "photo-cards",
-      "eyebrow": "Ba nhóm lớp",
-      "title": "Chọn lớp theo mục tiêu",
-      "description": "Mỗi lớp tối đa 12 người, có HLV chỉnh động tác từng lượt.",
-      "columns": 3,
-      "variant": "overlay",
-      "items": [
-        {
-          "image": "gym-class/coach-02.webp",
-          "title": "Sức mạnh nền tảng",
-          "text": "Squat, deadlift, kettlebell. Tăng tải theo tuần.",
-          "meta": "STRENGTH · 45 phút",
-          "href": "gym-strength"
-        },
-        {
-          "image": "gym-coach/c9.webp",
-          "title": "Cardio theo nhịp",
-          "text": "Máy chèo, xe đạp và bước bục theo trạm.",
-          "meta": "CONDITIONING · 35 phút",
-          "href": "gym-cardio"
-        },
-        {
-          "image": "gym-class/mobility-02.webp",
-          "title": "Giãn cơ và phục hồi",
-          "text": "Hông, lưng, vai. Phù hợp mọi cấp độ.",
-          "meta": "MOBILITY · 50 phút",
-          "href": "gym-mobility"
-        }
-      ]
+      "height": 535,
+      "image": "gym-class/studio-01.webp"
     },
     {
       "block": "fitness-schedule",
-      "title": "Lịch lớp hôm nay · Thứ Hai, 07/12",
-      "description": "Giữ chỗ trước tối đa 7 ngày. Hủy miễn phí trước giờ học 2 tiếng.",
+      "title": "Lịch tập hôm nay",
+      "description": "Thứ Hai, 07/12 · Giữ chỗ trước tối đa 7 ngày. Hủy trước giờ tập ít nhất 2 giờ.",
       "action": {
         "label": "Xem cả tuần",
         "href": "gym-schedule"
@@ -91,6 +62,37 @@
           "image": "gym-coach/c5.webp",
           "href": "gym-mobility",
           "room": "Studio 3"
+        }
+      ]
+    },
+    {
+      "block": "photo-cards",
+      "eyebrow": "Ba nhóm lớp",
+      "title": "Chọn lớp theo mục tiêu",
+      "description": "Mỗi lớp tối đa 12 người, có HLV chỉnh động tác từng lượt.",
+      "columns": 3,
+      "variant": "editorial",
+      "items": [
+        {
+          "image": "gym-class/coach-02.webp",
+          "title": "Sức mạnh nền tảng",
+          "text": "Squat, deadlift, kettlebell. Tăng tải theo tuần.",
+          "meta": "STRENGTH · 45 phút",
+          "href": "gym-strength"
+        },
+        {
+          "image": "gym-coach/c9.webp",
+          "title": "Cardio theo nhịp",
+          "text": "Máy chèo, xe đạp và bước bục theo trạm.",
+          "meta": "CONDITIONING · 35 phút",
+          "href": "gym-cardio"
+        },
+        {
+          "image": "gym-class/mobility-02.webp",
+          "title": "Giãn cơ và phục hồi",
+          "text": "Hông, lưng, vai. Phù hợp mọi cấp độ.",
+          "meta": "MOBILITY · 50 phút",
+          "href": "gym-mobility"
         }
       ]
     },
@@ -182,6 +184,38 @@
       ]
     },
     {
+      "block": "fitness-visit",
+      "title": "Ghé Lực Studio",
+      "description": "Cách Hồ Con Rùa 5 phút đi bộ. Buổi tập thử đầu tiên miễn phí.",
+      "map": "gym-map/luc-studio.webp",
+      "address": "142 Nguyễn Đình Chiểu, phường Xuân Hòa, TP. Hồ Chí Minh",
+      "hours": [
+        {
+          "day": "Thứ Hai – Thứ Sáu",
+          "time": "05:30 – 22:00"
+        },
+        {
+          "day": "Thứ Bảy",
+          "time": "06:30 – 20:00"
+        },
+        {
+          "day": "Chủ nhật",
+          "time": "07:00 – 18:00"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Hotline",
+          "value": "028 3930 1424"
+        },
+        {
+          "label": "Gửi xe",
+          "value": "Xe máy miễn phí, tầng hầm B1"
+        }
+      ],
+      "note": "Mang giày sạch và khăn riêng. Tủ khóa dùng trong ngày, không cần mang ổ khóa."
+    },
+    {
       "block": "fitness-gallery",
       "title": "Bên trong studio",
       "description": "Ba tầng, 600 m², mở cửa từ 05:30 mỗi sáng.",
@@ -216,6 +250,7 @@
       "block": "testimonials",
       "title": "Hội viên nói gì",
       "description": "Ba hội viên tập ở Lực từ năm ngoái.",
+      "layout": "editorial",
       "items": [
         {
           "quote": "Mình bắt đầu với thanh đòn rỗng 20 kg. Sau bốn tháng lớp Sức mạnh nền tảng, deadlift được 70 kg mà lưng không còn đau như trước.",
@@ -236,38 +271,6 @@
           "image": "face/woman-08.webp"
         }
       ]
-    },
-    {
-      "block": "fitness-visit",
-      "title": "Ghé Lực Studio",
-      "description": "Cách Hồ Con Rùa 5 phút đi bộ. Buổi tập thử đầu tiên miễn phí.",
-      "map": "gym-map/luc-studio.webp",
-      "address": "142 Nguyễn Đình Chiểu, phường Xuân Hòa, TP. Hồ Chí Minh",
-      "hours": [
-        {
-          "day": "Thứ Hai – Thứ Sáu",
-          "time": "05:30 – 22:00"
-        },
-        {
-          "day": "Thứ Bảy",
-          "time": "06:30 – 20:00"
-        },
-        {
-          "day": "Chủ nhật",
-          "time": "07:00 – 18:00"
-        }
-      ],
-      "contacts": [
-        {
-          "label": "Hotline",
-          "value": "028 3930 1424"
-        },
-        {
-          "label": "Gửi xe",
-          "value": "Xe máy miễn phí, tầng hầm B1"
-        }
-      ],
-      "note": "Mang giày sạch và khăn riêng. Tủ khóa dùng trong ngày, không cần mang ổ khóa."
     }
   ]
 }

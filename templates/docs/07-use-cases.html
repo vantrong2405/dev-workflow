@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2>1. Sơ đồ tình huống sử dụng (Use case diagram)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Tài liệu tùy chọn: chỉ đặc tả tình huống có nhiều nhánh hoặc rủi ro; việc đơn giản để ở user story (08). Actor nằm ngoài khung hệ thống; mỗi đường nối khớp danh sách actor của use case.</p>
+</div>
+<pre class="mermaid">
+flowchart LR
+  NV[/"Nhân viên kho"/]
+  TK[/"Vai trò trưởng kho"/]
+  SR[/"Showroom"/]
+  TG[/"Đồng hồ hệ thống (Timer)"/]
+  subgraph HT["Hệ thống quản lý đơn &amp; kho"]
+    UC1(["UC-01 Giữ đơn có sự cố"])
+    UC2(["UC-02 Bỏ giữ đơn"])
+    UC3(["UC-03 Cảnh báo đơn quá hạn giữ"])
+    UC4(["UC-04 Bàn giao theo lô"])
+    UC5(["UC-05 Kiểm kê tồn kho"])
+  end
+  VC[/"Đối tác vận chuyển"/]
+  EM[("Dịch vụ email")]
+  NV --> UC1
+  TK --> UC1
+  SR --> UC1
+  NV --> UC2
+  TK --> UC2
+  TG --> UC3
+  UC3 --> EM
+  EM --> TK
+  NV --> UC4
+  TK --> UC4
+  UC4 --- VC
+  TK --> UC5
+</pre>
+
+<h2>2. UC-01: Giữ đơn có sự cố (Hold an order)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Luồng chính chỉ đi đường thuận lợi nhất, đánh số "Actor làm / Hệ thống làm", gọi màn hình bằng tên. Nhánh cùng mục tiêu vào luồng thay thế, nhánh thất bại vào ngoại lệ, ghi rõ tách ở bước nào. Quyền theo <a href="06-srs.html#ma-tran-quyen">06 · Ma trận quyền</a>, giá trị theo quy tắc ở 05.</p>
+</div>
+<table class="meta">
+  <tr><th>Actor</th><td><b>Chính (Primary):</b> Nhân viên kho. <b>Khác (Other):</b> vai trò trưởng kho (cùng thao tác), showroom (AF.1).</td></tr>
+  <tr><th>Mô tả (Description)</th><td>Tạm chặn một đơn để xử lý sự cố; đơn rời danh sách giao.</td></tr>
+  <tr><th>Tiền điều kiện (Preconditions)</th><td>Đơn thỏa BRL-01; người dùng có quyền giữ đơn.</td></tr>
+  <tr><th>Hậu điều kiện (Postconditions)</th><td>Đơn "Đang giữ", lưu lý do, người giữ, giờ giữ, trạng thái trước đó; không có trong danh sách giao.</td></tr>
+  <tr><th>Ưu tiên (Priority)</th><td><span class="b b-red">Must</span></td></tr>
+  <tr><th>Tần suất (Frequency)</th><td>3–5 lần/ngày</td></tr>
+  <tr><th>Luồng chính (Main success scenario)</th><td><ol class="mb-0">
+    <li>Nhân viên mở màn chi tiết đơn.</li>
+    <li>Hệ thống hiện nút "Giữ đơn".</li>
+    <li>Nhân viên bấm "Giữ đơn".</li>
+    <li>Hệ thống hiện các lý do theo BRL-05 và ô ghi chú.</li>
+    <li>Nhân viên chọn lý do, bấm "Xác nhận".</li>
+    <li>Hệ thống chuyển đơn sang "Đang giữ", loại khỏi danh sách giao, ghi lưu vết.</li>
+  </ol></td></tr>
+  <tr><th>Luồng thay thế (Alternative flows)</th><td><p class="mb-0"><b>UC-01.AF.1 Showroom giữ đơn:</b> tại bước 4, hệ thống chỉ hiện lý do theo BRL-06; nếu chọn "Khách đổi thông tin", showroom phải nhập thông tin giao mới (BRL-08). Tại bước 6, hệ thống thêm thông báo cho kho.</p></td></tr>
+  <tr><th>Luồng ngoại lệ (Exception flows)</th><td>
+    <p class="mb-2"><b>UC-01.EX.1 Đơn không thỏa BRL-01:</b> tại bước 2, không hiện nút; nếu thao tác vẫn tới hệ thống → báo "Đơn không thể giữ", không đổi gì.</p>
+    <p class="mb-2"><b>UC-01.EX.2 Thiếu lý do hoặc thông tin mới:</b> tại bước 5 → báo trường còn thiếu, ở lại màn chọn lý do.</p>
+    <p class="mb-0"><b>UC-01.EX.3 Đơn vừa bị người khác giữ:</b> tại bước 6 → báo "Đơn đã được giữ bởi [tên]", hiện trạng thái mới.</p></td></tr>
+  <tr><th>Thực hiện (Implements)</th><td>FR-06, FR-07, FR-19</td></tr>
+</table>
+
+<h2>3. UC-02: Bỏ giữ đơn (Release a hold)</h2>
+<table class="meta">
+  <tr><th>Actor</th><td><b>Chính (Primary):</b> Nhân viên kho. <b>Khác (Other):</b> vai trò trưởng kho.</td></tr>
+  <tr><th>Mô tả (Description)</th><td>Kết thúc việc giữ khi sự cố đã xử lý; đơn về bước đang làm dở.</td></tr>
+  <tr><th>Tiền điều kiện (Preconditions)</th><td>Đơn "Đang giữ"; người dùng có quyền bỏ giữ.</td></tr>
+  <tr><th>Hậu điều kiện (Postconditions)</th><td>Đơn về trạng thái theo BRL-07; lần giữ đóng với người và giờ bỏ giữ; showroom tạo đơn được báo.</td></tr>
+  <tr><th>Ưu tiên (Priority)</th><td><span class="b b-red">Must</span></td></tr>
+  <tr><th>Tần suất (Frequency)</th><td>3–5 lần/ngày</td></tr>
+  <tr><th>Luồng chính (Main success scenario)</th><td><ol class="mb-0"><li>Nhân viên mở chi tiết đơn đang giữ.</li><li>Hệ thống hiện lý do giữ, người giữ, thời gian đã giữ và nút "Bỏ giữ".</li><li>Nhân viên bấm "Bỏ giữ", xác nhận.</li><li>Hệ thống đưa đơn về trạng thái trước khi giữ, ghi lưu vết, báo showroom.</li></ol></td></tr>
+  <tr><th>Luồng thay thế (Alternative flows)</th><td>
+    <p class="mb-2"><b>UC-02.AF.1 Đơn giữ vì khách đổi thông tin:</b> tại bước 2, hệ thống hiện thông tin mới showroom gửi kèm và nút "Áp dụng". Nhân viên áp dụng, hoặc ghi lý do không áp dụng, rồi mới bỏ giữ được (BRL-08).</p>
+    <p class="mb-0"><b>UC-02.AF.2 Mở từ thông báo:</b> người dùng bấm thông báo hoặc email quá hạn → mở thẳng chi tiết đơn → bước 2.</p></td></tr>
+  <tr><th>Luồng ngoại lệ (Exception flows)</th><td><b>UC-02.EX.1 Đơn đã bị hủy</b> trong lúc mở → báo "Đơn đã hủy", không đổi gì.</td></tr>
+  <tr><th>Thực hiện (Implements)</th><td>FR-05, FR-09, FR-19</td></tr>
+</table>
+
+<h2>4. UC-03: Cảnh báo đơn quá hạn giữ (Overdue hold alert)</h2>
+<table class="meta">
+  <tr><th>Actor</th><td><b>Chính (Primary):</b> Đồng hồ hệ thống. <b>Khác (Other):</b> vai trò trưởng kho (người nhận), dịch vụ email.</td></tr>
+  <tr><th>Mô tả (Description)</th><td>Báo vai trò trưởng kho về các đơn quá hạn giữ; đơn vẫn bị giữ.</td></tr>
+  <tr><th>Tiền điều kiện (Preconditions)</th><td>Có đơn quá hạn giữ theo BRL-02 chưa được báo trong ngày làm việc hiện tại.</td></tr>
+  <tr><th>Hậu điều kiện (Postconditions)</th><td>Người nhận có email và thông báo; lần giữ ghi giờ báo gần nhất; đơn vẫn "Đang giữ".</td></tr>
+  <tr><th>Ưu tiên (Priority)</th><td><span class="b b-amber">Should</span></td></tr>
+  <tr><th>Tần suất (Frequency)</th><td>Kiểm tra mỗi 15 phút</td></tr>
+  <tr><th>Luồng chính (Main success scenario)</th><td><ol class="mb-0"><li>Đồng hồ hệ thống chạy kiểm tra trong giờ làm việc.</li><li>Hệ thống tìm các đơn quá hạn giữ chưa được báo hôm nay.</li><li>Hệ thống gửi một email và một thông báo cho mọi người có vai trò trưởng kho, liệt kê mã đơn, lý do, người giữ, thời gian đã giữ.</li><li>Hệ thống ghi giờ báo cho từng lần giữ.</li></ol></td></tr>
+  <tr><th>Luồng thay thế (Alternative flows)</th><td>
+    <p class="mb-2"><b>UC-03.AF.1 Không có đơn quá hạn:</b> tại bước 2 → kết thúc.</p>
+    <p class="mb-0"><b>UC-03.AF.2 Ngoài giờ làm việc:</b> tại bước 1, không gửi; các đơn tới hạn được gửi ở lần chạy đầu tiên của ngày làm việc kế tiếp (BRL-02).</p></td></tr>
+  <tr><th>Luồng ngoại lệ (Exception flows)</th><td><b>UC-03.EX.1 Gửi email lỗi:</b> không ghi giờ báo, thử lại ở lần kiểm tra sau.</td></tr>
+  <tr><th>Thực hiện (Implements)</th><td>FR-10, FR-19</td></tr>
+</table>
+
+<h2>5. UC-04: Bàn giao theo lô (Hand over a batch)</h2>
+<table class="meta">
+  <tr><th>Actor</th><td><b>Chính (Primary):</b> Nhân viên kho. <b>Khác (Other):</b> vai trò trưởng kho; đối tác vận chuyển (không đăng nhập — D-02).</td></tr>
+  <tr><th>Mô tả (Description)</th><td>Chất hàng theo danh sách và xác nhận một lần cho các đơn đối tác nhận.</td></tr>
+  <tr><th>Tiền điều kiện (Preconditions)</th><td>Có ít nhất một đơn "Chờ giao".</td></tr>
+  <tr><th>Hậu điều kiện (Postconditions)</th><td>Các đơn trong lô "Đã bàn giao"; lô lưu giờ, người, đối tác; tồn đã trừ (FR-12); showroom được báo.</td></tr>
+  <tr><th>Ưu tiên (Priority)</th><td><span class="b b-red">Must</span></td></tr>
+  <tr><th>Tần suất (Frequency)</th><td>2–4 lô/ngày</td></tr>
+  <tr><th>Luồng chính (Main success scenario)</th><td><ol class="mb-0"><li>Nhân viên mở màn bàn giao, chọn đối tác.</li><li>Hệ thống hiện danh sách lấy hàng: các đơn "Chờ giao".</li><li>Nhân viên chất hàng, đánh dấu từng đơn đã lên xe.</li><li>Nhân viên bấm "Xác nhận bàn giao".</li><li>Hệ thống kiểm tra lại trạng thái từng đơn, tạo lô, chuyển đơn sang "Đã bàn giao", trừ tồn, báo showroom.</li></ol></td></tr>
+  <tr><th>Luồng thay thế (Alternative flows)</th><td><b>UC-04.AF.1 Đối tác nhận thiếu:</b> tại bước 3, nhân viên bỏ đánh dấu đơn không nhận → đơn đó vẫn "Chờ giao".</td></tr>
+  <tr><th>Luồng ngoại lệ (Exception flows)</th><td><b>UC-04.EX.1 Đơn vừa bị giữ hoặc hủy:</b> tại bước 5, hệ thống loại đơn khỏi lô và báo "Lấy DH-xxxx khỏi xe"; nhân viên xác nhận đã lấy ra; các đơn còn lại vẫn bàn giao.</td></tr>
+  <tr><th>Thực hiện (Implements)</th><td>FR-08, FR-11, FR-12, FR-19</td></tr>
+</table>
+
+<h2>6. UC-05: Kiểm kê tồn kho (Stock count)</h2>
+<p class="ph">[Viết khi lập kế hoạch đợt chứa FR-14. Sao chép khung bảng của UC-01.]</p>
+
+<h2>7. Lịch sử phiên bản &amp; phê duyệt (Revision history &amp; approval)</h2>
+<table class="history">
+  <tr><th>Phiên bản (Version)</th><th>Ngày (Date)</th><th>Thay đổi (Change)</th><th>Người duyệt (Approver)</th><th>Kết quả (Result)</th></tr>
+  <tr><td>0.5</td><td>2026-11-29</td><td>Bản nháp đầu: UC-01 → UC-04 từ SRS v0.8</td><td>—</td><td><span class="b b-gray">Nháp (Draft)</span></td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

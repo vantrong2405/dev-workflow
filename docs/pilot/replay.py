@@ -1,4 +1,9 @@
-"""Replay ten paired Codex tasks. Each fresh run consumes account usage."""
+"""Replay paired Codex tasks (baseline vs AK). Each fresh run consumes account usage.
+
+Quick:    python3 docs/pilot/replay.py OUT
+Standard: python3 docs/pilot/replay.py OUT --tasks standard-tasks.json --invoke "Use /ak --standard following {skill}."
+Vibe:     python3 docs/pilot/replay.py OUT --tasks vibe-tasks.json --skill skills/vibe/SKILL.md --invoke "Use /ak:vibe following {skill}."
+"""
 import argparse
 import json
 import shutil
@@ -12,6 +17,10 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def checkout_snapshot(revision, checkout):
     checkout.mkdir()
+    if revision is None:  # a task without parent_of starts from an empty project
+        for args in (["init", "-q"], ["-c", "user.name=Pilot", "-c", "user.email=pilot@localhost", "commit", "-q", "--allow-empty", "-m", "empty"]):
+            subprocess.run(["git", *args], cwd=checkout, check=True)
+        return
     with tempfile.TemporaryFile() as archive:
         subprocess.run(["git", "archive", revision], cwd=ROOT, stdout=archive, check=True)
         archive.seek(0)
@@ -53,17 +62,28 @@ def measure(folder, revision, prompt):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="dedicated directory for this pilot and its evidence")
-    lab = parser.parse_args().output.resolve()
+    parser.add_argument("--tasks", default="quick-tasks.json", help="task file next to this script")
+    parser.add_argument("--skill", default="skills/start/SKILL.md", help="skill the AK run follows, relative to the repo")
+    parser.add_argument("--invoke", default="Use /ak --quick following {skill}.", help="prefix of the AK prompt")
+    parser.add_argument("--only", nargs="*", help="run only these task names")
+    args = parser.parse_args()
+    lab = args.output.resolve()
     lab.mkdir(parents=True, exist_ok=True)
-    tasks = json.loads(Path(__file__).with_name("quick-tasks.json").read_text())
-    skill = lab / "start.md"
+    tasks = json.loads(Path(__file__).with_name(args.tasks).read_text())
+    source = ROOT / args.skill
+    skill = lab / (source.parent.name + ".md")
     if not skill.exists():
-        shutil.copytree(ROOT / "references", lab / "references", dirs_exist_ok=True)
-        skill.write_bytes((ROOT / "skills/start/SKILL.md").read_bytes())
+        for folder in ("references", "templates"):
+            shutil.copytree(ROOT / folder, lab / folder, dirs_exist_ok=True)
+        if (source.parent / "preview").is_dir():  # Vibe renderer, installed deps included as a reused tool directory
+            shutil.copytree(source.parent / "preview", lab / "preview", symlinks=True, dirs_exist_ok=True)
+        skill.write_bytes(source.read_bytes())
     for i, task in enumerate(tasks):
+        if args.only and task["task"] not in args.only:
+            continue
         revision = subprocess.check_output(
             ["git", "rev-parse", task["parent_of"] + "^"], cwd=ROOT, text=True,
-        ).strip()
+        ).strip() if task.get("parent_of") else None
         modes = ("baseline", "ak") if i % 2 == 0 else ("ak", "baseline")
         for mode in modes:
             folder = lab / (task["task"] + "-" + mode)
@@ -72,7 +92,7 @@ def main():
             folder.mkdir(exist_ok=True)
             prompt = task["request"] + " Work only in this checkout. Verify the change and report the result."
             if mode == "ak":
-                prompt = f"Use /ak --quick following {skill}. " + prompt
+                prompt = args.invoke.format(skill=skill) + " " + prompt
             measure(folder, revision, prompt)
             print(f"{task['task']} {mode} completed", flush=True)
 

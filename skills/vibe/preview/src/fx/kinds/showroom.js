@@ -1,5 +1,6 @@
 // A conceptual electric fastback on a slowly turning studio display.
 import { THREE, canvasTexture } from "../kit.js";
+import { buildCabin } from "../showroom-cabin.js";
 
 function sculpt(sections, material) {
   const segments = 32;
@@ -48,7 +49,7 @@ function lightBar(points, color, radius) {
 
 export default {
   options: { fov: 34, cameraZ: 9.3, stillTime: 2.4 },
-  setup({ scene, theme, reduced }) {
+  setup({ scene, theme, reduced, config }) {
     const display = new THREE.Group();
     const car = new THREE.Group();
     display.add(car);
@@ -166,16 +167,29 @@ export default {
     const rimLight = new THREE.DirectionalLight("#d0e3ff", 2.7);
     rimLight.position.set(4, 3, -3);
     scene.add(rimLight);
+    const cabin = config.viewer ? buildCabin() : null;
+    if (cabin) display.add(cabin);
 
     return {
+      setView(id) {
+        const exterior = id === "exterior";
+        car.visible = ground.visible = ring.visible = innerRing.visible = exterior;
+        if (cabin) cabin.visible = !exterior;
+      },
       resize(width, height) {
         const compact = width <= 720;
-        display.scale.setScalar(compact ? Math.min(.74, width / height * 1.08) : Math.min(.95, width / height * .49));
-        display.position.set(compact ? 0 : width / height * 1.03, compact ? 1.04 : -.72, 0);
+        if (config.turntable) {
+          display.scale.setScalar(Math.min(1.32, width / height * (compact ? .94 : 1.33)));
+          display.position.set(0, -.26, 0);
+        } else {
+          display.scale.setScalar(compact ? Math.min(.74, width / height * 1.08) : Math.min(.95, width / height * .49));
+          display.position.set(compact ? 0 : width / height * 1.03, compact ? 1.04 : -.72, 0);
+        }
         display.rotation.x = .12;
       },
       update(time, _delta, { pointer }) {
-        car.rotation.y = -1.01 + (reduced ? 0 : pointer.x * .07);
+        const turn = config.turntable ? Math.sin(time * .64) * .17 + pointer.x * .34 : pointer.x * .07;
+        car.rotation.y = -1.01 + (reduced ? 0 : turn);
         ringMaterial.opacity = .55 + Math.sin(time * .9) * .11;
       },
       onTheme(next) {

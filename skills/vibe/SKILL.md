@@ -10,20 +10,45 @@ disable-model-invocation: false
 
 # /ak:vibe
 
-Resolve one project and worklog. From the brief and the existing repo, choose the
-deliverable below. Confirm only a choice that changes scope, behavior or authority.
+For a new Vibe task, inspect the brief and the relevant project entry point. Tell
+the user what you think they want to achieve, which deliverable below fits, and why.
+Ask about the user journey or desired output only where the answer would change the
+work. Answer simple usage questions directly.
+
+Choose the delivery mode for implementation using the installed AK `start` skill.
+Route an isolated Quick edit through its short path. Keep one worklog for a Vibe
+design or formal implementation. Reassess delivery risk when scope changes.
+
+**Team: solo by default.** Work solo unless the brief names a team or agents, or the
+task is a new app or cross-system change with independent parts. Only then offer, in
+the user's language, native agents or a cross-platform team, recommend one, and say
+what each teammate would contribute; fold it into any essential scope question. When
+asked to decide, choose the smallest adequate team from the available, authorized
+hosts. A required independent review is not a reason to ask: request it at review
+time. On resume reuse the team and outstanding assignments recorded in the worklog.
+
+For team execution, read the Agent teams section in the skill's `references/vibe.md`.
+Team choice and delivery risk are independent. Preserve required reviews and
+user decisions for the selected route.
 
 | Deliverable | Route | Done when |
 |---|---|---|
+| Quick look (default for "show me", "mockup", "vibe" with no build request) | Restate the screens and states in chat → pick the closest kit or template → render one contact sheet | User sees the image; no worklog, spec, plan or redteam |
 | Design handoff | Trace flow → design the disputed states → challenge the handoff | User has the scoped design, revision, decisions and runtime acceptance checks for development |
 | Existing feature | Trace caller and existing UI/API/schema → plan/redteam → build → review/test | Accepted behavior verified on current source |
 | New app or cross-system change | Agree stack, flows and contracts → review plan → scaffold missing pieces → implement and verify | Applicable acceptance, integration and browser checks pass; archive verified spec changes |
 
+**Quick look.** Render into a temporary directory outside product source with synthetic
+fixtures and send the PNG. Iterate on feedback the same way. Make no product edits.
+When the user asks to build, keep a handoff, or the request touches money,
+authorization or PII, switch to the matching route below and reuse the accepted
+image as its visual input.
+
 **Discover once.** Use existing project conventions and spec/clarify evidence. Keep the rule at
 its source and cite its scenario/AC in the worklog. For lasting behavior changes use
 `references/vibe-specs.md` and its change checklist. For a linear check, write the condition
-and outcome. Draw with `diagram-design` for material branches in actors, permissions, state
-or side effects. Required UI bug reproduction under `references/ui-verification.md` still applies.
+and outcome. Draw a Mermaid `flowchart` in the worklog for material branches in actors,
+permissions, state or side effects (use the `diagram-design` skill instead only if this host has it installed). Required UI bug reproduction under `references/ui-verification.md` still applies.
 
 **Preview only a decision.** For a backend-only change, record why a visual input is absent.
 For an existing screen, reuse the product tokens and patterns. Render only the affected

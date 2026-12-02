@@ -17,6 +17,24 @@
           "y": -0.58
         }
       },
+      "viewer": {
+        "kind": "fastback",
+        "title": "Quartz GT",
+        "views": [
+          {
+            "id": "exterior",
+            "label": "Ngoại thất",
+            "image": "va-cars/coupe.webp",
+            "description": "Thân fastback, cụm đèn và mâm xe Quartz GT."
+          },
+          {
+            "id": "interior",
+            "label": "Khoang lái",
+            "image": "va-life/interior-moody.webp",
+            "description": "Mặt cắt khoang lái với vô lăng, màn hình, bảng điều khiển trung tâm và các hàng ghế."
+          }
+        ]
+      },
       "gallery": [
         {
           "image": "va-life/interior-moody.webp",

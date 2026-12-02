@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2>1. Tóm tắt điều hành (Executive summary)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Viết sau cùng, đặt lên đầu. 3–4 câu đủ để nhà tài trợ quyết định: vấn đề, giải pháp, lợi ích, điều cần duyệt.</p>
+</div>
+<div class="callout">Kho Mộc giao nhầm 7 đơn có sự cố trong tháng 10/2026 vì không có cách chặn đơn ở kho. Dự án xây ứng dụng web nội bộ để giữ đơn có sự cố, bàn giao có xác nhận và theo dõi tồn kho, chạy chính thức trước cao điểm Tết. Chi phí và thời gian hoàn vốn ở mục 7. <b>Cần duyệt:</b> phạm vi đợt 1 (mục 5) và phương án C (mục 6).</div>
+
+<h2>2. Bối cảnh (Background)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>2–4 câu: khách hàng là ai, vận hành ra sao, vì sao dự án xuất hiện lúc này. Chưa nêu giải pháp.</p>
+</div>
+<p>Kho Mộc bán nội thất gỗ qua 3 showroom tại TP.HCM, giao hàng từ 1 kho trung tâm ở Thủ Đức, khoảng 60–80 đơn mỗi ngày. Đơn nằm trong một file Excel dùng chung, sự cố báo qua nhóm Zalo, hàng giao cho 2 đối tác vận chuyển.</p>
+<p>Cao điểm Tết bắt đầu giữa tháng 1, số đơn tăng gấp đôi. Chủ chuỗi muốn số hóa kho trước thời điểm đó.</p>
+
+<h2>3. Vấn đề (Problem statement)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Ai gặp vấn đề, đang xoay xở thế nào, cái giá phải trả. Chỉ ghi điều đã thấy hoặc có số liệu; điều giả định ghi rõ "giả định".</p>
+</div>
+<div class="callout"><b>Vấn đề cốt lõi:</b> nhân viên kho không có cách chặn một đơn đang có sự cố, nên đơn vẫn bị đẩy đi giao. Hiện phải gọi đối tác vận chuyển để dừng, thường không kịp.</div>
+<ul>
+  <li><b>Ai gặp:</b> nhân viên kho, trưởng kho, nhân viên showroom.</li>
+  <li><b>Đang xoay xở:</b> nhắn Zalo "đừng giao đơn X", tô đỏ dòng Excel.</li>
+  <li><b>Cái giá:</b> 7 đơn giao nhầm trong tháng 10, mỗi đơn tốn trung bình 1,2 triệu đồng thu hồi và giao lại.</li>
+</ul>
+
+<h2>4. Mục tiêu kinh doanh (Business objectives)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi mục tiêu đo được: thước đo, số hiện tại (baseline), chỉ tiêu. Số chưa đo thật ghi "ước tính".</p>
+</div>
+<table>
+  <tr><th>Mã (ID)</th><th>Mục tiêu (Objective)</th><th>Thước đo (Measure)</th><th>Hiện tại (Baseline)</th><th>Chỉ tiêu (Target)</th></tr>
+  <tr><td><span class="id">OBJ-1</span></td><td>Không còn đơn có sự cố bị giao đi</td><td>Số đơn giao nhầm mỗi tháng</td><td>7 (tháng 10/2026)</td><td>0</td></tr>
+  <tr><td><span class="id">OBJ-2</span></td><td>Xử lý đơn nhanh hơn</td><td>Thời gian từ nhận đơn đến bàn giao</td><td>Khoảng 1 ngày (ước tính)</td><td>Dưới 4 giờ làm việc</td></tr>
+  <tr><td><span class="id">OBJ-3</span></td><td>Tồn kho khớp thực tế</td><td>Chênh lệch khi kiểm kê cuối tháng</td><td>Khoảng 6% (ước tính)</td><td>Dưới 2%</td></tr>
+  <tr><td><span class="id">OBJ-4</span></td><td>Chủ chuỗi nắm kết quả mỗi ngày mà không phải hỏi</td><td>Tỷ lệ ngày làm việc có báo cáo</td><td>0%</td><td>100%</td></tr>
+</table>
+
+<h2 id="pham-vi">5. Phạm vi (Scope)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Đây là nơi duy nhất ghi phạm vi. Ba cột: làm ở đợt này, để đợt sau, không làm trong dự án này. Tài liệu khác chỉ liên kết về đây.</p>
+</div>
+<div class="grid-3">
+  <div class="card mb-0">
+    <p class="font-semibold text-emerald-800 mb-2">Đợt 1 (Now)</p>
+    <ul class="mb-0">
+      <li>Tạo, soạn, theo dõi đơn từ 3 showroom</li>
+      <li>Giữ / bỏ giữ đơn có sự cố, thông báo trong ứng dụng</li>
+      <li>Bàn giao cho đối tác vận chuyển</li>
+      <li>Tồn kho: trừ khi bàn giao, cộng khi nhập kho</li>
+      <li>Tài khoản và phân quyền cho kho và showroom</li>
+    </ul>
+  </div>
+  <div class="card mb-0">
+    <p class="font-semibold text-amber-900 mb-2">Để sau (Later · đợt 2)</p>
+    <ul class="mb-0">
+      <li>Kiểm kê có đối chiếu chênh lệch</li>
+      <li>Báo cáo cuối ngày cho chủ chuỗi</li>
+      <li>Đơn giao không thành, hoàn về kho</li>
+    </ul>
+  </div>
+  <div class="card mb-0">
+    <p class="font-semibold text-rose-800 mb-2">Không làm (Never)</p>
+    <ul class="mb-0">
+      <li>Thanh toán, hoàn tiền</li>
+      <li>Bán hàng online</li>
+      <li>Ứng dụng cho đối tác vận chuyển</li>
+      <li>Kế toán, hóa đơn điện tử</li>
+      <li>Đổi thông tin giao sau khi đã bàn giao (showroom liên hệ đối tác)</li>
+    </ul>
+  </div>
+</div>
+
+<h2 id="phuong-an">6. Phương án đã cân nhắc (Options considered)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Ít nhất 2 phương án, kể cả giữ nguyên hiện trạng. Ghi lý do loại. Quyết định cuối ghi ở 12 và trỏ về đây.</p>
+</div>
+<table>
+  <tr><th>Phương án (Option)</th><th>Mô tả (Description)</th><th>Chi phí (Cost)</th><th>Mức phù hợp (Fit)</th><th>Kết luận (Outcome)</th></tr>
+  <tr><td>A. Giữ Excel + Zalo</td><td>Thêm cột "đang giữ", nhắc nhau qua Zalo</td><td>Không</td><td>Không chặn được việc giao, phụ thuộc trí nhớ</td><td><span class="b b-red">Loại (Rejected)</span></td></tr>
+  <tr><td>B. Phần mềm kho có sẵn</td><td>Thuê phần mềm quản lý kho theo tháng</td><td>~3 triệu đ/tháng</td><td>Không có khái niệm "giữ đơn", khó tùy chỉnh</td><td><span class="b b-red">Loại (Rejected)</span></td></tr>
+  <tr><td>C. Ứng dụng web riêng</td><td>Ứng dụng web nội bộ theo đúng quy trình Kho Mộc</td><td>Xem mục 7</td><td>Đúng quy trình, mở rộng được</td><td><span class="b b-green">Chọn (Selected)</span></td></tr>
+</table>
+
+<h2>7. Chi phí và lợi ích (Cost and benefit)</h2>
+<table>
+  <tr><th>Hạng mục (Item)</th><th>Ước tính (Estimate)</th></tr>
+  <tr><td>Phát triển đợt 1 (1 lập trình viên × 4 tuần)</td><td>~60 triệu đ</td></tr>
+  <tr><td>Hosting, cơ sở dữ liệu, email</td><td>~500.000 đ/tháng</td></tr>
+  <tr><td>Tiết kiệm chi phí giao nhầm (7 đơn × 1,2 triệu đ)</td><td>~8,4 triệu đ/tháng</td></tr>
+  <tr><td><b>Hoàn vốn (Payback)</b></td><td><b>~7,6 tháng</b> (60 ÷ (8,4 − 0,5))</td></tr>
+</table>
+
+<h2 id="moc-chinh">8. Mốc chính (High-level milestones)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Nơi duy nhất ghi ngày dự kiến. Việc chuyển đổi (05) và quyết định hoãn (03) trỏ về các mốc ở đây.</p>
+</div>
+<table>
+  <tr><th>Mốc (Milestone)</th><th>Ngày dự kiến (Target date)</th><th>Điều kiện hoàn thành (Exit criteria)</th></tr>
+  <tr><td>Duyệt bộ tài liệu yêu cầu</td><td>2026-12-05</td><td>BRD và SRS được nhà tài trợ ký duyệt</td></tr>
+  <tr><td>Xong phát triển đợt 1</td><td>2027-01-02</td><td>4 tuần từ 2026-12-07; mọi yêu cầu Must đạt tiêu chí chấp nhận</td></tr>
+  <tr><td>Chuẩn bị chuyển đổi</td><td>2027-01-03 → 01-04</td><td>Nhập đơn đang mở, kiểm kê đầu kỳ, đào tạo xong</td></tr>
+  <tr><td>Chạy thử tại 1 showroom</td><td>2027-01-05 → 01-09</td><td>Không có lỗi chặn; nhân viên tự thao tác được</td></tr>
+  <tr><td>Sửa lỗi sau chạy thử</td><td>2027-01-10 → 01-13</td><td>Lỗi chặn và lỗi nặng đã sửa</td></tr>
+  <tr><td>Chạy chính thức toàn chuỗi</td><td>2027-01-15</td><td>Trước cao điểm Tết</td></tr>
+</table>
+
+<h2>9. Rủi ro lúc khởi động (Key risks at initiation)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Ảnh chụp lúc duyệt điều lệ, không sửa về sau. Rủi ro mới hoặc thay đổi theo dõi ở 12.</p>
+</div>
+<table>
+  <tr><th>Rủi ro (Risk)</th><th>Khả năng (Likelihood)</th><th>Ảnh hưởng (Impact)</th><th>Cách xử lý (Mitigation)</th></tr>
+  <tr><td>Nhân viên kho quen Zalo, không dùng ứng dụng</td><td><span class="b b-amber">Trung bình (Medium)</span></td><td><span class="b b-red">Cao (High)</span></td><td>Thao tác giữ đơn ngắn, dùng một tay trên điện thoại; đào tạo tại kho</td></tr>
+  <tr><td>Dữ liệu Excel cũ không sạch</td><td><span class="b b-red">Cao (High)</span></td><td><span class="b b-amber">Trung bình (Medium)</span></td><td>Chỉ chuyển đơn đang mở; kiểm kê lại tồn đầu kỳ</td></tr>
+  <tr><td>Kho mất mạng</td><td><span class="b b-gray">Thấp (Low)</span></td><td><span class="b b-amber">Trung bình (Medium)</span></td><td>Cần khảo sát thêm khi thu thập yêu cầu</td></tr>
+  <tr><td>Chạy chính thức sát cao điểm Tết</td><td><span class="b b-amber">Trung bình (Medium)</span></td><td><span class="b b-red">Cao (High)</span></td><td>Giữ Excel dự phòng 2 tuần sau ngày chạy chính thức</td></tr>
+</table>
+
+<h2>10. Vai trò (Roles)</h2>
+<p>Danh sách bên liên quan và phân vai ở <a href="02-stakeholders-raci.html">02 · Các bên liên quan &amp; phân vai</a>.</p>
+
+<h2>11. Lịch sử phiên bản &amp; phê duyệt (Revision history &amp; approval)</h2>
+<table class="history">
+  <tr><th>Phiên bản (Version)</th><th>Ngày (Date)</th><th>Thay đổi (Change)</th><th>Người duyệt (Approver)</th><th>Kết quả (Result)</th></tr>
+  <tr><td>1.0</td><td>2026-11-14</td><td>Bản đầu tiên</td><td>SH-01 Chị Lan</td><td><span class="b b-green">Duyệt (Approved)</span></td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

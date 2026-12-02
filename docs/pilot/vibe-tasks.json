@@ -1,0 +1,14 @@
+[
+  {
+    "task": "gym-booking",
+    "request": "Show me a mockup for a small gym's class booking: weekly class schedule, one class detail with remaining spots, and the booking confirmation. Vietnamese copy. Save the images as PNG files in ./mockups."
+  },
+  {
+    "task": "expense-approval",
+    "request": "Mock up an expense approval area for a 50-person company: the pending expenses list, one expense with its receipt and approve/reject actions, and the empty state. Vietnamese copy. Save the images as PNG files in ./mockups."
+  },
+  {
+    "task": "clinic-slots",
+    "request": "Mock up how a patient picks a doctor and an open appointment slot at a clinic and sees the confirmation. Vietnamese copy, phone width. Save the images as PNG files in ./mockups."
+  }
+]

@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { fxBackdropSchema } from './fx.mjs';
 import { iconNames } from './shells.mjs';
 
 const text = z.string().trim().min(1);
@@ -7,12 +8,18 @@ const section = { title: text, description: text.optional(), action: link.option
 
 export const careBlocks = [
   z.strictObject({
+    block: z.literal('cx-front-desk'),
+    title: text, description: text, image: text, primary: link, secondary: link, effect: fxBackdropSchema.optional(),
+    bookingTitle: text, bookingDescription: text.optional(), appointments: z.array(link.extend({ detail: text, description: text.optional() })).min(2).max(4),
+  }),
+  z.strictObject({
     block: z.literal('care-specialties'), ...section,
     // image: a photo card (preferred); icon: the older icon tile. meta: a short line such as price or days.
     items: z.array(z.strictObject({ title: text, description: text, icon: z.enum(iconNames).optional(), image: text.optional(), meta: text.optional(), href: text })).min(2),
   }),
   z.strictObject({
     block: z.literal('care-team'), ...section,
+    layout: z.enum(['directory']).optional(),
     items: z.array(z.strictObject({ name: text, specialty: text, schedule: text, image: text, href: text, degree: text.optional(), bio: text.optional() })).min(1),
   }),
   // ---------- cx-: clinic ----------
@@ -25,6 +32,14 @@ export const careBlocks = [
   z.strictObject({
     block: z.literal('cx-doctor'), image: text, name: text, degree: text, specialty: text, bio: text,
     facts: z.array(z.strictObject({ label: text, value: text })).min(1).max(5), quote: text.optional(),
+  }),
+  z.strictObject({
+    block: z.literal('cx-visit-guide'), title: text, duration: text, image: text, caption: text,
+    items: z.array(z.strictObject({ title: text, text })).min(2),
+  }),
+  z.strictObject({
+    block: z.literal('cx-patient-stories'), title: text,
+    items: z.array(z.strictObject({ quote: text, name: text, role: text, rating: z.number().int().min(1).max(5) })).min(2).max(3),
   }),
   // Slot picker: a strip of days and a grid of times (open, full, picked).
   z.strictObject({

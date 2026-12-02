@@ -197,7 +197,7 @@
             "eyebrow": "Theo tâm trạng",
             "title": "Tối nay bạn muốn xem gì?",
             "columns": 4,
-            "variant": "overlay",
+            "variant": "index",
             "items": [
               {
                 "image": "streaming-stills/rain-night.webp",

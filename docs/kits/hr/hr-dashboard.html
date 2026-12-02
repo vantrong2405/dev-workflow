@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tổng quan · Nhân Hòa</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -295,7 +296,7 @@
 </div>
 </header>
 <div class="workspace-main">
-  <h1 class="crumb-title">
+  <h1 class="crumb-title" data-dup="yes">
     <nav aria-label="breadcrumb" data-slot="breadcrumb">
       <ol data-slot="breadcrumb-list" class="flex flex-wrap items-center gap-1.5 text-sm break-words text-muted-foreground sm:gap-2.5">
         <li data-slot="breadcrumb-item" class="inline-flex items-center gap-1.5">
@@ -307,799 +308,135 @@
   </h1>
   <div class="page-blocks">
     <div data-block="blocks.0" style="display: contents;">
-      <div class="stats-grid" data-variant="tile" data-each="$.blocks.0.items" style="--cols: 4;">
-        <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="green" data-item="" data-hue-from="hue">
-          <span class="watermark" data-hue="green" data-hue-from="hue">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true" data-icon-from="icon">
-              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
-            </path>
-            <path d="M16 3.128a4 4 0 0 1 0 7.744">
-          </path>
-          <path d="M22 21v-2a4 4 0 0 0-3-3.87">
-        </path>
-        <circle cx="9" cy="7" r="4">
-      </circle>
-    </svg>
-  </span>
-  <div data-slot="card-content" class="p-3">
-    <div class="tile-head">
-      <span class="hue-chip " data-hue="green" data-hue-from="hue">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true" data-icon-from="icon">
-          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
-        </path>
-        <path d="M16 3.128a4 4 0 0 1 0 7.744">
-      </path>
-      <path d="M22 21v-2a4 4 0 0 0-3-3.87">
-    </path>
-    <circle cx="9" cy="7" r="4">
-  </circle>
-</svg>
-</span>
-<span data-bind="label">Tổng nhân sự
-</span>
-</div>
-<b class="tile-value" data-bind="value">248
-</b>
-<span class="tile-badge" data-hue="green" data-bind="badge" data-hue-from="hue">+12 so với quý trước
-</span>
-</div>
-</div>
-<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="blue" data-item="" data-hue-from="hue">
-  <span class="watermark" data-hue="blue" data-hue-from="hue">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-plus" aria-hidden="true" data-icon-from="icon">
-      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
-    </path>
-    <circle cx="9" cy="7" r="4">
-  </circle>
-  <line x1="19" x2="19" y1="8" y2="14">
-</line>
-<line x1="22" x2="16" y1="11" y2="11">
-</line>
-</svg>
-</span>
-<div data-slot="card-content" class="p-3">
-  <div class="tile-head">
-    <span class="hue-chip " data-hue="blue" data-hue-from="hue">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-plus" aria-hidden="true" data-icon-from="icon">
-        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
-      </path>
-      <circle cx="9" cy="7" r="4">
-    </circle>
-    <line x1="19" x2="19" y1="8" y2="14">
-  </line>
-  <line x1="22" x2="16" y1="11" y2="11">
-</line>
-</svg>
-</span>
-<span data-bind="label">Nhân viên mới
-</span>
-</div>
-<b class="tile-value" data-bind="value">12
-</b>
-<span class="tile-badge" data-hue="blue" data-bind="badge" data-hue-from="hue">Tháng 11 · 5 thử việc
-</span>
-</div>
-</div>
-<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="amber" data-item="" data-hue-from="hue">
-  <span class="watermark" data-hue="amber" data-hue-from="hue">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-down" aria-hidden="true" data-icon-from="icon">
-      <path d="M16 17h6v-6">
-    </path>
-    <path d="m22 17-8.5-8.5-5 5L2 7">
-  </path>
-</svg>
-</span>
-<div data-slot="card-content" class="p-3">
-  <div class="tile-head">
-    <span class="hue-chip " data-hue="amber" data-hue-from="hue">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-down" aria-hidden="true" data-icon-from="icon">
-        <path d="M16 17h6v-6">
-      </path>
-      <path d="m22 17-8.5-8.5-5 5L2 7">
-    </path>
-  </svg>
-</span>
-<span data-bind="label">Tỷ lệ nghỉ việc
-</span>
-</div>
-<b class="tile-value" data-bind="value">1,8%
-</b>
-<span class="tile-badge" data-hue="amber" data-bind="badge" data-hue-from="hue">-0,4 điểm
-</span>
-</div>
-</div>
-<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="violet" data-item="" data-hue-from="hue">
-  <span class="watermark" data-hue="violet" data-hue-from="hue">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase" aria-hidden="true" data-icon-from="icon">
-      <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16">
-    </path>
-    <rect width="20" height="14" x="2" y="6" rx="2">
-  </rect>
-</svg>
-</span>
-<div data-slot="card-content" class="p-3">
-  <div class="tile-head">
-    <span class="hue-chip " data-hue="violet" data-hue-from="hue">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase" aria-hidden="true" data-icon-from="icon">
-        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16">
-      </path>
-      <rect width="20" height="14" x="2" y="6" rx="2">
-    </rect>
-  </svg>
-</span>
-<span data-bind="label">Vị trí đang tuyển
-</span>
-</div>
-<b class="tile-value" data-bind="value">9
-</b>
-<span class="tile-badge" data-hue="violet" data-bind="badge" data-hue-from="hue">23 hồ sơ mới
-</span>
-</div>
-</div>
-</div>
-</div>
-<div data-block="blocks.1" style="display: contents;">
-  <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
-    <div data-block="blocks.1.children.0" style="display: contents;">
-      <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-3 py-4 shadow-none" data-hue="green">
-        <span class="watermark" data-hue="green">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building" aria-hidden="true">
-            <path d="M12 10h.01">
-          </path>
-          <path d="M12 14h.01">
-        </path>
-        <path d="M12 6h.01">
-      </path>
-      <path d="M16 10h.01">
-    </path>
-    <path d="M16 14h.01">
-  </path>
-  <path d="M16 6h.01">
-</path>
-<path d="M8 10h.01">
-</path>
-<path d="M8 14h.01">
-</path>
-<path d="M8 6h.01">
-</path>
-<path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3">
-</path>
-<rect x="4" y="2" width="16" height="20" rx="2">
-</rect>
-</svg>
-</span>
-<div class="panel-head px-4">
-  <div class="panel-title">
-    <span class="hue-chip " data-hue="green">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building" aria-hidden="true">
-        <path d="M12 10h.01">
-      </path>
-      <path d="M12 14h.01">
-    </path>
-    <path d="M12 6h.01">
-  </path>
-  <path d="M16 10h.01">
-</path>
-<path d="M16 14h.01">
-</path>
-<path d="M16 6h.01">
-</path>
-<path d="M8 10h.01">
-</path>
-<path d="M8 14h.01">
-</path>
-<path d="M8 6h.01">
-</path>
-<path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3">
-</path>
-<rect x="4" y="2" width="16" height="20" rx="2">
-</rect>
-</svg>
-</span>
-<div>
-  <h3 data-bind="$.blocks.1.children.0.title">Nhân sự theo phòng ban
-  </h3>
-  <p data-bind="$.blocks.1.children.0.description">Tổng 248 người tại 3 văn phòng
-  </p>
-</div>
-</div>
-<div class="panel-tools">
-  <span class="range-select">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true">
-      <path d="M8 2v3">
-    </path>
-    <path d="M16 2v3">
-  </path>
-  <rect x="3" y="3" width="18" height="18" rx="2">
-</rect>
-<path d="M3 9h18">
-</path>
-</svg>
-<span data-bind="$.blocks.1.children.0.range">Tháng 11
-</span>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
-  <path d="m6 9 6 6 6-6">
-</path>
-</svg>
-</span>
-</div>
-</div>
-<div data-slot="card-content" class="px-4">
-  <div data-slot="chart" data-chart="chart-_r_8_" class="flex aspect-video justify-center text-xs [&amp;_.recharts-cartesian-axis-tick_text]:fill-muted-foreground [&amp;_.recharts-cartesian-grid_line[stroke='#ccc']]:stroke-border/50 [&amp;_.recharts-curve.recharts-tooltip-cursor]:stroke-border [&amp;_.recharts-dot[stroke='#fff']]:stroke-transparent [&amp;_.recharts-layer]:outline-hidden [&amp;_.recharts-polar-grid_[stroke='#ccc']]:stroke-border [&amp;_.recharts-radial-bar-background-sector]:fill-muted [&amp;_.recharts-rectangle.recharts-tooltip-cursor]:fill-muted [&amp;_.recharts-reference-line_[stroke='#ccc']]:stroke-border [&amp;_.recharts-sector]:outline-hidden [&amp;_.recharts-sector[stroke='#fff']]:stroke-transparent [&amp;_.recharts-surface]:outline-hidden block-chart" data-chart-data="$.blocks.1.children.0.data" style="height: auto;">
-    <style>
- [data-chart=chart-_r_8_] {
-  --color-nhansu: var(--series-green, var(--green));
-}
-
-
-.dark [data-chart=chart-_r_8_] {
-  --color-nhansu: var(--series-green, var(--green));
-}
-    </style>
-    <div class="recharts-responsive-container" style="width:100%;height:auto;min-width:0">
-      <div style="width:100%;height:auto;overflow:visible">
-        <div width="747" height="224" class="recharts-wrapper" style="position:relative;width:100%;height:auto">
-          <div xmlns="http://www.w3.org/1999/xhtml" tabindex="-1" class="recharts-tooltip-wrapper" style="visibility: hidden; pointer-events: none; position: absolute; top: 0px; left: 0px;">
+      <header class="screen-heading" data-effect="true">
+        <div>
+          <h1 data-bind="$.blocks.0.title">Tổng quan
+          </h1>
+          <p data-bind="$.blocks.0.description">Yêu cầu cần duyệt và lịch vắng mặt hôm nay.
+          </p>
+        </div>
+        <div data-fx="team-network" data-fx-config="{}" class="fx-backdrop heading-fx" aria-hidden="true">
+          <div class="fx-host">
           </div>
-          <svg role="application" tabindex="0" class="recharts-surface" viewBox="0 0 747 224" style="width:100%;height:auto;display:block">
-            <title>
-            </title>
-            <desc>
-            </desc>
-            <g tabindex="-1" class="recharts-zIndex-layer_-100">
-              <g class="recharts-cartesian-grid">
-                <g class="recharts-cartesian-grid-horizontal">
-                  <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="194" x2="742" y2="194">
-                </line>
-                <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="145.5" x2="742" y2="145.5">
-              </line>
-              <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="97" x2="742" y2="97">
-            </line>
-            <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="48.5" x2="742" y2="48.5">
-          </line>
-          <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="0" x2="742" y2="0">
-        </line>
-      </g>
-    </g>
-  </g>
-  <g tabindex="-1" class="recharts-zIndex-layer_-50">
-  </g>
-  <defs>
-    <clipPath id="recharts1-clip">
-      <rect x="40" y="0" height="194" width="702">
-    </rect>
-  </clipPath>
-</defs>
-<g tabindex="-1" class="recharts-zIndex-layer_100">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_200">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_300">
-  <g class="recharts-layer recharts-bar" id="recharts-bar-_r_9_">
-    <g class="recharts-layer recharts-bar-rectangles">
-      <g class="recharts-layer">
-        <g class="recharts-layer recharts-bar-rectangle">
-          <g class="recharts-layer recharts-inactive-bar">
-            <path fill="var(--color-nhansu)" name="undefined" x="50.0286" y="27.16" width="80" height="166.84" class="recharts-rectangle" d="M50.0286,31.16A 4,4,0,0,1,54.0286,27.16L 126.0286,27.16A 4,4,0,0,1,
-        130.0286,31.16L 130.0286,194L 50.0286,194Z">
-          </path>
-        </g>
-      </g>
-      <g class="recharts-layer recharts-bar-rectangle">
-        <g class="recharts-layer recharts-inactive-bar">
-          <path fill="var(--color-nhansu)" name="undefined" x="150.3143" y="81.48" width="80" height="112.52" class="recharts-rectangle" d="M150.3143,85.48A 4,4,0,0,1,154.3143,81.48L 226.3143,81.48A 4,4,0,0,1,
-        230.3143,85.48L 230.3143,194L 150.3143,194Z">
-        </path>
-      </g>
-    </g>
-    <g class="recharts-layer recharts-bar-rectangle">
-      <g class="recharts-layer recharts-inactive-bar">
-        <path fill="var(--color-nhansu)" name="undefined" x="250.6" y="112.52" width="80" height="81.48" class="recharts-rectangle" d="M250.6,116.52A 4,4,0,0,1,254.6,112.52L 326.6,112.52A 4,4,0,0,1,
-        330.6,116.52L 330.6,194L 250.6,194Z">
-      </path>
-    </g>
-  </g>
-  <g class="recharts-layer recharts-bar-rectangle">
-    <g class="recharts-layer recharts-inactive-bar">
-      <path fill="var(--color-nhansu)" name="undefined" x="350.8857" y="147.44" width="80" height="46.56" class="recharts-rectangle" d="M350.8857,151.44A 4,4,0,0,1,354.8857,147.44L 426.8857,147.44A 4,4,0,0,1,
-        430.8857,151.44L 430.8857,194L 350.8857,194Z">
-    </path>
-  </g>
-</g>
-<g class="recharts-layer recharts-bar-rectangle">
-  <g class="recharts-layer recharts-inactive-bar">
-    <path fill="var(--color-nhansu)" name="undefined" x="451.1714" y="159.08" width="80" height="34.92" class="recharts-rectangle" d="M451.1714,163.08A 4,4,0,0,1,455.1714,159.08L 527.1714,159.08A 4,4,0,0,1,
-        531.1714,163.08L 531.1714,194L 451.1714,194Z">
-  </path>
-</g>
-</g>
-<g class="recharts-layer recharts-bar-rectangle">
-  <g class="recharts-layer recharts-inactive-bar">
-    <path fill="var(--color-nhansu)" name="undefined" x="551.4571" y="170.72" width="80" height="23.28" class="recharts-rectangle" d="M551.4571,174.72A 4,4,0,0,1,555.4571,170.72L 627.4571,170.72A 4,4,0,0,1,
-        631.4571,174.72L 631.4571,194L 551.4571,194Z">
-  </path>
-</g>
-</g>
-<g class="recharts-layer recharts-bar-rectangle">
-  <g class="recharts-layer recharts-inactive-bar">
-    <path fill="var(--color-nhansu)" name="undefined" x="651.7429" y="178.48" width="80" height="15.52" class="recharts-rectangle" d="M651.7429,182.48A 4,4,0,0,1,655.7429,178.48L 727.7429,178.48A 4,4,0,0,1,
-        731.7429,182.48L 731.7429,194L 651.7429,194Z">
-  </path>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_400">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_500">
-  <g class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis">
-    <g class="recharts-cartesian-axis-ticks recharts-xAxis-ticks">
-      <g class="recharts-cartesian-axis-tick-lines recharts-xAxis-tick-lines">
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-      </g>
-    </g>
-  </g>
-  <g class="recharts-layer recharts-cartesian-axis recharts-yAxis yAxis">
-    <g class="recharts-cartesian-axis-ticks recharts-yAxis-ticks">
-      <g class="recharts-cartesian-axis-tick-lines recharts-yAxis-tick-lines">
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-        <g class="recharts-layer recharts-cartesian-axis-tick">
-        </g>
-      </g>
-    </g>
-  </g>
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_600">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_1000">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_1100">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_1200">
-</g>
-<g tabindex="-1" class="recharts-zIndex-layer_2000">
-  <g class="recharts-cartesian-axis-tick-labels recharts-xAxis-tick-labels">
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text height="30" orientation="bottom" width="702" stroke="none" x="90.14285714285714" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
-        <tspan x="90.14285714285714" dy="0.71em">Kỹ thuật
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text height="30" orientation="bottom" width="702" stroke="none" x="190.42857142857142" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
-        <tspan x="190.42857142857142" dy="0.71em">Kinh doanh
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text height="30" orientation="bottom" width="702" stroke="none" x="290.7142857142857" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
-        <tspan x="290.7142857142857" dy="0.71em">Vận hành
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text height="30" orientation="bottom" width="702" stroke="none" x="391.00000000000006" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
-        <tspan x="391.00000000000006" dy="0.71em">Marketing
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text height="30" orientation="bottom" width="702" stroke="none" x="491.28571428571433" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
-        <tspan x="491.28571428571433" dy="0.71em">Tài chính
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text height="30" orientation="bottom" width="702" stroke="none" x="591.5714285714286" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
-        <tspan x="591.5714285714286" dy="0.71em">Nhân sự
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text height="30" orientation="bottom" width="702" stroke="none" x="691.8571428571429" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
-        <tspan x="691.8571428571429" dy="0.71em">Sản phẩm
-        </tspan>
-      </text>
-    </g>
-  </g>
-  <g class="recharts-cartesian-axis-tick-labels recharts-yAxis-tick-labels">
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text orientation="left" width="60" height="194" stroke="none" x="32" y="194" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
-        <tspan x="32" dy="0.355em">0
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text orientation="left" width="60" height="194" stroke="none" x="32" y="145.5" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
-        <tspan x="32" dy="0.355em">25
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text orientation="left" width="60" height="194" stroke="none" x="32" y="97" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
-        <tspan x="32" dy="0.355em">50
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text orientation="left" width="60" height="194" stroke="none" x="32" y="48.5" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
-        <tspan x="32" dy="0.355em">75
-        </tspan>
-      </text>
-    </g>
-    <g class="recharts-layer recharts-cartesian-axis-tick-label">
-      <text orientation="left" width="60" height="194" stroke="none" x="32" y="8.6953125" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
-        <tspan x="32" dy="0.355em">100
-        </tspan>
-      </text>
-    </g>
-  </g>
-</g>
-</svg>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div data-block="blocks.1.children.1" style="display: contents;">
-  <section data-slot="card" class="pj-panel hr-people" data-variant="list">
-    <div class="panel-head pj-head">
-      <div class="panel-title">
-        <span class="hue-chip" data-hue="green">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake" aria-hidden="true">
-            <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8">
-          </path>
-          <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1">
-        </path>
-        <path d="M2 21h20">
-      </path>
-      <path d="M7 8v3">
-    </path>
-    <path d="M12 8v3">
-  </path>
-  <path d="M17 8v3">
-</path>
-<path d="M7 4h.01">
-</path>
-<path d="M12 4h.01">
-</path>
-<path d="M17 4h.01">
-</path>
-</svg>
-</span>
-<div>
-  <h3 data-bind="$.blocks.1.children.1.title">Sinh nhật và kỷ niệm
-  </h3>
-</div>
-</div>
-<div class="panel-tools">
-  <span class="link" data-bind="$.blocks.1.children.1.link">Xem lịch
-  </span>
-</div>
-</div>
-<ul class="hr-list" data-each="$.blocks.1.children.1.items">
-  <li data-item="">
-    <a class="hr-list-row" href="hr-profile.html">
-      <span class="pj-av has-photo" data-hue="violet" role="img" aria-label="Đặng Gia Hân" title="Đặng Gia Hân" data-hue-from="hue">
-        <img class="pic-img " data-photo="face/woman-09.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-09.webp">
-      </span>
-      <span>
-        <b data-bind="name">Đặng Gia Hân
-        </b>
-        <small>
-          <span data-bind="role">Chuyên viên Nhân sự
-          </span> ·
-          <span data-bind="dept">Nhân sự
+        </div>
+      </header>
+    </div>
+    <div data-block="blocks.1" style="display: contents;">
+      <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
+        <div data-block="blocks.1.children.0" style="display: contents;">
+          <section data-slot="card" class="pj-panel ">
+            <div class="panel-head pj-head">
+              <div class="panel-title">
+                <span class="hue-chip" data-hue="amber">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check" aria-hidden="true">
+                    <rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+                  </rect>
+                  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2">
+                </path>
+                <path d="m9 14 2 2 4-4">
+              </path>
+            </svg>
           </span>
-        </small>
-      </span>
-      <em data-tone="accent">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake" aria-hidden="true" data-icon-from="icon">
-          <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8">
-        </path>
-        <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1">
-      </path>
-      <path d="M2 21h20">
-    </path>
-    <path d="M7 8v3">
-  </path>
-  <path d="M12 8v3">
-</path>
-<path d="M17 8v3">
-</path>
-<path d="M7 4h.01">
-</path>
-<path d="M12 4h.01">
-</path>
-<path d="M17 4h.01">
-</path>
-</svg>
-<span data-bind="note">Sinh nhật · 28/11
-</span>
-</em>
-</a>
-</li>
-<li data-item="">
-  <a class="hr-list-row" href="hr-profile.html">
-    <span class="pj-av has-photo" data-hue="green" role="img" aria-label="Lê Thu Trang" title="Lê Thu Trang" data-hue-from="hue">
-      <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
-    </span>
-    <span>
-      <b data-bind="name">Lê Thu Trang
-      </b>
-      <small>
-        <span data-bind="role">Trưởng nhóm Kinh doanh
-        </span> ·
-        <span data-bind="dept">Kinh doanh
-        </span>
-      </small>
-    </span>
-    <em data-tone="success">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true">
-        <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
-      </path>
-      <circle cx="12" cy="8" r="6">
-    </circle>
-  </svg>
-  <span data-bind="note">7 năm · 02/12
-  </span>
-</em>
-</a>
-</li>
-<li data-item="">
-  <a class="hr-list-row" href="hr-profile.html">
-    <span class="pj-av has-photo" data-hue="violet" role="img" aria-label="Hoàng Mai Phương" title="Hoàng Mai Phương" data-hue-from="hue">
-      <img class="pic-img " data-photo="face/woman-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-01.webp">
-    </span>
-    <span>
-      <b data-bind="name">Hoàng Mai Phương
-      </b>
-      <small>
-        <span data-bind="role">Thiết kế sản phẩm
-        </span> ·
-        <span data-bind="dept">Sản phẩm
-        </span>
-      </small>
-    </span>
-    <em data-tone="accent">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake" aria-hidden="true" data-icon-from="icon">
-        <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8">
-      </path>
-      <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1">
-    </path>
-    <path d="M2 21h20">
-  </path>
-  <path d="M7 8v3">
-</path>
-<path d="M12 8v3">
-</path>
-<path d="M17 8v3">
-</path>
-<path d="M7 4h.01">
-</path>
-<path d="M12 4h.01">
-</path>
-<path d="M17 4h.01">
-</path>
-</svg>
-<span data-bind="note">Sinh nhật · 30/11
-</span>
-</em>
-</a>
-</li>
-<li data-item="">
-  <a class="hr-list-row" href="hr-profile.html">
-    <span class="pj-av has-photo" data-hue="red" role="img" aria-label="Võ Ngọc Anh" title="Võ Ngọc Anh" data-hue-from="hue">
-      <img class="pic-img " data-photo="face/woman-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-06.webp">
-    </span>
-    <span>
-      <b data-bind="name">Võ Ngọc Anh
-      </b>
-      <small>
-        <span data-bind="role">Kế toán tổng hợp
-        </span> ·
-        <span data-bind="dept">Tài chính
-        </span>
-      </small>
-    </span>
-    <em data-tone="success">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true">
-        <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
-      </path>
-      <circle cx="12" cy="8" r="6">
-    </circle>
-  </svg>
-  <span data-bind="note">8 năm · 11/12
-  </span>
-</em>
-</a>
-</li>
-<li data-item="">
-  <a class="hr-list-row" href="hr-profile.html">
-    <span class="pj-av has-photo" data-hue="green" role="img" aria-label="Ngô Đức Long" title="Ngô Đức Long" data-hue-from="hue">
-      <img class="pic-img " data-photo="face/man-09.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-09.webp">
-    </span>
-    <span>
-      <b data-bind="name">Ngô Đức Long
-      </b>
-      <small>
-        <span data-bind="role">Nhân viên Kinh doanh
-        </span> ·
-        <span data-bind="dept">Kinh doanh
-        </span>
-      </small>
-    </span>
-    <em data-tone="accent">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake" aria-hidden="true" data-icon-from="icon">
-        <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8">
-      </path>
-      <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1">
-    </path>
-    <path d="M2 21h20">
-  </path>
-  <path d="M7 8v3">
-</path>
-<path d="M12 8v3">
-</path>
-<path d="M17 8v3">
-</path>
-<path d="M7 4h.01">
-</path>
-<path d="M12 4h.01">
-</path>
-<path d="M17 4h.01">
-</path>
-</svg>
-<span data-bind="note">Sinh nhật · 05/12
-</span>
-</em>
-</a>
-</li>
-</ul>
-</section>
-</div>
-</div>
-</div>
-<div data-block="blocks.2" style="display: contents;">
-  <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
-    <div data-block="blocks.2.children.0" style="display: contents;">
-      <section data-slot="card" class="pj-panel ">
-        <div class="panel-head pj-head">
-          <div class="panel-title">
-            <span class="hue-chip" data-hue="amber">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check" aria-hidden="true">
-                <rect width="8" height="4" x="8" y="2" rx="1" ry="1">
-              </rect>
-              <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2">
+          <div>
+            <h3 data-bind="$.blocks.1.children.0.title">Chờ bạn phê duyệt
+            </h3>
+            <p data-bind="$.blocks.1.children.0.description">3 yêu cầu · cũ nhất 2 ngày
+            </p>
+          </div>
+        </div>
+        <div class="panel-tools">
+          <span class="range-select" data-bind="$.blocks.1.children.0.range">Hôm nay
+          </span>
+        </div>
+      </div>
+      <ul class="hr-queue" data-each="$.blocks.1.children.0.items">
+        <li data-state="pending" data-item="">
+          <a class="hr-q-who" href="hr-leave.html">
+            <span class="pj-av has-photo" data-hue="blue" role="img" aria-label="Trần Minh Khoa" title="Trần Minh Khoa" data-hue-from="hue">
+              <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="eager" fetchpriority="high" decoding="async" src="assets/photos/face/man-08.webp">
+            </span>
+            <span>
+              <b data-bind="name">Trần Minh Khoa
+              </b>
+              <small data-bind="sent">Gửi 2 ngày trước
+              </small>
+            </span>
+          </a>
+          <div class="hr-q-body">
+            <p>
+              <span class="pj-label" data-hue="blue" data-bind="type" data-hue-from="hue">Nghỉ phép năm
+              </span>
+              <b data-bind="range">01/12 – 03/12
+              </b>
+              <em data-bind="days">3 ngày
+              </em>
+            </p>
+            <small data-bind="reason">Về quê dự đám cưới em gái.
+            </small>
+          </div>
+          <div class="hr-q-act">
+            <button data-slot="button" data-variant="outline" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5 hr-reject">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true">
+                <path d="M18 6 6 18">
+              </path>
+              <path d="m6 6 12 12">
             </path>
-            <path d="m9 14 2 2 4-4">
+          </svg>
+          <span data-bind="$.blocks.1.children.0.reject">Từ chối
+          </span>
+        </button>
+        <button data-slot="button" data-variant="default" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5">
           </path>
         </svg>
-      </span>
-      <div>
-        <h3 data-bind="$.blocks.2.children.0.title">Chờ bạn phê duyệt
-        </h3>
-        <p data-bind="$.blocks.2.children.0.description">3 yêu cầu · cũ nhất 2 ngày
-        </p>
-      </div>
-    </div>
-    <div class="panel-tools">
-      <span class="range-select" data-bind="$.blocks.2.children.0.range">Hôm nay
-      </span>
-    </div>
-  </div>
-  <ul class="hr-queue" data-each="$.blocks.2.children.0.items">
-    <li data-state="pending" data-item="">
-      <a class="hr-q-who" href="hr-leave.html">
-        <span class="pj-av has-photo" data-hue="blue" role="img" aria-label="Trần Minh Khoa" title="Trần Minh Khoa" data-hue-from="hue">
-          <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
+        <span data-bind="$.blocks.1.children.0.approve">Duyệt
         </span>
-        <span>
-          <b data-bind="name">Trần Minh Khoa
-          </b>
-          <small data-bind="sent">Gửi 2 ngày trước
-          </small>
-        </span>
-      </a>
-      <div class="hr-q-body">
-        <p>
-          <span class="pj-label" data-hue="blue" data-bind="type" data-hue-from="hue">Nghỉ phép năm
-          </span>
-          <b data-bind="range">01/12 – 03/12
-          </b>
-          <em data-bind="days">3 ngày
-          </em>
-        </p>
-        <small data-bind="reason">Về quê dự đám cưới em gái.
+      </button>
+    </div>
+  </li>
+  <li data-state="pending" data-item="">
+    <a class="hr-q-who" href="hr-leave.html">
+      <span class="pj-av has-photo" data-hue="green" role="img" aria-label="Lê Thu Trang" title="Lê Thu Trang" data-hue-from="hue">
+        <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
+      </span>
+      <span>
+        <b data-bind="name">Lê Thu Trang
+        </b>
+        <small data-bind="sent">Gửi hôm qua
         </small>
-      </div>
-      <div class="hr-q-act">
-        <button data-slot="button" data-variant="outline" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5 hr-reject">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true">
-            <path d="M18 6 6 18">
-          </path>
-          <path d="m6 6 12 12">
-        </path>
-      </svg>
-      <span data-bind="$.blocks.2.children.0.reject">Từ chối
       </span>
-    </button>
-    <button data-slot="button" data-variant="default" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
-        <path d="M20 6 9 17l-5-5">
+    </a>
+    <div class="hr-q-body">
+      <p>
+        <span class="pj-label" data-hue="amber" data-bind="type" data-hue-from="hue">Làm thêm giờ
+        </span>
+        <b data-bind="range">28/11
+        </b>
+        <em data-bind="days">4 giờ
+        </em>
+      </p>
+      <small data-bind="reason">Chốt báo giá cho khách hàng lớn.
+      </small>
+    </div>
+    <div class="hr-q-act">
+      <button data-slot="button" data-variant="outline" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5 hr-reject">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true">
+          <path d="M18 6 6 18">
+        </path>
+        <path d="m6 6 12 12">
       </path>
     </svg>
-    <span data-bind="$.blocks.2.children.0.approve">Duyệt
+    <span data-bind="$.blocks.1.children.0.reject">Từ chối
     </span>
   </button>
-</div>
-</li>
-<li data-state="pending" data-item="">
-  <a class="hr-q-who" href="hr-leave.html">
-    <span class="pj-av has-photo" data-hue="green" role="img" aria-label="Lê Thu Trang" title="Lê Thu Trang" data-hue-from="hue">
-      <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
-    </span>
-    <span>
-      <b data-bind="name">Lê Thu Trang
-      </b>
-      <small data-bind="sent">Gửi hôm qua
-      </small>
-    </span>
-  </a>
-  <div class="hr-q-body">
-    <p>
-      <span class="pj-label" data-hue="amber" data-bind="type" data-hue-from="hue">Làm thêm giờ
-      </span>
-      <b data-bind="range">28/11
-      </b>
-      <em data-bind="days">4 giờ
-      </em>
-    </p>
-    <small data-bind="reason">Chốt báo giá cho khách hàng lớn.
-    </small>
-  </div>
-  <div class="hr-q-act">
-    <button data-slot="button" data-variant="outline" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5 hr-reject">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true">
-        <path d="M18 6 6 18">
-      </path>
-      <path d="m6 6 12 12">
+  <button data-slot="button" data-variant="default" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+      <path d="M20 6 9 17l-5-5">
     </path>
   </svg>
-  <span data-bind="$.blocks.2.children.0.reject">Từ chối
+  <span data-bind="$.blocks.1.children.0.approve">Duyệt
   </span>
-</button>
-<button data-slot="button" data-variant="default" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
-    <path d="M20 6 9 17l-5-5">
-  </path>
-</svg>
-<span data-bind="$.blocks.2.children.0.approve">Duyệt
-</span>
 </button>
 </div>
 </li>
@@ -1133,7 +470,7 @@
       <path d="m6 6 12 12">
     </path>
   </svg>
-  <span data-bind="$.blocks.2.children.0.reject">Từ chối
+  <span data-bind="$.blocks.1.children.0.reject">Từ chối
   </span>
 </button>
 <button data-slot="button" data-variant="default" data-size="sm" class="inline-flex shrink-0 items-center justify-center text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/90 h-8 gap-1.5 rounded-md px-3 has-[&gt;svg]:px-2.5">
@@ -1141,7 +478,7 @@
     <path d="M20 6 9 17l-5-5">
   </path>
 </svg>
-<span data-bind="$.blocks.2.children.0.approve">Duyệt
+<span data-bind="$.blocks.1.children.0.approve">Duyệt
 </span>
 </button>
 </div>
@@ -1149,107 +486,27 @@
 </ul>
 </section>
 </div>
-<div data-block="blocks.2.children.1" style="display: contents;">
+<div data-block="blocks.1.children.1" style="display: contents;">
   <section data-slot="card" class="pj-panel ">
     <div class="panel-head pj-head">
       <div class="panel-title">
-        <span class="hue-chip" data-hue="green">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true">
-            <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z">
+        <span class="hue-chip" data-hue="blue">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true">
+            <path d="M8 2v3">
           </path>
-          <path d="M14 2v5a1 1 0 0 0 1 1h5">
+          <path d="M16 2v3">
         </path>
-        <path d="M10 9H8">
-      </path>
-      <path d="M16 13H8">
+        <rect x="3" y="3" width="18" height="18" rx="2">
+      </rect>
+      <path d="M3 9h18">
     </path>
-    <path d="M16 17H8">
+    <path d="M8 13h.01">
   </path>
-</svg>
-</span>
-<div>
-  <h3 data-bind="$.blocks.2.children.1.title">Loại hợp đồng
-  </h3>
-  <p data-bind="$.blocks.2.children.1.description">Tháng 11 · toàn công ty
-  </p>
-</div>
-</div>
-<div class="panel-tools">
-  <b class="pj-count" data-bind="$.blocks.2.children.1.total">248 người
-  </b>
-</div>
-</div>
-<div class="pj-split" role="img">
-  <i data-hue="green" style="flex-grow: 154; width: 62.0968%;">
-  </i>
-  <i data-hue="blue" style="flex-grow: 69; width: 27.8226%;">
-  </i>
-  <i data-hue="amber" style="flex-grow: 17; width: 6.85484%;">
-  </i>
-  <i data-hue="violet" style="flex-grow: 8; width: 3.22581%;">
-  </i>
-</div>
-<ul class="pj-split-legend" data-each="$.blocks.2.children.1.segments">
-  <li data-hue="green" data-item="" data-hue-from="hue">
-    <i>
-    </i>
-    <span data-bind="label">Không thời hạn
-    </span>
-    <b data-bind="display">154 · 62%
-    </b>
-  </li>
-  <li data-hue="blue" data-item="" data-hue-from="hue">
-    <i>
-    </i>
-    <span data-bind="label">Có thời hạn
-    </span>
-    <b data-bind="display">69 · 28%
-    </b>
-  </li>
-  <li data-hue="amber" data-item="" data-hue-from="hue">
-    <i>
-    </i>
-    <span data-bind="label">Thử việc
-    </span>
-    <b data-bind="display">17 · 7%
-    </b>
-  </li>
-  <li data-hue="violet" data-item="" data-hue-from="hue">
-    <i>
-    </i>
-    <span data-bind="label">Cộng tác viên
-    </span>
-    <b data-bind="display">8 · 3%
-    </b>
-  </li>
-</ul>
-</section>
-</div>
-</div>
-</div>
-<div data-block="blocks.3" style="display: contents;">
-  <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
-    <div data-block="blocks.3.children.0" style="display: contents;">
-      <section data-slot="card" class="pj-panel ">
-        <div class="panel-head pj-head">
-          <div class="panel-title">
-            <span class="hue-chip" data-hue="blue">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true">
-                <path d="M8 2v3">
-              </path>
-              <path d="M16 2v3">
-            </path>
-            <rect x="3" y="3" width="18" height="18" rx="2">
-          </rect>
-          <path d="M3 9h18">
-        </path>
-        <path d="M8 13h.01">
-      </path>
-      <path d="M12 13h.01">
-    </path>
-    <path d="M16 13h.01">
-  </path>
-  <path d="M8 17h.01">
+  <path d="M12 13h.01">
+</path>
+<path d="M16 13h.01">
+</path>
+<path d="M8 17h.01">
 </path>
 <path d="M12 17h.01">
 </path>
@@ -1258,14 +515,14 @@
 </svg>
 </span>
 <div>
-  <h3 data-bind="$.blocks.3.children.0.title">Ai vắng mặt
+  <h3 data-bind="$.blocks.1.children.1.title">Ai vắng mặt
   </h3>
-  <p data-bind="$.blocks.3.children.0.description">Phòng Kỹ thuật và Kinh doanh · 2 tuần tới
+  <p data-bind="$.blocks.1.children.1.description">Phòng Kỹ thuật và Kinh doanh · 2 tuần tới
   </p>
 </div>
 </div>
 <div class="panel-tools">
-  <ul class="hr-legend" data-each="$.blocks.3.children.0.legend">
+  <ul class="hr-legend" data-each="$.blocks.1.children.1.legend">
     <li data-kind="leave" data-item="">
       <i>
       </i>
@@ -1285,13 +542,13 @@
       </span>
     </li>
   </ul>
-  <span class="range-select" data-bind="$.blocks.3.children.0.range">2 tuần
+  <span class="range-select" data-bind="$.blocks.1.children.1.range">2 tuần
   </span>
 </div>
 </div>
 <div class="hr-cal-scroll">
-  <div class="hr-cal" data-each="$.blocks.3.children.0.rows" style="--n: 14;">
-    <div class="hr-cal-row hr-cal-head" data-each="$.blocks.3.children.0.days">
+  <div class="hr-cal" style="--n: 14;" data-each="$.blocks.1.children.1.rows">
+    <div class="hr-cal-row hr-cal-head" data-each="$.blocks.1.children.1.days">
       <span>
       </span>
       <span class="hr-day" data-weekend="false" data-today="false" data-item="">
@@ -1633,7 +890,765 @@
 </div>
 </section>
 </div>
+</div>
+</div>
+<div data-block="blocks.2" style="display: contents;">
+  <div class="stats-grid" data-variant="tile" style="--cols: 4;" data-each="$.blocks.2.items">
+    <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="green" data-item="" data-hue-from="hue">
+      <span class="watermark" data-hue="green" data-hue-from="hue">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true" data-icon-from="icon">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
+        </path>
+        <path d="M16 3.128a4 4 0 0 1 0 7.744">
+      </path>
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87">
+    </path>
+    <circle cx="9" cy="7" r="4">
+  </circle>
+</svg>
+</span>
+<div data-slot="card-content" class="p-3">
+  <div class="tile-head">
+    <span class="hue-chip " data-hue="green" data-hue-from="hue">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true" data-icon-from="icon">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
+      </path>
+      <path d="M16 3.128a4 4 0 0 1 0 7.744">
+    </path>
+    <path d="M22 21v-2a4 4 0 0 0-3-3.87">
+  </path>
+  <circle cx="9" cy="7" r="4">
+</circle>
+</svg>
+</span>
+<span data-bind="label">Tổng nhân sự
+</span>
+</div>
+<b class="tile-value" data-bind="value">248
+</b>
+<span class="tile-badge" data-hue="green" data-bind="badge" data-hue-from="hue">+12 so với quý trước
+</span>
+</div>
+</div>
+<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="blue" data-item="" data-hue-from="hue">
+  <span class="watermark" data-hue="blue" data-hue-from="hue">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-plus" aria-hidden="true" data-icon-from="icon">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
+    </path>
+    <circle cx="9" cy="7" r="4">
+  </circle>
+  <line x1="19" x2="19" y1="8" y2="14">
+</line>
+<line x1="22" x2="16" y1="11" y2="11">
+</line>
+</svg>
+</span>
+<div data-slot="card-content" class="p-3">
+  <div class="tile-head">
+    <span class="hue-chip " data-hue="blue" data-hue-from="hue">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-plus" aria-hidden="true" data-icon-from="icon">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
+      </path>
+      <circle cx="9" cy="7" r="4">
+    </circle>
+    <line x1="19" x2="19" y1="8" y2="14">
+  </line>
+  <line x1="22" x2="16" y1="11" y2="11">
+</line>
+</svg>
+</span>
+<span data-bind="label">Nhân viên mới
+</span>
+</div>
+<b class="tile-value" data-bind="value">12
+</b>
+<span class="tile-badge" data-hue="blue" data-bind="badge" data-hue-from="hue">Tháng 11 · 5 thử việc
+</span>
+</div>
+</div>
+<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="amber" data-item="" data-hue-from="hue">
+  <span class="watermark" data-hue="amber" data-hue-from="hue">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-down" aria-hidden="true" data-icon-from="icon">
+      <path d="M16 17h6v-6">
+    </path>
+    <path d="m22 17-8.5-8.5-5 5L2 7">
+  </path>
+</svg>
+</span>
+<div data-slot="card-content" class="p-3">
+  <div class="tile-head">
+    <span class="hue-chip " data-hue="amber" data-hue-from="hue">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-down" aria-hidden="true" data-icon-from="icon">
+        <path d="M16 17h6v-6">
+      </path>
+      <path d="m22 17-8.5-8.5-5 5L2 7">
+    </path>
+  </svg>
+</span>
+<span data-bind="label">Tỷ lệ nghỉ việc
+</span>
+</div>
+<b class="tile-value" data-bind="value">1,8%
+</b>
+<span class="tile-badge" data-hue="amber" data-bind="badge" data-hue-from="hue">-0,4 điểm
+</span>
+</div>
+</div>
+<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="violet" data-item="" data-hue-from="hue">
+  <span class="watermark" data-hue="violet" data-hue-from="hue">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase" aria-hidden="true" data-icon-from="icon">
+      <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16">
+    </path>
+    <rect width="20" height="14" x="2" y="6" rx="2">
+  </rect>
+</svg>
+</span>
+<div data-slot="card-content" class="p-3">
+  <div class="tile-head">
+    <span class="hue-chip " data-hue="violet" data-hue-from="hue">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase" aria-hidden="true" data-icon-from="icon">
+        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16">
+      </path>
+      <rect width="20" height="14" x="2" y="6" rx="2">
+    </rect>
+  </svg>
+</span>
+<span data-bind="label">Vị trí đang tuyển
+</span>
+</div>
+<b class="tile-value" data-bind="value">9
+</b>
+<span class="tile-badge" data-hue="violet" data-bind="badge" data-hue-from="hue">23 hồ sơ mới
+</span>
+</div>
+</div>
+</div>
+</div>
+<div data-block="blocks.3" style="display: contents;">
+  <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
+    <div data-block="blocks.3.children.0" style="display: contents;">
+      <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-3 py-4 shadow-none" data-hue="green">
+        <span class="watermark" data-hue="green">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building" aria-hidden="true">
+            <path d="M12 10h.01">
+          </path>
+          <path d="M12 14h.01">
+        </path>
+        <path d="M12 6h.01">
+      </path>
+      <path d="M16 10h.01">
+    </path>
+    <path d="M16 14h.01">
+  </path>
+  <path d="M16 6h.01">
+</path>
+<path d="M8 10h.01">
+</path>
+<path d="M8 14h.01">
+</path>
+<path d="M8 6h.01">
+</path>
+<path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3">
+</path>
+<rect x="4" y="2" width="16" height="20" rx="2">
+</rect>
+</svg>
+</span>
+<div class="panel-head px-4">
+  <div class="panel-title">
+    <span class="hue-chip " data-hue="green">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building" aria-hidden="true">
+        <path d="M12 10h.01">
+      </path>
+      <path d="M12 14h.01">
+    </path>
+    <path d="M12 6h.01">
+  </path>
+  <path d="M16 10h.01">
+</path>
+<path d="M16 14h.01">
+</path>
+<path d="M16 6h.01">
+</path>
+<path d="M8 10h.01">
+</path>
+<path d="M8 14h.01">
+</path>
+<path d="M8 6h.01">
+</path>
+<path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3">
+</path>
+<rect x="4" y="2" width="16" height="20" rx="2">
+</rect>
+</svg>
+</span>
+<div>
+  <h3 data-bind="$.blocks.3.children.0.title">Nhân sự theo phòng ban
+  </h3>
+  <p data-bind="$.blocks.3.children.0.description">Tổng 248 người tại 3 văn phòng
+  </p>
+</div>
+</div>
+<div class="panel-tools">
+  <span class="range-select">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true">
+      <path d="M8 2v3">
+    </path>
+    <path d="M16 2v3">
+  </path>
+  <rect x="3" y="3" width="18" height="18" rx="2">
+</rect>
+<path d="M3 9h18">
+</path>
+</svg>
+<span data-bind="$.blocks.3.children.0.range">Tháng 11
+</span>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
+  <path d="m6 9 6 6 6-6">
+</path>
+</svg>
+</span>
+</div>
+</div>
+<div data-slot="card-content" class="px-4">
+  <div data-slot="chart" data-chart="chart-_r_8_" class="flex aspect-video justify-center text-xs [&amp;_.recharts-cartesian-axis-tick_text]:fill-muted-foreground [&amp;_.recharts-cartesian-grid_line[stroke='#ccc']]:stroke-border/50 [&amp;_.recharts-curve.recharts-tooltip-cursor]:stroke-border [&amp;_.recharts-dot[stroke='#fff']]:stroke-transparent [&amp;_.recharts-layer]:outline-hidden [&amp;_.recharts-polar-grid_[stroke='#ccc']]:stroke-border [&amp;_.recharts-radial-bar-background-sector]:fill-muted [&amp;_.recharts-rectangle.recharts-tooltip-cursor]:fill-muted [&amp;_.recharts-reference-line_[stroke='#ccc']]:stroke-border [&amp;_.recharts-sector]:outline-hidden [&amp;_.recharts-sector[stroke='#fff']]:stroke-transparent [&amp;_.recharts-surface]:outline-hidden block-chart" data-chart-data="$.blocks.3.children.0.data" style="height: auto;">
+    <style>
+ [data-chart=chart-_r_8_] {
+  --color-nhansu: var(--series-green, var(--green));
+}
+
+
+.dark [data-chart=chart-_r_8_] {
+  --color-nhansu: var(--series-green, var(--green));
+}
+    </style>
+    <div class="recharts-responsive-container" style="width:100%;height:auto;min-width:0">
+      <div style="width:100%;height:auto;overflow:visible">
+        <div width="747" height="224" class="recharts-wrapper" style="position:relative;width:100%;height:auto">
+          <div xmlns="http://www.w3.org/1999/xhtml" tabindex="-1" class="recharts-tooltip-wrapper" style="visibility: hidden; pointer-events: none; position: absolute; top: 0px; left: 0px;">
+          </div>
+          <svg role="application" tabindex="0" class="recharts-surface" viewBox="0 0 747 224" style="width:100%;height:auto;display:block">
+            <title>
+            </title>
+            <desc>
+            </desc>
+            <g tabindex="-1" class="recharts-zIndex-layer_-100">
+              <g class="recharts-cartesian-grid">
+                <g class="recharts-cartesian-grid-horizontal">
+                  <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="194" x2="742" y2="194">
+                </line>
+                <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="145.5" x2="742" y2="145.5">
+              </line>
+              <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="97" x2="742" y2="97">
+            </line>
+            <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="48.5" x2="742" y2="48.5">
+          </line>
+          <line stroke="#ccc" fill="none" x="40" y="0" width="702" height="194" x1="40" y1="0" x2="742" y2="0">
+        </line>
+      </g>
+    </g>
+  </g>
+  <g tabindex="-1" class="recharts-zIndex-layer_-50">
+  </g>
+  <defs>
+    <clipPath id="recharts1-clip">
+      <rect x="40" y="0" height="194" width="702">
+    </rect>
+  </clipPath>
+</defs>
+<g tabindex="-1" class="recharts-zIndex-layer_100">
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_200">
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_300">
+  <g class="recharts-layer recharts-bar" id="recharts-bar-_r_9_">
+    <g class="recharts-layer recharts-bar-rectangles">
+      <g class="recharts-layer">
+        <g class="recharts-layer recharts-bar-rectangle">
+          <g class="recharts-layer recharts-inactive-bar">
+            <path fill="var(--color-nhansu)" name="undefined" x="50.0286" y="27.16" width="80" height="166.84" class="recharts-rectangle" d="M50.0286,31.16A 4,4,0,0,1,54.0286,27.16L 126.0286,27.16A 4,4,0,0,1,
+        130.0286,31.16L 130.0286,194L 50.0286,194Z">
+          </path>
+        </g>
+      </g>
+      <g class="recharts-layer recharts-bar-rectangle">
+        <g class="recharts-layer recharts-inactive-bar">
+          <path fill="var(--color-nhansu)" name="undefined" x="150.3143" y="81.48" width="80" height="112.52" class="recharts-rectangle" d="M150.3143,85.48A 4,4,0,0,1,154.3143,81.48L 226.3143,81.48A 4,4,0,0,1,
+        230.3143,85.48L 230.3143,194L 150.3143,194Z">
+        </path>
+      </g>
+    </g>
+    <g class="recharts-layer recharts-bar-rectangle">
+      <g class="recharts-layer recharts-inactive-bar">
+        <path fill="var(--color-nhansu)" name="undefined" x="250.6" y="112.52" width="80" height="81.48" class="recharts-rectangle" d="M250.6,116.52A 4,4,0,0,1,254.6,112.52L 326.6,112.52A 4,4,0,0,1,
+        330.6,116.52L 330.6,194L 250.6,194Z">
+      </path>
+    </g>
+  </g>
+  <g class="recharts-layer recharts-bar-rectangle">
+    <g class="recharts-layer recharts-inactive-bar">
+      <path fill="var(--color-nhansu)" name="undefined" x="350.8857" y="147.44" width="80" height="46.56" class="recharts-rectangle" d="M350.8857,151.44A 4,4,0,0,1,354.8857,147.44L 426.8857,147.44A 4,4,0,0,1,
+        430.8857,151.44L 430.8857,194L 350.8857,194Z">
+    </path>
+  </g>
+</g>
+<g class="recharts-layer recharts-bar-rectangle">
+  <g class="recharts-layer recharts-inactive-bar">
+    <path fill="var(--color-nhansu)" name="undefined" x="451.1714" y="159.08" width="80" height="34.92" class="recharts-rectangle" d="M451.1714,163.08A 4,4,0,0,1,455.1714,159.08L 527.1714,159.08A 4,4,0,0,1,
+        531.1714,163.08L 531.1714,194L 451.1714,194Z">
+  </path>
+</g>
+</g>
+<g class="recharts-layer recharts-bar-rectangle">
+  <g class="recharts-layer recharts-inactive-bar">
+    <path fill="var(--color-nhansu)" name="undefined" x="551.4571" y="170.72" width="80" height="23.28" class="recharts-rectangle" d="M551.4571,174.72A 4,4,0,0,1,555.4571,170.72L 627.4571,170.72A 4,4,0,0,1,
+        631.4571,174.72L 631.4571,194L 551.4571,194Z">
+  </path>
+</g>
+</g>
+<g class="recharts-layer recharts-bar-rectangle">
+  <g class="recharts-layer recharts-inactive-bar">
+    <path fill="var(--color-nhansu)" name="undefined" x="651.7429" y="178.48" width="80" height="15.52" class="recharts-rectangle" d="M651.7429,182.48A 4,4,0,0,1,655.7429,178.48L 727.7429,178.48A 4,4,0,0,1,
+        731.7429,182.48L 731.7429,194L 651.7429,194Z">
+  </path>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_400">
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_500">
+  <g class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis">
+    <g class="recharts-cartesian-axis-ticks recharts-xAxis-ticks">
+      <g class="recharts-cartesian-axis-tick-lines recharts-xAxis-tick-lines">
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="recharts-layer recharts-cartesian-axis recharts-yAxis yAxis">
+    <g class="recharts-cartesian-axis-ticks recharts-yAxis-ticks">
+      <g class="recharts-cartesian-axis-tick-lines recharts-yAxis-tick-lines">
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+        <g class="recharts-layer recharts-cartesian-axis-tick">
+        </g>
+      </g>
+    </g>
+  </g>
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_600">
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_1000">
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_1100">
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_1200">
+</g>
+<g tabindex="-1" class="recharts-zIndex-layer_2000">
+  <g class="recharts-cartesian-axis-tick-labels recharts-xAxis-tick-labels">
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text height="30" orientation="bottom" width="702" stroke="none" x="90.14285714285714" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
+        <tspan x="90.14285714285714" dy="0.71em">Kỹ thuật
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text height="30" orientation="bottom" width="702" stroke="none" x="190.42857142857142" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
+        <tspan x="190.42857142857142" dy="0.71em">Kinh doanh
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text height="30" orientation="bottom" width="702" stroke="none" x="290.7142857142857" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
+        <tspan x="290.7142857142857" dy="0.71em">Vận hành
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text height="30" orientation="bottom" width="702" stroke="none" x="391.00000000000006" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
+        <tspan x="391.00000000000006" dy="0.71em">Marketing
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text height="30" orientation="bottom" width="702" stroke="none" x="491.28571428571433" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
+        <tspan x="491.28571428571433" dy="0.71em">Tài chính
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text height="30" orientation="bottom" width="702" stroke="none" x="591.5714285714286" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
+        <tspan x="591.5714285714286" dy="0.71em">Nhân sự
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text height="30" orientation="bottom" width="702" stroke="none" x="691.8571428571429" y="206" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#666">
+        <tspan x="691.8571428571429" dy="0.71em">Sản phẩm
+        </tspan>
+      </text>
+    </g>
+  </g>
+  <g class="recharts-cartesian-axis-tick-labels recharts-yAxis-tick-labels">
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text orientation="left" width="60" height="194" stroke="none" x="32" y="194" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
+        <tspan x="32" dy="0.355em">0
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text orientation="left" width="60" height="194" stroke="none" x="32" y="145.5" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
+        <tspan x="32" dy="0.355em">25
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text orientation="left" width="60" height="194" stroke="none" x="32" y="97" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
+        <tspan x="32" dy="0.355em">50
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text orientation="left" width="60" height="194" stroke="none" x="32" y="48.5" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
+        <tspan x="32" dy="0.355em">75
+        </tspan>
+      </text>
+    </g>
+    <g class="recharts-layer recharts-cartesian-axis-tick-label">
+      <text orientation="left" width="60" height="194" stroke="none" x="32" y="8.6953125" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#666">
+        <tspan x="32" dy="0.355em">100
+        </tspan>
+      </text>
+    </g>
+  </g>
+</g>
+</svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 <div data-block="blocks.3.children.1" style="display: contents;">
+  <section data-slot="card" class="pj-panel ">
+    <div class="panel-head pj-head">
+      <div class="panel-title">
+        <span class="hue-chip" data-hue="green">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true">
+            <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z">
+          </path>
+          <path d="M14 2v5a1 1 0 0 0 1 1h5">
+        </path>
+        <path d="M10 9H8">
+      </path>
+      <path d="M16 13H8">
+    </path>
+    <path d="M16 17H8">
+  </path>
+</svg>
+</span>
+<div>
+  <h3 data-bind="$.blocks.3.children.1.title">Loại hợp đồng
+  </h3>
+  <p data-bind="$.blocks.3.children.1.description">Tháng 11 · toàn công ty
+  </p>
+</div>
+</div>
+<div class="panel-tools">
+  <b class="pj-count" data-bind="$.blocks.3.children.1.total">248 người
+  </b>
+</div>
+</div>
+<div class="pj-split" role="img">
+  <i data-hue="green" style="flex-grow: 154; width: 62.0968%;">
+  </i>
+  <i data-hue="blue" style="flex-grow: 69; width: 27.8226%;">
+  </i>
+  <i data-hue="amber" style="flex-grow: 17; width: 6.85484%;">
+  </i>
+  <i data-hue="violet" style="flex-grow: 8; width: 3.22581%;">
+  </i>
+</div>
+<ul class="pj-split-legend" data-each="$.blocks.3.children.1.segments">
+  <li data-hue="green" data-item="" data-hue-from="hue">
+    <i>
+    </i>
+    <span data-bind="label">Không thời hạn
+    </span>
+    <b data-bind="display">154 · 62%
+    </b>
+  </li>
+  <li data-hue="blue" data-item="" data-hue-from="hue">
+    <i>
+    </i>
+    <span data-bind="label">Có thời hạn
+    </span>
+    <b data-bind="display">69 · 28%
+    </b>
+  </li>
+  <li data-hue="amber" data-item="" data-hue-from="hue">
+    <i>
+    </i>
+    <span data-bind="label">Thử việc
+    </span>
+    <b data-bind="display">17 · 7%
+    </b>
+  </li>
+  <li data-hue="violet" data-item="" data-hue-from="hue">
+    <i>
+    </i>
+    <span data-bind="label">Cộng tác viên
+    </span>
+    <b data-bind="display">8 · 3%
+    </b>
+  </li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+<div data-block="blocks.4" style="display: contents;">
+  <div class="block-row" style="--tracks: minmax(0, 1fr) minmax(0, 1fr);">
+    <div data-block="blocks.4.children.0" style="display: contents;">
+      <section data-slot="card" class="pj-panel hr-people" data-variant="list">
+        <div class="panel-head pj-head">
+          <div class="panel-title">
+            <span class="hue-chip" data-hue="green">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake" aria-hidden="true">
+                <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8">
+              </path>
+              <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1">
+            </path>
+            <path d="M2 21h20">
+          </path>
+          <path d="M7 8v3">
+        </path>
+        <path d="M12 8v3">
+      </path>
+      <path d="M17 8v3">
+    </path>
+    <path d="M7 4h.01">
+  </path>
+  <path d="M12 4h.01">
+</path>
+<path d="M17 4h.01">
+</path>
+</svg>
+</span>
+<div>
+  <h3 data-bind="$.blocks.4.children.0.title">Sinh nhật và kỷ niệm
+  </h3>
+</div>
+</div>
+<div class="panel-tools">
+  <span class="link" data-bind="$.blocks.4.children.0.link">Xem lịch
+  </span>
+</div>
+</div>
+<ul class="hr-list" data-each="$.blocks.4.children.0.items">
+  <li data-item="">
+    <a class="hr-list-row" href="hr-profile.html">
+      <span class="pj-av has-photo" data-hue="violet" role="img" aria-label="Đặng Gia Hân" title="Đặng Gia Hân" data-hue-from="hue">
+        <img class="pic-img " data-photo="face/woman-09.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-09.webp">
+      </span>
+      <span>
+        <b data-bind="name">Đặng Gia Hân
+        </b>
+        <small>
+          <span data-bind="role">Chuyên viên Nhân sự
+          </span> ·
+          <span data-bind="dept">Nhân sự
+          </span>
+        </small>
+      </span>
+      <em data-tone="accent">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake" aria-hidden="true" data-icon-from="icon">
+          <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8">
+        </path>
+        <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1">
+      </path>
+      <path d="M2 21h20">
+    </path>
+    <path d="M7 8v3">
+  </path>
+  <path d="M12 8v3">
+</path>
+<path d="M17 8v3">
+</path>
+<path d="M7 4h.01">
+</path>
+<path d="M12 4h.01">
+</path>
+<path d="M17 4h.01">
+</path>
+</svg>
+<span data-bind="note">Sinh nhật · 28/11
+</span>
+</em>
+</a>
+</li>
+<li data-item="">
+  <a class="hr-list-row" href="hr-profile.html">
+    <span class="pj-av has-photo" data-hue="green" role="img" aria-label="Lê Thu Trang" title="Lê Thu Trang" data-hue-from="hue">
+      <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
+    </span>
+    <span>
+      <b data-bind="name">Lê Thu Trang
+      </b>
+      <small>
+        <span data-bind="role">Trưởng nhóm Kinh doanh
+        </span> ·
+        <span data-bind="dept">Kinh doanh
+        </span>
+      </small>
+    </span>
+    <em data-tone="success">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true">
+        <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
+      </path>
+      <circle cx="12" cy="8" r="6">
+    </circle>
+  </svg>
+  <span data-bind="note">7 năm · 02/12
+  </span>
+</em>
+</a>
+</li>
+<li data-item="">
+  <a class="hr-list-row" href="hr-profile.html">
+    <span class="pj-av has-photo" data-hue="violet" role="img" aria-label="Hoàng Mai Phương" title="Hoàng Mai Phương" data-hue-from="hue">
+      <img class="pic-img " data-photo="face/woman-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-01.webp">
+    </span>
+    <span>
+      <b data-bind="name">Hoàng Mai Phương
+      </b>
+      <small>
+        <span data-bind="role">Thiết kế sản phẩm
+        </span> ·
+        <span data-bind="dept">Sản phẩm
+        </span>
+      </small>
+    </span>
+    <em data-tone="accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake" aria-hidden="true" data-icon-from="icon">
+        <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8">
+      </path>
+      <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1">
+    </path>
+    <path d="M2 21h20">
+  </path>
+  <path d="M7 8v3">
+</path>
+<path d="M12 8v3">
+</path>
+<path d="M17 8v3">
+</path>
+<path d="M7 4h.01">
+</path>
+<path d="M12 4h.01">
+</path>
+<path d="M17 4h.01">
+</path>
+</svg>
+<span data-bind="note">Sinh nhật · 30/11
+</span>
+</em>
+</a>
+</li>
+<li data-item="">
+  <a class="hr-list-row" href="hr-profile.html">
+    <span class="pj-av has-photo" data-hue="red" role="img" aria-label="Võ Ngọc Anh" title="Võ Ngọc Anh" data-hue-from="hue">
+      <img class="pic-img " data-photo="face/woman-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-06.webp">
+    </span>
+    <span>
+      <b data-bind="name">Võ Ngọc Anh
+      </b>
+      <small>
+        <span data-bind="role">Kế toán tổng hợp
+        </span> ·
+        <span data-bind="dept">Tài chính
+        </span>
+      </small>
+    </span>
+    <em data-tone="success">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true">
+        <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
+      </path>
+      <circle cx="12" cy="8" r="6">
+    </circle>
+  </svg>
+  <span data-bind="note">8 năm · 11/12
+  </span>
+</em>
+</a>
+</li>
+<li data-item="">
+  <a class="hr-list-row" href="hr-profile.html">
+    <span class="pj-av has-photo" data-hue="green" role="img" aria-label="Ngô Đức Long" title="Ngô Đức Long" data-hue-from="hue">
+      <img class="pic-img " data-photo="face/man-09.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-09.webp">
+    </span>
+    <span>
+      <b data-bind="name">Ngô Đức Long
+      </b>
+      <small>
+        <span data-bind="role">Nhân viên Kinh doanh
+        </span> ·
+        <span data-bind="dept">Kinh doanh
+        </span>
+      </small>
+    </span>
+    <em data-tone="accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake" aria-hidden="true" data-icon-from="icon">
+        <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8">
+      </path>
+      <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1">
+    </path>
+    <path d="M2 21h20">
+  </path>
+  <path d="M7 8v3">
+</path>
+<path d="M12 8v3">
+</path>
+<path d="M17 8v3">
+</path>
+<path d="M7 4h.01">
+</path>
+<path d="M12 4h.01">
+</path>
+<path d="M17 4h.01">
+</path>
+</svg>
+<span data-bind="note">Sinh nhật · 05/12
+</span>
+</em>
+</a>
+</li>
+</ul>
+</section>
+</div>
+<div data-block="blocks.4.children.1" style="display: contents;">
   <section data-slot="card" class="pj-panel hr-people" data-variant="list">
     <div class="panel-head pj-head">
       <div class="panel-title">
@@ -1650,16 +1665,16 @@
   </svg>
 </span>
 <div>
-  <h3 data-bind="$.blocks.3.children.1.title">Sắp hết thử việc
+  <h3 data-bind="$.blocks.4.children.1.title">Sắp hết thử việc
   </h3>
 </div>
 </div>
 <div class="panel-tools">
-  <span class="link" data-bind="$.blocks.3.children.1.link">Xem tất cả 5
+  <span class="link" data-bind="$.blocks.4.children.1.link">Xem tất cả 5
   </span>
 </div>
 </div>
-<ul class="hr-list" data-each="$.blocks.3.children.1.items">
+<ul class="hr-list" data-each="$.blocks.4.children.1.items">
   <li data-item="">
     <a class="hr-list-row" href="hr-profile.html">
       <span class="pj-av has-photo" data-hue="amber" role="img" aria-label="Phạm Quốc Bảo" title="Phạm Quốc Bảo" data-hue-from="hue">
@@ -2020,9 +2035,10 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Nhân Hòa","blocks":[{"block":"stats","variant":"tile","items":[{"label":"Tổng nhân sự","value":"248","badge":"+12 so với quý trước","icon":"Users","hue":"green"},{"label":"Nhân viên mới","value":"12","badge":"Tháng 11 · 5 thử việc","icon":"UserPlus","hue":"blue"},{"label":"Tỷ lệ nghỉ việc","value":"1,8%","badge":"-0,4 điểm","icon":"TrendingDown","hue":"amber"},{"label":"Vị trí đang tuyển","value":"9","badge":"23 hồ sơ mới","icon":"Briefcase","hue":"violet"}]},{"block":"row","widths":"2:1","children":[{"block":"chart","title":"Nhân sự theo phòng ban","description":"Tổng 248 người tại 3 văn phòng","icon":"Building","hue":"green","range":"Tháng 11","kind":"bar","series":[{"key":"nhansu","label":"Nhân sự","hue":"green"}],"data":[{"phong":"Kỹ thuật","nhansu":86},{"phong":"Kinh doanh","nhansu":58},{"phong":"Vận hành","nhansu":42},{"phong":"Marketing","nhansu":24},{"phong":"Tài chính","nhansu":18},{"phong":"Nhân sự","nhansu":12},{"phong":"Sản phẩm","nhansu":8}]},{"block":"hr-people","variant":"list","title":"Sinh nhật và kỷ niệm","link":"Xem lịch","icon":"Cake","items":[{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","role":"Chuyên viên Nhân sự","dept":"Nhân sự","statusTone":"accent","note":"Sinh nhật · 28/11","noteIcon":"Cake","href":"hr-profile"},{"name":"Lê Thu Trang","initials":"TT","hue":"green","role":"Trưởng nhóm Kinh doanh","dept":"Kinh doanh","statusTone":"success","note":"7 năm · 02/12","noteIcon":"Award","href":"hr-profile"},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","role":"Thiết kế sản phẩm","dept":"Sản phẩm","statusTone":"accent","note":"Sinh nhật · 30/11","noteIcon":"Cake","href":"hr-profile"},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","role":"Kế toán tổng hợp","dept":"Tài chính","statusTone":"success","note":"8 năm · 11/12","noteIcon":"Award","href":"hr-profile"},{"name":"Ngô Đức Long","initials":"ĐL","hue":"green","role":"Nhân viên Kinh doanh","dept":"Kinh doanh","statusTone":"accent","note":"Sinh nhật · 05/12","noteIcon":"Cake","href":"hr-profile"}]}]},{"block":"row","widths":"2:1","children":[{"block":"hr-approvals","title":"Chờ bạn phê duyệt","description":"3 yêu cầu · cũ nhất 2 ngày","icon":"ClipboardCheck","range":"Hôm nay","approve":"Duyệt","reject":"Từ chối","items":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","type":"Nghỉ phép năm","typeHue":"blue","range":"01/12 – 03/12","days":"3 ngày","reason":"Về quê dự đám cưới em gái.","sent":"Gửi 2 ngày trước","state":"pending","href":"hr-leave"},{"name":"Lê Thu Trang","initials":"TT","hue":"green","type":"Làm thêm giờ","typeHue":"amber","range":"28/11","days":"4 giờ","reason":"Chốt báo giá cho khách hàng lớn.","sent":"Gửi hôm qua","state":"pending","href":"hr-leave"},{"name":"Phạm Quốc Bảo","initials":"QB","hue":"amber","type":"Xin đi muộn","typeHue":"violet","range":"30/11","days":"1 giờ","sent":"Gửi 2 giờ trước","state":"pending","href":"hr-leave"}]},{"block":"pj-split","title":"Loại hợp đồng","description":"Tháng 11 · toàn công ty","icon":"FileText","total":"248 người","segments":[{"label":"Không thời hạn","value":154,"display":"154 · 62%","hue":"green"},{"label":"Có thời hạn","value":69,"display":"69 · 28%","hue":"blue"},{"label":"Thử việc","value":17,"display":"17 · 7%","hue":"amber"},{"label":"Cộng tác viên","value":8,"display":"8 · 3%","hue":"violet"}]}]},{"block":"row","widths":"2:1","children":[{"block":"hr-calendar","title":"Ai vắng mặt","description":"Phòng Kỹ thuật và Kinh doanh · 2 tuần tới","icon":"CalendarDays","range":"2 tuần","days":[{"label":"T2","date":"23"},{"label":"T3","date":"24"},{"label":"T4","date":"25"},{"label":"T5","date":"26"},{"label":"T6","date":"27"},{"label":"T7","date":"28","weekend":true},{"label":"CN","date":"29","weekend":true},{"label":"T2","date":"30"},{"label":"T3","date":"1"},{"label":"T4","date":"2"},{"label":"T5","date":"3"},{"label":"T6","date":"4"},{"label":"T7","date":"5","weekend":true},{"label":"CN","date":"6","weekend":true}],"today":4,"legend":[{"label":"Nghỉ phép","kind":"leave"},{"label":"Nghỉ ốm","kind":"sick"},{"label":"Làm từ xa","kind":"wfh"}],"rows":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","cells":["","","","","","","","","leave","leave","leave","","",""]},{"name":"Lê Thu Trang","initials":"TT","hue":"green","cells":["","","","","","","","","","","","","",""]},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","cells":["sick","sick","sick","","","","","","","","","","",""]},{"name":"Bùi Thanh Tùng","initials":"TT","hue":"blue","cells":["","wfh","wfh","","","","","wfh","wfh","","","","",""]},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","cells":["","","","","","","","","","","","leave","leave","leave"]},{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","cells":["","","","","leave","","","","","","","","",""]}]},{"block":"hr-people","variant":"list","title":"Sắp hết thử việc","link":"Xem tất cả 5","icon":"Hourglass","items":[{"name":"Phạm Quốc Bảo","initials":"QB","hue":"amber","role":"Chuyên viên Marketing","dept":"Marketing","statusTone":"warning","note":"Đánh giá · 01/12","noteIcon":"CalendarClock","href":"hr-profile"},{"name":"Lý Bảo Ngọc","initials":"BN","hue":"violet","role":"Chuyên viên tuyển dụng","dept":"Nhân sự","statusTone":"accent","note":"Đánh giá · 15/12","noteIcon":"CalendarClock","href":"hr-profile"},{"name":"Đỗ Văn Hiếu","initials":"VH","hue":"blue","role":"Kỹ sư kiểm thử","dept":"Kỹ thuật","statusTone":"accent","note":"Đánh giá · 02/01","noteIcon":"CalendarClock","href":"hr-profile"}]}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden" selected>Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial" selected>Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Nhân Hòa","blocks":[{"block":"heading","title":"Tổng quan","description":"Yêu cầu cần duyệt và lịch vắng mặt hôm nay.","effect":{"kind":"team-network"}},{"block":"row","widths":"2:1","children":[{"block":"hr-approvals","title":"Chờ bạn phê duyệt","description":"3 yêu cầu · cũ nhất 2 ngày","icon":"ClipboardCheck","range":"Hôm nay","approve":"Duyệt","reject":"Từ chối","items":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","type":"Nghỉ phép năm","typeHue":"blue","range":"01/12 – 03/12","days":"3 ngày","reason":"Về quê dự đám cưới em gái.","sent":"Gửi 2 ngày trước","state":"pending","href":"hr-leave"},{"name":"Lê Thu Trang","initials":"TT","hue":"green","type":"Làm thêm giờ","typeHue":"amber","range":"28/11","days":"4 giờ","reason":"Chốt báo giá cho khách hàng lớn.","sent":"Gửi hôm qua","state":"pending","href":"hr-leave"},{"name":"Phạm Quốc Bảo","initials":"QB","hue":"amber","type":"Xin đi muộn","typeHue":"violet","range":"30/11","days":"1 giờ","sent":"Gửi 2 giờ trước","state":"pending","href":"hr-leave"}]},{"block":"hr-calendar","title":"Ai vắng mặt","description":"Phòng Kỹ thuật và Kinh doanh · 2 tuần tới","icon":"CalendarDays","range":"2 tuần","days":[{"label":"T2","date":"23"},{"label":"T3","date":"24"},{"label":"T4","date":"25"},{"label":"T5","date":"26"},{"label":"T6","date":"27"},{"label":"T7","date":"28","weekend":true},{"label":"CN","date":"29","weekend":true},{"label":"T2","date":"30"},{"label":"T3","date":"1"},{"label":"T4","date":"2"},{"label":"T5","date":"3"},{"label":"T6","date":"4"},{"label":"T7","date":"5","weekend":true},{"label":"CN","date":"6","weekend":true}],"today":4,"legend":[{"label":"Nghỉ phép","kind":"leave"},{"label":"Nghỉ ốm","kind":"sick"},{"label":"Làm từ xa","kind":"wfh"}],"rows":[{"name":"Trần Minh Khoa","initials":"MK","hue":"blue","cells":["","","","","","","","","leave","leave","leave","","",""]},{"name":"Lê Thu Trang","initials":"TT","hue":"green","cells":["","","","","","","","","","","","","",""]},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","cells":["sick","sick","sick","","","","","","","","","","",""]},{"name":"Bùi Thanh Tùng","initials":"TT","hue":"blue","cells":["","wfh","wfh","","","","","wfh","wfh","","","","",""]},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","cells":["","","","","","","","","","","","leave","leave","leave"]},{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","cells":["","","","","leave","","","","","","","","",""]}]}]},{"block":"stats","variant":"tile","items":[{"label":"Tổng nhân sự","value":"248","badge":"+12 so với quý trước","icon":"Users","hue":"green"},{"label":"Nhân viên mới","value":"12","badge":"Tháng 11 · 5 thử việc","icon":"UserPlus","hue":"blue"},{"label":"Tỷ lệ nghỉ việc","value":"1,8%","badge":"-0,4 điểm","icon":"TrendingDown","hue":"amber"},{"label":"Vị trí đang tuyển","value":"9","badge":"23 hồ sơ mới","icon":"Briefcase","hue":"violet"}]},{"block":"row","widths":"2:1","children":[{"block":"chart","title":"Nhân sự theo phòng ban","description":"Tổng 248 người tại 3 văn phòng","icon":"Building","hue":"green","range":"Tháng 11","kind":"bar","series":[{"key":"nhansu","label":"Nhân sự","hue":"green"}],"data":[{"phong":"Kỹ thuật","nhansu":86},{"phong":"Kinh doanh","nhansu":58},{"phong":"Vận hành","nhansu":42},{"phong":"Marketing","nhansu":24},{"phong":"Tài chính","nhansu":18},{"phong":"Nhân sự","nhansu":12},{"phong":"Sản phẩm","nhansu":8}]},{"block":"pj-split","title":"Loại hợp đồng","description":"Tháng 11 · toàn công ty","icon":"FileText","total":"248 người","segments":[{"label":"Không thời hạn","value":154,"display":"154 · 62%","hue":"green"},{"label":"Có thời hạn","value":69,"display":"69 · 28%","hue":"blue"},{"label":"Thử việc","value":17,"display":"17 · 7%","hue":"amber"},{"label":"Cộng tác viên","value":8,"display":"8 · 3%","hue":"violet"}]}]},{"block":"row","widths":"1:1","children":[{"block":"hr-people","variant":"list","title":"Sinh nhật và kỷ niệm","link":"Xem lịch","icon":"Cake","items":[{"name":"Đặng Gia Hân","initials":"GH","hue":"violet","role":"Chuyên viên Nhân sự","dept":"Nhân sự","statusTone":"accent","note":"Sinh nhật · 28/11","noteIcon":"Cake","href":"hr-profile"},{"name":"Lê Thu Trang","initials":"TT","hue":"green","role":"Trưởng nhóm Kinh doanh","dept":"Kinh doanh","statusTone":"success","note":"7 năm · 02/12","noteIcon":"Award","href":"hr-profile"},{"name":"Hoàng Mai Phương","initials":"MP","hue":"violet","role":"Thiết kế sản phẩm","dept":"Sản phẩm","statusTone":"accent","note":"Sinh nhật · 30/11","noteIcon":"Cake","href":"hr-profile"},{"name":"Võ Ngọc Anh","initials":"NA","hue":"red","role":"Kế toán tổng hợp","dept":"Tài chính","statusTone":"success","note":"8 năm · 11/12","noteIcon":"Award","href":"hr-profile"},{"name":"Ngô Đức Long","initials":"ĐL","hue":"green","role":"Nhân viên Kinh doanh","dept":"Kinh doanh","statusTone":"accent","note":"Sinh nhật · 05/12","noteIcon":"Cake","href":"hr-profile"}]},{"block":"hr-people","variant":"list","title":"Sắp hết thử việc","link":"Xem tất cả 5","icon":"Hourglass","items":[{"name":"Phạm Quốc Bảo","initials":"QB","hue":"amber","role":"Chuyên viên Marketing","dept":"Marketing","statusTone":"warning","note":"Đánh giá · 01/12","noteIcon":"CalendarClock","href":"hr-profile"},{"name":"Lý Bảo Ngọc","initials":"BN","hue":"violet","role":"Chuyên viên tuyển dụng","dept":"Nhân sự","statusTone":"accent","note":"Đánh giá · 15/12","noteIcon":"CalendarClock","href":"hr-profile"},{"name":"Đỗ Văn Hiếu","initials":"VH","hue":"blue","role":"Kỹ sư kiểm thử","dept":"Kỹ thuật","statusTone":"accent","note":"Đánh giá · 02/01","noteIcon":"CalendarClock","href":"hr-profile"}]}]}]}</script>
+<details class="kit-toolbar" data-kit="toolbar"><summary>Tùy chọn mẫu</summary><div class="kit-toolbar-controls"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden" selected>Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass">Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial" selected>Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div></details>
 <script src="assets/kit.js"></script>
 
+<script src="assets/fx.js" defer></script>
 </body>
 </html>

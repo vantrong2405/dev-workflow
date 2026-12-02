@@ -1,11 +1,12 @@
 import { ArrowRight, BookOpen, Check, Clock, Flame, Languages, RotateCcw, Sparkles } from 'lucide-react';
+import { FxBackdrop } from './fx.jsx';
 import { Img } from './pic.jsx';
 
 function LingoLink({ href, label, primary = false }) {
   return <a className="li-link" data-primary={primary} href={href + '.html'}>{label}<ArrowRight aria-hidden="true" /></a>;
 }
 
-function Welcome({ eyebrow, title, description, mascot, mascotWave, image, prompt, reply, action, secondary }) {
+function Welcome({ eyebrow, title, description, mascot, mascotWave, image, prompt, reply, action, secondary, effect }) {
   return (
     <section className="li-welcome">
       <div className="li-welcome-copy">
@@ -17,6 +18,7 @@ function Welcome({ eyebrow, title, description, mascot, mascotWave, image, promp
       </div>
       <div className="li-welcome-scene">
         <Img image={image} alt="" className="li-scene-photo" loading="eager" />
+        {effect && <FxBackdrop {...effect} className="li-welcome-fx" />}
         <div className="li-be-portrait">
           <Img image={mascot} alt="Be, bạn dê đồng hành học tiếng Anh" className="li-be-still" loading="eager" />
           {mascotWave && <Img image={mascotWave} alt="" className="li-be-wave" loading="eager" />}

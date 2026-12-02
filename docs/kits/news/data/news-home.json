@@ -49,12 +49,44 @@
       ]
     },
     {
+      "block": "press-dossier",
+      "eyebrow": "Chuyên đề · 4 kỳ",
+      "title": "Sống cùng sông",
+      "description": "Từ bến buýt đường sông ở Sài Gòn đến chợ nổi miền Tây, chuyên đề đi theo những người sống, làm việc và di chuyển trên mặt nước.",
+      "image": "news-photos/cai-rang.webp",
+      "items": [
+        {
+          "label": "Thành phố gần hơn từ lối đi ven sông",
+          "href": "news-river"
+        },
+        {
+          "label": "Buýt đường sông thêm hai bến mới",
+          "href": "news-water-bus"
+        },
+        {
+          "label": "Năm giờ sáng ở chợ nổi Cái Răng",
+          "href": "news-floating-market"
+        },
+        {
+          "label": "Đà Nẵng qua những nhịp cầu",
+          "href": "news-bridges"
+        }
+      ],
+      "effect": {
+        "kind": "folded-edition",
+        "config": {
+          "centered": true
+        }
+      }
+    },
+    {
       "block": "row",
       "widths": "2:1",
       "children": [
         {
           "block": "press-list",
           "title": "Mới cập nhật",
+          "layout": "briefs",
           "items": [
             {
               "title": "Buýt đường sông thêm hai bến mới từ tháng 12",
@@ -62,7 +94,7 @@
               "summary": "Tuyến Bạch Đằng đến Linh Đông mở thêm bến Thanh Đa và Bình An, giá vé giữ nguyên 15.000₫ mỗi lượt.",
               "time": "24/11/2026 · 3 phút đọc",
               "image": "news-photos/water-bus.webp",
-              "href": "news-urban"
+              "href": "news-water-bus"
             },
             {
               "title": "Gánh hàng rong và chuyện giữ vỉa hè",
@@ -93,6 +125,7 @@
         {
           "block": "press-list",
           "title": "Đọc nhiều trong tuần",
+          "layout": "ranking",
           "items": [
             {
               "title": "Thành phố gần hơn từ lối đi ven sông",
@@ -116,32 +149,9 @@
               "summary": "Những ghe hàng cắm cây bẹo từ đêm, người mua đến bằng xuồng trước khi trời sáng.",
               "time": "22/11/2026 · 8 phút đọc",
               "image": "news-photos/cai-rang.webp",
-              "href": "news-culture"
+              "href": "news-floating-market"
             }
           ]
-        }
-      ]
-    },
-    {
-      "block": "split",
-      "image": "news-photos/cai-rang.webp",
-      "images": [
-        "news-photos/water-bus.webp"
-      ],
-      "eyebrow": "Chuyên đề · 4 kỳ",
-      "title": "Sống cùng sông",
-      "text": "Từ bến buýt đường sông ở Sài Gòn đến chợ nổi miền Tây, chuyên đề đi theo những người sống, làm việc và di chuyển trên mặt nước.",
-      "bullets": [
-        "Kỳ 1 · Thành phố gần hơn từ lối đi ven sông",
-        "Kỳ 2 · Buýt đường sông thêm hai bến mới",
-        "Kỳ 3 · Năm giờ sáng ở chợ nổi Cái Răng",
-        "Kỳ 4 · Đà Nẵng qua những nhịp cầu"
-      ],
-      "actions": [
-        {
-          "label": "Đọc kỳ 1",
-          "href": "news-river",
-          "primary": true
         }
       ]
     },
@@ -154,7 +164,7 @@
         "href": "news-culture"
       },
       "columns": 3,
-      "variant": "overlay",
+      "variant": "editorial",
       "items": [
         {
           "image": "news-photos/boat-woman.webp",
@@ -180,6 +190,7 @@
       "block": "testimonials",
       "title": "Góc nhìn",
       "description": "Ý kiến của các cây bút thường xuyên, không nhất thiết là quan điểm của tòa soạn.",
+      "layout": "editorial",
       "items": [
         {
           "quote": "Một vỉa hè tốt không cần rộng hơn, chỉ cần không bị cắt ngang mỗi mười mét bởi một lối xe lên.",

@@ -2,6 +2,7 @@
 import { ArrowLeft, ArrowRight, ArrowUpRight, CircleCheck, icons } from "lucide-react";
 import { FxBackdrop } from "./fx.jsx";
 import { Img } from "./pic.jsx";
+import { ModelViewer } from "./model-viewer.jsx";
 
 const Icon = ({ name }) => {
   const Component = icons[name];
@@ -13,6 +14,21 @@ const Action = ({ action, className = "lst-link" }) => (
     {action.label}
     <ArrowUpRight aria-hidden="true" />
   </a>
+);
+
+const PropertyCover = ({ title, description, image, caption, primary, secondary }) => (
+  <section className="lst-property-cover">
+    <Img image={image} alt="" loading="eager" />
+    <div className="lst-property-intro">
+      <h1>{title}</h1>
+      <p>{description}</p>
+      <div>
+        <Action action={primary} className="lst-button" />
+        {secondary && <Action action={secondary} />}
+      </div>
+    </div>
+    <Action action={caption} className="lst-property-caption" />
+  </section>
 );
 
 const Facts = ({ items }) => (
@@ -58,10 +74,10 @@ const ListingCard = ({ item, style }) => (
   </article>
 );
 
-const Inventory = ({ title, description, lead, style, action, items }) => {
+const Inventory = ({ title, description, lead, featured, style, action, items }) => {
   const Heading = lead ? "h1" : "h2";
   return (
-    <section className="lst-inventory" data-listing={style}>
+    <section className="lst-inventory" data-listing={style} data-featured={featured || undefined}>
       <header className="lst-section-head">
         <div><Heading>{title}</Heading>{description && <p>{description}</p>}</div>
         {action && <Action action={action} />}
@@ -71,7 +87,8 @@ const Inventory = ({ title, description, lead, style, action, items }) => {
   );
 };
 
-const ListingDetail = ({ style, title, subtitle, tag, image, gallery, effect, price, description, facts, primary, back }) => {
+const ListingDetail = ({ style, title, subtitle, tag, image, gallery, effect, viewer, price, description, facts, primary, back }) => {
+  const hasModel = Boolean(effect || viewer);
   const identity = (
     <>
       <span className="lst-tag">{tag}</span>
@@ -83,16 +100,21 @@ const ListingDetail = ({ style, title, subtitle, tag, image, gallery, effect, pr
   return (
     <article className="lst-detail" data-listing={style}>
       <a className="lst-link lst-back" href={`${back.href}.html`}><ArrowLeft aria-hidden="true" />{back.label}</a>
-      <div className="lst-detail-layout" data-model={effect ? true : undefined}>
-        {effect && <header className="lst-model-heading">{identity}</header>}
+      <div className="lst-detail-layout" data-model={hasModel || undefined}>
+        {hasModel && <header className="lst-model-heading">{identity}</header>}
         <div className="lst-gallery">
-          {effect ? (
+          {hasModel ? (
             <div className="lst-model-media">
               <Img image={image} alt={title} loading="eager" />
-              <details open>
-                <summary><span>Xem ảnh</span><span>Xem mô hình 3D</span></summary>
-                <FxBackdrop {...effect} className="lst-model-view" />
-              </details>
+              {viewer ? <>
+                {effect && <FxBackdrop {...effect} className="lst-model-view" />}
+                <ModelViewer viewer={viewer} placement="preview" />
+              </> : (
+                <details open>
+                  <summary><span>Xem ảnh</span><span>Xem mô hình 3D</span></summary>
+                  <FxBackdrop {...effect} className="lst-model-view" />
+                </details>
+              )}
             </div>
           ) : <Img image={image} alt={title} loading="eager" />}
           {gallery && (
@@ -102,7 +124,7 @@ const ListingDetail = ({ style, title, subtitle, tag, image, gallery, effect, pr
           )}
         </div>
         <div className="lst-detail-copy">
-          {!effect && identity}
+          {!hasModel && identity}
           <p className="lst-detail-description">{description}</p>
           <Facts items={facts} />
           <Action action={primary} className="lst-button" />
@@ -165,6 +187,7 @@ const Status = ({ title, description, icon, action }) => (
 );
 
 export const listingRenderers = {
+  "lst-property-cover": PropertyCover,
   "lst-collections": Collections,
   "lst-inventory": Inventory,
   "lst-detail": ListingDetail,

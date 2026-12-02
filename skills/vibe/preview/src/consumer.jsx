@@ -221,13 +221,15 @@ export const FdCourier = ({ name, emoji, image, vehicle, plate, rating, trips, n
 );
 
 /* ================= online courses ================= */
-export const LnHero = ({ eyebrow, title, description, search, searchHref, popularLabel, popular = [], stats = [], emoji, image, tone, floats = [], effect }) => (
-  <section className="ln-hero" data-image={tone} data-effect={effect ? true : undefined}>
+export const LnHero = ({ eyebrow, title, description, search, searchHref, popularLabel, popular = [], stats = [], emoji, image, tone, floats = [], effect, layout }) => (
+  <section className="ln-hero" data-image={tone} data-effect={effect ? true : undefined} data-layout={layout}>
     <div className="ln-hero-text">
       {eyebrow && <em>{eyebrow}</em>}
       <h1>{title}</h1>
       <p>{description}</p>
-      <Link href={searchHref} className="ln-search"><Search aria-hidden="true" /><span>{search}</span><b>Tìm khóa học</b></Link>
+      {layout === 'studio'
+        ? <Link href={searchHref} className="ln-studio-link">{search}<ChevronRight aria-hidden="true" /></Link>
+        : <Link href={searchHref} className="ln-search"><Search aria-hidden="true" /><span>{search}</span><b>Tìm khóa học</b></Link>}
       {popular.length > 0 && <div className="ln-popular">{popularLabel && <small>{popularLabel}</small>}{popular.map(item => <span key={item}>{item}</span>)}</div>}
       {stats.length > 0 && <dl className="ln-hero-stats">{stats.map(s => <div key={s.label}><dd>{s.value}</dd><dt>{s.label}</dt></div>)}</dl>}
     </div>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2>1. Quy trình 1: Xử lý đơn có sự cố (Issue handling)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi quy trình chính một mục. Vẽ hiện trạng đúng như đang diễn ra (kể cả "nhắn Zalo"), rồi vẽ mong muốn bằng ngôn ngữ nghiệp vụ. Tô đỏ điểm đau, xanh bước mới. Mọi nhánh phải đi tới một kết thúc.</p>
+</div>
+<h3>Hiện trạng (As-is)</h3>
+<pre class="mermaid">
+flowchart LR
+  A[Showroom ghi đơn vào Excel] --> B[Kho soạn hàng]
+  B --> C{Phát hiện sự cố?}
+  C -- Không --> D[Danh sách giao in từ Excel]
+  C -- Có --> E[Nhắn Zalo nhóm kho]
+  E --> F[Tô đỏ dòng Excel]
+  F --> D
+  K[Khách gọi showroom đổi địa chỉ / hủy] --> E
+  D --> G[Đối tác vận chuyển nhận hàng]
+  style E fill:#ffe4e6,stroke:#e11d48
+  style F fill:#ffe4e6,stroke:#e11d48
+</pre>
+<p><b>Điểm đau (Pain points):</b> đơn có sự cố vẫn vào danh sách giao; không ai biết đơn bị giữ đến bao giờ; tin nhắn Zalo trôi; showroom không biết kho đã xử lý chưa.</p>
+
+<h3>Mong muốn (To-be)</h3>
+<pre class="mermaid">
+flowchart LR
+  A[Showroom tạo đơn] --> B[Kho soạn hàng]
+  S[Khách gọi showroom đổi thông tin / xin hủy] --> H2[Showroom giữ đơn kèm thông tin mới]
+  B --> C{Phát hiện sự cố?}
+  C -- Không --> D[Danh sách giao]
+  C -- Có --> H[Kho giữ đơn + lý do]
+  H --> I[Đơn rời danh sách giao, người liên quan được báo]
+  H2 --> I
+  I --> J{Xử lý xong?}
+  J -- Có --> K[Bỏ giữ: về bước đang dở]
+  J -- "Chưa, quá hạn" --> L[Báo trưởng kho mỗi ngày, đơn vẫn giữ]
+  L --> M{Trưởng kho quyết}
+  M -- Tiếp tục xử lý --> J
+  M -- Không xử lý được --> N[Hủy đơn, báo showroom]
+  K --> B
+  D --> G[Bàn giao có xác nhận, báo showroom]
+  style H fill:#dcfce7,stroke:#16a34a
+  style H2 fill:#dcfce7,stroke:#16a34a
+  style I fill:#dcfce7,stroke:#16a34a
+  style L fill:#dcfce7,stroke:#16a34a
+</pre>
+
+<h2>2. Quy trình 2: Bàn giao cho vận chuyển (Hand-over)</h2>
+<h3>Hiện trạng (As-is)</h3>
+<p>Cuối buổi, nhân viên in danh sách từ Excel, đối tác ký giấy. Không đối chiếu được đơn nào đã bàn giao thật; tồn kho không được trừ.</p>
+<h3>Mong muốn (To-be)</h3>
+<p>Nhân viên lấy danh sách các đơn sẵn sàng, chất hàng, rồi xác nhận cả lô một lần. Ngay trước khi xác nhận, đơn nào vừa bị giữ hoặc hủy được báo để lấy khỏi xe. Hệ thống ghi giờ, người, đối tác; tự trừ tồn kho; báo showroom.</p>
+
+<h2 data-optional>3. Nguyên nhân gốc (Root cause · 5 Whys)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Hỏi "vì sao" liên tiếp từ triệu chứng đến nguyên nhân sửa được bằng quy trình hoặc hệ thống.</p>
+</div>
+<ol>
+  <li>Vì sao đơn có sự cố vẫn được giao? → Vì đơn vẫn nằm trong danh sách giao.</li>
+  <li>Vì sao vẫn nằm trong danh sách? → Vì danh sách lấy mọi dòng Excel có trạng thái "đã soạn".</li>
+  <li>Vì sao không đổi trạng thái? → Vì Excel không có trạng thái "đang giữ" và ai cũng sửa được.</li>
+  <li>Vì sao không thêm? → Vì không có quy tắc ai được giữ, giữ bao lâu, ai được hủy.</li>
+  <li><b>Nguyên nhân gốc:</b> thiếu trạng thái "đang giữ" có quy tắc rõ, được chặn ở bước bàn giao.</li>
+</ol>
+
+<h2>4. Phân tích khoảng trống (Gap analysis)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi năng lực một dòng, viết bằng ngôn ngữ nghiệp vụ. Không điền mã yêu cầu ở đây: việc năng lực nào được yêu cầu nào lấp nằm ở ma trận truy vết của 11.</p>
+</div>
+<table>
+  <tr><th>Năng lực (Capability)</th><th>Hiện trạng (As-is)</th><th>Mong muốn (To-be)</th></tr>
+  <tr><td>Quản lý đơn</td><td>Excel dùng chung</td><td>Đơn có trạng thái rõ, chuyển theo quy tắc</td></tr>
+  <tr><td>Trả lời khách về đơn</td><td>Gọi hỏi kho</td><td>Showroom tự xem đơn của mình</td></tr>
+  <tr><td>Chặn đơn có sự cố</td><td>Nhắn Zalo</td><td>Giữ đơn, loại khỏi danh sách giao, chặn bàn giao</td></tr>
+  <tr><td>Khách đổi thông tin hoặc xin hủy</td><td>Showroom nhắn Zalo cho kho</td><td>Showroom giữ đơn kèm thông tin mới; kho được báo ngay</td></tr>
+  <tr><td>Không quên đơn giữ</td><td>Không có</td><td>Bỏ giữ về đúng bước; báo trưởng kho hằng ngày khi quá hạn</td></tr>
+  <tr><td>Bàn giao</td><td>Giấy ký tay</td><td>Xác nhận theo lô, ghi giờ và người</td></tr>
+  <tr><td>Tồn kho</td><td>Đếm tay cuối tháng</td><td>Tự trừ khi bàn giao, cộng khi nhập; kiểm kê có đối chiếu</td></tr>
+  <tr><td>Báo cáo</td><td>Chủ chuỗi gọi hỏi</td><td>Email cuối ngày</td></tr>
+  <tr><td>Kiểm soát thao tác</td><td>Ai cũng sửa được Excel</td><td>Tài khoản riêng, phân quyền, có người dự phòng</td></tr>
+</table>
+
+<h2>5. Lịch sử phiên bản &amp; phê duyệt (Revision history &amp; approval)</h2>
+<table class="history">
+  <tr><th>Phiên bản (Version)</th><th>Ngày (Date)</th><th>Thay đổi (Change)</th><th>Người duyệt (Approver)</th><th>Kết quả (Result)</th></tr>
+  <tr><td>1.0</td><td>2026-11-21</td><td>Bản đầu tiên</td><td>SH-01 Chị Lan</td><td><span class="b b-green">Duyệt (Approved)</span></td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

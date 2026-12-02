@@ -98,109 +98,40 @@
         "app": "An Mạch",
         "blocks": [
           {
-            "block": "photo-hero",
-            "image": "clinic-care/consult-1.webp",
-            "eyebrow": "Phòng khám đa khoa An Mạch · 128 Nguyễn Đình Chiểu, Quận 3",
-            "title": "Khám đúng giờ hẹn, bác sĩ có đủ thời gian cho bạn",
-            "description": "Đặt giờ khám với bác sĩ bạn chọn, đến đúng giờ và nhận kết quả xét nghiệm trong ngày.",
-            "actions": [
-              {
-                "label": "Xem đội ngũ bác sĩ",
-                "href": "clinic-team"
-              }
-            ],
-            "fields": [
-              {
-                "label": "Chuyên khoa",
-                "value": "Nội tổng quát"
-              },
-              {
-                "label": "Bác sĩ",
-                "value": "BS. Lê Minh Dung"
-              },
-              {
-                "label": "Ngày khám",
-                "value": "Thứ 2, 07/12/2026"
-              },
-              {
-                "label": "Khung giờ",
-                "value": "08:30"
-              }
-            ],
-            "cta": "Tìm lịch khám",
-            "height": 600,
-            "stats": [
-              {
-                "value": "07:00–20:00",
-                "label": "Thứ 2 đến thứ 7, chủ nhật đến 12:00"
-              },
-              {
-                "value": "Từ 250.000₫",
-                "label": "Phí khám chuyên khoa"
-              },
-              {
-                "value": "2 giờ",
-                "label": "Có kết quả xét nghiệm máu cơ bản"
-              }
-            ]
-          },
-          {
-            "block": "care-specialties",
-            "title": "Khám theo chuyên khoa",
-            "description": "Đặt trước giờ khám với bác sĩ bạn chọn, không phải chờ bốc số.",
-            "action": {
-              "label": "Xem đội ngũ",
+            "block": "cx-front-desk",
+            "image": "clinic-care/consult-4.webp",
+            "title": "Đặt giờ khám tại An Mạch",
+            "description": "Chọn bác sĩ và khung giờ trước khi đến. Xem phí khám và địa chỉ ngay trong lịch hẹn.",
+            "primary": {
+              "label": "Chọn chuyên khoa",
+              "href": "clinic-specialties"
+            },
+            "secondary": {
+              "label": "Xem đội ngũ bác sĩ",
               "href": "clinic-team"
             },
-            "items": [
+            "bookingTitle": "Chọn chuyên khoa",
+            "appointments": [
               {
-                "title": "Nội tổng quát",
-                "description": "Khám định kỳ, theo dõi huyết áp, tiểu đường và các bệnh mạn tính ở người lớn.",
-                "image": "clinic-place/bp-02.webp",
-                "meta": "250.000₫ · Thứ 2 đến thứ 7",
-                "href": "clinic-general"
+                "label": "Nội tổng quát",
+                "detail": "250.000₫ · Thứ 2 đến thứ 7",
+                "href": "clinic-general",
+                "description": "Khám sức khỏe định kỳ và theo dõi sức khỏe người lớn."
               },
               {
-                "title": "Tim mạch",
-                "description": "Tư vấn sức khỏe tim mạch, đo điện tim, siêu âm tim và theo dõi huyết áp.",
-                "image": "clinic-place/ecg-01.webp",
-                "meta": "350.000₫ · Chiều thứ 3, thứ 5",
-                "href": "clinic-cardiology"
+                "label": "Tim mạch",
+                "detail": "350.000₫ · Chiều thứ 3, thứ 5",
+                "href": "clinic-cardiology",
+                "description": "Tư vấn và theo dõi sức khỏe tim mạch."
               },
               {
-                "title": "Nhi khoa",
-                "description": "Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng.",
-                "image": "clinic-place/pediatric-01.webp",
-                "meta": "250.000₫ · Sáng thứ 3, 5, 7",
-                "href": "clinic-pediatrics"
+                "label": "Nhi khoa",
+                "detail": "250.000₫ · Sáng thứ 3, 5, 7",
+                "href": "clinic-pediatrics",
+                "description": "Khám cho trẻ và trao đổi với phụ huynh."
               }
-            ]
-          },
-          {
-            "block": "photo-cards",
-            "eyebrow": "Một buổi khám",
-            "title": "Từ lúc đến tới lúc về, khoảng 60 phút",
-            "columns": 3,
-            "items": [
-              {
-                "image": "clinic-place/waiting-01.webp",
-                "meta": "Bước 1",
-                "title": "Quét mã check-in tại quầy",
-                "text": "Mã có trong tin nhắn xác nhận. Bạn được gọi vào phòng đúng giờ đã hẹn."
-              },
-              {
-                "image": "clinic-place/bp-01.webp",
-                "meta": "Bước 2",
-                "title": "Khám với bác sĩ đã chọn",
-                "text": "Bác sĩ khám, đo huyết áp, chỉ định xét nghiệm nếu cần và giải thích rõ từng mục."
-              },
-              {
-                "image": "clinic-place/lab-02.webp",
-                "meta": "Bước 3",
-                "title": "Nhận kết quả qua tin nhắn",
-                "text": "Kết quả máu cơ bản có sau khoảng 2 giờ, kèm đơn thuốc và lịch tái khám."
-              }
-            ]
+            ],
+            "bookingDescription": "Xem bác sĩ phụ trách, phí khám và thời gian nhận lịch trước khi đặt."
           },
           {
             "block": "care-team",
@@ -247,7 +178,8 @@
                 "image": "clinic-doc/doc-02.webp",
                 "href": "clinic-general"
               }
-            ]
+            ],
+            "layout": "directory"
           },
           {
             "block": "cx-prices",
@@ -332,28 +264,46 @@
             ]
           },
           {
-            "block": "testimonials",
+            "block": "cx-visit-guide",
+            "title": "Một buổi khám diễn ra thế nào?",
+            "duration": "Khoảng 60 phút tại phòng khám",
+            "image": "clinic-place/waiting-01.webp",
+            "caption": "Khu vực tiếp đón và phòng chờ An Mạch",
+            "items": [
+              {
+                "title": "Quét mã check-in tại quầy",
+                "text": "Mã có trong tin nhắn xác nhận. Bạn được gọi vào phòng đúng giờ đã hẹn."
+              },
+              {
+                "title": "Khám với bác sĩ đã chọn",
+                "text": "Bác sĩ khám, đo huyết áp, chỉ định xét nghiệm nếu cần và giải thích rõ từng mục."
+              },
+              {
+                "title": "Nhận kết quả qua tin nhắn",
+                "text": "Kết quả máu cơ bản có sau khoảng 2 giờ, kèm đơn thuốc và lịch tái khám."
+              }
+            ]
+          },
+          {
+            "block": "cx-patient-stories",
             "title": "Bệnh nhân nói về An Mạch",
             "items": [
               {
                 "quote": "Đặt lịch 8:30, 8:35 đã vào phòng. Bác sĩ Dung giải thích kết quả mỡ máu rất kỹ, còn ghi lại lịch tái khám cho tôi.",
                 "name": "Hoàng Văn Phúc",
                 "role": "Khám nội tổng quát",
-                "image": "face/man-06.webp",
                 "rating": 5
               },
               {
                 "quote": "Bé nhà mình sợ bác sĩ, nhưng bác sĩ Nhi kiên nhẫn chơi với bé trước khi khám. Phòng chờ sạch, không đông.",
                 "name": "Ngô Thảo Vy",
                 "role": "Mẹ bé Bin, 4 tuổi",
-                "image": "face/woman-03.webp",
                 "rating": 5
               },
               {
                 "quote": "Làm gói tầm soát tim mạch buổi sáng, trưa đã có kết quả qua tin nhắn. Giá đúng như bảng niêm yết.",
                 "name": "Trương Thị Lan",
                 "role": "Gói tầm soát tim mạch",
-                "image": "face/teacher-02.webp",
                 "rating": 4
               }
             ]
@@ -378,24 +328,6 @@
               {
                 "q": "Trẻ nhỏ cần mang theo gì?",
                 "a": "Sổ tiêm chủng, kết quả khám cũ nếu có và một món đồ chơi quen thuộc để bé bớt lo."
-              }
-            ]
-          },
-          {
-            "block": "cta-band",
-            "image": "clinic-place/bp-02.webp",
-            "eyebrow": "Đặt lịch trong 1 phút",
-            "title": "Chọn bác sĩ, chọn giờ, đến đúng hẹn",
-            "text": "Lịch tuần này còn chỗ ở cả ba chuyên khoa. Tin nhắn xác nhận gửi ngay sau khi đặt.",
-            "actions": [
-              {
-                "label": "Tìm lịch khám",
-                "href": "clinic-specialties",
-                "primary": true
-              },
-              {
-                "label": "Xem đội ngũ",
-                "href": "clinic-team"
               }
             ]
           }
@@ -624,7 +556,8 @@
                 "image": "clinic-doc/doc-02.webp",
                 "href": "clinic-general"
               }
-            ]
+            ],
+            "layout": "directory"
           },
           {
             "block": "split",

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2>1. Danh sách màn hình (Screen inventory)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Nơi duy nhất định nghĩa mã W-. Mỗi FR cần giao diện phải có ít nhất một màn ở đây. Độ chi tiết: phác thảo (low-fidelity) — bố cục, nội dung, trạng thái; chưa có màu sắc thương hiệu.</p>
+</div>
+<table>
+  <tr><th>Mã (ID)</th><th>Màn (Screen)</th><th>Thiết bị (Device)</th><th>Vai trò dùng (Roles)</th><th>FR</th><th>Phác thảo (Sketch)</th></tr>
+  <tr><td><span class="id">W-01</span></td><td>Đăng nhập (Sign-in)</td><td>Điện thoại, máy tính</td><td>Tất cả</td><td>FR-17</td><td><span class="b b-gray">Chưa vẽ (To do)</span></td></tr>
+  <tr><td><span class="id">W-02</span></td><td>Danh sách đơn (Order list)</td><td>Điện thoại (kho), máy tính (showroom)</td><td>Tất cả</td><td>FR-02, FR-07</td><td><span class="b b-gray">Chưa vẽ (To do)</span></td></tr>
+  <tr><td><span class="id">W-03</span></td><td>Chi tiết đơn (Order detail)</td><td>Điện thoại, máy tính</td><td>Tất cả</td><td>FR-03, FR-04, FR-05, FR-06, FR-09, FR-16</td><td><span class="b b-green">Đã vẽ (Done)</span></td></tr>
+  <tr><td><span class="id">W-04</span></td><td>Chọn lý do giữ (Hold reason)</td><td>Điện thoại, máy tính</td><td>Tất cả</td><td>FR-06</td><td><span class="b b-green">Đã vẽ (Done)</span></td></tr>
+  <tr><td><span class="id">W-05</span></td><td>Bàn giao theo lô (Batch hand-over)</td><td>Điện thoại</td><td>Kho</td><td>FR-08, FR-11</td><td><span class="b b-gray">Chưa vẽ (To do)</span></td></tr>
+  <tr><td><span class="id">W-06</span></td><td>Tạo đơn (Create order)</td><td>Máy tính</td><td>Showroom</td><td>FR-01</td><td><span class="b b-green">Đã vẽ (Done)</span></td></tr>
+  <tr><td><span class="id">W-07</span></td><td>Xác nhận hủy đơn (Cancel order)</td><td>Điện thoại, máy tính</td><td>Vai trò trưởng kho</td><td>FR-16</td><td><span class="b b-gray">Chưa vẽ (To do)</span></td></tr>
+  <tr><td><span class="id">W-08</span></td><td>Nhập kho (Goods receipt)</td><td>Điện thoại</td><td>Kho</td><td>FR-13</td><td><span class="b b-gray">Chưa vẽ (To do)</span></td></tr>
+  <tr><td><span class="id">W-09</span></td><td>Thông báo (Notifications)</td><td>Điện thoại, máy tính</td><td>Tất cả</td><td>FR-19</td><td><span class="b b-gray">Chưa vẽ (To do)</span></td></tr>
+</table>
+
+<h2>2. Luồng màn hình (Screen flow)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi ô là một màn, mũi tên ghi hành động. Màn nào không có mũi tên vào hoặc ra là màn bị kẹt.</p>
+</div>
+<pre class="mermaid">
+flowchart LR
+  W01["W-01 Đăng nhập"] --> W02["W-02 Danh sách đơn"]
+  W02 -->|chọn đơn| W03["W-03 Chi tiết đơn"]
+  W03 -->|quay lại| W02
+  W02 -->|Tạo đơn · showroom| W06["W-06 Tạo đơn"]
+  W06 -->|lưu| W03
+  W06 -->|hủy bỏ| W02
+  W03 -->|Giữ đơn| W04["W-04 Chọn lý do giữ"]
+  W04 -->|Xác nhận / đóng| W03
+  W03 -->|Hủy đơn · trưởng kho| W07["W-07 Xác nhận hủy"]
+  W07 -->|Xác nhận / đóng| W03
+  W02 -->|Bàn giao · kho| W05["W-05 Bàn giao theo lô"]
+  W05 -->|xong| W02
+  W02 -->|Nhập kho · kho| W08["W-08 Nhập kho"]
+  W08 -->|xong| W02
+  W02 -->|chuông| W09["W-09 Thông báo"]
+  W09 -->|bấm thông báo| W03
+  EM(["Email cảnh báo"]) -->|liên kết| W03
+</pre>
+
+<h2>3. W-03 Chi tiết đơn (Order detail · mobile)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi màn: hình phác thảo có đánh số, bảng giải thích từng số, bảng trạng thái màn. Nút chỉ hiện khi vai trò được phép theo ma trận quyền ở 06. Có thể thay phác thảo HTML bằng ảnh <code>&lt;img src="wireframes/W-03.png"&gt;</code>.</p>
+</div>
+<div class="grid md:grid-cols-[19.5rem_1fr] gap-6 mb-6 items-start">
+  <div class="mx-auto w-72 rounded-[2rem] ring-8 ring-stone-800 bg-white overflow-hidden text-[13px]" role="img" aria-label="Phác thảo màn W-03 Chi tiết đơn">
+    <div class="h-6 bg-stone-800"></div>
+    <div class="p-4 space-y-3">
+      <div class="flex items-center gap-2"><span class="text-stone-500">←</span><b>DH-1024</b><span class="ml-auto b b-blue">Đang soạn</span><span class="w-5 h-5 rounded-full bg-orange-600 text-white text-[10px] grid place-items-center">1</span></div>
+      <div class="rounded-lg bg-stone-100 p-3 space-y-1"><div class="flex"><span class="text-stone-600">Khách</span><span class="ml-auto">Nguyễn Văn A</span></div><div class="flex"><span class="text-stone-600">Địa chỉ</span><span class="ml-auto">12 Lê Lợi, Q1</span></div><div class="flex items-center"><span class="text-stone-600">Showroom</span><span class="ml-auto">Quận 7</span></div><div class="text-right text-orange-700 text-xs">Sửa thông tin giao <span class="inline-grid w-4 h-4 rounded-full bg-orange-600 text-white text-[9px] place-items-center">2</span></div></div>
+      <div class="rounded-lg ring-1 ring-stone-200 divide-y divide-stone-200"><div class="p-2 flex"><span>Tủ áo 3 cánh</span><span class="ml-auto">×1</span></div><div class="p-2 flex"><span>Bộ bản lề</span><span class="ml-auto">×6</span></div></div>
+      <div class="pt-2 flex items-center gap-2"><div class="flex-1 rounded-lg bg-orange-600 text-white text-center py-2.5 font-semibold">Soạn xong</div><span class="w-5 h-5 rounded-full bg-orange-600 text-white text-[10px] grid place-items-center">3</span></div>
+      <div class="flex items-center gap-2"><div class="flex-1 rounded-lg ring-1 ring-amber-600 text-amber-800 text-center py-2.5 font-semibold">Giữ đơn</div><span class="w-5 h-5 rounded-full bg-orange-600 text-white text-[10px] grid place-items-center">4</span></div>
+      <div class="flex items-center gap-2 text-xs"><span class="text-stone-600 underline">Lịch sử đơn</span><span class="ml-auto text-rose-700 underline">Hủy đơn</span><span class="w-5 h-5 rounded-full bg-orange-600 text-white text-[10px] grid place-items-center">5</span></div>
+    </div>
+  </div>
+  <div>
+    <table>
+      <tr><th>#</th><th>Thành phần (Element)</th><th>Ghi chú (Notes)</th></tr>
+      <tr><td>1</td><td>Mã đơn + nhãn trạng thái</td><td>Màu nhãn theo trạng thái, giống W-02</td></tr>
+      <tr><td>2</td><td>Sửa thông tin giao</td><td>Kho, khi đơn chưa bàn giao (FR-05)</td></tr>
+      <tr><td>3</td><td>Nút chính theo trạng thái</td><td>"Bắt đầu soạn" khi Mới, "Soạn xong" khi Đang soạn (FR-04); ẩn với showroom</td></tr>
+      <tr><td>4</td><td>Giữ đơn / Bỏ giữ</td><td>"Giữ đơn" là chạm thứ 1 của NFR-02. Khi đơn đang giữ đổi thành "Bỏ giữ" (FR-09), ẩn với showroom</td></tr>
+      <tr><td>5</td><td>Lịch sử đơn · Hủy đơn</td><td>Lịch sử ai làm gì (FR-03). "Hủy đơn" chỉ hiện với vai trò trưởng kho (FR-16)</td></tr>
+    </table>
+    <h3>Trạng thái màn (Screen states)</h3>
+    <table>
+      <tr><th>Trạng thái (State)</th><th>Khi nào (When)</th><th>Hiển thị gì (Shows)</th></tr>
+      <tr><td>Đang tải (Loading)</td><td>Mở màn</td><td>Khung xám thay cho nội dung</td></tr>
+      <tr><td>Đang giữ (On hold)</td><td>Đơn bị giữ</td><td>Dải vàng: lý do, người giữ, tổng thời gian đã giữ; nhãn đỏ "Quá hạn" khi quá hạn giữ</td></tr>
+      <tr><td>Có thông tin mới (Proposal)</td><td>Showroom giữ kèm thông tin giao mới</td><td>Trong dải vàng: thông tin cũ và mới cạnh nhau, nút "Áp dụng" và "Không áp dụng"</td></tr>
+      <tr><td>Lỗi (Error)</td><td>Mất mạng</td><td>"Không tải được đơn. Thử lại" + nút thử lại</td></tr>
+    </table>
+  </div>
+</div>
+
+<h2>4. W-04 Chọn lý do giữ (Hold reason · mobile)</h2>
+<div class="grid md:grid-cols-[19.5rem_1fr] gap-6 mb-6 items-start">
+  <div class="mx-auto w-72 rounded-[2rem] ring-8 ring-stone-800 bg-stone-500 overflow-hidden text-[13px]" role="img" aria-label="Phác thảo màn W-04 Chọn lý do giữ">
+    <div class="h-6 bg-stone-800"></div>
+    <div class="h-16"></div>
+    <div class="bg-white rounded-t-2xl p-4 space-y-2">
+      <b class="block mb-1">Lý do giữ đơn DH-1024</b>
+      <div class="rounded-lg ring-1 ring-stone-200 p-2.5">○ Sai sản phẩm</div>
+      <div class="rounded-lg ring-1 ring-stone-200 p-2.5">○ Thiếu phụ kiện</div>
+      <div class="rounded-lg ring-2 ring-amber-600 bg-amber-50 p-2.5">● Khách đổi thông tin</div>
+      <div class="rounded-lg bg-amber-50 p-2.5 space-y-1.5"><div class="rounded ring-1 ring-stone-300 bg-white p-1.5 text-stone-500">Số điện thoại mới</div><div class="rounded ring-1 ring-stone-300 bg-white p-1.5 text-stone-500">Địa chỉ mới</div></div>
+      <div class="rounded-lg ring-1 ring-stone-200 p-2.5">○ Khách yêu cầu hủy</div>
+      <div class="rounded-lg ring-1 ring-stone-200 p-2.5 text-stone-500">Ghi chú (không bắt buộc)</div>
+      <div class="rounded-lg bg-amber-600 text-white text-center py-2.5 font-semibold">Xác nhận</div>
+    </div>
+  </div>
+  <div>
+    <table>
+      <tr><th>Thành phần (Element)</th><th>Ghi chú (Notes)</th></tr>
+      <tr><td>Bảng trượt từ dưới lên (bottom sheet)</td><td>Ngón cái gần nút xác nhận; trên máy tính hiện dạng hộp thoại</td></tr>
+      <tr><td>Danh sách lý do</td><td>Theo BRL-05; showroom chỉ thấy lý do theo BRL-06. Chọn là chạm thứ 2 của NFR-02</td></tr>
+      <tr><td>Ô thông tin mới</td><td>Chỉ hiện khi chọn "Khách đổi thông tin"; bắt buộc theo BRL-08</td></tr>
+      <tr><td>Nút Xác nhận</td><td>Chạm thứ 3 của NFR-02. Thiếu lý do hoặc thông tin → báo trường còn thiếu</td></tr>
+    </table>
+  </div>
+</div>
+
+<h2>5. W-06 Tạo đơn (Create order · desktop)</h2>
+<div class="grid lg:grid-cols-[1fr_18rem] gap-6 mb-6 items-start">
+  <div class="rounded-xl ring-1 ring-stone-300 bg-white overflow-hidden text-[13px]" role="img" aria-label="Phác thảo màn W-06 Tạo đơn trên máy tính">
+    <div class="h-8 bg-stone-200 flex items-center gap-1.5 px-3"><span class="w-2.5 h-2.5 rounded-full bg-stone-400"></span><span class="w-2.5 h-2.5 rounded-full bg-stone-400"></span><span class="w-2.5 h-2.5 rounded-full bg-stone-400"></span></div>
+    <div class="p-5 grid sm:grid-cols-2 gap-4">
+      <div class="space-y-2">
+        <b class="block">Khách hàng <span class="inline-grid w-5 h-5 rounded-full bg-orange-600 text-white text-[10px] place-items-center">1</span></b>
+        <div class="rounded ring-1 ring-stone-300 p-2 text-stone-500">Tên khách</div>
+        <div class="rounded ring-1 ring-stone-300 p-2 text-stone-500">Số điện thoại</div>
+        <div class="rounded ring-1 ring-stone-300 p-2 text-stone-500 h-14">Địa chỉ giao</div>
+      </div>
+      <div class="space-y-2">
+        <b class="block">Sản phẩm <span class="inline-grid w-5 h-5 rounded-full bg-orange-600 text-white text-[10px] place-items-center">2</span></b>
+        <div class="rounded ring-1 ring-stone-300 divide-y divide-stone-200"><div class="p-2 flex"><span>Tủ áo 3 cánh</span><span class="ml-auto">1</span></div><div class="p-2 flex text-stone-500"><span>+ Thêm sản phẩm</span></div></div>
+        <label class="flex items-center gap-2 pt-1"><span class="w-4 h-4 rounded ring-1 ring-stone-400"></span>Khách đã thanh toán / đặt cọc <span class="inline-grid w-5 h-5 rounded-full bg-orange-600 text-white text-[10px] place-items-center">3</span></label>
+        <div class="pt-3 flex justify-end gap-2"><span class="rounded ring-1 ring-stone-300 px-4 py-2">Hủy bỏ</span><span class="rounded bg-orange-600 text-white px-4 py-2 font-semibold">Lưu đơn</span></div>
+      </div>
+    </div>
+  </div>
+  <table>
+    <tr><th>#</th><th>Ghi chú (Notes)</th></tr>
+    <tr><td>1</td><td>Trường bắt buộc theo ORDER ở 09</td></tr>
+    <tr><td>2</td><td>Ít nhất 1 sản phẩm, số lượng ≥ 1</td></tr>
+    <tr><td>3</td><td>Phải đánh dấu mới lưu được (BRL-09). Lưu → mở W-03 của đơn mới</td></tr>
+  </table>
+</div>
+
+<h2>6. Quy tắc thiết kế áp dụng (Design rules applied)</h2>
+<table>
+  <tr><th>Quy tắc (Rule)</th><th>Áp dụng ở (Where)</th></tr>
+  <tr><td>Màn của kho thiết kế cho điện thoại trước</td><td>W-02, W-03, W-04, W-05, W-08</td></tr>
+  <tr><td>Mỗi màn một hành động chính, nút nổi bật nhất</td><td>Tất cả</td></tr>
+  <tr><td>Thông báo lỗi nói rõ cần làm gì tiếp</td><td>W-01, W-04, W-06</td></tr>
+  <tr><td>Màu trạng thái đơn thống nhất mọi màn</td><td>W-02, W-03</td></tr>
+  <tr><td>Nút chỉ hiện khi vai trò được phép</td><td>W-03, W-07</td></tr>
+  <tr><td>Biểu tượng chuông có số thông báo chưa đọc trên mọi màn</td><td>Tất cả trừ W-01</td></tr>
+</table>
+
+<h2>7. Lịch sử phiên bản &amp; phê duyệt (Revision history &amp; approval)</h2>
+<table class="history">
+  <tr><th>Phiên bản (Version)</th><th>Ngày (Date)</th><th>Thay đổi (Change)</th><th>Người duyệt (Approver)</th><th>Kết quả (Result)</th></tr>
+  <tr><td>0.3</td><td>2026-11-30</td><td>Danh sách 9 màn; phác thảo W-03, W-04, W-06</td><td>—</td><td><span class="b b-gray">Nháp (Draft)</span></td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

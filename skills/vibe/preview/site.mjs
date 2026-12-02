@@ -25,7 +25,7 @@ export const siteBlocks = [
     block: z.literal('photo-cards'),
     eyebrow: text.optional(), title: text.optional(), description: text.optional(), link: z.strictObject({ label: text, href }).optional(),
     columns: z.union([z.literal(2), z.literal(3), z.literal(4)]).optional(),
-    variant: z.enum(['card', 'overlay', 'tall']).optional(),
+    variant: z.enum(['card', 'overlay', 'tall', 'editorial', 'index']).optional(),
     items: z.array(z.strictObject({ image: text, title: text, text: text.optional(), meta: text.optional(), tag: text.optional(), href })).min(2).max(8),
   }),
   z.strictObject({
@@ -39,6 +39,7 @@ export const siteBlocks = [
   z.strictObject({
     block: z.literal('testimonials'),
     title: text.optional(), description: text.optional(),
+    layout: z.enum(['editorial']).optional(),
     items: z.array(z.strictObject({ quote: text, name: text, role: text.optional(), image: text.optional(), rating: z.number().min(0).max(5).optional() })).min(2).max(6),
   }),
   z.strictObject({ block: z.literal('logo-strip'), title: text.optional(), items: z.array(text).min(3).max(10) }),

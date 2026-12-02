@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hộp thư · Hỗ Trợ Nhanh</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -263,7 +264,7 @@
 </div>
 </header>
 <div class="workspace-main">
-  <h1 class="crumb-title">
+  <h1 class="crumb-title" data-dup="yes">
     <nav aria-label="breadcrumb" data-slot="breadcrumb">
       <ol data-slot="breadcrumb-list" class="flex flex-wrap items-center gap-1.5 text-sm break-words text-muted-foreground sm:gap-2.5">
         <li data-slot="breadcrumb-item" class="inline-flex items-center gap-1.5">
@@ -275,32 +276,46 @@
   </h1>
   <div class="page-blocks">
     <div data-block="blocks.0" style="display: contents;">
+      <header class="screen-heading" data-effect="true">
+        <div>
+          <h1 data-bind="$.blocks.0.title">Hộp thư
+          </h1>
+          <p data-bind="$.blocks.0.description">Xem yêu cầu quá hạn và tiếp tục các cuộc trao đổi.
+          </p>
+        </div>
+        <div data-fx="ticket-envelope" data-fx-config="{}" class="fx-backdrop heading-fx" aria-hidden="true">
+          <div class="fx-host">
+          </div>
+        </div>
+      </header>
+    </div>
+    <div data-block="blocks.1" style="display: contents;">
       <div class="block-row" style="--tracks: minmax(0, 1fr) minmax(0, 2fr);">
-        <div data-block="blocks.0.children.0" style="display: contents;">
+        <div data-block="blocks.1.children.0" style="display: contents;">
           <section data-slot="card" class="wk-panel hd-list">
             <div class="wk-tabs px-4">
               <span data-on="true">
-                <span data-bind="$.blocks.0.children.0.tabs.0.label">Tất cả
+                <span data-bind="$.blocks.1.children.0.tabs.0.label">Tất cả
                 </span>
-                <em data-bind="$.blocks.0.children.0.tabs.0.count">128
+                <em data-bind="$.blocks.1.children.0.tabs.0.count">128
                 </em>
               </span>
               <span data-on="false">
-                <span data-bind="$.blocks.0.children.0.tabs.1.label">Của tôi
+                <span data-bind="$.blocks.1.children.0.tabs.1.label">Của tôi
                 </span>
-                <em data-bind="$.blocks.0.children.0.tabs.1.count">14
+                <em data-bind="$.blocks.1.children.0.tabs.1.count">14
                 </em>
               </span>
               <span data-on="false">
-                <span data-bind="$.blocks.0.children.0.tabs.2.label">Chưa gán
+                <span data-bind="$.blocks.1.children.0.tabs.2.label">Chưa gán
                 </span>
-                <em data-bind="$.blocks.0.children.0.tabs.2.count">9
+                <em data-bind="$.blocks.1.children.0.tabs.2.count">9
                 </em>
               </span>
               <span data-on="false">
-                <span data-bind="$.blocks.0.children.0.tabs.3.label">Quá hạn
+                <span data-bind="$.blocks.1.children.0.tabs.3.label">Quá hạn
                 </span>
-                <em data-bind="$.blocks.0.children.0.tabs.3.count">6
+                <em data-bind="$.blocks.1.children.0.tabs.3.count">6
                 </em>
               </span>
             </div>
@@ -312,7 +327,7 @@
                 <circle cx="11" cy="11" r="8">
               </circle>
             </svg>
-            <span data-bind="$.blocks.0.children.0.search">Tìm trong hộp thư
+            <span data-bind="$.blocks.1.children.0.search">Tìm trong hộp thư
             </span>
           </div>
         </div>
@@ -328,37 +343,37 @@
             </svg>
           </span>
           <span class="hd-main">
-            <b data-bind="$.blocks.0.children.0.rows.0.subject">Không đăng nhập được sau khi đổi số điện thoại
+            <b data-bind="$.blocks.1.children.0.rows.0.subject">Không đăng nhập được sau khi đổi số điện thoại
             </b>
             <small>
-              <span data-bind="$.blocks.0.children.0.rows.0.id">#HT-2041
+              <span data-bind="$.blocks.1.children.0.rows.0.id">#HT-2041
               </span> ·
-              <span data-bind="$.blocks.0.children.0.rows.0.who">Đỗ Mai Anh · Thiên Long Phát
+              <span data-bind="$.blocks.1.children.0.rows.0.who">Đỗ Mai Anh · Thiên Long Phát
               </span>
             </small>
           </span>
           <span class="hd-prio" data-level="urgent">
             <i>
             </i>
-            <span data-bind="$.blocks.0.children.0.rows.0.priority">Khẩn
+            <span data-bind="$.blocks.1.children.0.rows.0.priority">Khẩn
             </span>
           </span>
-          <span class="wk-chip" data-tone="warning" data-bind="$.blocks.0.children.0.rows.0.status">Đang xử lý
+          <span class="wk-chip" data-tone="warning" data-bind="$.blocks.1.children.0.rows.0.status">Đang xử lý
           </span>
           <span class="hd-sla-meter" data-state="warn">
             <i style="--p: 88;">
             </i>
-            <em data-bind="$.blocks.0.children.0.rows.0.sla.label">còn 12 phút
+            <em data-bind="$.blocks.1.children.0.rows.0.sla.label">còn 12 phút
             </em>
           </span>
           <span class="wk-owner">
             <span class="wk-av has-photo" data-size="xs" data-c="3" data-i="TK" title="Trần Gia Khánh" role="img" aria-label="Trần Gia Khánh">
-              <img class="pic-img " data-photo="face/man-09.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-09.webp">
+              <img class="pic-img " data-photo="face/man-09.webp" alt="" loading="eager" fetchpriority="high" decoding="async" src="assets/photos/face/man-09.webp">
             </span>
             <span>Khánh
             </span>
           </span>
-          <time data-bind="$.blocks.0.children.0.rows.0.time">09:14
+          <time data-bind="$.blocks.1.children.0.rows.0.time">09:14
           </time>
         </a>
       </li>
@@ -371,27 +386,27 @@
           </svg>
         </span>
         <span class="hd-main">
-          <b data-bind="$.blocks.0.children.0.rows.1.subject">Hóa đơn tháng 11 bị tính hai lần
+          <b data-bind="$.blocks.1.children.0.rows.1.subject">Hóa đơn tháng 11 bị tính hai lần
           </b>
           <small>
-            <span data-bind="$.blocks.0.children.0.rows.1.id">#HT-2040
+            <span data-bind="$.blocks.1.children.0.rows.1.id">#HT-2040
             </span> ·
-            <span data-bind="$.blocks.0.children.0.rows.1.who">Vũ Hoài Nam · Gốm Việt
+            <span data-bind="$.blocks.1.children.0.rows.1.who">Vũ Hoài Nam · Gốm Việt
             </span>
           </small>
         </span>
         <span class="hd-prio" data-level="high">
           <i>
           </i>
-          <span data-bind="$.blocks.0.children.0.rows.1.priority">Cao
+          <span data-bind="$.blocks.1.children.0.rows.1.priority">Cao
           </span>
         </span>
-        <span class="wk-chip" data-tone="accent" data-bind="$.blocks.0.children.0.rows.1.status">Mới
+        <span class="wk-chip" data-tone="accent" data-bind="$.blocks.1.children.0.rows.1.status">Mới
         </span>
         <span class="hd-sla-meter" data-state="late">
           <i style="--p: 100;">
           </i>
-          <em data-bind="$.blocks.0.children.0.rows.1.sla.label">quá hạn 25 phút
+          <em data-bind="$.blocks.1.children.0.rows.1.sla.label">quá hạn 25 phút
           </em>
         </span>
         <span class="wk-owner">
@@ -401,7 +416,7 @@
           <span>Trang
           </span>
         </span>
-        <time data-bind="$.blocks.0.children.0.rows.1.time">08:52
+        <time data-bind="$.blocks.1.children.0.rows.1.time">08:52
         </time>
       </div>
     </li>
@@ -414,27 +429,27 @@
         </svg>
       </span>
       <span class="hd-main">
-        <b data-bind="$.blocks.0.children.0.rows.2.subject">Xuất báo cáo Excel bị lỗi font tiếng Việt
+        <b data-bind="$.blocks.1.children.0.rows.2.subject">Xuất báo cáo Excel bị lỗi font tiếng Việt
         </b>
         <small>
-          <span data-bind="$.blocks.0.children.0.rows.2.id">#HT-2039
+          <span data-bind="$.blocks.1.children.0.rows.2.id">#HT-2039
           </span> ·
-          <span data-bind="$.blocks.0.children.0.rows.2.who">Ngô Bảo Châu · Nội thất An Cư
+          <span data-bind="$.blocks.1.children.0.rows.2.who">Ngô Bảo Châu · Nội thất An Cư
           </span>
         </small>
       </span>
       <span class="hd-prio" data-level="normal">
         <i>
         </i>
-        <span data-bind="$.blocks.0.children.0.rows.2.priority">Trung bình
+        <span data-bind="$.blocks.1.children.0.rows.2.priority">Trung bình
         </span>
       </span>
-      <span class="wk-chip" data-tone="warning" data-bind="$.blocks.0.children.0.rows.2.status">Đang xử lý
+      <span class="wk-chip" data-tone="warning" data-bind="$.blocks.1.children.0.rows.2.status">Đang xử lý
       </span>
       <span class="hd-sla-meter" data-state="ok">
         <i style="--p: 35;">
         </i>
-        <em data-bind="$.blocks.0.children.0.rows.2.sla.label">còn 3 giờ 20 phút
+        <em data-bind="$.blocks.1.children.0.rows.2.sla.label">còn 3 giờ 20 phút
         </em>
       </span>
       <span class="wk-owner">
@@ -444,7 +459,7 @@
         <span>Yến
         </span>
       </span>
-      <time data-bind="$.blocks.0.children.0.rows.2.time">08:30
+      <time data-bind="$.blocks.1.children.0.rows.2.time">08:30
       </time>
     </div>
   </li>
@@ -461,27 +476,27 @@
   </svg>
 </span>
 <span class="hd-main">
-  <b data-bind="$.blocks.0.children.0.rows.3.subject">Xin tăng giới hạn người dùng lên 50
+  <b data-bind="$.blocks.1.children.0.rows.3.subject">Xin tăng giới hạn người dùng lên 50
   </b>
   <small>
-    <span data-bind="$.blocks.0.children.0.rows.3.id">#HT-2038
+    <span data-bind="$.blocks.1.children.0.rows.3.id">#HT-2038
     </span> ·
-    <span data-bind="$.blocks.0.children.0.rows.3.who">Hoàng Gia Huy · Công nghệ Rồng Việt
+    <span data-bind="$.blocks.1.children.0.rows.3.who">Hoàng Gia Huy · Công nghệ Rồng Việt
     </span>
   </small>
 </span>
 <span class="hd-prio" data-level="low">
   <i>
   </i>
-  <span data-bind="$.blocks.0.children.0.rows.3.priority">Thấp
+  <span data-bind="$.blocks.1.children.0.rows.3.priority">Thấp
   </span>
 </span>
-<span class="wk-chip" data-tone="accent" data-bind="$.blocks.0.children.0.rows.3.status">Mới
+<span class="wk-chip" data-tone="accent" data-bind="$.blocks.1.children.0.rows.3.status">Mới
 </span>
 <span class="hd-sla-meter" data-state="ok">
   <i style="--p: 12;">
   </i>
-  <em data-bind="$.blocks.0.children.0.rows.3.sla.label">còn 1 ngày
+  <em data-bind="$.blocks.1.children.0.rows.3.sla.label">còn 1 ngày
   </em>
 </span>
 <span class="wk-owner" data-none="true">
@@ -497,10 +512,10 @@
 </line>
 </svg>
 </span>
-<span data-bind="$.blocks.0.children.0.tabs.2.label">Chưa gán
+<span data-bind="$.blocks.1.children.0.tabs.2.label">Chưa gán
 </span>
 </span>
-<time data-bind="$.blocks.0.children.0.rows.3.time">08:05
+<time data-bind="$.blocks.1.children.0.rows.3.time">08:05
 </time>
 </div>
 </li>
@@ -513,27 +528,27 @@
     </svg>
   </span>
   <span class="hd-main">
-    <b data-bind="$.blocks.0.children.0.rows.4.subject">Ứng dụng di động tự thoát khi quét mã vạch
+    <b data-bind="$.blocks.1.children.0.rows.4.subject">Ứng dụng di động tự thoát khi quét mã vạch
     </b>
     <small>
-      <span data-bind="$.blocks.0.children.0.rows.4.id">#HT-2037
+      <span data-bind="$.blocks.1.children.0.rows.4.id">#HT-2037
       </span> ·
-      <span data-bind="$.blocks.0.children.0.rows.4.who">Trịnh Phương Linh · Nhà thuốc Phương Linh
+      <span data-bind="$.blocks.1.children.0.rows.4.who">Trịnh Phương Linh · Nhà thuốc Phương Linh
       </span>
     </small>
   </span>
   <span class="hd-prio" data-level="high">
     <i>
     </i>
-    <span data-bind="$.blocks.0.children.0.rows.4.priority">Cao
+    <span data-bind="$.blocks.1.children.0.rows.4.priority">Cao
     </span>
   </span>
-  <span class="wk-chip" data-tone="warning" data-bind="$.blocks.0.children.0.rows.4.status">Đang xử lý
+  <span class="wk-chip" data-tone="warning" data-bind="$.blocks.1.children.0.rows.4.status">Đang xử lý
   </span>
   <span class="hd-sla-meter" data-state="warn">
     <i style="--p: 74;">
     </i>
-    <em data-bind="$.blocks.0.children.0.rows.4.sla.label">còn 48 phút
+    <em data-bind="$.blocks.1.children.0.rows.4.sla.label">còn 48 phút
     </em>
   </span>
   <span class="wk-owner">
@@ -543,7 +558,7 @@
     <span>Khánh
     </span>
   </span>
-  <time data-bind="$.blocks.0.children.0.rows.4.time">07:48
+  <time data-bind="$.blocks.1.children.0.rows.4.time">07:48
   </time>
 </div>
 </li>
@@ -556,27 +571,27 @@
     </svg>
   </span>
   <span class="hd-main">
-    <b data-bind="$.blocks.0.children.0.rows.5.subject">Cần hướng dẫn kết nối máy in hóa đơn nhiệt
+    <b data-bind="$.blocks.1.children.0.rows.5.subject">Cần hướng dẫn kết nối máy in hóa đơn nhiệt
     </b>
     <small>
-      <span data-bind="$.blocks.0.children.0.rows.5.id">#HT-2036
+      <span data-bind="$.blocks.1.children.0.rows.5.id">#HT-2036
       </span> ·
-      <span data-bind="$.blocks.0.children.0.rows.5.who">Lâm Quốc Việt · Cà phê Gác Nhỏ
+      <span data-bind="$.blocks.1.children.0.rows.5.who">Lâm Quốc Việt · Cà phê Gác Nhỏ
       </span>
     </small>
   </span>
   <span class="hd-prio" data-level="normal">
     <i>
     </i>
-    <span data-bind="$.blocks.0.children.0.rows.5.priority">Trung bình
+    <span data-bind="$.blocks.1.children.0.rows.5.priority">Trung bình
     </span>
   </span>
-  <span class="wk-chip" data-tone="neutral" data-bind="$.blocks.0.children.0.rows.5.status">Chờ khách
+  <span class="wk-chip" data-tone="neutral" data-bind="$.blocks.1.children.0.rows.5.status">Chờ khách
   </span>
   <span class="hd-sla-meter" data-state="ok">
     <i style="--p: 20;">
     </i>
-    <em data-bind="$.blocks.0.children.0.rows.5.sla.label">còn 5 giờ
+    <em data-bind="$.blocks.1.children.0.rows.5.sla.label">còn 5 giờ
     </em>
   </span>
   <span class="wk-owner">
@@ -586,7 +601,7 @@
     <span>Bình
     </span>
   </span>
-  <time data-bind="$.blocks.0.children.0.rows.5.time">Hôm qua
+  <time data-bind="$.blocks.1.children.0.rows.5.time">Hôm qua
   </time>
 </div>
 </li>
@@ -601,27 +616,27 @@
   </svg>
 </span>
 <span class="hd-main">
-  <b data-bind="$.blocks.0.children.0.rows.6.subject">Yêu cầu xuất dữ liệu theo chuẩn hóa đơn mới
+  <b data-bind="$.blocks.1.children.0.rows.6.subject">Yêu cầu xuất dữ liệu theo chuẩn hóa đơn mới
   </b>
   <small>
-    <span data-bind="$.blocks.0.children.0.rows.6.id">#HT-2035
+    <span data-bind="$.blocks.1.children.0.rows.6.id">#HT-2035
     </span> ·
-    <span data-bind="$.blocks.0.children.0.rows.6.who">Mai Thanh Tùng · Vận tải Tân Phát
+    <span data-bind="$.blocks.1.children.0.rows.6.who">Mai Thanh Tùng · Vận tải Tân Phát
     </span>
   </small>
 </span>
 <span class="hd-prio" data-level="high">
   <i>
   </i>
-  <span data-bind="$.blocks.0.children.0.rows.6.priority">Cao
+  <span data-bind="$.blocks.1.children.0.rows.6.priority">Cao
   </span>
 </span>
-<span class="wk-chip" data-tone="accent" data-bind="$.blocks.0.children.0.rows.6.status">Mới
+<span class="wk-chip" data-tone="accent" data-bind="$.blocks.1.children.0.rows.6.status">Mới
 </span>
 <span class="hd-sla-meter" data-state="late">
   <i style="--p: 100;">
   </i>
-  <em data-bind="$.blocks.0.children.0.rows.6.sla.label">quá hạn 2 giờ
+  <em data-bind="$.blocks.1.children.0.rows.6.sla.label">quá hạn 2 giờ
   </em>
 </span>
 <span class="wk-owner" data-none="true">
@@ -637,10 +652,10 @@
 </line>
 </svg>
 </span>
-<span data-bind="$.blocks.0.children.0.tabs.2.label">Chưa gán
+<span data-bind="$.blocks.1.children.0.tabs.2.label">Chưa gán
 </span>
 </span>
-<time data-bind="$.blocks.0.children.0.rows.6.time">Hôm qua
+<time data-bind="$.blocks.1.children.0.rows.6.time">Hôm qua
 </time>
 </div>
 </li>
@@ -657,27 +672,27 @@
 </svg>
 </span>
 <span class="hd-main">
-  <b data-bind="$.blocks.0.children.0.rows.7.subject">Đổi email chủ tài khoản
+  <b data-bind="$.blocks.1.children.0.rows.7.subject">Đổi email chủ tài khoản
   </b>
   <small>
-    <span data-bind="$.blocks.0.children.0.rows.7.id">#HT-2034
+    <span data-bind="$.blocks.1.children.0.rows.7.id">#HT-2034
     </span> ·
-    <span data-bind="$.blocks.0.children.0.rows.7.who">Phan Ngọc Hân · Studio Mộc
+    <span data-bind="$.blocks.1.children.0.rows.7.who">Phan Ngọc Hân · Studio Mộc
     </span>
   </small>
 </span>
 <span class="hd-prio" data-level="low">
   <i>
   </i>
-  <span data-bind="$.blocks.0.children.0.rows.7.priority">Thấp
+  <span data-bind="$.blocks.1.children.0.rows.7.priority">Thấp
   </span>
 </span>
-<span class="wk-chip" data-tone="neutral" data-bind="$.blocks.0.children.0.rows.7.status">Chờ khách
+<span class="wk-chip" data-tone="neutral" data-bind="$.blocks.1.children.0.rows.7.status">Chờ khách
 </span>
 <span class="hd-sla-meter" data-state="ok">
   <i style="--p: 8;">
   </i>
-  <em data-bind="$.blocks.0.children.0.rows.7.sla.label">còn 2 ngày
+  <em data-bind="$.blocks.1.children.0.rows.7.sla.label">còn 2 ngày
   </em>
 </span>
 <span class="wk-owner">
@@ -687,26 +702,26 @@
   <span>Trang
   </span>
 </span>
-<time data-bind="$.blocks.0.children.0.rows.7.time">Hôm qua
+<time data-bind="$.blocks.1.children.0.rows.7.time">Hôm qua
 </time>
 </div>
 </li>
 </ul>
 </section>
 </div>
-<div data-block="blocks.0.children.1" style="display: contents;">
+<div data-block="blocks.1.children.1" style="display: contents;">
   <section data-slot="card" class="wk-panel hd-thread">
     <header class="hd-th-head">
       <div>
         <p class="hd-th-id">
-          <span data-bind="$.blocks.0.children.1.id">#HT-2041
+          <span data-bind="$.blocks.1.children.1.id">#HT-2041
           </span>
-          <span class="wk-chip" data-tone="warning" data-bind="$.blocks.0.children.1.status">Đang xử lý
+          <span class="wk-chip" data-tone="warning" data-bind="$.blocks.1.children.1.status">Đang xử lý
           </span>
         </p>
-        <h2 data-bind="$.blocks.0.children.1.subject">Không đăng nhập được sau khi đổi số điện thoại
+        <h2 data-bind="$.blocks.1.children.1.subject">Không đăng nhập được sau khi đổi số điện thoại
         </h2>
-        <p class="hd-th-meta" data-each="$.blocks.0.children.1.meta">
+        <p class="hd-th-meta" data-each="$.blocks.1.children.1.meta">
           <span data-bind="." data-item="">Email
           </span>
           <span data-bind="." data-item="">Tạo lúc 09:02 hôm nay
@@ -715,7 +730,7 @@
           </span>
         </p>
       </div>
-      <div class="hd-th-actions" data-each="$.blocks.0.children.1.actions">
+      <div class="hd-th-actions" data-each="$.blocks.1.children.1.actions">
         <span class="wk-btn" data-item="">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-plus" aria-hidden="true" data-icon-from="icon">
             <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
@@ -757,11 +772,11 @@
     </span>
     <div class="hd-bubble">
       <p class="hd-msg-head">
-        <b data-bind="$.blocks.0.children.1.messages.0.who">Đỗ Mai Anh
+        <b data-bind="$.blocks.1.children.1.messages.0.who">Đỗ Mai Anh
         </b>
-        <em data-bind="$.blocks.0.children.1.messages.0.role">Khách hàng
+        <em data-bind="$.blocks.1.children.1.messages.0.role">Khách hàng
         </em>
-        <time data-bind="$.blocks.0.children.1.messages.0.time">09:02
+        <time data-bind="$.blocks.1.children.1.messages.0.time">09:02
         </time>
         <small>
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true">
@@ -770,13 +785,13 @@
           <rect x="2" y="4" width="20" height="16" rx="2">
         </rect>
       </svg>
-      <span data-bind="$.blocks.0.children.1.messages.0.channel">Email
+      <span data-bind="$.blocks.1.children.1.messages.0.channel">Email
       </span>
     </small>
   </p>
-  <p data-bind="$.blocks.0.children.1.messages.0.paragraphs.0">Chào anh chị, tôi vừa đổi số điện thoại sang số mới nhưng khi đăng nhập hệ thống vẫn gửi mã OTP về số cũ. Tôi cần vào gấp để chốt đơn hàng cuối ngày.
+  <p data-bind="$.blocks.1.children.1.messages.0.paragraphs.0">Chào anh chị, tôi vừa đổi số điện thoại sang số mới nhưng khi đăng nhập hệ thống vẫn gửi mã OTP về số cũ. Tôi cần vào gấp để chốt đơn hàng cuối ngày.
   </p>
-  <p data-bind="$.blocks.0.children.1.messages.0.paragraphs.1">Nhờ bên mình hỗ trợ giúp tôi sớm nhất có thể. Cảm ơn nhiều.
+  <p data-bind="$.blocks.1.children.1.messages.0.paragraphs.1">Nhờ bên mình hỗ trợ giúp tôi sớm nhất có thể. Cảm ơn nhiều.
   </p>
   <p class="hd-files">
     <span>
@@ -784,18 +799,18 @@
         <path d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551">
       </path>
     </svg>
-    <span data-bind="$.blocks.0.children.1.messages.0.attachments.0.name">man-hinh-dang-nhap.png
+    <span data-bind="$.blocks.1.children.1.messages.0.attachments.0.name">man-hinh-dang-nhap.png
     </span>
-    <small data-bind="$.blocks.0.children.1.messages.0.attachments.0.size">218 KB
+    <small data-bind="$.blocks.1.children.1.messages.0.attachments.0.size">218 KB
     </small>
   </span>
 </p>
 </div>
 </li>
 <li class="hd-event">
-  <span data-bind="$.blocks.0.children.1.messages.1.who">Hệ thống gán ticket cho Trần Gia Khánh và nâng ưu tiên lên Khẩn
+  <span data-bind="$.blocks.1.children.1.messages.1.who">Hệ thống gán ticket cho Trần Gia Khánh và nâng ưu tiên lên Khẩn
   </span>
-  <time data-bind="$.blocks.0.children.1.messages.1.time">09:04
+  <time data-bind="$.blocks.1.children.1.messages.1.time">09:04
   </time>
 </li>
 <li class="hd-msg" data-kind="agent">
@@ -804,16 +819,16 @@
   </span>
   <div class="hd-bubble">
     <p class="hd-msg-head">
-      <b data-bind="$.blocks.0.children.1.messages.2.who">Trần Gia Khánh
+      <b data-bind="$.blocks.1.children.1.messages.2.who">Trần Gia Khánh
       </b>
-      <em data-bind="$.blocks.0.children.1.messages.2.role">Nhân viên hỗ trợ
+      <em data-bind="$.blocks.1.children.1.messages.2.role">Nhân viên hỗ trợ
       </em>
-      <time data-bind="$.blocks.0.children.1.messages.2.time">09:11
+      <time data-bind="$.blocks.1.children.1.messages.2.time">09:11
       </time>
     </p>
-    <p data-bind="$.blocks.0.children.1.messages.2.paragraphs.0">Chào chị Mai Anh, em đã nhận được yêu cầu. Em đang xác minh tài khoản và sẽ cập nhật số điện thoại ngay khi xác minh xong ạ.
+    <p data-bind="$.blocks.1.children.1.messages.2.paragraphs.0">Chào chị Mai Anh, em đã nhận được yêu cầu. Em đang xác minh tài khoản và sẽ cập nhật số điện thoại ngay khi xác minh xong ạ.
     </p>
-    <p data-bind="$.blocks.0.children.1.messages.2.paragraphs.1">Chị cho em xin email đăng ký và 4 số cuối CCCD của chủ tài khoản nhé.
+    <p data-bind="$.blocks.1.children.1.messages.2.paragraphs.1">Chị cho em xin email đăng ký và 4 số cuối CCCD của chủ tài khoản nhé.
     </p>
   </div>
 </li>
@@ -823,14 +838,14 @@
   </span>
   <div class="hd-bubble">
     <p class="hd-msg-head">
-      <b data-bind="$.blocks.0.children.1.messages.3.who">Đỗ Mai Anh
+      <b data-bind="$.blocks.1.children.1.messages.3.who">Đỗ Mai Anh
       </b>
-      <em data-bind="$.blocks.0.children.1.messages.3.role">Khách hàng
+      <em data-bind="$.blocks.1.children.1.messages.3.role">Khách hàng
       </em>
-      <time data-bind="$.blocks.0.children.1.messages.3.time">09:14
+      <time data-bind="$.blocks.1.children.1.messages.3.time">09:14
       </time>
     </p>
-    <p data-bind="$.blocks.0.children.1.messages.3.paragraphs.0">Email đăng ký là maianh.do@thienlongphat.vn, CCCD đuôi 4821. Chị cần xong trước 10 giờ được không em?
+    <p data-bind="$.blocks.1.children.1.messages.3.paragraphs.0">Email đăng ký là maianh.do@thienlongphat.vn, CCCD đuôi 4821. Chị cần xong trước 10 giờ được không em?
     </p>
   </div>
 </li>
@@ -840,9 +855,9 @@
   </span>
   <div class="hd-bubble">
     <p class="hd-msg-head">
-      <b data-bind="$.blocks.0.children.1.messages.4.who">Trần Gia Khánh
+      <b data-bind="$.blocks.1.children.1.messages.4.who">Trần Gia Khánh
       </b>
-      <em data-bind="$.blocks.0.children.1.messages.4.role">Nhân viên hỗ trợ
+      <em data-bind="$.blocks.1.children.1.messages.4.role">Nhân viên hỗ trợ
       </em>
       <span class="hd-lock">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock" aria-hidden="true">
@@ -851,22 +866,22 @@
         <path d="M7 11V7a5 5 0 0 1 10 0v4">
       </path>
     </svg>
-    <span data-bind="$.blocks.0.children.1.reply.tabs.1">Ghi chú nội bộ
+    <span data-bind="$.blocks.1.children.1.reply.tabs.1">Ghi chú nội bộ
     </span>
   </span>
-  <time data-bind="$.blocks.0.children.1.messages.4.time">09:16
+  <time data-bind="$.blocks.1.children.1.messages.4.time">09:16
   </time>
 </p>
-<p data-bind="$.blocks.0.children.1.messages.4.paragraphs.0">Đã đối chiếu hồ sơ, thông tin khớp. Tài khoản gói Business nên cần trưởng nhóm duyệt đổi số. Yến xác nhận giúp mình nhé.
+<p data-bind="$.blocks.1.children.1.messages.4.paragraphs.0">Đã đối chiếu hồ sơ, thông tin khớp. Tài khoản gói Business nên cần trưởng nhóm duyệt đổi số. Yến xác nhận giúp mình nhé.
 </p>
 </div>
 </li>
 </ol>
 <div class="hd-reply">
   <div class="wk-pills">
-    <span data-on="true" data-bind="$.blocks.0.children.1.reply.tabs.0">Trả lời khách
+    <span data-on="true" data-bind="$.blocks.1.children.1.reply.tabs.0">Trả lời khách
     </span>
-    <span data-on="false" data-bind="$.blocks.0.children.1.reply.tabs.1">Ghi chú nội bộ
+    <span data-on="false" data-bind="$.blocks.1.children.1.reply.tabs.1">Ghi chú nội bộ
     </span>
   </div>
   <p class="hd-reply-to">
@@ -876,12 +891,12 @@
     <path d="m9 17-5-5 5-5">
   </path>
 </svg>
-<span data-bind="$.blocks.0.children.1.reply.to">Gửi tới Đỗ Mai Anh · maianh.do@thienlongphat.vn
+<span data-bind="$.blocks.1.children.1.reply.to">Gửi tới Đỗ Mai Anh · maianh.do@thienlongphat.vn
 </span>
 </p>
-<div class="hd-draft" data-bind="$.blocks.0.children.1.reply.draft">Chào chị Mai Anh, em là Hải Yến, trưởng nhóm hỗ trợ. Em đã duyệt yêu cầu đổi số điện thoại, chị vui lòng đăng nhập lại và nhận mã OTP về số mới trong 2 phút tới. Nếu cần gì thêm, chị cứ trả lời email này ạ.
+<div class="hd-draft" data-bind="$.blocks.1.children.1.reply.draft">Chào chị Mai Anh, em là Hải Yến, trưởng nhóm hỗ trợ. Em đã duyệt yêu cầu đổi số điện thoại, chị vui lòng đăng nhập lại và nhận mã OTP về số mới trong 2 phút tới. Nếu cần gì thêm, chị cứ trả lời email này ạ.
 </div>
-<div class="hd-canned" data-each="$.blocks.0.children.1.reply.canned">
+<div class="hd-canned" data-each="$.blocks.1.children.1.reply.canned">
   <span data-item="">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap" aria-hidden="true">
       <path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z">
@@ -917,7 +932,7 @@
 </div>
 <div class="hd-reply-foot">
   <span class="wk-filter">
-    <span data-bind="$.blocks.0.children.1.reply.then">Sau khi gửi: Chờ khách
+    <span data-bind="$.blocks.1.children.1.reply.then">Sau khi gửi: Chờ khách
     </span>
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
       <path d="m6 9 6 6 6-6">
@@ -931,7 +946,7 @@
   <path d="m21.854 2.147-10.94 10.939">
 </path>
 </svg>
-<span data-bind="$.blocks.0.children.1.reply.send">Gửi trả lời
+<span data-bind="$.blocks.1.children.1.reply.send">Gửi trả lời
 </span>
 </span>
 </div>
@@ -1190,9 +1205,10 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Hỗ Trợ Nhanh","blocks":[{"block":"row","widths":"1:2","children":[{"block":"hd-tickets","compact":true,"search":"Tìm trong hộp thư","tabs":[{"label":"Tất cả","count":128},{"label":"Của tôi","count":14},{"label":"Chưa gán","count":9},{"label":"Quá hạn","count":6}],"active":0,"rows":[{"id":"#HT-2041","subject":"Không đăng nhập được sau khi đổi số điện thoại","who":"Đỗ Mai Anh · Thiên Long Phát","channel":"Mail","priority":"Khẩn","level":"urgent","sla":{"label":"còn 12 phút","pct":88,"state":"warn"},"assignee":"Trần Gia Khánh","status":"Đang xử lý","statusTone":"warning","time":"09:14","unread":true,"selected":true,"href":"hd-ticket"},{"id":"#HT-2040","subject":"Hóa đơn tháng 11 bị tính hai lần","who":"Vũ Hoài Nam · Gốm Việt","channel":"Phone","priority":"Cao","level":"high","sla":{"label":"quá hạn 25 phút","pct":100,"state":"late"},"assignee":"Lê Thu Trang","status":"Mới","statusTone":"accent","time":"08:52","unread":true},{"id":"#HT-2039","subject":"Xuất báo cáo Excel bị lỗi font tiếng Việt","who":"Ngô Bảo Châu · Nội thất An Cư","channel":"MessageCircle","priority":"Trung bình","level":"normal","sla":{"label":"còn 3 giờ 20 phút","pct":35,"state":"ok"},"assignee":"Vũ Hải Yến","status":"Đang xử lý","statusTone":"warning","time":"08:30"},{"id":"#HT-2038","subject":"Xin tăng giới hạn người dùng lên 50","who":"Hoàng Gia Huy · Công nghệ Rồng Việt","channel":"Globe","priority":"Thấp","level":"low","sla":{"label":"còn 1 ngày","pct":12,"state":"ok"},"status":"Mới","statusTone":"accent","time":"08:05","unread":true},{"id":"#HT-2037","subject":"Ứng dụng di động tự thoát khi quét mã vạch","who":"Trịnh Phương Linh · Nhà thuốc Phương Linh","channel":"MessageSquare","priority":"Cao","level":"high","sla":{"label":"còn 48 phút","pct":74,"state":"warn"},"assignee":"Trần Gia Khánh","status":"Đang xử lý","statusTone":"warning","time":"07:48"},{"id":"#HT-2036","subject":"Cần hướng dẫn kết nối máy in hóa đơn nhiệt","who":"Lâm Quốc Việt · Cà phê Gác Nhỏ","channel":"Phone","priority":"Trung bình","level":"normal","sla":{"label":"còn 5 giờ","pct":20,"state":"ok"},"assignee":"Nguyễn An Bình","status":"Chờ khách","statusTone":"neutral","time":"Hôm qua"},{"id":"#HT-2035","subject":"Yêu cầu xuất dữ liệu theo chuẩn hóa đơn mới","who":"Mai Thanh Tùng · Vận tải Tân Phát","channel":"Mail","priority":"Cao","level":"high","sla":{"label":"quá hạn 2 giờ","pct":100,"state":"late"},"status":"Mới","statusTone":"accent","time":"Hôm qua","unread":true},{"id":"#HT-2034","subject":"Đổi email chủ tài khoản","who":"Phan Ngọc Hân · Studio Mộc","channel":"Globe","priority":"Thấp","level":"low","sla":{"label":"còn 2 ngày","pct":8,"state":"ok"},"assignee":"Lê Thu Trang","status":"Chờ khách","statusTone":"neutral","time":"Hôm qua"}]},{"block":"hd-thread","id":"#HT-2041","subject":"Không đăng nhập được sau khi đổi số điện thoại","status":"Đang xử lý","statusTone":"warning","meta":["Email","Tạo lúc 09:02 hôm nay","Nhóm: Tài khoản và bảo mật"],"actions":[{"label":"Gán","icon":"UserPlus"},{"label":"Hợp nhất","icon":"Copy"},{"label":"Đóng ticket","icon":"Check"}],"messages":[{"kind":"customer","who":"Đỗ Mai Anh","role":"Khách hàng","time":"09:02","channel":"Email","paragraphs":["Chào anh chị, tôi vừa đổi số điện thoại sang số mới nhưng khi đăng nhập hệ thống vẫn gửi mã OTP về số cũ. Tôi cần vào gấp để chốt đơn hàng cuối ngày.","Nhờ bên mình hỗ trợ giúp tôi sớm nhất có thể. Cảm ơn nhiều."],"attachments":[{"name":"man-hinh-dang-nhap.png","size":"218 KB"}]},{"kind":"event","who":"Hệ thống gán ticket cho Trần Gia Khánh và nâng ưu tiên lên Khẩn","time":"09:04"},{"kind":"agent","who":"Trần Gia Khánh","role":"Nhân viên hỗ trợ","time":"09:11","paragraphs":["Chào chị Mai Anh, em đã nhận được yêu cầu. Em đang xác minh tài khoản và sẽ cập nhật số điện thoại ngay khi xác minh xong ạ.","Chị cho em xin email đăng ký và 4 số cuối CCCD của chủ tài khoản nhé."]},{"kind":"customer","who":"Đỗ Mai Anh","role":"Khách hàng","time":"09:14","paragraphs":["Email đăng ký là maianh.do@thienlongphat.vn, CCCD đuôi 4821. Chị cần xong trước 10 giờ được không em?"]},{"kind":"note","who":"Trần Gia Khánh","role":"Nhân viên hỗ trợ","time":"09:16","paragraphs":["Đã đối chiếu hồ sơ, thông tin khớp. Tài khoản gói Business nên cần trưởng nhóm duyệt đổi số. Yến xác nhận giúp mình nhé."]}],"reply":{"tabs":["Trả lời khách","Ghi chú nội bộ"],"draft":"Chào chị Mai Anh, em là Hải Yến, trưởng nhóm hỗ trợ. Em đã duyệt yêu cầu đổi số điện thoại, chị vui lòng đăng nhập lại và nhận mã OTP về số mới trong 2 phút tới. Nếu cần gì thêm, chị cứ trả lời email này ạ.","to":"Gửi tới Đỗ Mai Anh · maianh.do@thienlongphat.vn","canned":["Xác minh danh tính","Đã cập nhật thông tin","Chờ phản hồi 24 giờ","Cảm ơn và đóng ticket"],"then":"Sau khi gửi: Chờ khách","send":"Gửi trả lời"}}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald" selected>Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass" selected>Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Hỗ Trợ Nhanh","blocks":[{"block":"heading","title":"Hộp thư","description":"Xem yêu cầu quá hạn và tiếp tục các cuộc trao đổi.","effect":{"kind":"ticket-envelope"}},{"block":"row","widths":"1:2","children":[{"block":"hd-tickets","compact":true,"search":"Tìm trong hộp thư","tabs":[{"label":"Tất cả","count":128},{"label":"Của tôi","count":14},{"label":"Chưa gán","count":9},{"label":"Quá hạn","count":6}],"active":0,"rows":[{"id":"#HT-2041","subject":"Không đăng nhập được sau khi đổi số điện thoại","who":"Đỗ Mai Anh · Thiên Long Phát","channel":"Mail","priority":"Khẩn","level":"urgent","sla":{"label":"còn 12 phút","pct":88,"state":"warn"},"assignee":"Trần Gia Khánh","status":"Đang xử lý","statusTone":"warning","time":"09:14","unread":true,"selected":true,"href":"hd-ticket"},{"id":"#HT-2040","subject":"Hóa đơn tháng 11 bị tính hai lần","who":"Vũ Hoài Nam · Gốm Việt","channel":"Phone","priority":"Cao","level":"high","sla":{"label":"quá hạn 25 phút","pct":100,"state":"late"},"assignee":"Lê Thu Trang","status":"Mới","statusTone":"accent","time":"08:52","unread":true},{"id":"#HT-2039","subject":"Xuất báo cáo Excel bị lỗi font tiếng Việt","who":"Ngô Bảo Châu · Nội thất An Cư","channel":"MessageCircle","priority":"Trung bình","level":"normal","sla":{"label":"còn 3 giờ 20 phút","pct":35,"state":"ok"},"assignee":"Vũ Hải Yến","status":"Đang xử lý","statusTone":"warning","time":"08:30"},{"id":"#HT-2038","subject":"Xin tăng giới hạn người dùng lên 50","who":"Hoàng Gia Huy · Công nghệ Rồng Việt","channel":"Globe","priority":"Thấp","level":"low","sla":{"label":"còn 1 ngày","pct":12,"state":"ok"},"status":"Mới","statusTone":"accent","time":"08:05","unread":true},{"id":"#HT-2037","subject":"Ứng dụng di động tự thoát khi quét mã vạch","who":"Trịnh Phương Linh · Nhà thuốc Phương Linh","channel":"MessageSquare","priority":"Cao","level":"high","sla":{"label":"còn 48 phút","pct":74,"state":"warn"},"assignee":"Trần Gia Khánh","status":"Đang xử lý","statusTone":"warning","time":"07:48"},{"id":"#HT-2036","subject":"Cần hướng dẫn kết nối máy in hóa đơn nhiệt","who":"Lâm Quốc Việt · Cà phê Gác Nhỏ","channel":"Phone","priority":"Trung bình","level":"normal","sla":{"label":"còn 5 giờ","pct":20,"state":"ok"},"assignee":"Nguyễn An Bình","status":"Chờ khách","statusTone":"neutral","time":"Hôm qua"},{"id":"#HT-2035","subject":"Yêu cầu xuất dữ liệu theo chuẩn hóa đơn mới","who":"Mai Thanh Tùng · Vận tải Tân Phát","channel":"Mail","priority":"Cao","level":"high","sla":{"label":"quá hạn 2 giờ","pct":100,"state":"late"},"status":"Mới","statusTone":"accent","time":"Hôm qua","unread":true},{"id":"#HT-2034","subject":"Đổi email chủ tài khoản","who":"Phan Ngọc Hân · Studio Mộc","channel":"Globe","priority":"Thấp","level":"low","sla":{"label":"còn 2 ngày","pct":8,"state":"ok"},"assignee":"Lê Thu Trang","status":"Chờ khách","statusTone":"neutral","time":"Hôm qua"}]},{"block":"hd-thread","id":"#HT-2041","subject":"Không đăng nhập được sau khi đổi số điện thoại","status":"Đang xử lý","statusTone":"warning","meta":["Email","Tạo lúc 09:02 hôm nay","Nhóm: Tài khoản và bảo mật"],"actions":[{"label":"Gán","icon":"UserPlus"},{"label":"Hợp nhất","icon":"Copy"},{"label":"Đóng ticket","icon":"Check"}],"messages":[{"kind":"customer","who":"Đỗ Mai Anh","role":"Khách hàng","time":"09:02","channel":"Email","paragraphs":["Chào anh chị, tôi vừa đổi số điện thoại sang số mới nhưng khi đăng nhập hệ thống vẫn gửi mã OTP về số cũ. Tôi cần vào gấp để chốt đơn hàng cuối ngày.","Nhờ bên mình hỗ trợ giúp tôi sớm nhất có thể. Cảm ơn nhiều."],"attachments":[{"name":"man-hinh-dang-nhap.png","size":"218 KB"}]},{"kind":"event","who":"Hệ thống gán ticket cho Trần Gia Khánh và nâng ưu tiên lên Khẩn","time":"09:04"},{"kind":"agent","who":"Trần Gia Khánh","role":"Nhân viên hỗ trợ","time":"09:11","paragraphs":["Chào chị Mai Anh, em đã nhận được yêu cầu. Em đang xác minh tài khoản và sẽ cập nhật số điện thoại ngay khi xác minh xong ạ.","Chị cho em xin email đăng ký và 4 số cuối CCCD của chủ tài khoản nhé."]},{"kind":"customer","who":"Đỗ Mai Anh","role":"Khách hàng","time":"09:14","paragraphs":["Email đăng ký là maianh.do@thienlongphat.vn, CCCD đuôi 4821. Chị cần xong trước 10 giờ được không em?"]},{"kind":"note","who":"Trần Gia Khánh","role":"Nhân viên hỗ trợ","time":"09:16","paragraphs":["Đã đối chiếu hồ sơ, thông tin khớp. Tài khoản gói Business nên cần trưởng nhóm duyệt đổi số. Yến xác nhận giúp mình nhé."]}],"reply":{"tabs":["Trả lời khách","Ghi chú nội bộ"],"draft":"Chào chị Mai Anh, em là Hải Yến, trưởng nhóm hỗ trợ. Em đã duyệt yêu cầu đổi số điện thoại, chị vui lòng đăng nhập lại và nhận mã OTP về số mới trong 2 phút tới. Nếu cần gì thêm, chị cứ trả lời email này ạ.","to":"Gửi tới Đỗ Mai Anh · maianh.do@thienlongphat.vn","canned":["Xác minh danh tính","Đã cập nhật thông tin","Chờ phản hồi 24 giờ","Cảm ơn và đóng ticket"],"then":"Sau khi gửi: Chờ khách","send":"Gửi trả lời"}}]}]}</script>
+<details class="kit-toolbar" data-kit="toolbar"><summary>Tùy chọn mẫu</summary><div class="kit-toolbar-controls"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald" selected>Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass" selected>Glass</option><option value="flat">Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div></details>
 <script src="assets/kit.js"></script>
 
+<script src="assets/fx.js" defer></script>
 </body>
 </html>

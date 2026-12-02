@@ -391,7 +391,7 @@ h1 .mk-pick, h1 .mk-official { margin-right: .4rem; }
   padding-right: 47%;
   background: radial-gradient(ellipse at 100% 25%, var(--accent), color-mix(in oklab, var(--accent) 34%, black) 74%);
 }
-.mk-slide:has(.mk-slide-fx[data-fx-ready="1"]) > .pic-img { opacity: 0; }
+.mk-slide:has(.mk-slide-fx[data-fx-ready="1"]) > .pic-img { opacity: .27; }
 .mk-slide:has(.mk-slide-fx[data-fx-ready="1"])::before { background: linear-gradient(90deg, color-mix(in oklab, black 38%, transparent), transparent); }
 @media (max-width: 48rem) {
   .mk-slide:has(.mk-slide-fx[data-fx-ready="1"]) { padding: 10rem 1.3rem 1.8rem; }

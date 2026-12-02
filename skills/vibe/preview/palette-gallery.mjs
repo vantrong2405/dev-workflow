@@ -59,6 +59,7 @@ process.stdout.write(`<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kho bộ màu — ak</title>
+  <meta name="description" content="Kho bộ màu đã kiểm tra tương phản cho mockup Vibe, mỗi bộ hiển thị trên một màn mẫu kèm ghi chú thiết kế.">
   <link rel="icon" href="../assets/logo/favicon.svg?v=orange" type="image/svg+xml">
   <link rel="stylesheet" href="catalog.css?v=palettes-2">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?${fontsQuery}&display=swap">

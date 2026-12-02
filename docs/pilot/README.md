@@ -28,3 +28,12 @@ Quick tốn thêm 217.235 token (+11,7%) và 50 giây (+8,9%). Tổng token đã
 - [Usage do CLI trả về, thời gian thô và diff cho 20 lượt](quick-evidence.json)
 
 Tính lại bảng bằng `bash bin/pilot-score.sh --compare docs/pilot/quick-paired.csv`. Để chạy một pilot mới với tài khoản Codex đã đăng nhập, dùng `python3 docs/pilot/replay.py /path/to/pilot-output` trong checkout có đầy đủ lịch sử Git. Lệnh thực hiện 20 phiên Codex, lưu từng transcript, checkout và diff. Chạy lại với cùng thư mục sẽ bỏ qua những lượt đã có kết quả.
+
+**Vibe và Standard.** Cùng runner, đổi bộ task và lệnh gọi skill. Chưa có số liệu: lần chạy thử đầu tiên dừng vì tài khoản Codex hết credit trước khi agent bắt đầu.
+
+```bash
+python3 docs/pilot/replay.py /path/to/vibe-out --tasks vibe-tasks.json --skill skills/vibe/SKILL.md --invoke "Use /ak:vibe following {skill}."
+python3 docs/pilot/replay.py /path/to/std-out --tasks standard-tasks.json --invoke "Use /ak --standard following {skill}."
+```
+
+Task Vibe chạy trong project rỗng (không có `parent_of`) và đo thời gian, token đến khi có ảnh mockup. Thêm `--only <task>` để chạy một task.

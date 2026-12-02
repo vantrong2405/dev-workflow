@@ -2,30 +2,68 @@
   "app": "Hiên Nhà",
   "blocks": [
     {
+      "block": "lst-property-cover",
+      "title": "Tìm một nếp nhà ở Đà Nẵng.",
+      "description": "Căn hộ nhìn ra sông, nhà phố trong trung tâm và biệt thự có sân vườn ở Ngũ Hành Sơn.",
+      "image": "hien-homes/villa.webp",
+      "caption": {
+        "label": "Biệt thự An Viên · Hòa Hải",
+        "href": "hien-an-vien"
+      },
+      "primary": {
+        "label": "Xem nhà đang mở bán",
+        "href": "hien-inventory"
+      },
+      "secondary": {
+        "label": "Đặt lịch xem",
+        "href": "hien-visit"
+      }
+    },
+    {
       "kind": "architecture",
-      "block": "fx-stage",
-      "eyebrow": "Bất động sản Đà Nẵng",
-      "title": "Một nơi để gọi là nhà.",
-      "description": "Tìm nhà theo cách bạn muốn sống. Từ căn hộ nhìn ra sông đến nếp nhà có sân vườn.",
-      "actions": [
-        {
-          "label": "Khám phá nhà",
-          "href": "hien-inventory",
-          "primary": true
-        },
-        {
-          "label": "Đặt lịch xem",
-          "href": "hien-visit"
-        }
-      ],
-      "height": 530,
-      "tone": "light",
-      "image": "hien-homes/villa.webp"
+      "config": {
+        "centered": true
+      },
+      "block": "fx-panel",
+      "title": "Biệt thự An Viên trong không gian 3D",
+      "description": "Quan sát mái đồng, mặt kính và khoảng sân trước. Mô hình minh họa thiết kế.",
+      "image": "hien-homes/villa.webp",
+      "height": 420,
+      "layout": "feature",
+      "viewer": {
+        "kind": "villa",
+        "title": "Biệt thự An Viên",
+        "views": [
+          {
+            "id": "exterior",
+            "label": "Ngoại thất",
+            "image": "hien-homes/villa.webp",
+            "description": "Mặt tiền, mái đồng, sân vườn và hồ nước."
+          },
+          {
+            "id": "interior",
+            "label": "Tầng trệt",
+            "image": "hien-homes/villa-living.webp",
+            "description": "Mặt cắt tầng trệt với phòng khách, bàn ăn và lối lên tầng hai."
+          },
+          {
+            "id": "upper",
+            "label": "Tầng hai",
+            "image": "hien-homes/villa-bedroom.webp",
+            "description": "Mặt cắt tầng hai với khu ngủ và vị trí ban công."
+          }
+        ]
+      },
+      "action": {
+        "label": "Xem ảnh và thông tin An Viên",
+        "href": "hien-an-vien"
+      }
     },
     {
       "block": "lst-inventory",
       "style": "property",
-      "title": "Những căn nhà đang mở bán",
+      "title": "Nhà đang mở bán tại Đà Nẵng",
+      "featured": true,
       "action": {
         "label": "Xem danh mục",
         "href": "hien-inventory"
@@ -114,6 +152,7 @@
       "title": "Ba khu, ba nhịp sống",
       "description": "Mỗi căn đang mở bán nằm ở một khu khác nhau của Đà Nẵng. Chọn nhịp sống trước, rồi chọn nhà.",
       "columns": 3,
+      "variant": "editorial",
       "items": [
         {
           "image": "da-nang/dragon-bridge-01.webp",
@@ -139,27 +178,6 @@
       ]
     },
     {
-      "block": "split",
-      "image": "hien-homes/villa-living.webp",
-      "images": [
-        "hien-homes/villa-bedroom.webp"
-      ],
-      "eyebrow": "Trước khi đi xem",
-      "title": "Thấy rõ từng phòng ngay trên trang",
-      "text": "Mỗi căn có ảnh từng phòng, diện tích, hướng nhà và tình trạng bàn giao. Biệt thự An Viên còn có mô hình 3D để xoay xem mái hiên và sân trong.",
-      "bullets": [
-        "Ảnh từng phòng: phòng khách, phòng ngủ, bếp, phòng tắm",
-        "Diện tích, hướng, số tầng và chỗ đỗ xe",
-        "Tình trạng nội thất khi bàn giao"
-      ],
-      "actions": [
-        {
-          "label": "Xem Biệt thự An Viên",
-          "href": "hien-an-vien"
-        }
-      ]
-    },
-    {
       "block": "photo-cards",
       "eyebrow": "Xem nhà",
       "title": "Từ lịch hẹn đến chìa khóa",
@@ -168,6 +186,7 @@
         "href": "hien-visit"
       },
       "columns": 3,
+      "variant": "index",
       "items": [
         {
           "image": "hien-homes/apartment.webp",
@@ -195,6 +214,7 @@
     {
       "block": "testimonials",
       "title": "Những gia đình đã tìm được nhà",
+      "layout": "editorial",
       "items": [
         {
           "quote": "Chúng tôi đi xem ba căn trong một buổi sáng. Chị chuyên viên chỉ cả chỗ ngập khi mưa lớn, điều mà không ai nói trước.",
@@ -239,24 +259,6 @@
         {
           "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
           "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
-        }
-      ]
-    },
-    {
-      "block": "cta-band",
-      "image": "hien-homes/villa-living.webp",
-      "eyebrow": "Xem nhà cuối tuần",
-      "title": "Cuối tuần này còn ba khung giờ xem nhà",
-      "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
-      "actions": [
-        {
-          "label": "Đặt lịch xem",
-          "href": "hien-visit",
-          "primary": true
-        },
-        {
-          "label": "Nhà đang mở bán",
-          "href": "hien-inventory"
         }
       ]
     }

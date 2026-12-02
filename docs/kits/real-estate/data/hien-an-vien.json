@@ -17,6 +17,30 @@
           "y": -0.84
         }
       },
+      "viewer": {
+        "kind": "villa",
+        "title": "Biệt thự An Viên",
+        "views": [
+          {
+            "id": "exterior",
+            "label": "Ngoại thất",
+            "image": "hien-homes/villa.webp",
+            "description": "Mặt tiền, mái đồng, sân vườn và hồ nước."
+          },
+          {
+            "id": "interior",
+            "label": "Tầng trệt",
+            "image": "hien-homes/villa-living.webp",
+            "description": "Mặt cắt tầng trệt với phòng khách, bàn ăn và lối lên tầng hai."
+          },
+          {
+            "id": "upper",
+            "label": "Tầng hai",
+            "image": "hien-homes/villa-bedroom.webp",
+            "description": "Mặt cắt tầng hai với khu ngủ và vị trí ban công."
+          }
+        ]
+      },
       "gallery": [
         {
           "image": "hien-homes/villa-living.webp",

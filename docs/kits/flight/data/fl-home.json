@@ -3,17 +3,10 @@
   "blocks": [
     {
       "block": "fl-search",
-      "eyebrow": "Mở bán vé Tết 2027 · giảm đến 30%",
-      "title": "Bay đâu cũng nhẹ, giá minh bạch từng đồng",
-      "description": "So sánh hàng trăm chuyến bay nội địa, chọn ghế và xuất vé trong vài phút.",
-      "tabs": {
-        "items": [
-          "Một chiều",
-          "Khứ hồi",
-          "Nhiều chặng"
-        ],
-        "active": 0
-      },
+      "layout": "departure",
+      "eyebrow": "Chuyến bay nội địa · Một chiều",
+      "title": "Từ Sài Gòn ra Hà Nội",
+      "description": "Thứ Bảy, 05/12 · Sân bay Tân Sơn Nhất đến Nội Bài.",
       "fields": [
         {
           "label": "Từ",
@@ -37,13 +30,6 @@
           "span": 3
         },
         {
-          "label": "Ngày về",
-          "value": "Thêm ngày",
-          "sub": "Tiết kiệm 15%",
-          "icon": "CalendarDays",
-          "span": 3
-        },
-        {
           "label": "Hành khách",
           "value": "2 người lớn",
           "sub": "Phổ thông",
@@ -51,8 +37,7 @@
           "span": 3
         }
       ],
-      "swap": true,
-      "cta": "Tìm chuyến bay",
+      "cta": "Xem chuyến bay mẫu",
       "href": "fl-results",
       "chips": [
         "Bay thẳng",
@@ -60,18 +45,38 @@
         "Hoàn vé linh hoạt",
         "Đã gồm thuế phí"
       ],
-      "image": "travel-hero/hero-02.webp"
-    },
-    {
-      "block": "logo-strip",
-      "title": "So sánh giá vé của 5 hãng bay nội địa",
-      "items": [
-        "Sao Việt Air",
-        "Nam Phong Air",
-        "Hải Âu Air",
-        "Hoa Sen Airlines",
-        "Trường Sơn Air"
-      ]
+      "image": "travel-hero/hero-02.webp",
+      "effect": {
+        "kind": "globe",
+        "config": {
+          "offsetX": 0,
+          "scale": 1.06,
+          "surface": "atlas",
+          "focus": {
+            "lat": 16,
+            "lon": 107
+          },
+          "speed": 0,
+          "pins": [
+            {
+              "lat": 10.82,
+              "lon": 106.66,
+              "label": "SGN"
+            },
+            {
+              "lat": 21.03,
+              "lon": 105.85,
+              "label": "HAN"
+            }
+          ],
+          "arcs": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      }
     },
     {
       "block": "fl-routes",
@@ -172,6 +177,17 @@
       ]
     },
     {
+      "block": "logo-strip",
+      "title": "So sánh giá vé của 5 hãng bay nội địa",
+      "items": [
+        "Sao Việt Air",
+        "Nam Phong Air",
+        "Hải Âu Air",
+        "Hoa Sen Airlines",
+        "Trường Sơn Air"
+      ]
+    },
+    {
       "block": "vouchers",
       "title": "Mã giảm giá cho chuyến tới",
       "items": [
@@ -207,7 +223,7 @@
         "href": "fl-trips"
       },
       "columns": 3,
-      "variant": "card",
+      "variant": "index",
       "items": [
         {
           "image": "airplane-window/window-04.webp",
@@ -263,6 +279,7 @@
       "block": "testimonials",
       "title": "Hành khách nói gì",
       "description": "Đánh giá sau chuyến bay, tháng 11/2026.",
+      "layout": "editorial",
       "items": [
         {
           "quote": "Đặt vé SGN – HAN cho hai người lúc 11 giờ đêm, năm phút sau vé đã vào email. Giá đúng như trang kết quả.",
@@ -308,20 +325,6 @@
         {
           "q": "Trẻ em đi máy bay cần giấy tờ gì?",
           "a": "Trẻ dưới 14 tuổi mang giấy khai sinh bản chính hoặc bản sao có chứng thực. Trẻ dưới 2 tuổi ngồi cùng ghế người lớn."
-        }
-      ]
-    },
-    {
-      "block": "cta-band",
-      "image": "airplane-window/wing-04.webp",
-      "eyebrow": "Săn vé Tết 2027",
-      "title": "Nhận báo giá khi vé SGN – HAN xuống dưới 1.000.000₫",
-      "text": "Bật thông báo giá cho đường bay bạn quan tâm, Cánh Én nhắn khi có giá tốt hơn.",
-      "actions": [
-        {
-          "label": "Xem ngày bay rẻ",
-          "href": "fl-results",
-          "primary": true
         }
       ]
     }

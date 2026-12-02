@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tổng quan · Khách Quý</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -297,7 +298,7 @@
 </div>
 </header>
 <div class="workspace-main">
-  <h1 class="crumb-title">
+  <h1 class="crumb-title" data-dup="yes">
     <nav aria-label="breadcrumb" data-slot="breadcrumb">
       <ol data-slot="breadcrumb-list" class="flex flex-wrap items-center gap-1.5 text-sm break-words text-muted-foreground sm:gap-2.5">
         <li data-slot="breadcrumb-item" class="inline-flex items-center gap-1.5">
@@ -309,152 +310,312 @@
   </h1>
   <div class="page-blocks">
     <div data-block="blocks.0" style="display: contents;">
-      <div class="stats-grid" data-variant="tile" data-each="$.blocks.0.items" style="--cols: 4;">
-        <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="violet" data-item="" data-hue-from="hue">
-          <span class="watermark" data-hue="violet" data-hue-from="hue">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase" aria-hidden="true" data-icon-from="icon">
-              <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16">
-            </path>
-            <rect width="20" height="14" x="2" y="6" rx="2">
-          </rect>
-        </svg>
-      </span>
-      <div data-slot="card-content" class="p-3">
-        <div class="tile-head">
-          <span class="hue-chip " data-hue="violet" data-hue-from="hue">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase" aria-hidden="true" data-icon-from="icon">
-              <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16">
-            </path>
-            <rect width="20" height="14" x="2" y="6" rx="2">
-          </rect>
-        </svg>
-      </span>
-      <span data-bind="label">Giá trị pipeline
-      </span>
+      <header class="screen-heading" data-effect="true">
+        <div>
+          <h1 data-bind="$.blocks.0.title">Tổng quan
+          </h1>
+          <p data-bind="$.blocks.0.description">Việc cần làm và các giao dịch cần theo sát trong ngày.
+          </p>
+        </div>
+        <div data-fx="pipeline-flow" data-fx-config="{}" class="fx-backdrop heading-fx" aria-hidden="true">
+          <div class="fx-host">
+          </div>
+        </div>
+      </header>
     </div>
-    <b class="tile-value" data-bind="value">6.129.000.000₫
-    </b>
-    <span class="tile-badge" data-hue="violet" data-bind="badge" data-hue-from="hue">13 deal đang mở
-    </span>
+    <div data-block="blocks.1" style="display: contents;">
+      <div class="block-row" style="--tracks: minmax(0, 2fr) minmax(0, 1fr);">
+        <div data-block="blocks.1.children.0" style="display: contents;">
+          <section data-slot="card" class="wk-panel cr-deal-panel">
+            <div class="panel-head px-4">
+              <div class="panel-title">
+                <span class="hue-chip" data-hue="red">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flame" aria-hidden="true">
+                    <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4">
+                  </path>
+                </svg>
+              </span>
+              <div>
+                <h3 data-bind="$.blocks.1.children.0.title">Giao dịch cần theo sát
+                </h3>
+              </div>
+            </div>
+            <span class="link">
+              <span data-bind="$.blocks.1.children.0.link">Xem pipeline
+              </span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+                <path d="m9 18 6-6-6-6">
+              </path>
+            </svg>
+          </span>
+        </div>
+        <ul class="cr-deals" data-each="$.blocks.1.children.0.items">
+          <li data-item="">
+            <span class="wk-mono" data-size="lg" data-c="1" data-m="AK" aria-hidden="true">
+            </span>
+            <a class="cr-deal-id" href="cr-deal.html">
+              <b data-bind="company">Bất động sản An Khang
+              </b>
+              <small data-bind="deal">Gói Enterprise · 120 người dùng
+              </small>
+            </a>
+            <span class="wk-chip" data-tone="error" data-bind="stage">Đàm phán
+            </span>
+            <div class="cr-deal-val">
+              <strong data-bind="value">1.450.000.000₫
+              </strong>
+              <span class="cr-prob">
+                <i style="--p: 75;">
+                </i>
+                <em>
+                  <span data-bind="prob">75
+                  </span>%
+                </em>
+              </span>
+            </div>
+            <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
+              <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="eager" fetchpriority="high" decoding="async" src="assets/photos/face/man-08.webp">
+            </span>
+          </li>
+          <li data-item="">
+            <span class="wk-mono" data-size="lg" data-c="1" data-m="TĐ" aria-hidden="true">
+            </span>
+            <div class="cr-deal-id">
+              <b data-bind="company">Xây dựng Thành Đạt
+              </b>
+              <small data-bind="deal">Gói Enterprise · 60 người dùng
+              </small>
+            </div>
+            <span class="wk-chip" data-tone="warning" data-bind="stage">Báo giá
+            </span>
+            <div class="cr-deal-val">
+              <strong data-bind="value">920.000.000₫
+              </strong>
+              <span class="cr-prob">
+                <i style="--p: 45;">
+                </i>
+                <em>
+                  <span data-bind="prob">45
+                  </span>%
+                </em>
+              </span>
+            </div>
+            <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
+              <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
+            </span>
+          </li>
+          <li data-item="">
+            <span class="wk-mono" data-size="lg" data-c="0" data-m="LH" aria-hidden="true">
+            </span>
+            <div class="cr-deal-id">
+              <b data-bind="company">Trường Quốc tế Lạc Hồng
+              </b>
+              <small data-bind="deal">Quản lý học phí
+              </small>
+            </div>
+            <span class="wk-chip" data-tone="warning" data-bind="stage">Báo giá
+            </span>
+            <div class="cr-deal-val">
+              <strong data-bind="value">780.000.000₫
+              </strong>
+              <span class="cr-prob">
+                <i style="--p: 50;">
+                </i>
+                <em>
+                  <span data-bind="prob">50
+                  </span>%
+                </em>
+              </span>
+            </div>
+            <span class="wk-av has-photo" data-size="xs" data-c="4" data-i="TC" title="Trần Minh Châu" role="img" aria-label="Trần Minh Châu">
+              <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
+            </span>
+          </li>
+          <li data-item="">
+            <span class="wk-mono" data-size="lg" data-c="3" data-m="SM" aria-hidden="true">
+            </span>
+            <div class="cr-deal-id">
+              <b data-bind="company">Công nghệ Sao Mai
+              </b>
+              <small data-bind="deal">Tích hợp ERP
+              </small>
+            </div>
+            <span class="wk-chip" data-tone="error" data-bind="stage">Đàm phán
+            </span>
+            <div class="cr-deal-val">
+              <strong data-bind="value">640.000.000₫
+              </strong>
+              <span class="cr-prob">
+                <i style="--p: 70;">
+                </i>
+                <em>
+                  <span data-bind="prob">70
+                  </span>%
+                </em>
+              </span>
+            </div>
+            <span class="wk-av has-photo" data-size="xs" data-c="4" data-i="TC" title="Trần Minh Châu" role="img" aria-label="Trần Minh Châu">
+              <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
+            </span>
+          </li>
+          <li data-item="">
+            <span class="wk-mono" data-size="lg" data-c="2" data-m="GH" aria-hidden="true">
+            </span>
+            <div class="cr-deal-id">
+              <b data-bind="company">Logistics Gia Hưng
+              </b>
+              <small data-bind="deal">Kết nối API vận đơn
+              </small>
+            </div>
+            <span class="wk-chip" data-tone="accent" data-bind="stage">Liên hệ
+            </span>
+            <div class="cr-deal-val">
+              <strong data-bind="value">560.000.000₫
+              </strong>
+              <span class="cr-prob">
+                <i style="--p: 25;">
+                </i>
+                <em>
+                  <span data-bind="prob">25
+                  </span>%
+                </em>
+              </span>
+            </div>
+            <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
+              <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
+            </span>
+          </li>
+        </ul>
+      </section>
+    </div>
+    <div data-block="blocks.1.children.1" style="display: contents;">
+      <section data-slot="card" class="wk-panel cr-task-panel">
+        <div class="panel-head px-4">
+          <div class="panel-title">
+            <span class="hue-chip" data-hue="amber">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-list-todo" aria-hidden="true">
+                <path d="M13 5h8">
+              </path>
+              <path d="M13 12h8">
+            </path>
+            <path d="M13 19h8">
+          </path>
+          <path d="m3 17 2 2 4-4">
+        </path>
+        <rect x="3" y="4" width="6" height="6" rx="1">
+      </rect>
+    </svg>
+  </span>
+  <div>
+    <h3 data-bind="$.blocks.1.children.1.title">Việc cần làm hôm nay
+    </h3>
   </div>
 </div>
-<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="green" data-item="" data-hue-from="hue">
-  <span class="watermark" data-hue="green" data-hue-from="hue">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy" aria-hidden="true" data-icon-from="icon">
-      <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2">
-    </path>
-    <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2">
+<span class="link">
+  <span data-bind="$.blocks.1.children.1.link">Tất cả
+  </span>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+    <path d="m9 18 6-6-6-6">
   </path>
-  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3">
-</path>
-<path d="M4 22h16">
-</path>
-<path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z">
-</path>
-<path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3">
-</path>
 </svg>
 </span>
-<div data-slot="card-content" class="p-3">
-  <div class="tile-head">
-    <span class="hue-chip " data-hue="green" data-hue-from="hue">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy" aria-hidden="true" data-icon-from="icon">
-        <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2">
+</div>
+<ul class="cr-tasks" data-each="$.blocks.1.children.1.items">
+  <li data-item="">
+    <span class="cr-check" data-checked="false">
+    </span>
+    <div>
+      <b data-bind="title">Gọi chốt điều khoản thanh toán
+      </b>
+      <small data-bind="meta">Bất động sản An Khang
+      </small>
+    </div>
+    <span class="wk-chip" data-tone="neutral" data-bind="tag">Gọi
+    </span>
+    <span class="cr-due" data-tone="warning" data-bind="due">10:00
+    </span>
+    <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
+      <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
+    </span>
+  </li>
+  <li data-item="">
+    <span class="cr-check" data-checked="false">
+    </span>
+    <div>
+      <b data-bind="title">Gửi lại báo giá bản điều chỉnh
+      </b>
+      <small data-bind="meta">Trường Lạc Hồng
+      </small>
+    </div>
+    <span class="wk-chip" data-tone="neutral" data-bind="tag">Email
+    </span>
+    <span class="cr-due" data-tone="warning" data-bind="due">11:30
+    </span>
+    <span class="wk-av has-photo" data-size="xs" data-c="4" data-i="TC" title="Trần Minh Châu" role="img" aria-label="Trần Minh Châu">
+      <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
+    </span>
+  </li>
+  <li data-item="">
+    <span class="cr-check" data-checked="false">
+    </span>
+    <div>
+      <b data-bind="title">Demo phân hệ kho cho Nam Việt
+      </b>
+      <small data-bind="meta">Dược phẩm Nam Việt
+      </small>
+    </div>
+    <span class="wk-chip" data-tone="neutral" data-bind="tag">Demo
+    </span>
+    <span class="cr-due" data-tone="neutral" data-bind="due">14:00
+    </span>
+    <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="VA" title="Võ Đức Anh" role="img" aria-label="Võ Đức Anh">
+      <img class="pic-img " data-photo="face/man-09.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-09.webp">
+    </span>
+  </li>
+  <li data-done="true" data-item="">
+    <span class="cr-check" data-checked="true">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5">
       </path>
-      <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2">
-    </path>
-    <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3">
-  </path>
-  <path d="M4 22h16">
-</path>
-<path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z">
-</path>
-<path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3">
-</path>
-</svg>
-</span>
-<span data-bind="label">Thắng tháng này
-</span>
-</div>
-<b class="tile-value" data-bind="value">720.000.000₫
-</b>
-<span class="tile-badge" data-hue="green" data-bind="badge" data-hue-from="hue">+18% so với tháng 10
-</span>
-</div>
-</div>
-<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="blue" data-item="" data-hue-from="hue">
-  <span class="watermark" data-hue="blue" data-hue-from="hue">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target" aria-hidden="true" data-icon-from="icon">
-      <circle cx="12" cy="12" r="10">
-    </circle>
-    <circle cx="12" cy="12" r="6">
-  </circle>
-  <circle cx="12" cy="12" r="2">
-</circle>
-</svg>
-</span>
-<div data-slot="card-content" class="p-3">
-  <div class="tile-head">
-    <span class="hue-chip " data-hue="blue" data-hue-from="hue">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target" aria-hidden="true" data-icon-from="icon">
-        <circle cx="12" cy="12" r="10">
-      </circle>
-      <circle cx="12" cy="12" r="6">
-    </circle>
-    <circle cx="12" cy="12" r="2">
-  </circle>
-</svg>
-</span>
-<span data-bind="label">Tỷ lệ chuyển đổi
-</span>
-</div>
-<b class="tile-value" data-bind="value">27,4%
-</b>
-<span class="tile-badge" data-hue="blue" data-bind="badge" data-hue-from="hue">+2,1 điểm so với quý trước
-</span>
-</div>
-</div>
-<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="amber" data-item="" data-hue-from="hue">
-  <span class="watermark" data-hue="amber" data-hue-from="hue">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-coins" aria-hidden="true" data-icon-from="icon">
-      <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48">
-    </path>
-    <path d="M15 6h1v4">
-  </path>
-  <path d="m6.134 14.768.866-.5 2 3.464">
-</path>
-<circle cx="16" cy="8" r="6">
-</circle>
-</svg>
-</span>
-<div data-slot="card-content" class="p-3">
-  <div class="tile-head">
-    <span class="hue-chip " data-hue="amber" data-hue-from="hue">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-coins" aria-hidden="true" data-icon-from="icon">
-        <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48">
-      </path>
-      <path d="M15 6h1v4">
-    </path>
-    <path d="m6.134 14.768.866-.5 2 3.464">
-  </path>
-  <circle cx="16" cy="8" r="6">
-</circle>
-</svg>
-</span>
-<span data-bind="label">Giá trị TB mỗi deal
-</span>
-</div>
-<b class="tile-value" data-bind="value">471.460.000₫
-</b>
-<span class="tile-badge" data-hue="amber" data-bind="badge" data-hue-from="hue">-3% so với tháng 10
-</span>
+    </svg>
+  </span>
+  <div>
+    <b data-bind="title">Cập nhật hợp đồng Vận tải Bắc Việt
+    </b>
+    <small data-bind="meta">Đã chốt hôm qua
+    </small>
+  </div>
+  <span class="cr-due" data-tone="success" data-bind="due">Xong
+  </span>
+  <span class="wk-av has-photo" data-size="xs" data-c="0" data-i="NN" title="Nguyễn Bảo Ngọc" role="img" aria-label="Nguyễn Bảo Ngọc">
+    <img class="pic-img " data-photo="face/woman-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-06.webp">
+  </span>
+</li>
+<li data-item="">
+  <span class="cr-check" data-checked="false">
+  </span>
+  <div>
+    <b data-bind="title">Nhắc khách trả lời đề xuất
+    </b>
+    <small data-bind="meta">Logistics Gia Hưng
+    </small>
+  </div>
+  <span class="wk-chip" data-tone="neutral" data-bind="tag">Email
+  </span>
+  <span class="cr-due" data-tone="error" data-bind="due">Quá hạn
+  </span>
+  <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
+    <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
+  </span>
+</li>
+</ul>
+</section>
 </div>
 </div>
 </div>
-</div>
-<div data-block="blocks.1" style="display: contents;">
+<div data-block="blocks.2" style="display: contents;">
   <div class="block-row" style="--tracks: minmax(0, 1fr) minmax(0, 2fr);">
-    <div data-block="blocks.1.children.0" style="display: contents;">
+    <div data-block="blocks.2.children.0" style="display: contents;">
       <section data-slot="card" class="wk-panel ">
         <div class="panel-head px-4">
           <div class="panel-title">
@@ -469,14 +630,14 @@
         </svg>
       </span>
       <div>
-        <h3 data-bind="$.blocks.1.children.0.title">Phễu bán hàng
+        <h3 data-bind="$.blocks.2.children.0.title">Phễu bán hàng
         </h3>
       </div>
     </div>
-    <span class="range-select" data-bind="$.blocks.1.children.0.range">Quý 4
+    <span class="range-select" data-bind="$.blocks.2.children.0.range">Quý 4
     </span>
   </div>
-  <ol class="cr-funnel px-4" data-each="$.blocks.1.children.0.stages">
+  <ol class="cr-funnel px-4" data-each="$.blocks.2.children.0.stages">
     <li data-item="" style="--w: 100%; --i: 0;">
       <span class="cr-fn-label" data-bind="label">Leads
       </span>
@@ -558,7 +719,7 @@
   </ol>
 </section>
 </div>
-<div data-block="blocks.1.children.1" style="display: contents;">
+<div data-block="blocks.2.children.1" style="display: contents;">
   <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-3 py-4 shadow-none" data-hue="green">
     <span class="watermark" data-hue="green">
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up" aria-hidden="true">
@@ -579,12 +740,12 @@
   </svg>
 </span>
 <div>
-  <h3 data-bind="$.blocks.1.children.1.title">Doanh thu so với mục tiêu
+  <h3 data-bind="$.blocks.2.children.1.title">Doanh thu so với mục tiêu
   </h3>
 </div>
 </div>
 <div class="panel-tools">
-  <ul class="legend-dots" data-each="$.blocks.1.children.1.legend">
+  <ul class="legend-dots" data-each="$.blocks.2.children.1.legend">
     <li data-hue="violet" data-item="" data-hue-from="hue">
       <i>
       </i>
@@ -609,7 +770,7 @@
 <path d="M3 9h18">
 </path>
 </svg>
-<span data-bind="$.blocks.1.children.1.range">7 tháng
+<span data-bind="$.blocks.2.children.1.range">7 tháng
 </span>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true">
   <path d="m6 9 6 6 6-6">
@@ -619,7 +780,7 @@
 </div>
 </div>
 <div data-slot="card-content" class="px-4">
-  <div data-slot="chart" data-chart="chart-_r_7_" class="flex aspect-video justify-center text-xs [&amp;_.recharts-cartesian-axis-tick_text]:fill-muted-foreground [&amp;_.recharts-cartesian-grid_line[stroke='#ccc']]:stroke-border/50 [&amp;_.recharts-curve.recharts-tooltip-cursor]:stroke-border [&amp;_.recharts-dot[stroke='#fff']]:stroke-transparent [&amp;_.recharts-layer]:outline-hidden [&amp;_.recharts-polar-grid_[stroke='#ccc']]:stroke-border [&amp;_.recharts-radial-bar-background-sector]:fill-muted [&amp;_.recharts-rectangle.recharts-tooltip-cursor]:fill-muted [&amp;_.recharts-reference-line_[stroke='#ccc']]:stroke-border [&amp;_.recharts-sector]:outline-hidden [&amp;_.recharts-sector[stroke='#fff']]:stroke-transparent [&amp;_.recharts-surface]:outline-hidden block-chart" data-chart-data="$.blocks.1.children.1.data" style="height: auto;">
+  <div data-slot="chart" data-chart="chart-_r_7_" class="flex aspect-video justify-center text-xs [&amp;_.recharts-cartesian-axis-tick_text]:fill-muted-foreground [&amp;_.recharts-cartesian-grid_line[stroke='#ccc']]:stroke-border/50 [&amp;_.recharts-curve.recharts-tooltip-cursor]:stroke-border [&amp;_.recharts-dot[stroke='#fff']]:stroke-transparent [&amp;_.recharts-layer]:outline-hidden [&amp;_.recharts-polar-grid_[stroke='#ccc']]:stroke-border [&amp;_.recharts-radial-bar-background-sector]:fill-muted [&amp;_.recharts-rectangle.recharts-tooltip-cursor]:fill-muted [&amp;_.recharts-reference-line_[stroke='#ccc']]:stroke-border [&amp;_.recharts-sector]:outline-hidden [&amp;_.recharts-sector[stroke='#fff']]:stroke-transparent [&amp;_.recharts-surface]:outline-hidden block-chart" data-chart-data="$.blocks.2.children.1.data" style="height: auto;">
     <style>
  [data-chart=chart-_r_7_] {
   --color-doanhthu: var(--series-violet, var(--violet));
@@ -846,172 +1007,151 @@
 </div>
 </div>
 </div>
-<div data-block="blocks.2" style="display: contents;">
-  <div class="block-row" style="--tracks: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);">
-    <div data-block="blocks.2.children.0" style="display: contents;">
-      <section data-slot="card" class="wk-panel cr-deal-panel">
-        <div class="panel-head px-4">
-          <div class="panel-title">
-            <span class="hue-chip" data-hue="red">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flame" aria-hidden="true">
-                <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4">
-              </path>
-            </svg>
-          </span>
-          <div>
-            <h3 data-bind="$.blocks.2.children.0.title">Deal giá trị cao
-            </h3>
-          </div>
-        </div>
-        <span class="link">
-          <span data-bind="$.blocks.2.children.0.link">Xem pipeline
-          </span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-            <path d="m9 18 6-6-6-6">
-          </path>
-        </svg>
-      </span>
-    </div>
-    <ul class="cr-deals" data-each="$.blocks.2.children.0.items">
-      <li data-item="">
-        <span class="wk-mono" data-size="lg" data-c="1" data-m="AK" aria-hidden="true">
-        </span>
-        <a class="cr-deal-id" href="cr-deal.html">
-          <b data-bind="company">Bất động sản An Khang
-          </b>
-          <small data-bind="deal">Gói Enterprise · 120 người dùng
-          </small>
-        </a>
-        <span class="wk-chip" data-tone="error" data-bind="stage">Đàm phán
-        </span>
-        <div class="cr-deal-val">
-          <strong data-bind="value">1.450.000.000₫
-          </strong>
-          <span class="cr-prob">
-            <i style="--p: 75;">
-            </i>
-            <em>
-              <span data-bind="prob">75
-              </span>%
-            </em>
-          </span>
-        </div>
-        <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
-          <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
-        </span>
-      </li>
-      <li data-item="">
-        <span class="wk-mono" data-size="lg" data-c="1" data-m="TĐ" aria-hidden="true">
-        </span>
-        <div class="cr-deal-id">
-          <b data-bind="company">Xây dựng Thành Đạt
-          </b>
-          <small data-bind="deal">Gói Enterprise · 60 người dùng
-          </small>
-        </div>
-        <span class="wk-chip" data-tone="warning" data-bind="stage">Báo giá
-        </span>
-        <div class="cr-deal-val">
-          <strong data-bind="value">920.000.000₫
-          </strong>
-          <span class="cr-prob">
-            <i style="--p: 45;">
-            </i>
-            <em>
-              <span data-bind="prob">45
-              </span>%
-            </em>
-          </span>
-        </div>
-        <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
-          <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
-        </span>
-      </li>
-      <li data-item="">
-        <span class="wk-mono" data-size="lg" data-c="0" data-m="LH" aria-hidden="true">
-        </span>
-        <div class="cr-deal-id">
-          <b data-bind="company">Trường Quốc tế Lạc Hồng
-          </b>
-          <small data-bind="deal">Quản lý học phí
-          </small>
-        </div>
-        <span class="wk-chip" data-tone="warning" data-bind="stage">Báo giá
-        </span>
-        <div class="cr-deal-val">
-          <strong data-bind="value">780.000.000₫
-          </strong>
-          <span class="cr-prob">
-            <i style="--p: 50;">
-            </i>
-            <em>
-              <span data-bind="prob">50
-              </span>%
-            </em>
-          </span>
-        </div>
-        <span class="wk-av has-photo" data-size="xs" data-c="4" data-i="TC" title="Trần Minh Châu" role="img" aria-label="Trần Minh Châu">
-          <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
-        </span>
-      </li>
-      <li data-item="">
-        <span class="wk-mono" data-size="lg" data-c="3" data-m="SM" aria-hidden="true">
-        </span>
-        <div class="cr-deal-id">
-          <b data-bind="company">Công nghệ Sao Mai
-          </b>
-          <small data-bind="deal">Tích hợp ERP
-          </small>
-        </div>
-        <span class="wk-chip" data-tone="error" data-bind="stage">Đàm phán
-        </span>
-        <div class="cr-deal-val">
-          <strong data-bind="value">640.000.000₫
-          </strong>
-          <span class="cr-prob">
-            <i style="--p: 70;">
-            </i>
-            <em>
-              <span data-bind="prob">70
-              </span>%
-            </em>
-          </span>
-        </div>
-        <span class="wk-av has-photo" data-size="xs" data-c="4" data-i="TC" title="Trần Minh Châu" role="img" aria-label="Trần Minh Châu">
-          <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
-        </span>
-      </li>
-      <li data-item="">
-        <span class="wk-mono" data-size="lg" data-c="2" data-m="GH" aria-hidden="true">
-        </span>
-        <div class="cr-deal-id">
-          <b data-bind="company">Logistics Gia Hưng
-          </b>
-          <small data-bind="deal">Kết nối API vận đơn
-          </small>
-        </div>
-        <span class="wk-chip" data-tone="accent" data-bind="stage">Liên hệ
-        </span>
-        <div class="cr-deal-val">
-          <strong data-bind="value">560.000.000₫
-          </strong>
-          <span class="cr-prob">
-            <i style="--p: 25;">
-            </i>
-            <em>
-              <span data-bind="prob">25
-              </span>%
-            </em>
-          </span>
-        </div>
-        <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
-          <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
-        </span>
-      </li>
-    </ul>
-  </section>
+<div data-block="blocks.3" style="display: contents;">
+  <div class="stats-grid" data-variant="tile" style="--cols: 4;" data-each="$.blocks.3.items">
+    <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="violet" data-item="" data-hue-from="hue">
+      <span class="watermark" data-hue="violet" data-hue-from="hue">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase" aria-hidden="true" data-icon-from="icon">
+          <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16">
+        </path>
+        <rect width="20" height="14" x="2" y="6" rx="2">
+      </rect>
+    </svg>
+  </span>
+  <div data-slot="card-content" class="p-3">
+    <div class="tile-head">
+      <span class="hue-chip " data-hue="violet" data-hue-from="hue">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase" aria-hidden="true" data-icon-from="icon">
+          <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16">
+        </path>
+        <rect width="20" height="14" x="2" y="6" rx="2">
+      </rect>
+    </svg>
+  </span>
+  <span data-bind="label">Giá trị pipeline
+  </span>
 </div>
-<div data-block="blocks.2.children.1" style="display: contents;">
+<b class="tile-value" data-bind="value">6.129.000.000₫
+</b>
+<span class="tile-badge" data-hue="violet" data-bind="badge" data-hue-from="hue">13 deal đang mở
+</span>
+</div>
+</div>
+<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="green" data-item="" data-hue-from="hue">
+  <span class="watermark" data-hue="green" data-hue-from="hue">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy" aria-hidden="true" data-icon-from="icon">
+      <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2">
+    </path>
+    <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2">
+  </path>
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3">
+</path>
+<path d="M4 22h16">
+</path>
+<path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z">
+</path>
+<path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3">
+</path>
+</svg>
+</span>
+<div data-slot="card-content" class="p-3">
+  <div class="tile-head">
+    <span class="hue-chip " data-hue="green" data-hue-from="hue">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy" aria-hidden="true" data-icon-from="icon">
+        <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2">
+      </path>
+      <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2">
+    </path>
+    <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3">
+  </path>
+  <path d="M4 22h16">
+</path>
+<path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z">
+</path>
+<path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3">
+</path>
+</svg>
+</span>
+<span data-bind="label">Thắng tháng này
+</span>
+</div>
+<b class="tile-value" data-bind="value">720.000.000₫
+</b>
+<span class="tile-badge" data-hue="green" data-bind="badge" data-hue-from="hue">+18% so với tháng 10
+</span>
+</div>
+</div>
+<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="blue" data-item="" data-hue-from="hue">
+  <span class="watermark" data-hue="blue" data-hue-from="hue">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target" aria-hidden="true" data-icon-from="icon">
+      <circle cx="12" cy="12" r="10">
+    </circle>
+    <circle cx="12" cy="12" r="6">
+  </circle>
+  <circle cx="12" cy="12" r="2">
+</circle>
+</svg>
+</span>
+<div data-slot="card-content" class="p-3">
+  <div class="tile-head">
+    <span class="hue-chip " data-hue="blue" data-hue-from="hue">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target" aria-hidden="true" data-icon-from="icon">
+        <circle cx="12" cy="12" r="10">
+      </circle>
+      <circle cx="12" cy="12" r="6">
+    </circle>
+    <circle cx="12" cy="12" r="2">
+  </circle>
+</svg>
+</span>
+<span data-bind="label">Tỷ lệ chuyển đổi
+</span>
+</div>
+<b class="tile-value" data-bind="value">27,4%
+</b>
+<span class="tile-badge" data-hue="blue" data-bind="badge" data-hue-from="hue">+2,1 điểm so với quý trước
+</span>
+</div>
+</div>
+<div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground stat-tile gap-0 py-0 shadow-none" data-hue="amber" data-item="" data-hue-from="hue">
+  <span class="watermark" data-hue="amber" data-hue-from="hue">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-coins" aria-hidden="true" data-icon-from="icon">
+      <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48">
+    </path>
+    <path d="M15 6h1v4">
+  </path>
+  <path d="m6.134 14.768.866-.5 2 3.464">
+</path>
+<circle cx="16" cy="8" r="6">
+</circle>
+</svg>
+</span>
+<div data-slot="card-content" class="p-3">
+  <div class="tile-head">
+    <span class="hue-chip " data-hue="amber" data-hue-from="hue">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-coins" aria-hidden="true" data-icon-from="icon">
+        <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48">
+      </path>
+      <path d="M15 6h1v4">
+    </path>
+    <path d="m6.134 14.768.866-.5 2 3.464">
+  </path>
+  <circle cx="16" cy="8" r="6">
+</circle>
+</svg>
+</span>
+<span data-bind="label">Giá trị TB mỗi deal
+</span>
+</div>
+<b class="tile-value" data-bind="value">471.460.000₫
+</b>
+<span class="tile-badge" data-hue="amber" data-bind="badge" data-hue-from="hue">-3% so với tháng 10
+</span>
+</div>
+</div>
+</div>
+</div>
+<div data-block="blocks.4" style="display: contents;">
   <div data-slot="card" class="flex flex-col rounded-xl border bg-card text-card-foreground panel-card gap-2 py-4 shadow-none" data-hue="blue">
     <span class="watermark" data-hue="blue">
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-activity" aria-hidden="true">
@@ -1028,12 +1168,12 @@
       </svg>
     </span>
     <div>
-      <h3 data-bind="$.blocks.2.children.1.title">Hoạt động mới
+      <h3 data-bind="$.blocks.4.title">Hoạt động mới
       </h3>
     </div>
   </div>
 </div>
-<ul class="activity" data-each="$.blocks.2.children.1.items">
+<ul class="activity" data-each="$.blocks.4.items">
   <li data-item="">
     <div data-image="success" class="tile activity-icon" data-image-from="tone">
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy size-1/3 min-w-5 max-w-14" aria-hidden="true" data-icon-from="icon">
@@ -1127,131 +1267,6 @@
 </div>
 </li>
 </ul>
-</div>
-</div>
-<div data-block="blocks.2.children.2" style="display: contents;">
-  <section data-slot="card" class="wk-panel cr-task-panel">
-    <div class="panel-head px-4">
-      <div class="panel-title">
-        <span class="hue-chip" data-hue="amber">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-list-todo" aria-hidden="true">
-            <path d="M13 5h8">
-          </path>
-          <path d="M13 12h8">
-        </path>
-        <path d="M13 19h8">
-      </path>
-      <path d="m3 17 2 2 4-4">
-    </path>
-    <rect x="3" y="4" width="6" height="6" rx="1">
-  </rect>
-</svg>
-</span>
-<div>
-  <h3 data-bind="$.blocks.2.children.2.title">Việc cần làm hôm nay
-  </h3>
-</div>
-</div>
-<span class="link">
-  <span data-bind="$.blocks.2.children.2.link">Tất cả
-  </span>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-    <path d="m9 18 6-6-6-6">
-  </path>
-</svg>
-</span>
-</div>
-<ul class="cr-tasks" data-each="$.blocks.2.children.2.items">
-  <li data-item="">
-    <span class="cr-check" data-checked="false">
-    </span>
-    <div>
-      <b data-bind="title">Gọi chốt điều khoản thanh toán
-      </b>
-      <small data-bind="meta">Bất động sản An Khang
-      </small>
-    </div>
-    <span class="wk-chip" data-tone="neutral" data-bind="tag">Gọi
-    </span>
-    <span class="cr-due" data-tone="warning" data-bind="due">10:00
-    </span>
-    <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
-      <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
-    </span>
-  </li>
-  <li data-item="">
-    <span class="cr-check" data-checked="false">
-    </span>
-    <div>
-      <b data-bind="title">Gửi lại báo giá bản điều chỉnh
-      </b>
-      <small data-bind="meta">Trường Lạc Hồng
-      </small>
-    </div>
-    <span class="wk-chip" data-tone="neutral" data-bind="tag">Email
-    </span>
-    <span class="cr-due" data-tone="warning" data-bind="due">11:30
-    </span>
-    <span class="wk-av has-photo" data-size="xs" data-c="4" data-i="TC" title="Trần Minh Châu" role="img" aria-label="Trần Minh Châu">
-      <img class="pic-img " data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp">
-    </span>
-  </li>
-  <li data-item="">
-    <span class="cr-check" data-checked="false">
-    </span>
-    <div>
-      <b data-bind="title">Demo phân hệ kho cho Nam Việt
-      </b>
-      <small data-bind="meta">Dược phẩm Nam Việt
-      </small>
-    </div>
-    <span class="wk-chip" data-tone="neutral" data-bind="tag">Demo
-    </span>
-    <span class="cr-due" data-tone="neutral" data-bind="due">14:00
-    </span>
-    <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="VA" title="Võ Đức Anh" role="img" aria-label="Võ Đức Anh">
-      <img class="pic-img " data-photo="face/man-09.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-09.webp">
-    </span>
-  </li>
-  <li data-done="true" data-item="">
-    <span class="cr-check" data-checked="true">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
-        <path d="M20 6 9 17l-5-5">
-      </path>
-    </svg>
-  </span>
-  <div>
-    <b data-bind="title">Cập nhật hợp đồng Vận tải Bắc Việt
-    </b>
-    <small data-bind="meta">Đã chốt hôm qua
-    </small>
-  </div>
-  <span class="cr-due" data-tone="success" data-bind="due">Xong
-  </span>
-  <span class="wk-av has-photo" data-size="xs" data-c="0" data-i="NN" title="Nguyễn Bảo Ngọc" role="img" aria-label="Nguyễn Bảo Ngọc">
-    <img class="pic-img " data-photo="face/woman-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-06.webp">
-  </span>
-</li>
-<li data-item="">
-  <span class="cr-check" data-checked="false">
-  </span>
-  <div>
-    <b data-bind="title">Nhắc khách trả lời đề xuất
-    </b>
-    <small data-bind="meta">Logistics Gia Hưng
-    </small>
-  </div>
-  <span class="wk-chip" data-tone="neutral" data-bind="tag">Email
-  </span>
-  <span class="cr-due" data-tone="error" data-bind="due">Quá hạn
-  </span>
-  <span class="wk-av has-photo" data-size="xs" data-c="1" data-i="LN" title="Lê Hoàng Nam" role="img" aria-label="Lê Hoàng Nam">
-    <img class="pic-img " data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp">
-  </span>
-</li>
-</ul>
-</section>
-</div>
 </div>
 </div>
 </div>
@@ -1504,9 +1519,10 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Khách Quý","blocks":[{"block":"stats","variant":"tile","items":[{"label":"Giá trị pipeline","value":"6.129.000.000₫","badge":"13 deal đang mở","icon":"Briefcase","hue":"violet"},{"label":"Thắng tháng này","value":"720.000.000₫","badge":"+18% so với tháng 10","icon":"Trophy","hue":"green"},{"label":"Tỷ lệ chuyển đổi","value":"27,4%","badge":"+2,1 điểm so với quý trước","icon":"Target","hue":"blue"},{"label":"Giá trị TB mỗi deal","value":"471.460.000₫","badge":"-3% so với tháng 10","icon":"Coins","hue":"amber"}]},{"block":"row","widths":"1:2","children":[{"block":"cr-funnel","title":"Phễu bán hàng","icon":"Layers","hue":"violet","range":"Quý 4","stages":[{"label":"Leads","count":412,"value":"8,2 tỷ ₫","rate":"41%"},{"label":"Liên hệ","count":168,"value":"5,6 tỷ ₫","rate":"44%"},{"label":"Báo giá","count":74,"value":"3,9 tỷ ₫","rate":"51%"},{"label":"Đàm phán","count":38,"value":"2,4 tỷ ₫","rate":"55%"},{"label":"Thắng","count":21,"value":"1,6 tỷ ₫"}]},{"block":"chart","title":"Doanh thu so với mục tiêu","icon":"TrendingUp","hue":"green","range":"7 tháng","legend":[{"label":"Doanh thu","hue":"violet"},{"label":"Mục tiêu","hue":"amber"}],"kind":"area","series":[{"key":"doanhthu","label":"Doanh thu (triệu ₫)","hue":"violet"},{"key":"muctieu","label":"Mục tiêu (triệu ₫)","hue":"amber"}],"data":[{"thang":"Th.5","doanhthu":480,"muctieu":600},{"thang":"Th.6","doanhthu":560,"muctieu":600},{"thang":"Th.7","doanhthu":610,"muctieu":650},{"thang":"Th.8","doanhthu":540,"muctieu":650},{"thang":"Th.9","doanhthu":720,"muctieu":700},{"thang":"Th.10","doanhthu":610,"muctieu":700},{"thang":"Th.11","doanhthu":720,"muctieu":750}]}]},{"block":"row","widths":"1:1:1","children":[{"block":"cr-deal-list","title":"Deal giá trị cao","icon":"Flame","hue":"red","link":"Xem pipeline","items":[{"company":"Bất động sản An Khang","deal":"Gói Enterprise · 120 người dùng","value":"1.450.000.000₫","stage":"Đàm phán","stageTone":"error","owner":"Lê Hoàng Nam","prob":75,"href":"cr-deal"},{"company":"Xây dựng Thành Đạt","deal":"Gói Enterprise · 60 người dùng","value":"920.000.000₫","stage":"Báo giá","stageTone":"warning","owner":"Lê Hoàng Nam","prob":45},{"company":"Trường Quốc tế Lạc Hồng","deal":"Quản lý học phí","value":"780.000.000₫","stage":"Báo giá","stageTone":"warning","owner":"Trần Minh Châu","prob":50},{"company":"Công nghệ Sao Mai","deal":"Tích hợp ERP","value":"640.000.000₫","stage":"Đàm phán","stageTone":"error","owner":"Trần Minh Châu","prob":70},{"company":"Logistics Gia Hưng","deal":"Kết nối API vận đơn","value":"560.000.000₫","stage":"Liên hệ","stageTone":"accent","owner":"Lê Hoàng Nam","prob":25}]},{"block":"activity","icon":"Activity","hue":"blue","title":"Hoạt động mới","items":[{"title":"Trần Minh Châu thắng deal Vận tải Bắc Việt","meta":"410.000.000₫ · 25 phút trước","icon":"Trophy","tone":"success"},{"title":"Phạm Quốc Bảo mở email báo giá 3 lần","meta":"Bất động sản An Khang · 1 giờ trước","icon":"Mail","tone":"accent"},{"title":"Lead mới từ biểu mẫu webinar","meta":"Du lịch Sao Biển · 2 giờ trước","icon":"UserPlus","tone":"chart"},{"title":"Võ Đức Anh ghi chú cuộc gọi 18 phút","meta":"Phòng khám Tâm Đức · 3 giờ trước","icon":"Phone","tone":"warning"},{"title":"Báo giá QT-0412 được duyệt","meta":"Xây dựng Thành Đạt · hôm qua","icon":"FileCheck","tone":"success"}]},{"block":"cr-tasks","title":"Việc cần làm hôm nay","icon":"ListTodo","hue":"amber","link":"Tất cả","items":[{"title":"Gọi chốt điều khoản thanh toán","meta":"Bất động sản An Khang","who":"Lê Hoàng Nam","due":"10:00","dueTone":"warning","tag":"Gọi"},{"title":"Gửi lại báo giá bản điều chỉnh","meta":"Trường Lạc Hồng","who":"Trần Minh Châu","due":"11:30","dueTone":"warning","tag":"Email"},{"title":"Demo phân hệ kho cho Nam Việt","meta":"Dược phẩm Nam Việt","who":"Võ Đức Anh","due":"14:00","tag":"Demo"},{"title":"Cập nhật hợp đồng Vận tải Bắc Việt","meta":"Đã chốt hôm qua","who":"Nguyễn Bảo Ngọc","due":"Xong","dueTone":"success","done":true},{"title":"Nhắc khách trả lời đề xuất","meta":"Logistics Gia Hưng","who":"Lê Hoàng Nam","due":"Quá hạn","dueTone":"error","tag":"Email"}]}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet" selected>Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass">Glass</option><option value="flat" selected>Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Khách Quý","blocks":[{"block":"heading","title":"Tổng quan","description":"Việc cần làm và các giao dịch cần theo sát trong ngày.","effect":{"kind":"pipeline-flow"}},{"block":"row","widths":"2:1","children":[{"block":"cr-deal-list","title":"Giao dịch cần theo sát","icon":"Flame","hue":"red","link":"Xem pipeline","items":[{"company":"Bất động sản An Khang","deal":"Gói Enterprise · 120 người dùng","value":"1.450.000.000₫","stage":"Đàm phán","stageTone":"error","owner":"Lê Hoàng Nam","prob":75,"href":"cr-deal"},{"company":"Xây dựng Thành Đạt","deal":"Gói Enterprise · 60 người dùng","value":"920.000.000₫","stage":"Báo giá","stageTone":"warning","owner":"Lê Hoàng Nam","prob":45},{"company":"Trường Quốc tế Lạc Hồng","deal":"Quản lý học phí","value":"780.000.000₫","stage":"Báo giá","stageTone":"warning","owner":"Trần Minh Châu","prob":50},{"company":"Công nghệ Sao Mai","deal":"Tích hợp ERP","value":"640.000.000₫","stage":"Đàm phán","stageTone":"error","owner":"Trần Minh Châu","prob":70},{"company":"Logistics Gia Hưng","deal":"Kết nối API vận đơn","value":"560.000.000₫","stage":"Liên hệ","stageTone":"accent","owner":"Lê Hoàng Nam","prob":25}]},{"block":"cr-tasks","title":"Việc cần làm hôm nay","icon":"ListTodo","hue":"amber","link":"Tất cả","items":[{"title":"Gọi chốt điều khoản thanh toán","meta":"Bất động sản An Khang","who":"Lê Hoàng Nam","due":"10:00","dueTone":"warning","tag":"Gọi"},{"title":"Gửi lại báo giá bản điều chỉnh","meta":"Trường Lạc Hồng","who":"Trần Minh Châu","due":"11:30","dueTone":"warning","tag":"Email"},{"title":"Demo phân hệ kho cho Nam Việt","meta":"Dược phẩm Nam Việt","who":"Võ Đức Anh","due":"14:00","tag":"Demo"},{"title":"Cập nhật hợp đồng Vận tải Bắc Việt","meta":"Đã chốt hôm qua","who":"Nguyễn Bảo Ngọc","due":"Xong","dueTone":"success","done":true},{"title":"Nhắc khách trả lời đề xuất","meta":"Logistics Gia Hưng","who":"Lê Hoàng Nam","due":"Quá hạn","dueTone":"error","tag":"Email"}]}]},{"block":"row","widths":"1:2","children":[{"block":"cr-funnel","title":"Phễu bán hàng","icon":"Layers","hue":"violet","range":"Quý 4","stages":[{"label":"Leads","count":412,"value":"8,2 tỷ ₫","rate":"41%"},{"label":"Liên hệ","count":168,"value":"5,6 tỷ ₫","rate":"44%"},{"label":"Báo giá","count":74,"value":"3,9 tỷ ₫","rate":"51%"},{"label":"Đàm phán","count":38,"value":"2,4 tỷ ₫","rate":"55%"},{"label":"Thắng","count":21,"value":"1,6 tỷ ₫"}]},{"block":"chart","title":"Doanh thu so với mục tiêu","icon":"TrendingUp","hue":"green","range":"7 tháng","legend":[{"label":"Doanh thu","hue":"violet"},{"label":"Mục tiêu","hue":"amber"}],"kind":"area","series":[{"key":"doanhthu","label":"Doanh thu (triệu ₫)","hue":"violet"},{"key":"muctieu","label":"Mục tiêu (triệu ₫)","hue":"amber"}],"data":[{"thang":"Th.5","doanhthu":480,"muctieu":600},{"thang":"Th.6","doanhthu":560,"muctieu":600},{"thang":"Th.7","doanhthu":610,"muctieu":650},{"thang":"Th.8","doanhthu":540,"muctieu":650},{"thang":"Th.9","doanhthu":720,"muctieu":700},{"thang":"Th.10","doanhthu":610,"muctieu":700},{"thang":"Th.11","doanhthu":720,"muctieu":750}]}]},{"block":"stats","variant":"tile","items":[{"label":"Giá trị pipeline","value":"6.129.000.000₫","badge":"13 deal đang mở","icon":"Briefcase","hue":"violet"},{"label":"Thắng tháng này","value":"720.000.000₫","badge":"+18% so với tháng 10","icon":"Trophy","hue":"green"},{"label":"Tỷ lệ chuyển đổi","value":"27,4%","badge":"+2,1 điểm so với quý trước","icon":"Target","hue":"blue"},{"label":"Giá trị TB mỗi deal","value":"471.460.000₫","badge":"-3% so với tháng 10","icon":"Coins","hue":"amber"}]},{"block":"activity","icon":"Activity","hue":"blue","title":"Hoạt động mới","items":[{"title":"Trần Minh Châu thắng deal Vận tải Bắc Việt","meta":"410.000.000₫ · 25 phút trước","icon":"Trophy","tone":"success"},{"title":"Phạm Quốc Bảo mở email báo giá 3 lần","meta":"Bất động sản An Khang · 1 giờ trước","icon":"Mail","tone":"accent"},{"title":"Lead mới từ biểu mẫu webinar","meta":"Du lịch Sao Biển · 2 giờ trước","icon":"UserPlus","tone":"chart"},{"title":"Võ Đức Anh ghi chú cuộc gọi 18 phút","meta":"Phòng khám Tâm Đức · 3 giờ trước","icon":"Phone","tone":"warning"},{"title":"Báo giá QT-0412 được duyệt","meta":"Xây dựng Thành Đạt · hôm qua","icon":"FileCheck","tone":"success"}]}]}</script>
+<details class="kit-toolbar" data-kit="toolbar"><summary>Tùy chọn mẫu</summary><div class="kit-toolbar-controls"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet" selected>Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><label>Phong cách <select data-kit="look"><option value="classic">Classic</option><option value="soft">Soft</option><option value="glass">Glass</option><option value="flat" selected>Flat</option><option value="neon">Neon</option><option value="editorial">Editorial</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div></details>
 <script src="assets/kit.js"></script>
 
+<script src="assets/fx.js" defer></script>
 </body>
 </html>

@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { fxBackdropSchema } from './fx.mjs';
 import { iconNames } from './shells.mjs';
 
 const text = z.string().trim().min(1);
@@ -41,10 +42,19 @@ export const pressBlocks = [
   }),
   z.strictObject({
     block: z.literal('bank-review'), title: text, description: text, amount: text, recipient: text,
+    receipt: z.boolean().optional(),
     items: z.array(z.strictObject({ label: text, value: text })).min(1), action: link.optional(), back: link.optional(),
   }),
   z.strictObject({ block: z.literal('press-edition'), title: text, date: text, lead: story, items: z.array(story).min(1).max(4) }),
-  z.strictObject({ block: z.literal('press-list'), title: text, items: z.array(story).min(1) }),
+  z.strictObject({
+    block: z.literal('press-list'), title: text,
+    layout: z.enum(['briefs', 'ranking']).optional(),
+    items: z.array(story).min(1),
+  }),
+  z.strictObject({
+    block: z.literal('press-dossier'), eyebrow: text, title: text, description: text, image: text,
+    items: z.array(link).min(2), effect: fxBackdropSchema.optional(),
+  }),
   z.strictObject({
     block: z.literal('press-story'), title: text, desk: text, summary: text, time: text, author: text, image: text,
     caption: text, paragraphs: z.array(text).min(2), quote: text.optional(), back: link,

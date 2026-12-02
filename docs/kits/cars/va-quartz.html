@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quartz GT · Vạch Đỏ</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -88,82 +89,158 @@
         <div class="lst-gallery">
           <div class="lst-model-media">
             <img class="pic-img " data-photo="va-cars/coupe.webp" alt="Quartz GT" loading="eager" decoding="async" src="assets/photos/va-cars/coupe.webp" data-bind="$.blocks.0.image">
-            <details open="">
-              <summary>
-                <span>Xem ảnh
-                </span>
-                <span>Xem mô hình 3D
-                </span>
-              </summary>
-              <div data-fx="cars-turntable" data-fx-config="{&quot;scale&quot;:1.55,&quot;y&quot;:-0.58}" class="fx-backdrop lst-model-view" aria-hidden="true">
-                <div class="fx-host">
-                </div>
+            <div data-fx="cars-turntable" data-fx-config="{&quot;scale&quot;:1.55,&quot;y&quot;:-0.58}" class="fx-backdrop lst-model-view" aria-hidden="true">
+              <div class="fx-host">
               </div>
-            </details>
-          </div>
-          <div class="lst-gallery-strip" data-each="$.blocks.0.gallery">
-            <figure data-item="">
-              <img class="pic-img " data-photo="va-life/interior-moody.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/interior-moody.webp" data-bind="image">
-              <figcaption data-bind="caption">Khoang lái với nút vật lý cho điều hòa
-              </figcaption>
-            </figure>
-            <figure data-item="">
-              <img class="pic-img " data-photo="va-life/seat-red.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/seat-red.webp" data-bind="image">
-              <figcaption data-bind="caption">Ghế trước ôm lưng
-              </figcaption>
-            </figure>
-            <figure data-item="">
-              <img class="pic-img " data-photo="va-life/charging-street.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/charging-street.webp" data-bind="image">
-              <figcaption data-bind="caption">Cổng sạc DC tối đa 200 kW
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-        <div class="lst-detail-copy">
-          <p class="lst-detail-description" data-bind="$.blocks.0.description">Một chiếc fastback gầm thấp với mui kính và trọng tâm gần mặt đường. Cabin bốn chỗ dùng vải dệt kỹ thuật và các nút vật lý cho điều hòa.
-          </p>
-          <dl class="lst-facts" data-each="$.blocks.0.facts">
-            <div data-item="">
-              <dt>
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-route" aria-hidden="true" data-icon-from="icon">
-                  <path d="M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H15">
+            </div>
+            <div data-model-viewer="fastback" data-placement="preview">
+              <button type="button" class="model-launch" data-model-open="true" aria-haspopup="dialog">
+                <span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true">
+                    <path d="M15 3h6v6">
+                  </path>
+                  <path d="m21 3-7 7">
                 </path>
-                <circle cx="18" cy="19" r="3">
-              </circle>
-              <circle cx="6" cy="5" r="3">
-            </circle>
+                <path d="m3 21 7-7">
+              </path>
+              <path d="M9 21H3v-6">
+            </path>
+          </svg>Khám phá 3D
+        </span>
+      </button>
+      <dialog class="model-dialog" aria-labelledby="_r_0_" aria-describedby="_r_1_">
+        <header class="model-header">
+          <div>
+            <h2 id="_r_0_" data-bind="$.blocks.0.viewer.title">Quartz GT
+            </h2>
+            <p id="_r_1_">Mô hình minh họa thiết kế
+            </p>
+          </div>
+          <form method="dialog">
+            <button type="submit" aria-label="Đóng mô hình">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true">
+                <path d="M18 6 6 18">
+              </path>
+              <path d="m6 6 12 12">
+            </path>
           </svg>
-          <span data-bind="label">Tầm hoạt động
-          </span>
-        </dt>
-        <dd data-bind="value">520 km
-        </dd>
+        </button>
+      </form>
+    </header>
+    <div role="group" aria-label="Góc xem" class="model-views">
+      <button type="button" data-model-view="exterior" aria-pressed="true" data-bind="$.blocks.0.viewer.views.0.label">Ngoại thất
+      </button>
+      <button type="button" data-model-view="interior" aria-pressed="false" data-bind="$.blocks.0.viewer.views.1.label">Khoang lái
+      </button>
+    </div>
+    <div class="model-stage">
+      <div data-model-canvas="true" tabindex="0" role="region" aria-label="Mô hình 3D. Dùng phím mũi tên để xoay và phím cộng trừ để zoom.">
       </div>
-      <div data-item="">
-        <dt>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gauge" aria-hidden="true" data-icon-from="icon">
-            <path d="m12 14 4-4">
+      <img class="pic-img model-fallback" data-photo="va-cars/coupe.webp" alt="Thân fastback, cụm đèn và mâm xe Quartz GT." loading="eager" fetchpriority="high" decoding="async" data-model-photo="exterior" hidden="" src="assets/photos/va-cars/coupe.webp" data-bind="$.blocks.0.viewer.views.0.image">
+      <img class="pic-img model-fallback" data-photo="va-life/interior-moody.webp" alt="Mặt cắt khoang lái với vô lăng, màn hình, bảng điều khiển trung tâm và các hàng ghế." loading="lazy" decoding="async" data-model-photo="interior" hidden="" src="assets/photos/va-life/interior-moody.webp" data-bind="$.blocks.0.viewer.views.1.image">
+      <div class="model-tools" role="group" aria-label="Điều khiển mô hình">
+        <button type="button" data-model-zoom="in" aria-label="Phóng to">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true">
+            <path d="M5 12h14">
           </path>
-          <path d="M3.34 19a10 10 0 1 1 17.32 0">
+          <path d="M12 5v14">
         </path>
       </svg>
-      <span data-bind="label">0–100 km/h
-      </span>
-    </dt>
-    <dd data-bind="value">4,2 giây
-    </dd>
-  </div>
-  <div data-item="">
-    <dt>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap" aria-hidden="true" data-icon-from="icon">
-        <path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z">
+    </button>
+    <button type="button" data-model-zoom="out" aria-label="Thu nhỏ">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-minus" aria-hidden="true">
+        <path d="M5 12h14">
       </path>
     </svg>
-    <span data-bind="label">Công suất
-    </span>
-  </dt>
-  <dd data-bind="value">340 kW
-  </dd>
+  </button>
+  <button type="button" data-model-reset="true" aria-label="Về góc ban đầu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw" aria-hidden="true">
+      <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8">
+    </path>
+    <path d="M3 3v5h5">
+  </path>
+</svg>
+</button>
+</div>
+</div>
+<footer class="model-footer">
+  <div aria-live="polite">
+    <p data-model-caption="exterior" data-bind="$.blocks.0.viewer.views.0.description">Thân fastback, cụm đèn và mâm xe Quartz GT.
+    </p>
+    <p data-model-caption="interior" hidden="" data-bind="$.blocks.0.viewer.views.1.description">Mặt cắt khoang lái với vô lăng, màn hình, bảng điều khiển trung tâm và các hàng ghế.
+    </p>
+  </div>
+  <p class="model-help">Kéo để xoay · Cuộn hoặc chụm để zoom
+  </p>
+  <p class="model-fallback-help">Đang hiển thị ảnh minh họa.
+  </p>
+</footer>
+</dialog>
+</div>
+</div>
+<div class="lst-gallery-strip" data-each="$.blocks.0.gallery">
+  <figure data-item="">
+    <img class="pic-img " data-photo="va-life/interior-moody.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/interior-moody.webp" data-bind="image">
+    <figcaption data-bind="caption">Khoang lái với nút vật lý cho điều hòa
+    </figcaption>
+  </figure>
+  <figure data-item="">
+    <img class="pic-img " data-photo="va-life/seat-red.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/seat-red.webp" data-bind="image">
+    <figcaption data-bind="caption">Ghế trước ôm lưng
+    </figcaption>
+  </figure>
+  <figure data-item="">
+    <img class="pic-img " data-photo="va-life/charging-street.webp" alt="" loading="lazy" decoding="async" src="assets/photos/va-life/charging-street.webp" data-bind="image">
+    <figcaption data-bind="caption">Cổng sạc DC tối đa 200 kW
+    </figcaption>
+  </figure>
+</div>
+</div>
+<div class="lst-detail-copy">
+  <p class="lst-detail-description" data-bind="$.blocks.0.description">Một chiếc fastback gầm thấp với mui kính và trọng tâm gần mặt đường. Cabin bốn chỗ dùng vải dệt kỹ thuật và các nút vật lý cho điều hòa.
+  </p>
+  <dl class="lst-facts" data-each="$.blocks.0.facts">
+    <div data-item="">
+      <dt>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-route" aria-hidden="true" data-icon-from="icon">
+          <path d="M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H15">
+        </path>
+        <circle cx="18" cy="19" r="3">
+      </circle>
+      <circle cx="6" cy="5" r="3">
+    </circle>
+  </svg>
+  <span data-bind="label">Tầm hoạt động
+  </span>
+</dt>
+<dd data-bind="value">520 km
+</dd>
+</div>
+<div data-item="">
+  <dt>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gauge" aria-hidden="true" data-icon-from="icon">
+      <path d="m12 14 4-4">
+    </path>
+    <path d="M3.34 19a10 10 0 1 1 17.32 0">
+  </path>
+</svg>
+<span data-bind="label">0–100 km/h
+</span>
+</dt>
+<dd data-bind="value">4,2 giây
+</dd>
+</div>
+<div data-item="">
+  <dt>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap" aria-hidden="true" data-icon-from="icon">
+      <path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z">
+    </path>
+  </svg>
+  <span data-bind="label">Công suất
+  </span>
+</dt>
+<dd data-bind="value">340 kW
+</dd>
 </div>
 <div data-item="">
   <dt>
@@ -572,8 +649,8 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-detail","style":"vehicle","title":"Quartz GT","subtitle":"Fastback điện · Đỏ núi lửa","tag":"Fastback","price":"1,49 tỷ ₫","description":"Một chiếc fastback gầm thấp với mui kính và trọng tâm gần mặt đường. Cabin bốn chỗ dùng vải dệt kỹ thuật và các nút vật lý cho điều hòa.","image":"va-cars/coupe.webp","effect":{"kind":"cars-turntable","config":{"scale":1.55,"y":-0.58}},"gallery":[{"image":"va-life/interior-moody.webp","caption":"Khoang lái với nút vật lý cho điều hòa"},{"image":"va-life/seat-red.webp","caption":"Ghế trước ôm lưng"},{"image":"va-life/charging-street.webp","caption":"Cổng sạc DC tối đa 200 kW"}],"facts":[{"label":"Tầm hoạt động","value":"520 km","icon":"Route"},{"label":"0–100 km/h","value":"4,2 giây","icon":"Gauge"},{"label":"Công suất","value":"340 kW","icon":"Zap"},{"label":"Dẫn động","value":"Hai mô-tơ AWD","icon":"Settings"},{"label":"Pin","value":"82 kWh","icon":"Zap"},{"label":"Sạc DC","value":"Tối đa 200 kW","icon":"Fuel"}],"primary":{"label":"Lái thử","href":"va-visit"},"back":{"label":"Dòng xe","href":"va-inventory"}},{"block":"split","image":"va-life/charging-indoor.webp","eyebrow":"Sạc","title":"Sạc nhanh nhất trong ba mẫu","text":"Ở trạm DC, Quartz GT nhận tới 200 kW. Bộ pin 82 kWh cho tầm hoạt động 520 km, đủ cho Đà Nẵng – Hội An – Huế trong một ngày.","bullets":["Hai mô-tơ, dẫn động AWD","0–100 km/h trong 4,2 giây","Công suất 340 kW"],"actions":[{"label":"So sánh với Tidal X và Lumen S","href":"va-compare"}],"reverse":true},{"block":"cta-band","image":"va-cars/coupe.webp","eyebrow":"Showroom Hải Châu","title":"Lái thử Quartz GT cuối tuần này","text":"Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.","actions":[{"label":"Đặt lịch lái thử","href":"va-visit","primary":true},{"label":"So sánh dòng xe","href":"va-compare"}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Vạch Đỏ","blocks":[{"block":"lst-detail","style":"vehicle","title":"Quartz GT","subtitle":"Fastback điện · Đỏ núi lửa","tag":"Fastback","price":"1,49 tỷ ₫","description":"Một chiếc fastback gầm thấp với mui kính và trọng tâm gần mặt đường. Cabin bốn chỗ dùng vải dệt kỹ thuật và các nút vật lý cho điều hòa.","image":"va-cars/coupe.webp","effect":{"kind":"cars-turntable","config":{"scale":1.55,"y":-0.58}},"viewer":{"kind":"fastback","title":"Quartz GT","views":[{"id":"exterior","label":"Ngoại thất","image":"va-cars/coupe.webp","description":"Thân fastback, cụm đèn và mâm xe Quartz GT."},{"id":"interior","label":"Khoang lái","image":"va-life/interior-moody.webp","description":"Mặt cắt khoang lái với vô lăng, màn hình, bảng điều khiển trung tâm và các hàng ghế."}]},"gallery":[{"image":"va-life/interior-moody.webp","caption":"Khoang lái với nút vật lý cho điều hòa"},{"image":"va-life/seat-red.webp","caption":"Ghế trước ôm lưng"},{"image":"va-life/charging-street.webp","caption":"Cổng sạc DC tối đa 200 kW"}],"facts":[{"label":"Tầm hoạt động","value":"520 km","icon":"Route"},{"label":"0–100 km/h","value":"4,2 giây","icon":"Gauge"},{"label":"Công suất","value":"340 kW","icon":"Zap"},{"label":"Dẫn động","value":"Hai mô-tơ AWD","icon":"Settings"},{"label":"Pin","value":"82 kWh","icon":"Zap"},{"label":"Sạc DC","value":"Tối đa 200 kW","icon":"Fuel"}],"primary":{"label":"Lái thử","href":"va-visit"},"back":{"label":"Dòng xe","href":"va-inventory"}},{"block":"split","image":"va-life/charging-indoor.webp","eyebrow":"Sạc","title":"Sạc nhanh nhất trong ba mẫu","text":"Ở trạm DC, Quartz GT nhận tới 200 kW. Bộ pin 82 kWh cho tầm hoạt động 520 km, đủ cho Đà Nẵng – Hội An – Huế trong một ngày.","bullets":["Hai mô-tơ, dẫn động AWD","0–100 km/h trong 4,2 giây","Công suất 340 kW"],"actions":[{"label":"So sánh với Tidal X và Lumen S","href":"va-compare"}],"reverse":true},{"block":"cta-band","image":"va-cars/coupe.webp","eyebrow":"Showroom Hải Châu","title":"Lái thử Quartz GT cuối tuần này","text":"Ba khung giờ: Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00, Chủ Nhật 06/12 · 15:30.","actions":[{"label":"Đặt lịch lái thử","href":"va-visit","primary":true},{"label":"So sánh dòng xe","href":"va-compare"}]}]}</script>
+<details class="kit-toolbar" data-kit="toolbar"><summary>Tùy chọn mẫu</summary><div class="kit-toolbar-controls"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose" selected>Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div></details>
 <script src="assets/kit.js"></script>
 
 <script src="assets/fx.js" defer></script>

@@ -59,8 +59,6 @@ export default {
       opening.rotation.z = angle - Math.PI / 2;
       plates.add(opening);
     }
-    const sweep = new THREE.Group();
-    rack.add(sweep);
     scene.add(new THREE.HemisphereLight('#ebffef', '#3c404b', 1.9));
     const lamp = new THREE.DirectionalLight('#e5ffe4', 3.4);
     lamp.position.set(-3, 4, 6);
@@ -73,8 +71,7 @@ export default {
         rack.scale.setScalar(wide ? 1.12 : Math.min(.72, w / h * .84));
       },
       update(t, _dt, { pointer }) {
-        plates.rotation.set(-.05, -.35 + pointer.x * .04, 0);
-        sweep.rotation.z = .24 + t * .18;
+        plates.rotation.set(-.05, -.35 + Math.sin(t * .6) * .11 + pointer.x * .14, Math.sin(t * .4) * .055);
       },
       onTheme(next) { accent.color.copy(next.accent); },
     };

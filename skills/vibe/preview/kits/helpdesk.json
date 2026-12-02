@@ -79,6 +79,14 @@
         "app": "Hỗ Trợ Nhanh",
         "blocks": [
           {
+            "block": "heading",
+            "title": "Hộp thư",
+            "description": "Xem yêu cầu quá hạn và tiếp tục các cuộc trao đổi.",
+            "effect": {
+              "kind": "ticket-envelope"
+            }
+          },
+          {
             "block": "row",
             "widths": "1:2",
             "children": [

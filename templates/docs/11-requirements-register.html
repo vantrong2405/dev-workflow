@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2>1. Sổ đăng ký yêu cầu (Requirements register)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <ul>
+    <li>Nơi duy nhất ghi <b>trạng thái</b> của yêu cầu. Tiêu đề, cha, ưu tiên xem ở định nghĩa (bấm mã).</li>
+    <li>Trạng thái theo tài liệu gốc: tài liệu đã duyệt thì "Đã duyệt", còn nháp hoặc đang review thì "Đề xuất". Bỏ yêu cầu thì "Hủy", không xóa dòng.</li>
+    <li>"Phiên bản" là phiên bản tài liệu gốc lần cuối sửa yêu cầu đó; "CR" là yêu cầu thay đổi đã sửa nó.</li>
+    <li>Gộp các mã liền nhau có cùng trạng thái, phiên bản, CR vào một dòng.</li>
+  </ul>
+</div>
+<table>
+  <tr><th>Mã (IDs)</th><th>Trạng thái (Status)</th><th>Phiên bản (Version)</th><th>CR</th></tr>
+  <tr><td>BR-01 → BR-06</td><td><span class="b b-green">Đã duyệt (Approved)</span></td><td>05 v1.0</td><td>—</td></tr>
+  <tr><td>BRL-01 → BRL-05, BRL-07, BRL-09 → BRL-11</td><td><span class="b b-green">Đã duyệt (Approved)</span></td><td>05 v1.0</td><td>—</td></tr>
+  <tr><td>BRL-06, BRL-08</td><td><span class="b b-green">Đã duyệt (Approved)</span></td><td>05 v1.1</td><td>CR-01</td></tr>
+  <tr><td>TR-01 → TR-04</td><td><span class="b b-green">Đã duyệt (Approved)</span></td><td>05 v1.0</td><td>—</td></tr>
+  <tr><td>FR-01 → FR-04, FR-07, FR-08, FR-10 → FR-18</td><td><span class="b b-gray">Đề xuất (Proposed)</span></td><td>06 v0.5</td><td>—</td></tr>
+  <tr><td>FR-05, FR-06, FR-09, FR-19</td><td><span class="b b-gray">Đề xuất (Proposed)</span></td><td>06 v0.8</td><td>CR-01</td></tr>
+  <tr><td>NFR-01 → NFR-07</td><td><span class="b b-gray">Đề xuất (Proposed)</span></td><td>06 v0.5</td><td>—</td></tr>
+  <tr><td>US-01 → US-06, US-08 → US-17</td><td><span class="b b-gray">Đề xuất (Proposed)</span></td><td>08 v0.5</td><td>—</td></tr>
+  <tr><td>US-07</td><td><span class="b b-gray">Đề xuất (Proposed)</span></td><td>08 v0.5</td><td>CR-01</td></tr>
+</table>
+
+<h2>2. Ma trận truy vết (Requirements traceability matrix)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Nơi duy nhất ghi truy vết nhiều tầng. Ở tài liệu khác, mỗi mục chỉ nối với cha trực tiếp (story → FR, màn → FR, use case → FR). Mỗi BR phải có FR, story và màn hình hoặc lý do không có màn. Khi bắt đầu kiểm thử, thêm cột "Ca kiểm thử (Test case)".</p>
+</div>
+<table>
+  <tr><th>BR</th><th>FR / NFR</th><th>User story</th><th>Use case</th><th>Màn hình (Screen)</th></tr>
+  <tr><td>BR-01</td><td>FR-01 → FR-05, NFR-01, NFR-07</td><td>US-01 → US-05</td><td>—</td><td>W-02, W-03, W-06</td></tr>
+  <tr><td>BR-02</td><td>FR-06 → FR-10, FR-19, NFR-02, NFR-04</td><td>US-06 → US-10, US-11</td><td>UC-01, UC-02, UC-03, UC-04</td><td>W-02, W-03, W-04, W-05, W-09</td></tr>
+  <tr><td>BR-03</td><td>FR-11</td><td>US-11</td><td>UC-04</td><td>W-05</td></tr>
+  <tr><td>BR-04</td><td>FR-12, FR-13, FR-14</td><td>US-12, US-13, US-14</td><td>UC-04, UC-05</td><td>W-05, W-08</td></tr>
+  <tr><td>BR-05</td><td>FR-15</td><td>US-17</td><td>—</td><td>Không có màn (email)</td></tr>
+  <tr><td>BR-06</td><td>FR-16, FR-17, FR-18, NFR-03, NFR-05, NFR-06</td><td>US-15, US-16</td><td>—</td><td>W-01, W-03, W-07</td></tr>
+</table>
+
+<h2>3. Yêu cầu thay đổi (Change requests)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi thay đổi sau khi BRD có mốc chuẩn là một CR. Ghi trước / sau và mọi mã bị ảnh hưởng ở mọi tài liệu. CR chỉ có hiệu lực khi có quyết định ở 12; sau đó cập nhật mục 1.</p>
+</div>
+<h3>CR-01: Showroom được giữ đơn khi khách đổi thông tin hoặc xin hủy</h3>
+<table class="meta">
+  <tr><th>Người yêu cầu (Requested by)</th><td>SH-01</td></tr>
+  <tr><th>Ngày (Date)</th><td>2026-11-27</td></tr>
+  <tr><th>Mốc bị ảnh hưởng (Affected baseline)</th><td>05 v1.0</td></tr>
+  <tr><th>Trước (Before)</th><td>Chỉ kho giữ đơn. Khách đổi địa chỉ hoặc xin hủy thì showroom nhắn Zalo cho kho.</td></tr>
+  <tr><th>Sau (After)</th><td>Showroom tự giữ đơn của mình với 2 lý do khách đổi ý, gửi kèm thông tin giao mới; kho được báo ngay, áp dụng thông tin rồi mới bỏ giữ; showroom không bỏ giữ.</td></tr>
+  <tr><th>Lý do (Reason)</th><td>3 đơn trong tháng 11 giao sai địa chỉ vì kho nhận tin nhắn muộn.</td></tr>
+  <tr><th>Ảnh hưởng (Impact)</th><td>05: BRL-06, BRL-08 (mới) · 06: FR-05, FR-06, FR-09, FR-19, ma trận quyền, sự kiện thông báo · 07: UC-01.AF.1, UC-02.AF.1 · 08: US-07 (mới), US-08 · 09: HOLD (thông tin đề xuất) · 10: W-03, W-04, luồng màn hình</td></tr>
+  <tr><th>Công sức ước tính (Effort)</th><td>1,5 ngày</td></tr>
+  <tr><th>Trạng thái (Status)</th><td><span class="b b-green">Đã duyệt (Approved)</span></td></tr>
+  <tr><th>Quyết định (Decision)</th><td>D-06</td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

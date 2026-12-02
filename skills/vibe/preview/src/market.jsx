@@ -40,7 +40,7 @@ export const Carousel = ({ slides, side = [] }) => (
           {!slide.image && <span className="mk-slide-art" aria-hidden="true">{slide.emoji}</span>}
         </Link>
       ))}
-      <div className="mk-dots">{slides.map((slide, index) => <i key={slide.title} data-on={index === 0} />)}</div>
+      {slides.length > 1 && <div className="mk-dots" aria-hidden="true">{slides.map((slide, index) => <i key={slide.title} data-on={index === 0} />)}</div>}
     </div>
     <div className="mk-side">
       {side.map(item => (

@@ -5,6 +5,7 @@
       "block": "care-team",
       "title": "Đội ngũ bác sĩ",
       "description": "4 bác sĩ khám cố định theo lịch tuần. Chọn một bác sĩ để xem giờ còn trống.",
+      "layout": "directory",
       "items": [
         {
           "name": "BS. Lê Minh Dung",

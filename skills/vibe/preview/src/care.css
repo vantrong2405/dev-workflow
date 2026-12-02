@@ -1,4 +1,112 @@
 .care-section { display: grid; gap: 1rem; padding-block: .8rem; }
+.cx-front-desk { display: grid; gap: clamp(1rem, 2.6vw, 2rem); }
+.cx-cover { position: relative; isolation: isolate; display: grid; align-items: end; min-height: clamp(26rem, 40vw, 34rem); background: var(--accent-soft); }
+.cx-cover > img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-position: 55% 38%; }
+.cx-cover-copy { display: grid; gap: .75rem; width: min(100%, 34rem); padding: clamp(1.2rem, 4vw, 3rem); background: var(--panel); border-top: 4px solid var(--accent); }
+.cx-cover-copy h1, .cx-front-booking h2 { margin: 0; font-size: clamp(2.1rem, 4.8vw, 4rem); line-height: 1.07; letter-spacing: -.055em; text-wrap: balance; }
+.cx-cover-copy p { margin: 0; color: var(--muted); line-height: 1.6; }
+.cx-cover-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin-top: .25rem; }
+.cx-front-booking { display: grid; grid-template-columns: minmax(11rem, .7fr) minmax(0, 1.55fr); align-items: center; gap: clamp(1rem, 4vw, 3rem); border-block: 1px solid var(--rule); padding-block: .9rem; }
+.cx-front-booking h2 { font-size: clamp(1.35rem, 2.4vw, 2rem); letter-spacing: -.035em; }
+.cx-front-calendar { position: relative; min-height: 15rem; background: radial-gradient(ellipse, var(--accent-soft), var(--canvas) 73%); }
+.cx-front-calendar:has([data-fx-ready="fallback"]) { display: none; }
+.cx-front-booking:has([data-fx-ready="fallback"]) { grid-template-columns: minmax(0,1fr); }
+.cx-front-fx { inset: 0; pointer-events: auto; }
+.cx-front-booking ul { margin: .72rem 0 0; padding: 0; list-style: none; }
+.cx-front-booking li { border-top: 1px solid var(--rule); }
+.cx-front-booking a { display: flex; justify-content: space-between; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; padding: .7rem .3rem; }
+.cx-front-booking a:hover { background: var(--accent-soft); }
+.cx-front-booking a small { display: block; color: var(--muted); }
+.cx-front-booking a svg { width: 1.05rem; height: 1.05rem; flex: none; color: var(--accent-ink); }
+.cx-service-directory { align-items: start; padding-block: clamp(1.15rem, 3vw, 2.5rem); }
+.cx-service-directory header > p { margin: .65rem 0 0; max-width: 31ch; color: var(--muted); line-height: 1.6; }
+.cx-service-directory ul { margin: 0; }
+.cx-service-directory li:first-child { border-top-color: var(--accent); }
+.cx-service-directory a { padding: .75rem .3rem; }
+.cx-service-directory a span > span { display: block; margin: .1rem 0 .2rem; color: var(--muted); line-height: 1.45; }
+.cx-service-directory a small { color: var(--accent-ink); }
+
+.cx-visit-guide {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(1.8rem, 5.4vw, 5.5rem);
+  padding-block: clamp(1.6rem, 4.1vw, 3.6rem);
+  border-top: 1px solid var(--rule);
+}
+.cx-visit-guide h2, .cx-patient-stories h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.65rem);
+  font-weight: 730;
+  line-height: 1.13;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.cx-visit-guide figure { grid-column: 1; grid-row: 1; margin: 0; }
+.cx-visit-guide figure img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; border-radius: .25rem; }
+.cx-visit-guide figure figcaption { margin-top: .65rem; color: var(--muted); font-size: .83rem; }
+.cx-visit-duration {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  margin: .7rem 0 0;
+  color: var(--accent-ink);
+  font-size: .9rem;
+  font-weight: 650;
+}
+.cx-visit-duration svg { width: 1rem; height: 1rem; flex: none; }
+.cx-visit-steps { margin: 1.15rem 0 0; padding-inline-start: 2.05rem; list-style: decimal-leading-zero; }
+.cx-visit-steps li { padding: .85rem 0 .85rem .45rem; border-top: 1px solid var(--rule); }
+.cx-visit-steps li::marker { color: var(--accent-ink); font-size: .84rem; font-variant-numeric: tabular-nums; font-weight: 750; }
+.cx-visit-steps h3 { margin: 0; font-size: 1.05rem; font-weight: 700; line-height: 1.4; }
+.cx-visit-steps p { margin: .25rem 0 0; max-width: 54ch; color: var(--muted); line-height: 1.55; }
+
+.cx-patient-stories {
+  display: grid;
+  gap: clamp(1.1rem, 2.4vw, 2rem);
+  padding-block: clamp(1.5rem, 3.6vw, 3rem);
+  border-block: 1px solid var(--rule);
+}
+.cx-patient-quotes {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  column-gap: clamp(1.5rem, 5vw, 5rem);
+}
+.cx-patient-quotes figure { display: grid; align-content: start; gap: .85rem; margin: 0; padding-block: .95rem; }
+.cx-patient-quotes figure:first-child { grid-row: span 2; padding-inline-end: clamp(1.1rem, 3.6vw, 3.4rem); border-inline-end: 1px solid var(--rule); }
+.cx-patient-quotes figure + figure + figure { border-top: 1px solid var(--rule); }
+.cx-patient-quotes blockquote { margin: 0; color: var(--ink); line-height: 1.62; }
+.cx-patient-quotes figure:first-child blockquote { font: 400 clamp(1.3rem, 2.3vw, 2rem)/1.4 Georgia, serif; }
+.cx-patient-quotes figcaption { display: flex; align-items: start; justify-content: space-between; gap: .65rem; }
+.cx-patient-quotes figcaption strong, .cx-patient-quotes figcaption small { display: block; }
+.cx-patient-quotes figcaption strong { font-size: .9rem; font-weight: 700; }
+.cx-patient-quotes figcaption small { margin-top: .12rem; color: var(--muted); font-size: .82rem; }
+.cx-patient-rating { display: inline-flex; align-items: baseline; gap: .25rem; white-space: nowrap; color: var(--muted); font-size: .82rem; font-variant-numeric: tabular-nums; }
+.cx-patient-rating b { color: var(--accent-ink); font-size: .98rem; }
+@media (max-width: 46rem) {
+  .cx-visit-guide, .cx-patient-quotes { grid-template-columns: minmax(0, 1fr); }
+  .cx-visit-guide { gap: 1rem; }
+  .cx-visit-guide figure { grid-area: auto; }
+  .cx-visit-guide figure img { aspect-ratio: 16 / 10; }
+  .cx-patient-quotes figure:first-child { grid-row: auto; padding-inline-end: 0; border-inline-end: 0; }
+  .cx-patient-quotes figure + figure { border-top: 1px solid var(--rule); }
+}
+
+@media (max-width: 40rem) {
+  .cx-cover { padding-top: 13rem; min-height: 0; }
+  .cx-cover > img { height: 13rem; object-position: 50% 26%; }
+  .cx-front-booking { grid-template-columns: minmax(0, 1fr); padding: 0 0 .4rem; gap: .55rem; }
+  .cx-front-calendar { grid-row: 2; min-height: 12rem; }
+}
+.fx-stage[data-fx="iron-plates"] .fx-poster,
+.fx-stage[data-fx="iron-plates"][data-fx-ready="1"] .fx-poster { opacity: .47; }
+.fx-stage[data-fx="iron-plates"] .fx-content { justify-content: end; }
+.fx-stage[data-fx="iron-plates"] .fx-btn { border-radius: .25rem; }
+.fx-stage[data-fx="iron-plates"] .fx-btn[data-primary="true"] { box-shadow: none; }
+.fx-stage[data-fx="iron-plates"]::after { background: linear-gradient(26deg, #102422 4%, #102422ca 33%, transparent 76%); }
+@media (max-width: 46rem) {
+  .fx-stage[data-fx="iron-plates"]::after { background: linear-gradient(0deg, #102422 3%, #102422d9 37%, transparent 76%); }
+}
 .care-section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: .7rem; }
 .care-section h2, .care-notice h2 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 2rem); letter-spacing: -.035em; }
 .care-section h3, .care-section p, .care-notice p { margin: 0; }
@@ -23,6 +131,13 @@
 .care-profile p { font-size: .76rem; color: var(--accent-ink); font-weight: 700; }
 .care-profile small, .care-time { display: inline-flex; align-items: center; gap: .35rem; color: var(--muted); font-size: .84rem; }
 .care-profile small svg, .care-time svg { width: .9rem; height: .9rem; }
+.care-team[data-layout="directory"] { grid-template-columns: minmax(0, 1fr); gap: 0; border-top: 1px solid var(--rule); }
+.care-team[data-layout="directory"] .care-profile { grid-template-columns: clamp(5.1rem, 13vw, 10.25rem) minmax(0, 1fr); align-items: start; gap: clamp(.7rem, 2.35vw, 2.15rem); padding: .95rem 1.75rem .95rem 0; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: transparent; }
+.care-team[data-layout="directory"] .care-profile:hover { background: var(--accent-soft); }
+.care-team[data-layout="directory"] .care-profile img { width: 100%; height: auto; aspect-ratio: 5 / 4; border-radius: .23rem; }
+.care-team[data-layout="directory"] .care-profile > div { padding: 0; }
+.care-team[data-layout="directory"] .care-profile h3 { font-size: clamp(1.03rem, 2vw, 1.45rem); }
+.care-team[data-layout="directory"] .care-profile .care-arrow { right: .2rem; bottom: auto; top: 1.2rem; }
 .care-appointments, .fitness-schedule, .fitness-passes ul { margin: 0; padding: 0; list-style: none; }
 .care-appointments li { display: grid; grid-template-columns: 4.25rem 1fr auto auto auto; gap: .85rem; align-items: center; padding: .8rem 1rem; }
 .care-appointments li + li { border-top: 1px solid var(--rule); }
@@ -98,12 +213,12 @@
 .fitness-gallery figcaption { position: absolute; left: .6rem; bottom: .6rem; padding: .25rem .6rem; border-radius: .45rem; background: rgb(8 10 16 / .62); color: #fff; font-size: .78rem; font-weight: 600; }
 
 /* Visit */
-.fitness-visit { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2rem); align-items: stretch; }
-.fitness-visit figure { position: relative; margin: 0; min-height: 20rem; overflow: hidden; border: 1px solid var(--rule); border-radius: 1rem; }
+.fitness-visit { position: relative; isolation: isolate; display: grid; justify-content: end; align-items: center; min-height: 24rem; padding: 1rem 1rem 1.6rem; border: 1px solid var(--rule); }
+.fitness-visit figure { position: absolute; inset: 0; z-index: -1; margin: 0; overflow: hidden; }
 .fitness-visit figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .fitness-pin { position: absolute; left: 50%; top: 50%; width: 2.4rem; height: 2.4rem; transform: translate(-50%, -100%); color: var(--accent); fill: var(--panel); filter: drop-shadow(0 4px 6px rgb(0 0 0 / .35)); }
 .fitness-visit figcaption { position: absolute; right: .4rem; bottom: .4rem; padding: .1rem .4rem; border-radius: .3rem; background: rgb(255 255 255 / .85); color: #222; font-size: .68rem; }
-.fitness-visit > div { display: grid; gap: 1rem; align-content: start; }
+.fitness-visit > div { display: grid; gap: 1rem; align-content: start; width: min(24rem,100%); padding: 1.25rem; border: 1px solid var(--rule); border-radius: .4rem; background: var(--panel); }
 .fitness-address { display: flex; gap: .5rem; margin: 0; font-size: 1.05rem; font-weight: 650; line-height: 1.45; }
 .fitness-address svg { flex: none; width: 1.1rem; height: 1.1rem; margin-top: .2rem; color: var(--accent-ink); }
 .fitness-hours { width: 100%; border-collapse: collapse; font-size: .92rem; }
@@ -116,7 +231,10 @@
 .fitness-contacts dd { margin: 0; font-weight: 650; }
 
 @media (max-width: 52rem) {
-  .fitness-classpage, .fitness-visit { grid-template-columns: 1fr; }
+  .fitness-classpage { grid-template-columns: 1fr; }
+  .fitness-visit { display: block; padding: 0; }
+  .fitness-visit figure { position: relative; z-index: 0; min-height: 14rem; }
+  .fitness-visit > div { width: 100%; border: 0; border-radius: 0; }
   .fitness-class-photo { min-height: 15rem; max-height: 20rem; }
   .fitness-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 9rem; }
 }

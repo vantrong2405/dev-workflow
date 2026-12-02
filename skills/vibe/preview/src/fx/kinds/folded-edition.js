@@ -28,7 +28,7 @@ function paperFront() {
 
 export default {
   options: { fov: 39, cameraZ: 6.7, stillTime: 1.85 },
-  setup({ scene }) {
+  setup({ scene, config }) {
     const edition = new THREE.Group();
     const folded = new THREE.Group();
     edition.add(folded);
@@ -58,6 +58,11 @@ export default {
 
     return {
       resize(w, h) {
+        if (config.centered) {
+          edition.position.set(0, 0, 0);
+          edition.scale.setScalar(Math.min(.92, w / h * .87));
+          return;
+        }
         const wide = w > 720;
         edition.position.set(wide ? clamp(w / h, 1.3, 2.8) * .91 : 0, wide ? .08 : .9, 0);
         edition.scale.setScalar(wide ? 1 : Math.min(.65, w / h * .78));

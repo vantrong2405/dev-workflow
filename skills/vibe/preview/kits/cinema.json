@@ -311,7 +311,8 @@
                 "image": "face/woman-03.webp",
                 "rating": 4
               }
-            ]
+            ],
+            "layout": "editorial"
           },
           {
             "block": "faq",

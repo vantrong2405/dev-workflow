@@ -76,111 +76,70 @@
         "app": "Túi Tiền",
         "blocks": [
           {
-            "block": "row",
-            "widths": "2:1",
-            "children": [
+            "block": "hero-balance",
+            "label": "Tổng tài sản",
+            "value": "128.640.000₫",
+            "delta": "+4,2% so với tháng trước",
+            "deltaTone": "up",
+            "note": "Cập nhật 08:15 hôm nay",
+            "spark": [
+              96,
+              98,
+              97,
+              101,
+              104,
+              103,
+              108,
+              112,
+              111,
+              118,
+              121,
+              126,
+              128.6
+            ],
+            "accounts": [
               {
-                "block": "hero-balance",
-                "label": "Tổng tài sản",
-                "value": "128.640.000₫",
-                "delta": "+4,2% so với tháng trước",
-                "deltaTone": "up",
-                "note": "Cập nhật 08:15 hôm nay",
-                "spark": [
-                  96,
-                  98,
-                  97,
-                  101,
-                  104,
-                  103,
-                  108,
-                  112,
-                  111,
-                  118,
-                  121,
-                  126,
-                  128.6
-                ],
-                "accounts": [
-                  {
-                    "label": "Techcombank",
-                    "value": "52,4 tr"
-                  },
-                  {
-                    "label": "Ví MoMo",
-                    "value": "8,1 tr"
-                  },
-                  {
-                    "label": "Tiền mặt",
-                    "value": "3,2 tr"
-                  },
-                  {
-                    "label": "Tiết kiệm",
-                    "value": "64,9 tr"
-                  }
-                ],
-                "actions": [
-                  {
-                    "label": "Chuyển tiền",
-                    "icon": "Repeat"
-                  },
-                  {
-                    "label": "Nạp ví",
-                    "icon": "Plus"
-                  },
-                  {
-                    "label": "Chia hóa đơn",
-                    "icon": "Receipt"
-                  }
-                ]
+                "label": "Techcombank",
+                "value": "52,4 tr"
               },
               {
-                "block": "rank-bars",
-                "title": "Chi tiêu theo nhóm",
-                "range": "Tháng 11 · 22 tr",
-                "items": [
-                  {
-                    "label": "Nhà ở",
-                    "icon": "House",
-                    "amount": "9,74 tr · 44%",
-                    "share": 44,
-                    "hue": "blue"
-                  },
-                  {
-                    "label": "Ăn uống",
-                    "icon": "Utensils",
-                    "amount": "6,2 tr · 28%",
-                    "share": 28,
-                    "hue": "amber"
-                  },
-                  {
-                    "label": "Giải trí",
-                    "icon": "Film",
-                    "amount": "2,65 tr · 12%",
-                    "share": 12,
-                    "hue": "red"
-                  },
-                  {
-                    "label": "Di chuyển",
-                    "icon": "Car",
-                    "amount": "2,1 tr · 10%",
-                    "share": 10,
-                    "hue": "violet"
-                  },
-                  {
-                    "label": "Học tập",
-                    "icon": "GraduationCap",
-                    "amount": "0,8 tr · 4%",
-                    "share": 4,
-                    "hue": "blue"
-                  }
-                ]
+                "label": "Ví MoMo",
+                "value": "8,1 tr"
+              },
+              {
+                "label": "Tiền mặt",
+                "value": "3,2 tr"
+              },
+              {
+                "label": "Tiết kiệm",
+                "value": "64,9 tr"
               }
-            ]
+            ],
+            "actions": [
+              {
+                "label": "Ghi một giao dịch",
+                "icon": "Plus",
+                "href": "fin-quick"
+              },
+              {
+                "label": "Mở sổ dòng tiền",
+                "icon": "Receipt",
+                "href": "fin-flow"
+              },
+              {
+                "label": "Xem ví và thẻ",
+                "icon": "Wallet",
+                "href": "fin-wallets"
+              }
+            ],
+            "layout": "ledger",
+            "effect": {
+              "kind": "savings-coins"
+            }
           },
           {
             "block": "row",
-            "widths": "1:1",
+            "widths": "2:1",
             "children": [
               {
                 "block": "chart",
@@ -239,62 +198,46 @@
                 ]
               },
               {
-                "block": "jars",
-                "title": "Hũ ngân sách tháng 11",
+                "block": "rank-bars",
+                "title": "Chi tiêu theo nhóm",
+                "range": "Tháng 11 · 22 tr",
                 "items": [
                   {
                     "label": "Nhà ở",
                     "icon": "House",
-                    "spent": 9740000,
-                    "limit": 10000000,
-                    "display": "9,74 / 10 tr",
-                    "hint": "Đã đóng tiền nhà",
+                    "amount": "9,74 tr · 44%",
+                    "share": 44,
                     "hue": "blue"
                   },
                   {
                     "label": "Ăn uống",
                     "icon": "Utensils",
-                    "spent": 6200000,
-                    "limit": 7000000,
-                    "display": "6,2 / 7 tr",
-                    "hint": "Còn 800k, 3 ngày",
+                    "amount": "6,2 tr · 28%",
+                    "share": 28,
                     "hue": "amber"
-                  },
-                  {
-                    "label": "Di chuyển",
-                    "icon": "Car",
-                    "spent": 2100000,
-                    "limit": 3000000,
-                    "display": "2,1 / 3 tr",
-                    "hue": "violet"
                   },
                   {
                     "label": "Giải trí",
                     "icon": "Film",
-                    "spent": 2650000,
-                    "limit": 2500000,
-                    "display": "2,65 / 2,5 tr",
-                    "hint": "Vượt 150k",
+                    "amount": "2,65 tr · 12%",
+                    "share": 12,
                     "hue": "red"
                   },
                   {
-                    "label": "Sức khỏe",
-                    "icon": "HeartPulse",
-                    "spent": 500000,
-                    "limit": 1500000,
-                    "display": "0,5 / 1,5 tr",
-                    "hue": "green"
+                    "label": "Di chuyển",
+                    "icon": "Car",
+                    "amount": "2,1 tr · 10%",
+                    "share": 10,
+                    "hue": "violet"
                   },
                   {
                     "label": "Học tập",
                     "icon": "GraduationCap",
-                    "spent": 800000,
-                    "limit": 2000000,
-                    "display": "0,8 / 2 tr",
+                    "amount": "0,8 tr · 4%",
+                    "share": 4,
                     "hue": "blue"
                   }
-                ],
-                "layout": "list"
+                ]
               }
             ]
           },
@@ -428,6 +371,64 @@
                 ]
               }
             ]
+          },
+          {
+            "block": "jars",
+            "title": "Hũ ngân sách tháng 11",
+            "items": [
+              {
+                "label": "Nhà ở",
+                "icon": "House",
+                "spent": 9740000,
+                "limit": 10000000,
+                "display": "9,74 / 10 tr",
+                "hint": "Đã đóng tiền nhà",
+                "hue": "blue"
+              },
+              {
+                "label": "Ăn uống",
+                "icon": "Utensils",
+                "spent": 6200000,
+                "limit": 7000000,
+                "display": "6,2 / 7 tr",
+                "hint": "Còn 800k, 3 ngày",
+                "hue": "amber"
+              },
+              {
+                "label": "Di chuyển",
+                "icon": "Car",
+                "spent": 2100000,
+                "limit": 3000000,
+                "display": "2,1 / 3 tr",
+                "hue": "violet"
+              },
+              {
+                "label": "Giải trí",
+                "icon": "Film",
+                "spent": 2650000,
+                "limit": 2500000,
+                "display": "2,65 / 2,5 tr",
+                "hint": "Vượt 150k",
+                "hue": "red"
+              },
+              {
+                "label": "Sức khỏe",
+                "icon": "HeartPulse",
+                "spent": 500000,
+                "limit": 1500000,
+                "display": "0,5 / 1,5 tr",
+                "hue": "green"
+              },
+              {
+                "label": "Học tập",
+                "icon": "GraduationCap",
+                "spent": 800000,
+                "limit": 2000000,
+                "display": "0,8 / 2 tr",
+                "hue": "blue"
+              }
+            ],
+            "layout": "list"
           }
         ]
       }
