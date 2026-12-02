@@ -78,6 +78,24 @@
       "file": "news-bridges.html"
     },
     {
+      "id": "news-water-bus",
+      "label": "Buýt đường sông thêm hai bến mới từ tháng 12",
+      "acceptance": [
+        "AC-10"
+      ],
+      "currentNavigation": "Đô thị",
+      "file": "news-water-bus.html"
+    },
+    {
+      "id": "news-floating-market",
+      "label": "Năm giờ sáng ở chợ nổi Cái Răng",
+      "acceptance": [
+        "AC-11"
+      ],
+      "currentNavigation": "Văn hóa",
+      "file": "news-floating-market.html"
+    },
+    {
       "id": "news-saved",
       "label": "Bài đã lưu · trống",
       "acceptance": [

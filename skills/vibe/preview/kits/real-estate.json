@@ -94,29 +94,66 @@
         "app": "Hiên Nhà",
         "blocks": [
           {
-            "block": "fx-stage",
-            "kind": "architecture",
-            "tone": "light",
-            "height": 530,
+            "block": "lst-property-cover",
+            "title": "Tìm một nếp nhà ở Đà Nẵng.",
+            "description": "Căn hộ nhìn ra sông, nhà phố trong trung tâm và biệt thự có sân vườn ở Ngũ Hành Sơn.",
             "image": "hien-homes/villa.webp",
-            "eyebrow": "Bất động sản Đà Nẵng",
-            "title": "Một nơi để gọi là nhà.",
-            "description": "Tìm nhà theo cách bạn muốn sống. Từ căn hộ nhìn ra sông đến nếp nhà có sân vườn.",
-            "actions": [
-              {
-                "label": "Khám phá nhà",
-                "href": "hien-inventory",
-                "primary": true
-              },
-              {
-                "label": "Đặt lịch xem",
-                "href": "hien-visit"
-              }
-            ]
+            "caption": {
+              "label": "Biệt thự An Viên · Hòa Hải",
+              "href": "hien-an-vien"
+            },
+            "primary": {
+              "label": "Xem nhà đang mở bán",
+              "href": "hien-inventory"
+            },
+            "secondary": {
+              "label": "Đặt lịch xem",
+              "href": "hien-visit"
+            }
+          },
+          {
+            "block": "fx-panel",
+            "kind": "architecture",
+            "layout": "feature",
+            "config": {
+              "centered": true
+            },
+            "title": "Biệt thự An Viên trong không gian 3D",
+            "description": "Quan sát mái đồng, mặt kính và khoảng sân trước. Mô hình minh họa thiết kế.",
+            "image": "hien-homes/villa.webp",
+            "height": 420,
+            "action": {
+              "label": "Xem ảnh và thông tin An Viên",
+              "href": "hien-an-vien"
+            },
+            "viewer": {
+              "kind": "villa",
+              "title": "Biệt thự An Viên",
+              "views": [
+                {
+                  "id": "exterior",
+                  "label": "Ngoại thất",
+                  "image": "hien-homes/villa.webp",
+                  "description": "Mặt tiền, mái đồng, sân vườn và hồ nước."
+                },
+                {
+                  "id": "interior",
+                  "label": "Tầng trệt",
+                  "image": "hien-homes/villa-living.webp",
+                  "description": "Mặt cắt tầng trệt với phòng khách, bàn ăn và lối lên tầng hai."
+                },
+                {
+                  "id": "upper",
+                  "label": "Tầng hai",
+                  "image": "hien-homes/villa-bedroom.webp",
+                  "description": "Mặt cắt tầng hai với khu ngủ và vị trí ban công."
+                }
+              ]
+            }
           },
           {
             "block": "lst-inventory",
-            "title": "Những căn nhà đang mở bán",
+            "title": "Nhà đang mở bán tại Đà Nẵng",
             "style": "property",
             "items": [
               {
@@ -198,7 +235,8 @@
             "action": {
               "label": "Xem danh mục",
               "href": "hien-inventory"
-            }
+            },
+            "featured": true
           },
           {
             "block": "photo-cards",
@@ -228,28 +266,8 @@
                 "text": "Biệt thự An Viên · đường nội khu rợp cây, cách biển Non Nước khoảng 1 km.",
                 "href": "hien-an-vien"
               }
-            ]
-          },
-          {
-            "block": "split",
-            "image": "hien-homes/villa-living.webp",
-            "images": [
-              "hien-homes/villa-bedroom.webp"
             ],
-            "eyebrow": "Trước khi đi xem",
-            "title": "Thấy rõ từng phòng ngay trên trang",
-            "text": "Mỗi căn có ảnh từng phòng, diện tích, hướng nhà và tình trạng bàn giao. Biệt thự An Viên còn có mô hình 3D để xoay xem mái hiên và sân trong.",
-            "bullets": [
-              "Ảnh từng phòng: phòng khách, phòng ngủ, bếp, phòng tắm",
-              "Diện tích, hướng, số tầng và chỗ đỗ xe",
-              "Tình trạng nội thất khi bàn giao"
-            ],
-            "actions": [
-              {
-                "label": "Xem Biệt thự An Viên",
-                "href": "hien-an-vien"
-              }
-            ]
+            "variant": "editorial"
           },
           {
             "block": "photo-cards",
@@ -282,7 +300,8 @@
                 "text": "Chuyên viên đi cùng bạn qua hợp đồng đặt cọc, công chứng và ngày nhận chìa khóa.",
                 "href": "hien-visit"
               }
-            ]
+            ],
+            "variant": "index"
           },
           {
             "block": "testimonials",
@@ -309,7 +328,8 @@
                 "image": "face/teacher-03.webp",
                 "rating": 4
               }
-            ]
+            ],
+            "layout": "editorial"
           },
           {
             "block": "faq",
@@ -331,24 +351,6 @@
               {
                 "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
                 "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
-              }
-            ]
-          },
-          {
-            "block": "cta-band",
-            "image": "hien-homes/villa-living.webp",
-            "eyebrow": "Xem nhà cuối tuần",
-            "title": "Cuối tuần này còn ba khung giờ xem nhà",
-            "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
-            "actions": [
-              {
-                "label": "Đặt lịch xem",
-                "href": "hien-visit",
-                "primary": true
-              },
-              {
-                "label": "Nhà đang mở bán",
-                "href": "hien-inventory"
               }
             ]
           }
@@ -601,6 +603,30 @@
                 "scale": 1.48,
                 "y": -0.84
               }
+            },
+            "viewer": {
+              "kind": "villa",
+              "title": "Biệt thự An Viên",
+              "views": [
+                {
+                  "id": "exterior",
+                  "label": "Ngoại thất",
+                  "image": "hien-homes/villa.webp",
+                  "description": "Mặt tiền, mái đồng, sân vườn và hồ nước."
+                },
+                {
+                  "id": "interior",
+                  "label": "Tầng trệt",
+                  "image": "hien-homes/villa-living.webp",
+                  "description": "Mặt cắt tầng trệt với phòng khách, bàn ăn và lối lên tầng hai."
+                },
+                {
+                  "id": "upper",
+                  "label": "Tầng hai",
+                  "image": "hien-homes/villa-bedroom.webp",
+                  "description": "Mặt cắt tầng hai với khu ngủ và vị trí ban công."
+                }
+              ]
             }
           },
           {

@@ -94,23 +94,16 @@
             "block": "carousel",
             "slides": [
               {
-                "eyebrow": "Mega Sale 11.11",
-                "title": "Giảm đến 50% toàn sàn",
-                "description": "Mã giảm 100k cho đơn từ 0Đ. Giao nhanh mọi đơn.",
-                "cta": "Mua ngay",
+                "eyebrow": "Chợ Xinh Mall",
+                "title": "Giờ vàng tại Chợ Xinh",
+                "description": "Xem các mặt hàng đang giảm giá và số lượng ưu đãi còn lại.",
+                "cta": "Mở giờ vàng",
                 "tone": "accent",
                 "href": "shop-flash",
-                "image": "banner-sale/banner-sale-02.webp"
-              },
-              {
-                "title": "Sale 12.12",
-                "tone": "chart",
-                "image": "banner-sale/banner-sale-03.webp"
-              },
-              {
-                "title": "Hàng mới",
-                "tone": "success",
-                "image": "banner-sale/banner-sale-04.webp"
+                "image": "banner-sale/banner-sale-02.webp",
+                "effect": {
+                  "kind": "parcel-stack"
+                }
               }
             ],
             "side": [
@@ -122,10 +115,83 @@
                 "image": "banner-sale/banner-sale-01.webp"
               },
               {
-                "title": "Giao nhanh 2h",
-                "subtitle": "Không giới hạn đơn",
+                "title": "Theo dõi đơn hàng",
+                "subtitle": "Xem tiến độ giao hàng",
                 "tone": "success",
-                "image": "banner-delivery/banner-delivery-02.webp"
+                "image": "banner-delivery/banner-delivery-02.webp",
+                "href": "shop-orders"
+              }
+            ]
+          },
+          {
+            "block": "flash-sale",
+            "title": "Giờ vàng giá sốc",
+            "endsIn": {
+              "h": "02",
+              "m": "15",
+              "s": "09"
+            },
+            "link": "Xem tất cả",
+            "items": [
+              {
+                "price": "89.000",
+                "oldPrice": "199.000",
+                "discount": "-55%",
+                "sold": 210,
+                "total": 300,
+                "tone": "accent",
+                "href": "shop-product",
+                "image": "tshirt/tshirt-02.webp"
+              },
+              {
+                "price": "259.000",
+                "oldPrice": "790.000",
+                "discount": "-67%",
+                "sold": 295,
+                "total": 300,
+                "tone": "success",
+                "href": "shop-product",
+                "image": "headphones/headphones-03.webp"
+              },
+              {
+                "price": "39.000",
+                "oldPrice": "89.000",
+                "discount": "-56%",
+                "sold": 120,
+                "total": 300,
+                "tone": "chart",
+                "href": "shop-product",
+                "image": "smartphone/smartphone-04.webp"
+              },
+              {
+                "price": "149.000",
+                "oldPrice": "359.000",
+                "discount": "-58%",
+                "sold": 180,
+                "total": 300,
+                "tone": "warning",
+                "href": "shop-product",
+                "image": "sneakers/sneakers-04.webp"
+              },
+              {
+                "price": "119.000",
+                "oldPrice": "299.000",
+                "discount": "-60%",
+                "sold": 270,
+                "total": 300,
+                "tone": "neutral",
+                "href": "shop-product",
+                "image": "backpack/backpack-03.webp"
+              },
+              {
+                "price": "49.000",
+                "oldPrice": "99.000",
+                "discount": "-50%",
+                "sold": 90,
+                "total": 300,
+                "tone": "accent",
+                "href": "shop-product",
+                "image": "cap/cap-05.webp"
               }
             ]
           },
@@ -253,133 +319,6 @@
                 "href": "shop-category",
                 "image": "book/book-01.webp"
               }
-            ]
-          },
-          {
-            "block": "flash-sale",
-            "title": "Giờ vàng giá sốc",
-            "endsIn": {
-              "h": "02",
-              "m": "15",
-              "s": "09"
-            },
-            "link": "Xem tất cả",
-            "items": [
-              {
-                "price": "89.000",
-                "oldPrice": "199.000",
-                "discount": "-55%",
-                "sold": 210,
-                "total": 300,
-                "tone": "accent",
-                "href": "shop-product",
-                "image": "tshirt/tshirt-02.webp"
-              },
-              {
-                "price": "259.000",
-                "oldPrice": "790.000",
-                "discount": "-67%",
-                "sold": 295,
-                "total": 300,
-                "tone": "success",
-                "href": "shop-product",
-                "image": "headphones/headphones-03.webp"
-              },
-              {
-                "price": "39.000",
-                "oldPrice": "89.000",
-                "discount": "-56%",
-                "sold": 120,
-                "total": 300,
-                "tone": "chart",
-                "href": "shop-product",
-                "image": "smartphone/smartphone-04.webp"
-              },
-              {
-                "price": "149.000",
-                "oldPrice": "359.000",
-                "discount": "-58%",
-                "sold": 180,
-                "total": 300,
-                "tone": "warning",
-                "href": "shop-product",
-                "image": "sneakers/sneakers-04.webp"
-              },
-              {
-                "price": "119.000",
-                "oldPrice": "299.000",
-                "discount": "-60%",
-                "sold": 270,
-                "total": 300,
-                "tone": "neutral",
-                "href": "shop-product",
-                "image": "backpack/backpack-03.webp"
-              },
-              {
-                "price": "49.000",
-                "oldPrice": "99.000",
-                "discount": "-50%",
-                "sold": 90,
-                "total": 300,
-                "tone": "accent",
-                "href": "shop-product",
-                "image": "cap/cap-05.webp"
-              }
-            ]
-          },
-          {
-            "block": "photo-cards",
-            "eyebrow": "Chợ Xinh Mall",
-            "title": "Gian hàng chính hãng tuần này",
-            "description": "Hàng do thương hiệu bán trực tiếp, đổi trả trong 30 ngày.",
-            "link": {
-              "label": "Xem tất cả gian hàng",
-              "href": "shop-store"
-            },
-            "columns": 4,
-            "variant": "overlay",
-            "items": [
-              {
-                "image": "sneakers/sneakers-03.webp",
-                "title": "Sneaker Việt",
-                "text": "Giày chạy bộ, giày đi học · giảm đến 35%",
-                "tag": "Mall",
-                "href": "shop-store"
-              },
-              {
-                "image": "skincare/skincare-04.webp",
-                "title": "Mộc Lan Skincare",
-                "text": "Serum, kem chống nắng · quà tặng từ 299.000₫",
-                "tag": "Mall",
-                "href": "shop-store"
-              },
-              {
-                "image": "headphones/headphones-04.webp",
-                "title": "Tai Nghe Zone",
-                "text": "Tai nghe chống ồn · trả góp 0%",
-                "tag": "Mall",
-                "href": "shop-store"
-              },
-              {
-                "image": "furniture/furniture-04.webp",
-                "title": "Nhà Gỗ Nhỏ",
-                "text": "Ghế, sofa, đèn bàn · giao lắp tại Hà Nội và TP.HCM",
-                "tag": "Mall",
-                "href": "shop-store"
-              }
-            ]
-          },
-          {
-            "block": "logo-strip",
-            "title": "Hơn 1.200 thương hiệu đang bán trên Chợ Xinh Mall",
-            "items": [
-              "Áo Thun Store",
-              "Sneaker Việt",
-              "Mộc Lan",
-              "Tai Nghe Zone",
-              "Nhà Gỗ Nhỏ",
-              "Bếp Xinh",
-              "Gấu Bông Nhà Mây"
             ]
           },
           {
@@ -565,6 +504,48 @@
               }
             ],
             "more": "Xem thêm"
+          },
+          {
+            "block": "photo-cards",
+            "eyebrow": "Chợ Xinh Mall",
+            "title": "Gian hàng chính hãng tuần này",
+            "description": "Hàng do thương hiệu bán trực tiếp, đổi trả trong 30 ngày.",
+            "link": {
+              "label": "Xem tất cả gian hàng",
+              "href": "shop-store"
+            },
+            "columns": 4,
+            "variant": "index",
+            "items": [
+              {
+                "image": "sneakers/sneakers-03.webp",
+                "title": "Sneaker Việt",
+                "text": "Giày chạy bộ, giày đi học · giảm đến 35%",
+                "tag": "Mall",
+                "href": "shop-store"
+              },
+              {
+                "image": "skincare/skincare-04.webp",
+                "title": "Mộc Lan Skincare",
+                "text": "Serum, kem chống nắng · quà tặng từ 299.000₫",
+                "tag": "Mall",
+                "href": "shop-store"
+              },
+              {
+                "image": "headphones/headphones-04.webp",
+                "title": "Tai Nghe Zone",
+                "text": "Tai nghe chống ồn · trả góp 0%",
+                "tag": "Mall",
+                "href": "shop-store"
+              },
+              {
+                "image": "furniture/furniture-04.webp",
+                "title": "Nhà Gỗ Nhỏ",
+                "text": "Ghế, sofa, đèn bàn · giao lắp tại Hà Nội và TP.HCM",
+                "tag": "Mall",
+                "href": "shop-store"
+              }
+            ]
           },
           {
             "block": "split",

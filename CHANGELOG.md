@@ -44,6 +44,13 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- `/ak:vibe` has a Quick look route: a mockup request without a build request renders one contact sheet with no worklog, spec, plan or redteam, and moves to a formal route on "build", a handoff, or money/authorization/PII.
+- `/ak:vibe` works solo by default and offers a team only when the brief names one or the task is a new app or cross-system change.
+- Vibe flow and schema diagrams are Mermaid in the worklog; the external `diagram-design` skill is used only when the host has it.
+- `references/vibe-kits.md` keeps what using a kit needs; adding or changing kits, blocks, themes, looks and 3D moved to `references/vibe-kits-authoring.md`. Stale notes about emoji pictures removed.
+- Exported kits: `kit.css` keeps only the rules the kit's pages and runtime use (bank 600 KB to 166 KB, same screenshots), the first picture loads eagerly with high priority, and kit and admin pages carry `noindex`. Docs pages have meta descriptions.
+- `docs/pilot/replay.py` takes `--tasks`, `--skill`, `--invoke` and `--only`, with `vibe-tasks.json` and `standard-tasks.json`.
+
 - Docs catalog refactor: the workflow section is now a static diagram with seven stages (no autoplay, no sliding text). Skills open in place instead of stacked popups on `catalog.html`, `vibe.html` and `vibe-specs.html`; links to `#skill-…` open the skill where it is. G0–G9 and the UI-bug example are two tabs. Nav order matches page order and links Visualize/Phong cách.
 - UI bug intake prepares test data and a Unicode click-by-click reproduction for the user before G5.
 - Routine delivery verifies cited JUnit results, every declared UI case, and current Redteam inputs.

@@ -77,6 +77,7 @@ process.stdout.write(`<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Visualize — ak</title>
+  <meta name="description" content="20 bộ mockup giao diện theo ngành, mỗi bộ là trang HTML thật mở offline, đổi theme và chế độ sáng/tối ngay trên trang.">
   <link rel="icon" href="../assets/logo/favicon.svg?v=orange" type="image/svg+xml">
   <link rel="stylesheet" href="catalog.css?v=visualize-1">
   <style>

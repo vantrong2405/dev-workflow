@@ -17,6 +17,7 @@ const row = z.strictObject({ label: text, value: text, strong: z.boolean().optio
 const search = name => z.strictObject({
   block: z.literal(name),
   compact: z.boolean().optional(),
+  layout: z.enum(['departure']).optional(),
   eyebrow: text.optional(),
   title: text.optional(),
   description: text.optional(),

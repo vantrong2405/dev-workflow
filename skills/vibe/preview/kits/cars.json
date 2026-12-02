@@ -107,14 +107,13 @@
             "block": "fx-stage",
             "kind": "showroom",
             "tone": "dark",
-            "height": 540,
+            "height": 620,
             "image": "va-cars/coupe.webp",
-            "eyebrow": "Quartz GT · Fastback điện",
-            "title": "Khoảnh khắc sau tay lái.",
-            "description": "Khám phá ba dòng xe điện, so thông số và chọn mẫu bạn muốn trực tiếp cầm lái.",
+            "eyebrow": "Fastback điện · Đỏ núi lửa",
+            "title": "Quartz GT",
             "actions": [
               {
-                "label": "Khám phá Quartz GT",
+                "label": "Thông số Quartz GT",
                 "href": "va-quartz",
                 "primary": true
               },
@@ -132,7 +131,29 @@
                 "value": "4,2 giây",
                 "label": "0–100 km/h"
               }
-            ]
+            ],
+            "align": "center",
+            "config": {
+              "turntable": true
+            },
+            "viewer": {
+              "kind": "fastback",
+              "title": "Quartz GT",
+              "views": [
+                {
+                  "id": "exterior",
+                  "label": "Ngoại thất",
+                  "image": "va-cars/coupe.webp",
+                  "description": "Thân fastback, cụm đèn và mâm xe Quartz GT."
+                },
+                {
+                  "id": "interior",
+                  "label": "Khoang lái",
+                  "image": "va-life/interior-moody.webp",
+                  "description": "Mặt cắt khoang lái với vô lăng, màn hình, bảng điều khiển trung tâm và các hàng ghế."
+                }
+              ]
+            }
           },
           {
             "block": "lst-inventory",
@@ -216,9 +237,10 @@
               }
             ],
             "action": {
-              "label": "Xem danh mục",
-              "href": "va-inventory"
-            }
+              "label": "So sánh ba mẫu xe",
+              "href": "va-compare"
+            },
+            "featured": true
           },
           {
             "block": "split",
@@ -265,39 +287,6 @@
             ]
           },
           {
-            "block": "photo-cards",
-            "eyebrow": "Lái thử",
-            "title": "Ba bước từ màn hình đến sau tay lái",
-            "columns": 3,
-            "link": {
-              "label": "Đặt lịch lái thử",
-              "href": "va-visit"
-            },
-            "items": [
-              {
-                "image": "va-cars/suv.webp",
-                "meta": "Bước 1 · 2 phút",
-                "title": "Chọn mẫu xe và khung giờ",
-                "text": "Ba mẫu xe, ba khung giờ mỗi cuối tuần. Chỉ cần tên và số điện thoại.",
-                "href": "va-visit"
-              },
-              {
-                "image": "va-life/showroom-couple.webp",
-                "meta": "Bước 2 · 15 phút",
-                "title": "Gặp tư vấn viên tại Hải Châu",
-                "text": "Ngồi thử cả hai hàng ghế, hỏi về pin, sạc tại nhà và giá lăn bánh.",
-                "href": "va-visit"
-              },
-              {
-                "image": "va-life/interior-moody.webp",
-                "meta": "Bước 3 · 30 phút",
-                "title": "Cầm lái trên đường Võ Nguyên Giáp",
-                "text": "Cung đường ven biển có đoạn tăng tốc và đoạn phố đông để thử camera đỗ xe.",
-                "href": "va-visit"
-              }
-            ]
-          },
-          {
             "block": "testimonials",
             "title": "Người đã lái thử nói gì",
             "items": [
@@ -322,7 +311,8 @@
                 "image": "face/man-02.webp",
                 "rating": 4
               }
-            ]
+            ],
+            "layout": "editorial"
           },
           {
             "block": "faq",
@@ -344,24 +334,6 @@
               {
                 "q": "Tôi muốn đổi hoặc hủy lịch thì làm thế nào?",
                 "a": "Mở Lịch hẹn của tôi ở góc trên bên phải để chọn khung giờ khác, hoặc gọi hotline trước giờ hẹn."
-              }
-            ]
-          },
-          {
-            "block": "cta-band",
-            "image": "va-life/charging-street.webp",
-            "eyebrow": "Showroom Hải Châu",
-            "title": "Cuối tuần này còn ba khung giờ lái thử",
-            "text": "Thứ Sáu 04/12 · 09:30, Thứ Bảy 05/12 · 10:00 và Chủ Nhật 06/12 · 15:30.",
-            "actions": [
-              {
-                "label": "Đặt lịch lái thử",
-                "href": "va-visit",
-                "primary": true
-              },
-              {
-                "label": "So sánh dòng xe",
-                "href": "va-compare"
               }
             ]
           }
@@ -609,6 +581,24 @@
                 "scale": 1.55,
                 "y": -0.58
               }
+            },
+            "viewer": {
+              "kind": "fastback",
+              "title": "Quartz GT",
+              "views": [
+                {
+                  "id": "exterior",
+                  "label": "Ngoại thất",
+                  "image": "va-cars/coupe.webp",
+                  "description": "Thân fastback, cụm đèn và mâm xe Quartz GT."
+                },
+                {
+                  "id": "interior",
+                  "label": "Khoang lái",
+                  "image": "va-life/interior-moody.webp",
+                  "description": "Mặt cắt khoang lái với vô lăng, màn hình, bảng điều khiển trung tâm và các hàng ghế."
+                }
+              ]
             }
           },
           {

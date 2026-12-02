@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2>1. Bối cảnh kinh doanh (Business context)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Một câu dẫn về 01 và 04; không chép lại số liệu. BRD trả lời "cần đạt gì" bằng ngôn ngữ của khách; "hệ thống làm thế nào" để cho 06.</p>
+</div>
+<p>Vấn đề, mục tiêu và phạm vi ở <a href="01-project-charter.html">01</a>; hiện trạng và khoảng trống ở <a href="04-as-is-to-be-gap.html">04</a>.</p>
+
+<h2>2. Yêu cầu nghiệp vụ (Business requirements)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi BR là một kết quả kinh doanh, nối về một mục tiêu ở 01. BR viết như tính năng ("có phân quyền", "báo cáo lúc 18:00") là đang viết giải pháp. Ưu tiên MoSCoW: <b>Must · Should · Could · Won't</b>.</p>
+</div>
+<table>
+  <tr><th>Mã (ID)</th><th>Yêu cầu (Requirement)</th><th>Lý do (Rationale)</th><th>Mục tiêu (Objective)</th><th>Ưu tiên (Priority)</th><th>Đo thành công (Success measure)</th></tr>
+  <tr><td><span class="id">BR-01</span></td><td>Mọi đơn được theo dõi ở một nơi; ai liên quan cũng biết đơn đang ở bước nào</td><td>Excel dùng chung dễ sai; showroom phải gọi hỏi kho</td><td>OBJ-2</td><td><span class="b b-red">Must</span></td><td>100% đơn mới được ghi nhận trên hệ thống từ ngày chạy chính thức</td></tr>
+  <tr><td><span class="id">BR-02</span></td><td>Đơn đang có sự cố không được rời kho</td><td>7 đơn giao nhầm trong tháng 10</td><td>OBJ-1</td><td><span class="b b-red">Must</span></td><td>0 đơn đang giữ bị bàn giao</td></tr>
+  <tr><td><span class="id">BR-03</span></td><td>Mỗi lần giao hàng cho đối tác có bằng chứng ai giao, lúc nào, cho ai</td><td>Không đối chiếu được đơn đã giao</td><td>OBJ-2</td><td><span class="b b-red">Must</span></td><td>100% đơn đã giao có giờ, người giao, đối tác</td></tr>
+  <tr><td><span class="id">BR-04</span></td><td>Số tồn kho khớp với hàng thực tế</td><td>Lệch khoảng 6% khi kiểm kê</td><td>OBJ-3</td><td><span class="b b-amber">Should</span></td><td>Chênh lệch kiểm kê dưới 2%</td></tr>
+  <tr><td><span class="id">BR-05</span></td><td>Chủ chuỗi nắm kết quả kho mỗi ngày mà không phải hỏi</td><td>Chủ chuỗi gọi điện mỗi tối</td><td>OBJ-4</td><td><span class="b b-amber">Should</span></td><td>100% ngày làm việc chủ chuỗi nhận được số liệu trong ngày</td></tr>
+  <tr><td><span class="id">BR-06</span></td><td>Chỉ người có trách nhiệm được thay đổi, giữ hoặc hủy đơn, và việc gì cũng có người làm thay khi vắng</td><td>Ai cũng sửa được Excel; trưởng kho vắng thì việc dừng</td><td>OBJ-1</td><td><span class="b b-red">Must</span></td><td>Mọi thay đổi trên đơn truy được người thực hiện</td></tr>
+</table>
+
+<h2 id="quy-tac">3. Quy tắc nghiệp vụ (Business rules)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Điều luôn đúng bất kể giao diện. <b>Mọi ngưỡng, danh sách, con số chỉ ghi ở đây</b>; FR, use case, màn hình, dữ liệu chỉ trích mã BRL. Ghi nguồn để truy được ai nói.</p>
+</div>
+<table>
+  <tr><th>Mã (ID)</th><th>Quy tắc (Rule)</th><th>Nguồn (Source)</th></tr>
+  <tr><td><span class="id">BRL-01</span></td><td>Chỉ đơn <b>chưa bàn giao và chưa hủy</b> mới được giữ.</td><td>EL-5</td></tr>
+  <tr><td><span class="id">BRL-02</span></td><td>Đơn bị giữ quá <b>24 giờ</b> (giờ thực) là quá hạn giữ. Hệ thống báo người có vai trò trưởng kho; đơn <b>vẫn giữ</b>. Báo rơi ngoài giờ làm việc thì gửi lúc 7:00 ngày làm việc kế tiếp; nhắc lại lúc 7:00 mỗi ngày làm việc tới khi bỏ giữ hoặc hủy.</td><td>Q-01, D-03</td></tr>
+  <tr><td><span class="id">BRL-03</span></td><td>Chỉ vai trò trưởng kho được hủy đơn; đơn đã bàn giao không hủy được.</td><td>EL-2, EL-5</td></tr>
+  <tr><td><span class="id">BRL-04</span></td><td>Bàn giao thì trừ tồn, nhập kho thì cộng tồn, ngay lúc ghi nhận. Tồn được phép âm, nhưng phải báo vai trò trưởng kho.</td><td>EL-5</td></tr>
+  <tr><td><span class="id">BRL-05</span></td><td>Giữ đơn phải chọn 1 trong 4 lý do: <b>Sai sản phẩm · Thiếu phụ kiện · Khách đổi thông tin · Khách yêu cầu hủy</b>.</td><td>Q-03, D-05</td></tr>
+  <tr><td><span class="id">BRL-06</span></td><td>Showroom được giữ đơn của mình chỉ với lý do "Khách đổi thông tin" hoặc "Khách yêu cầu hủy", và không được bỏ giữ.</td><td>CR-01, D-06</td></tr>
+  <tr><td><span class="id">BRL-07</span></td><td>Bỏ giữ đưa đơn về đúng trạng thái trước khi giữ.</td><td>EL-5</td></tr>
+  <tr><td><span class="id">BRL-08</span></td><td>Giữ với lý do "Khách đổi thông tin" phải kèm thông tin giao mới. Chỉ bỏ giữ được sau khi kho áp dụng thông tin đó, hoặc ghi lý do không áp dụng.</td><td>CR-01, D-06</td></tr>
+  <tr><td><span class="id">BRL-09</span></td><td>Showroom chỉ tạo đơn khi khách đã thanh toán đủ hoặc đặt cọc theo chính sách cửa hàng.</td><td>EL-4, D-05</td></tr>
+  <tr><td><span class="id">BRL-10</span></td><td>Vai trò trưởng kho luôn gán cho ít nhất 2 người (trưởng kho và người dự phòng).</td><td>EL-5</td></tr>
+  <tr><td><span class="id">BRL-11</span></td><td>Giờ làm việc của kho: <b>7:00–19:00, thứ Hai đến thứ Bảy</b>, trừ ngày lễ.</td><td>EL-2</td></tr>
+</table>
+
+<h2>4. Yêu cầu theo bên liên quan (Stakeholder requirements)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Chỉ nối bên liên quan với BR. Nhu cầu chi tiết của từng bên nằm ở 02.</p>
+</div>
+<table>
+  <tr><th>Bên liên quan (Stakeholder)</th><th>BR liên quan (Related BR)</th></tr>
+  <tr><td>SH-01</td><td>BR-02, BR-05</td></tr>
+  <tr><td>SH-03, SH-08</td><td>BR-02, BR-04, BR-06</td></tr>
+  <tr><td>SH-04</td><td>BR-01, BR-03</td></tr>
+  <tr><td>SH-05</td><td>BR-01, BR-02</td></tr>
+</table>
+
+<h2 id="gia-dinh">5. Giả định (Assumptions)</h2>
+<ul>
+  <li>Kho có wifi ổn định trong giờ làm việc (đang kiểm chứng ở Q-04).</li>
+  <li>Mỗi nhân viên kho có điện thoại riêng.</li>
+</ul>
+
+<h2>6. Ràng buộc (Constraints)</h2>
+<ul>
+  <li>Chạy chính thức theo mốc ở <a href="01-project-charter.html#moc-chinh">01 · Mốc chính</a>.</li>
+  <li>Chi phí vận hành dưới 1 triệu đồng/tháng.</li>
+  <li>Không thay đổi quy trình của đối tác vận chuyển.</li>
+  <li>Chỉ ứng dụng web, không phát hành qua kho ứng dụng (D-01).</li>
+</ul>
+
+<h2>7. Yêu cầu chuyển đổi (Transition requirements)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Việc cần làm để chuyển từ cách làm cũ sang hệ thống mới, sẽ bỏ đi sau khi chuyển xong. Mỗi dòng có người làm và cách làm; ngày lấy theo mốc ở 01.</p>
+</div>
+<table>
+  <tr><th>Mã (ID)</th><th>Yêu cầu (Requirement)</th><th>Người làm (Owner)</th><th>Cách làm (Method)</th><th>Hoàn thành khi (Done when)</th></tr>
+  <tr><td><span class="id">TR-01</span></td><td>Chuyển đơn đang mở từ Excel</td><td>SH-07 nhập, SH-03 đối chiếu</td><td>Nhập một lần bằng công cụ của đội phát triển, giữ đúng trạng thái và showroom, ghi lưu vết</td><td>Mọi đơn chưa bàn giao có trên hệ thống, trưởng kho ký xác nhận</td></tr>
+  <tr><td><span class="id">TR-02</span></td><td>Kiểm kê tồn đầu kỳ</td><td>SH-03, SH-08</td><td>Đếm toàn kho, nhập tồn đầu kỳ trước khi chạy thử</td><td>Tồn đầu kỳ được trưởng kho ký xác nhận</td></tr>
+  <tr><td><span class="id">TR-03</span></td><td>Đào tạo nhân viên kho và showroom</td><td>SH-02, SH-03</td><td>Buổi hướng dẫn tại kho và từng showroom</td><td>Mỗi người tự tạo / giữ / bỏ giữ đơn được một lần có người kèm</td></tr>
+  <tr><td><span class="id">TR-04</span></td><td>Chạy thử tại 1 showroom</td><td>SH-03</td><td>Đơn của showroom chạy thử đi trên hệ thống; 2 showroom còn lại vẫn Excel. Kho dùng hai danh sách giao riêng; đơn Excel vẫn giữ bằng cách cũ. Tồn kho trên hệ thống chỉ dùng để đối chiếu cho tới khi chạy chính thức.</td><td>Hết mốc chạy thử không có lỗi chặn</td></tr>
+</table>
+
+<h2>8. Ngoài phạm vi (Out of scope)</h2>
+<p>Xem cột "Không làm" và "Để sau" ở <a href="01-project-charter.html#pham-vi">01 · Phạm vi</a>.</p>
+
+<h2>9. Lịch sử phiên bản &amp; ký duyệt (Revision history &amp; sign-off)</h2>
+<table class="history">
+  <tr><th>Phiên bản (Version)</th><th>Ngày (Date)</th><th>Thay đổi (Change)</th><th>Người duyệt (Approver)</th><th>Kết quả (Result)</th></tr>
+  <tr><td>1.1</td><td>2026-11-28</td><td>Thêm BRL-06, BRL-08 theo CR-01</td><td>SH-01 Chị Lan</td><td><span class="b b-green">Duyệt (Approved)</span></td></tr>
+  <tr><td>1.0</td><td>2026-11-24</td><td>Mốc chuẩn đầu tiên (baseline)</td><td>SH-01 Chị Lan</td><td><span class="b b-green">Duyệt (Approved)</span></td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

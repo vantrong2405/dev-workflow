@@ -1,0 +1,12 @@
+[
+  {
+    "task": "decompose-slug",
+    "parent_of": "f55d614",
+    "request": "When decompose splits an epic that has no tracker ID, make it name each child ticket's worklog with an adhoc-<slug>, following the existing 'No Ticket ID given' rule in references/task-isolation.md, so later stages do not guess the name."
+  },
+  {
+    "task": "refactor-type",
+    "parent_of": "685466d",
+    "request": "Add a Refactor ticket type for tickets that claim no observable behavior change. Route it straight to build with existing tests as proof of unchanged behavior, skipping spec/clarify/confirm, and wire it through spec/start routing, the INDEX/spec templates and the G1 type check in the gate script."
+  }
+]

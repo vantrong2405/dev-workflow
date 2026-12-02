@@ -2,36 +2,119 @@
   "app": "Khách Quý",
   "blocks": [
     {
-      "block": "stats",
-      "variant": "tile",
-      "items": [
+      "block": "heading",
+      "title": "Tổng quan",
+      "description": "Việc cần làm và các giao dịch cần theo sát trong ngày.",
+      "effect": {
+        "kind": "pipeline-flow"
+      }
+    },
+    {
+      "block": "row",
+      "widths": "2:1",
+      "children": [
         {
-          "label": "Giá trị pipeline",
-          "value": "6.129.000.000₫",
-          "badge": "13 deal đang mở",
-          "icon": "Briefcase",
-          "hue": "violet"
+          "block": "cr-deal-list",
+          "title": "Giao dịch cần theo sát",
+          "icon": "Flame",
+          "hue": "red",
+          "link": "Xem pipeline",
+          "items": [
+            {
+              "company": "Bất động sản An Khang",
+              "deal": "Gói Enterprise · 120 người dùng",
+              "value": "1.450.000.000₫",
+              "stage": "Đàm phán",
+              "stageTone": "error",
+              "owner": "Lê Hoàng Nam",
+              "prob": 75,
+              "href": "cr-deal"
+            },
+            {
+              "company": "Xây dựng Thành Đạt",
+              "deal": "Gói Enterprise · 60 người dùng",
+              "value": "920.000.000₫",
+              "stage": "Báo giá",
+              "stageTone": "warning",
+              "owner": "Lê Hoàng Nam",
+              "prob": 45
+            },
+            {
+              "company": "Trường Quốc tế Lạc Hồng",
+              "deal": "Quản lý học phí",
+              "value": "780.000.000₫",
+              "stage": "Báo giá",
+              "stageTone": "warning",
+              "owner": "Trần Minh Châu",
+              "prob": 50
+            },
+            {
+              "company": "Công nghệ Sao Mai",
+              "deal": "Tích hợp ERP",
+              "value": "640.000.000₫",
+              "stage": "Đàm phán",
+              "stageTone": "error",
+              "owner": "Trần Minh Châu",
+              "prob": 70
+            },
+            {
+              "company": "Logistics Gia Hưng",
+              "deal": "Kết nối API vận đơn",
+              "value": "560.000.000₫",
+              "stage": "Liên hệ",
+              "stageTone": "accent",
+              "owner": "Lê Hoàng Nam",
+              "prob": 25
+            }
+          ]
         },
         {
-          "label": "Thắng tháng này",
-          "value": "720.000.000₫",
-          "badge": "+18% so với tháng 10",
-          "icon": "Trophy",
-          "hue": "green"
-        },
-        {
-          "label": "Tỷ lệ chuyển đổi",
-          "value": "27,4%",
-          "badge": "+2,1 điểm so với quý trước",
-          "icon": "Target",
-          "hue": "blue"
-        },
-        {
-          "label": "Giá trị TB mỗi deal",
-          "value": "471.460.000₫",
-          "badge": "-3% so với tháng 10",
-          "icon": "Coins",
-          "hue": "amber"
+          "block": "cr-tasks",
+          "title": "Việc cần làm hôm nay",
+          "icon": "ListTodo",
+          "hue": "amber",
+          "link": "Tất cả",
+          "items": [
+            {
+              "title": "Gọi chốt điều khoản thanh toán",
+              "meta": "Bất động sản An Khang",
+              "who": "Lê Hoàng Nam",
+              "due": "10:00",
+              "dueTone": "warning",
+              "tag": "Gọi"
+            },
+            {
+              "title": "Gửi lại báo giá bản điều chỉnh",
+              "meta": "Trường Lạc Hồng",
+              "who": "Trần Minh Châu",
+              "due": "11:30",
+              "dueTone": "warning",
+              "tag": "Email"
+            },
+            {
+              "title": "Demo phân hệ kho cho Nam Việt",
+              "meta": "Dược phẩm Nam Việt",
+              "who": "Võ Đức Anh",
+              "due": "14:00",
+              "tag": "Demo"
+            },
+            {
+              "title": "Cập nhật hợp đồng Vận tải Bắc Việt",
+              "meta": "Đã chốt hôm qua",
+              "who": "Nguyễn Bảo Ngọc",
+              "due": "Xong",
+              "dueTone": "success",
+              "done": true
+            },
+            {
+              "title": "Nhắc khách trả lời đề xuất",
+              "meta": "Logistics Gia Hưng",
+              "who": "Lê Hoàng Nam",
+              "due": "Quá hạn",
+              "dueTone": "error",
+              "tag": "Email"
+            }
+          ]
         }
       ]
     },
@@ -147,149 +230,74 @@
       ]
     },
     {
-      "block": "row",
-      "widths": "1:1:1",
-      "children": [
+      "block": "stats",
+      "variant": "tile",
+      "items": [
         {
-          "block": "cr-deal-list",
-          "title": "Deal giá trị cao",
-          "icon": "Flame",
-          "hue": "red",
-          "link": "Xem pipeline",
-          "items": [
-            {
-              "company": "Bất động sản An Khang",
-              "deal": "Gói Enterprise · 120 người dùng",
-              "value": "1.450.000.000₫",
-              "stage": "Đàm phán",
-              "stageTone": "error",
-              "owner": "Lê Hoàng Nam",
-              "prob": 75,
-              "href": "cr-deal"
-            },
-            {
-              "company": "Xây dựng Thành Đạt",
-              "deal": "Gói Enterprise · 60 người dùng",
-              "value": "920.000.000₫",
-              "stage": "Báo giá",
-              "stageTone": "warning",
-              "owner": "Lê Hoàng Nam",
-              "prob": 45
-            },
-            {
-              "company": "Trường Quốc tế Lạc Hồng",
-              "deal": "Quản lý học phí",
-              "value": "780.000.000₫",
-              "stage": "Báo giá",
-              "stageTone": "warning",
-              "owner": "Trần Minh Châu",
-              "prob": 50
-            },
-            {
-              "company": "Công nghệ Sao Mai",
-              "deal": "Tích hợp ERP",
-              "value": "640.000.000₫",
-              "stage": "Đàm phán",
-              "stageTone": "error",
-              "owner": "Trần Minh Châu",
-              "prob": 70
-            },
-            {
-              "company": "Logistics Gia Hưng",
-              "deal": "Kết nối API vận đơn",
-              "value": "560.000.000₫",
-              "stage": "Liên hệ",
-              "stageTone": "accent",
-              "owner": "Lê Hoàng Nam",
-              "prob": 25
-            }
-          ]
+          "label": "Giá trị pipeline",
+          "value": "6.129.000.000₫",
+          "badge": "13 deal đang mở",
+          "icon": "Briefcase",
+          "hue": "violet"
         },
         {
-          "block": "activity",
-          "icon": "Activity",
-          "hue": "blue",
-          "title": "Hoạt động mới",
-          "items": [
-            {
-              "title": "Trần Minh Châu thắng deal Vận tải Bắc Việt",
-              "meta": "410.000.000₫ · 25 phút trước",
-              "icon": "Trophy",
-              "tone": "success"
-            },
-            {
-              "title": "Phạm Quốc Bảo mở email báo giá 3 lần",
-              "meta": "Bất động sản An Khang · 1 giờ trước",
-              "icon": "Mail",
-              "tone": "accent"
-            },
-            {
-              "title": "Lead mới từ biểu mẫu webinar",
-              "meta": "Du lịch Sao Biển · 2 giờ trước",
-              "icon": "UserPlus",
-              "tone": "chart"
-            },
-            {
-              "title": "Võ Đức Anh ghi chú cuộc gọi 18 phút",
-              "meta": "Phòng khám Tâm Đức · 3 giờ trước",
-              "icon": "Phone",
-              "tone": "warning"
-            },
-            {
-              "title": "Báo giá QT-0412 được duyệt",
-              "meta": "Xây dựng Thành Đạt · hôm qua",
-              "icon": "FileCheck",
-              "tone": "success"
-            }
-          ]
+          "label": "Thắng tháng này",
+          "value": "720.000.000₫",
+          "badge": "+18% so với tháng 10",
+          "icon": "Trophy",
+          "hue": "green"
         },
         {
-          "block": "cr-tasks",
-          "title": "Việc cần làm hôm nay",
-          "icon": "ListTodo",
-          "hue": "amber",
-          "link": "Tất cả",
-          "items": [
-            {
-              "title": "Gọi chốt điều khoản thanh toán",
-              "meta": "Bất động sản An Khang",
-              "who": "Lê Hoàng Nam",
-              "due": "10:00",
-              "dueTone": "warning",
-              "tag": "Gọi"
-            },
-            {
-              "title": "Gửi lại báo giá bản điều chỉnh",
-              "meta": "Trường Lạc Hồng",
-              "who": "Trần Minh Châu",
-              "due": "11:30",
-              "dueTone": "warning",
-              "tag": "Email"
-            },
-            {
-              "title": "Demo phân hệ kho cho Nam Việt",
-              "meta": "Dược phẩm Nam Việt",
-              "who": "Võ Đức Anh",
-              "due": "14:00",
-              "tag": "Demo"
-            },
-            {
-              "title": "Cập nhật hợp đồng Vận tải Bắc Việt",
-              "meta": "Đã chốt hôm qua",
-              "who": "Nguyễn Bảo Ngọc",
-              "due": "Xong",
-              "dueTone": "success",
-              "done": true
-            },
-            {
-              "title": "Nhắc khách trả lời đề xuất",
-              "meta": "Logistics Gia Hưng",
-              "who": "Lê Hoàng Nam",
-              "due": "Quá hạn",
-              "dueTone": "error",
-              "tag": "Email"
-            }
-          ]
+          "label": "Tỷ lệ chuyển đổi",
+          "value": "27,4%",
+          "badge": "+2,1 điểm so với quý trước",
+          "icon": "Target",
+          "hue": "blue"
+        },
+        {
+          "label": "Giá trị TB mỗi deal",
+          "value": "471.460.000₫",
+          "badge": "-3% so với tháng 10",
+          "icon": "Coins",
+          "hue": "amber"
+        }
+      ]
+    },
+    {
+      "block": "activity",
+      "icon": "Activity",
+      "hue": "blue",
+      "title": "Hoạt động mới",
+      "items": [
+        {
+          "title": "Trần Minh Châu thắng deal Vận tải Bắc Việt",
+          "meta": "410.000.000₫ · 25 phút trước",
+          "icon": "Trophy",
+          "tone": "success"
+        },
+        {
+          "title": "Phạm Quốc Bảo mở email báo giá 3 lần",
+          "meta": "Bất động sản An Khang · 1 giờ trước",
+          "icon": "Mail",
+          "tone": "accent"
+        },
+        {
+          "title": "Lead mới từ biểu mẫu webinar",
+          "meta": "Du lịch Sao Biển · 2 giờ trước",
+          "icon": "UserPlus",
+          "tone": "chart"
+        },
+        {
+          "title": "Võ Đức Anh ghi chú cuộc gọi 18 phút",
+          "meta": "Phòng khám Tâm Đức · 3 giờ trước",
+          "icon": "Phone",
+          "tone": "warning"
+        },
+        {
+          "title": "Báo giá QT-0412 được duyệt",
+          "meta": "Xây dựng Thành Đạt · hôm qua",
+          "icon": "FileCheck",
+          "tone": "success"
         }
       ]
     }

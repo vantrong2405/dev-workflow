@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>08</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2>1. Nhóm tính năng (Epics)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Epic = một mục tiêu lớn của người dùng, gồm nhiều story, nối về BR để không có tính năng "mồ côi".</p>
+</div>
+<table>
+  <tr><th>Epic</th><th>Mục tiêu (Goal)</th><th>Stories</th><th>Yêu cầu nghiệp vụ (BR)</th></tr>
+  <tr><td><span class="id">EP-1</span> Đơn hàng</td><td>Mọi đơn ở một nơi, ai cũng biết trạng thái</td><td>US-01 → US-05</td><td>BR-01</td></tr>
+  <tr><td><span class="id">EP-2</span> Sự cố</td><td>Không giao nhầm đơn có vấn đề, không quên đơn bị giữ</td><td>US-06 → US-10</td><td>BR-02</td></tr>
+  <tr><td><span class="id">EP-3</span> Bàn giao &amp; kho</td><td>Bàn giao rõ ràng, tồn kho đúng</td><td>US-11 → US-14</td><td>BR-03, BR-04</td></tr>
+  <tr><td><span class="id">EP-4</span> Kiểm soát &amp; báo cáo</td><td>Đúng người làm đúng việc; chủ chuỗi nắm tình hình</td><td>US-15 → US-17</td><td>BR-05, BR-06</td></tr>
+</table>
+
+<h2 data-optional>2. Bản đồ story (Story map)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi cột là một epic theo thứ tự người dùng đi qua; dưới mỗi cột là story của epic đó, story đợt sau ở cuối cột.</p>
+</div>
+<pre class="mermaid">
+flowchart LR
+  subgraph S1["EP-1 Đơn hàng"]
+    direction TB
+    a1["US-01 Tạo đơn"] ~~~ a2["US-03 Showroom xem đơn"] ~~~ a3["US-02 Danh sách cần xử lý"] ~~~ a4["US-04 Chuyển trạng thái"] ~~~ a5["US-05 Sửa thông tin giao"]
+  end
+  subgraph S2["EP-2 Sự cố"]
+    direction TB
+    b1["US-06 Giữ đơn"] ~~~ b2["US-07 Showroom giữ đơn"] ~~~ b3["US-08 Bỏ giữ"] ~~~ b4["US-09 Cảnh báo quá hạn"] ~~~ b5["US-10 Thông báo"]
+  end
+  subgraph S3["EP-3 Bàn giao &amp; kho"]
+    direction TB
+    c1["US-11 Bàn giao theo lô"] ~~~ c2["US-12 Tự trừ tồn"] ~~~ c3["US-13 Nhập kho"] ~~~ c4["US-14 Kiểm kê · đợt 2"]
+  end
+  subgraph S4["EP-4 Kiểm soát &amp; báo cáo"]
+    direction TB
+    d1["US-15 Đăng nhập"] ~~~ d2["US-16 Hủy đơn"] ~~~ d3["US-17 Báo cáo cuối ngày · đợt 2"]
+  end
+  S1 --> S2 --> S3 --> S4
+</pre>
+
+<h2 id="backlog">3. Danh sách công việc (Backlog)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mẫu câu: <b>Là</b> [vai trò], <b>tôi muốn</b> [việc] <b>để</b> [lợi ích]. Lợi ích là của người dùng. Cột "Đợt" là nơi duy nhất ghi story nào ở đợt nào; trạng thái ghi ở 11.</p>
+</div>
+<table>
+  <tr><th>Mã (ID)</th><th>Câu chuyện (User story)</th><th>FR</th><th>Ưu tiên (Priority)</th><th>Đợt (Release)</th></tr>
+  <tr><td><span class="id">US-01</span></td><td>Là <b>nhân viên showroom</b>, tôi muốn tạo đơn ngay khi khách chốt để kho nhận được liền.</td><td>FR-01</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-02</span></td><td>Là <b>nhân viên kho</b>, tôi muốn xem đơn theo trạng thái và nhóm cần xử lý để biết việc gì làm trước.</td><td>FR-02</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-03</span></td><td>Là <b>nhân viên showroom</b>, tôi muốn xem đơn của showroom mình đang ở bước nào để trả lời khách.</td><td>FR-02, FR-03</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-04</span></td><td>Là <b>nhân viên kho</b>, tôi muốn đánh dấu đơn bắt đầu soạn và soạn xong để mọi người biết tiến độ.</td><td>FR-04</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-05</span></td><td>Là <b>nhân viên kho</b>, tôi muốn sửa hoặc áp dụng thông tin giao mới để giao đúng nơi.</td><td>FR-05</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-06</span></td><td>Là <b>nhân viên kho</b>, tôi muốn giữ một đơn có sự cố để đơn không bị giao đi.</td><td>FR-06, FR-07</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-07</span></td><td>Là <b>nhân viên showroom</b>, tôi muốn giữ đơn khi khách đổi thông tin hoặc xin hủy để kho không giao sai.</td><td>FR-06</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-08</span></td><td>Là <b>nhân viên kho</b>, tôi muốn bỏ giữ khi sự cố đã xử lý để đơn tiếp tục từ bước đang dở.</td><td>FR-09</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-09</span></td><td>Là <b>trưởng kho</b>, tôi muốn được nhắc mỗi ngày về đơn quá hạn giữ để không đơn nào bị quên.</td><td>FR-10</td><td><span class="b b-amber">Should</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-10</span></td><td>Là <b>người dùng</b>, tôi muốn nhận thông báo khi đơn liên quan tới tôi thay đổi để không phải hỏi qua Zalo.</td><td>FR-19</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-11</span></td><td>Là <b>nhân viên kho</b>, tôi muốn chất hàng theo danh sách và xác nhận cả lô để không cần giấy ký.</td><td>FR-08, FR-11</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-12</span></td><td>Là <b>trưởng kho</b>, tôi muốn tồn kho tự trừ khi bàn giao để không cập nhật tay.</td><td>FR-12</td><td><span class="b b-amber">Should</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-13</span></td><td>Là <b>nhân viên kho</b>, tôi muốn ghi nhận hàng nhập kho để tồn kho tăng đúng.</td><td>FR-13</td><td><span class="b b-amber">Should</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-14</span></td><td>Là <b>trưởng kho</b>, tôi muốn nhập số kiểm kê và thấy chênh lệch để xử lý ngay.</td><td>FR-14</td><td><span class="b b-gray">Could</span></td><td>2</td></tr>
+  <tr><td><span class="id">US-15</span></td><td>Là <b>người dùng</b>, tôi muốn đăng nhập bằng tài khoản của mình để thao tác được ghi đúng tên.</td><td>FR-17, FR-18</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-16</span></td><td>Là <b>trưởng kho</b>, tôi muốn hủy đơn khách xin hủy hoặc không thể xử lý để đơn không nằm mãi.</td><td>FR-16</td><td><span class="b b-red">Must</span></td><td>1</td></tr>
+  <tr><td><span class="id">US-17</span></td><td>Là <b>chủ chuỗi</b>, tôi muốn nhận báo cáo cuối ngày để không phải gọi hỏi.</td><td>FR-15</td><td><span class="b b-amber">Should</span></td><td>2</td></tr>
+</table>
+
+<h2>4. Tiêu chí chấp nhận (Acceptance criteria)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Gherkin: <b>Given</b> (bối cảnh) · <b>When</b> (hành động) · <b>Then</b> (kết quả). Mỗi story ít nhất 1 kịch bản thuận và 1 kịch bản lỗi hoặc biên. Kịch bản phủ nhánh nào của use case thì ghi mã nhánh đó, không viết lại nhánh.</p>
+</div>
+<h3>US-06 · Giữ đơn có sự cố</h3>
+<pre class="code"><span class="kw">Scenario:</span> Giữ đơn chưa bàn giao                          <span class="kw">#</span> UC-01 luồng chính
+  <span class="kw">Given</span> đơn DH-1024 ở trạng thái "Chờ giao"
+  <span class="kw">When</span>  nhân viên kho giữ đơn với lý do "Thiếu phụ kiện"
+  <span class="kw">Then</span>  đơn chuyển sang "Đang giữ"
+  <span class="kw">And</span>   đơn không có trong danh sách giao
+
+<span class="kw">Scenario:</span> Không giữ được đơn đã bàn giao                 <span class="kw">#</span> UC-01.EX.1
+  <span class="kw">Given</span> đơn DH-1020 ở trạng thái "Đã bàn giao"
+  <span class="kw">When</span>  nhân viên kho mở chi tiết đơn
+  <span class="kw">Then</span>  không có nút "Giữ đơn"</pre>
+
+<h3>US-07 · Showroom giữ đơn</h3>
+<pre class="code"><span class="kw">Scenario:</span> Showroom giữ vì khách đổi địa chỉ                <span class="kw">#</span> UC-01.AF.1
+  <span class="kw">Given</span> nhân viên showroom mở đơn DH-1031 "Đang soạn"
+  <span class="kw">When</span>  giữ đơn với lý do "Khách đổi thông tin" và địa chỉ mới "45 Hai Bà Trưng, Q1"
+  <span class="kw">Then</span>  đơn chuyển sang "Đang giữ"
+  <span class="kw">And</span>   nhân viên kho nhận thông báo về DH-1031
+
+<span class="kw">Scenario:</span> Thiếu thông tin mới                             <span class="kw">#</span> UC-01.EX.2
+  <span class="kw">Given</span> nhân viên showroom chọn lý do "Khách đổi thông tin"
+  <span class="kw">When</span>  bấm "Xác nhận" mà không nhập thông tin giao mới
+  <span class="kw">Then</span>  đơn không đổi trạng thái và hệ thống báo trường còn thiếu</pre>
+
+<h3>US-08 · Bỏ giữ</h3>
+<pre class="code"><span class="kw">Scenario:</span> Bỏ giữ về đúng bước                             <span class="kw">#</span> UC-02 luồng chính
+  <span class="kw">Given</span> đơn DH-1024 bị giữ khi đang "Chờ giao"
+  <span class="kw">When</span>  nhân viên kho bỏ giữ
+  <span class="kw">Then</span>  đơn về "Chờ giao" và showroom nhận thông báo
+
+<span class="kw">Scenario:</span> Chưa áp dụng thông tin mới thì chưa bỏ giữ     <span class="kw">#</span> UC-02.AF.1
+  <span class="kw">Given</span> đơn DH-1031 bị showroom giữ kèm địa chỉ mới chưa áp dụng
+  <span class="kw">When</span>  nhân viên kho bấm "Bỏ giữ"
+  <span class="kw">Then</span>  hệ thống yêu cầu áp dụng địa chỉ mới hoặc ghi lý do không áp dụng</pre>
+
+<h3>US-09 · Nhắc đơn quá hạn giữ</h3>
+<pre class="code"><span class="kw">Scenario:</span> Quá hạn trong giờ làm việc                     <span class="kw">#</span> UC-03 luồng chính
+  <span class="kw">Given</span> đơn DH-1040 bị giữ lúc 2026-12-07 09:00 (thứ Hai)
+  <span class="kw">When</span>  đến 2026-12-08 09:15
+  <span class="kw">Then</span>  vai trò trưởng kho nhận email có DH-1040
+  <span class="kw">And</span>   đơn DH-1040 vẫn "Đang giữ"
+
+<span class="kw">Scenario:</span> Quá hạn ngoài giờ làm việc                     <span class="kw">#</span> UC-03.AF.2
+  <span class="kw">Given</span> đơn DH-1042 bị showroom giữ lúc 2026-12-07 19:30
+  <span class="kw">When</span>  đến 2026-12-08 19:30
+  <span class="kw">Then</span>  chưa có email
+  <span class="kw">And</span>   email về DH-1042 được gửi lúc 2026-12-09 07:00
+
+<span class="kw">Scenario:</span> Bỏ giữ trước hạn thì không báo
+  <span class="kw">Given</span> đơn DH-1041 bị giữ lúc 2026-12-07 09:00 và bỏ giữ lúc 15:00
+  <span class="kw">When</span>  đến 2026-12-08 09:15
+  <span class="kw">Then</span>  không có email nào về DH-1041</pre>
+<p class="ph">[Các story còn lại viết theo cùng mẫu trước khi đạt "Sẵn sàng" (mục 6).]</p>
+
+<h2 data-optional>5. Kiểm tra chất lượng story (INVEST check)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p><b>I</b>ndependent · <b>N</b>egotiable · <b>V</b>aluable · <b>E</b>stimable · <b>S</b>mall · <b>T</b>estable. Story trượt tiêu chí nào thì tách hoặc viết lại trước khi duyệt.</p>
+</div>
+<table>
+  <tr><th>Story</th><th>I</th><th>N</th><th>V</th><th>E</th><th>S</th><th>T</th><th>Ghi chú (Notes)</th></tr>
+  <tr><td>US-06</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td></td></tr>
+  <tr><td>US-11</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Trường hợp đối tác nhận thiếu nằm trong story (UC-04.AF.1)</td></tr>
+</table>
+
+<h2>6. Định nghĩa sẵn sàng &amp; hoàn thành (Definition of Ready &amp; Done)</h2>
+<div class="grid-cards">
+  <div class="card mb-0">
+    <p class="font-semibold mb-2">Sẵn sàng (Definition of Ready)</p>
+    <ul class="mb-0 text-sm">
+      <li>Story nối về FR</li>
+      <li>Có ít nhất 2 kịch bản Gherkin</li>
+      <li>Màn hình liên quan có trong 10</li>
+      <li>Không còn câu hỏi chặn ở 03</li>
+      <li>Đội phát triển đã ước lượng</li>
+    </ul>
+  </div>
+  <div class="card mb-0">
+    <p class="font-semibold mb-2">Hoàn thành (Definition of Done)</p>
+    <ul class="mb-0 text-sm">
+      <li>Mọi kịch bản Gherkin chạy đạt</li>
+      <li>Chạy được trên thiết bị ở 06 · Người dùng</li>
+      <li>Lưu vết đúng NFR-05</li>
+      <li>Trưởng kho xem và đồng ý</li>
+      <li>Trạng thái ở 11 đã cập nhật</li>
+    </ul>
+  </div>
+</div>
+
+<h2>7. Lịch sử phiên bản &amp; phê duyệt (Revision history &amp; approval)</h2>
+<table class="history">
+  <tr><th>Phiên bản (Version)</th><th>Ngày (Date)</th><th>Thay đổi (Change)</th><th>Người duyệt (Approver)</th><th>Kết quả (Result)</th></tr>
+  <tr><td>0.5</td><td>2026-11-29</td><td>Bản nháp đầu từ SRS v0.8</td><td>—</td><td><span class="b b-gray">Nháp (Draft)</span></td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

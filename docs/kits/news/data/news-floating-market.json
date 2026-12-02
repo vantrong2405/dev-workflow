@@ -1,0 +1,24 @@
+{
+  "app": "Mạch Phố",
+  "blocks": [
+    {
+      "block": "press-story",
+      "title": "Năm giờ sáng ở chợ nổi Cái Răng",
+      "desk": "Văn hóa",
+      "summary": "Theo chân những ghe hàng cắm cây bẹo và người mua lên chuyến đò đầu ngày.",
+      "time": "22/11/2026 · 8 phút đọc",
+      "author": "Ban biên tập Mạch Phố",
+      "image": "news-photos/cai-rang.webp",
+      "caption": "Những ghe hàng buổi sớm ở chợ nổi Cái Răng.",
+      "paragraphs": [
+        "Trời còn mờ, vài chiếc ghe đã nối đuôi vào chỗ neo. Trên những cây bẹo, người bán treo thứ có sẵn trên ghe để khách nhận ra từ xa. Người mua gọi nhau từ mũi thuyền trước khi hai ghe ghé sát.",
+        "Khi phiên chợ đông, người chèo xuồng phải để ý khoảng trống giữa những ghe lớn. Từ bờ nhìn ra, công việc có vẻ thong thả. Trên mặt nước, mọi người liên tục đổi hướng để nhường nhau.",
+        "Đến lúc nắng lên, nhiều ghe bắt đầu rời bến. Người bán thu cây bẹo xuống. Những chuyến hàng đầu ngày đã theo các nhánh sông đi xa hơn."
+      ],
+      "back": {
+        "label": "Về chuyên mục Văn hóa",
+        "href": "news-culture"
+      }
+    }
+  ]
+}

@@ -23,10 +23,10 @@ function sparkPath(values) {
   return { line, area: `${line} L200 60 L0 60 Z` };
 }
 
-export const HeroBalance = ({ label, value, delta, deltaTone, note, spark, accounts = [], actions = [], effect }) => {
+export const HeroBalance = ({ label, value, delta, deltaTone, note, spark, accounts = [], actions = [], effect, layout }) => {
   const { line, area } = sparkPath(spark);
   return (
-    <section className="fin-hero">
+    <section className="fin-hero" data-layout={layout}>
       <svg className="fin-spark" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true">
         <path d={area} className="fin-spark-area" /><path d={line} className="fin-spark-line" />
       </svg>
@@ -35,7 +35,9 @@ export const HeroBalance = ({ label, value, delta, deltaTone, note, spark, accou
         <p className="fin-hero-label">{label}</p>
         <b className="fin-hero-value">{value}</b>
         <p className="fin-hero-delta"><span data-tone={deltaTone}><Icon name={deltaTone === 'up' ? 'ArrowUpRight' : 'ArrowDownLeft'} />{delta}</span>{note && <small>{note}</small>}</p>
-        {actions.length > 0 && <div className="fin-hero-actions">{actions.map(action => <span key={action.label}><Icon name={action.icon} />{action.label}</span>)}</div>}
+        {actions.length > 0 && <div className="fin-hero-actions">{actions.map(({ label, icon, href }) => href
+          ? <a key={label} href={`${href}.html`}><Icon name={icon} />{label}</a>
+          : <span key={label}><Icon name={icon} />{label}</span>)}</div>}
       </div>
       {accounts.length > 0 && <ul className="fin-hero-accounts">{accounts.map(account => <li key={account.label}><small>{account.label}</small><b>{account.value}</b></li>)}</ul>}
     </section>

@@ -19,6 +19,17 @@ export function readTheme(el) {
   };
 }
 
+export function disposeScene(scene) {
+  scene.traverse(object => {
+    object.geometry?.dispose?.();
+    const material = object.material;
+    (Array.isArray(material) ? material : material ? [material] : []).forEach(item => {
+      item.map?.dispose?.();
+      item.dispose();
+    });
+  });
+}
+
 export function createStage(host, config, effect) {
   const root = host.closest('[data-fx]');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -123,7 +134,7 @@ export function createStage(host, config, effect) {
       document.removeEventListener('visibilitychange', onVisibility);
       motion.removeEventListener('change', onMotion);
       api.dispose?.();
-      scene.traverse(object => { object.geometry?.dispose?.(); const m = object.material; (Array.isArray(m) ? m : m ? [m] : []).forEach(item => { item.map?.dispose?.(); item.dispose(); }); });
+      disposeScene(scene);
       renderer.dispose();
       renderer.domElement.remove();
     },

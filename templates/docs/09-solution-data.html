@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>09</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+</head>
+<body>
+<main class="doc" data-sample>
+
+<h2 data-optional>1. Mục tiêu chất lượng (Quality priorities)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Xếp hạng 3–5 NFR quan trọng nhất cho thiết kế. Chỉ trích mã, ngưỡng nằm ở 06.</p>
+</div>
+<table>
+  <tr><th>Ưu tiên (Priority)</th><th>Yêu cầu (Requirement)</th><th>Vì sao đứng đầu (Why first)</th></tr>
+  <tr><td>1</td><td>FR-08</td><td>Sai một lần là giao nhầm đơn lỗi, đúng điều dự án muốn chặn</td></tr>
+  <tr><td>2</td><td>NFR-02</td><td>Nhân viên kho không dùng thì cả hệ thống vô ích</td></tr>
+  <tr><td>3</td><td>NFR-05</td><td>Cần để truy ai giữ, ai hủy, ai bàn giao</td></tr>
+</table>
+
+<h2>2. Bối cảnh hệ thống (System context · C4 level 1)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Hệ thống ở giữa, người dùng và hệ thống ngoài xung quanh. Không ghi thao tác trên mũi tên: ai làm gì nằm ở ma trận quyền 06.</p>
+</div>
+<pre class="mermaid">
+flowchart LR
+  SR([Nhân viên showroom]) --> S
+  NV([Nhân viên kho]) --> S
+  TK([Vai trò trưởng kho]) --> S
+  S[Hệ thống quản lý đơn &amp; kho]
+  S --> EM[(Dịch vụ email)]
+  EM --> CC([Chủ chuỗi])
+  EM --> TK
+</pre>
+
+<h2>3. Khối triển khai (Containers · C4 level 2)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mục 3–6 do đội phát triển điền; BA chỉ kiểm tra mỗi khối có lý do từ yêu cầu.</p>
+</div>
+<table>
+  <tr><th>Khối (Container)</th><th>Công nghệ (Technology)</th><th>Trách nhiệm (Responsibility)</th></tr>
+  <tr><td>Ứng dụng web</td><td class="ph">[đội phát triển chọn]</td><td>Giao diện cho 3 vai trò, xử lý nghiệp vụ, thông báo trong ứng dụng</td></tr>
+  <tr><td>Cơ sở dữ liệu</td><td class="ph">[đội phát triển chọn]</td><td>Đơn, lần giữ, lô bàn giao, biến động tồn, thông báo, lưu vết</td></tr>
+  <tr><td>Tác vụ định kỳ (Scheduler)</td><td class="ph">[đội phát triển chọn]</td><td>Kiểm tra quá hạn giữ (UC-03), báo cáo cuối ngày (FR-15); chạy cả ngoài giờ (NFR-04)</td></tr>
+  <tr><td>Dịch vụ email (bên ngoài)</td><td class="ph">[nhà cung cấp]</td><td>Gửi cảnh báo và báo cáo</td></tr>
+</table>
+
+<h2>4. Hướng giải pháp (Solution strategy)</h2>
+<table>
+  <tr><th>Nhu cầu (Need)</th><th>Cách làm (Approach)</th><th>Căn cứ (Basis)</th></tr>
+  <tr><td>Không cài ứng dụng, kho dùng điện thoại</td><td>Ứng dụng web, giao diện kho cho màn nhỏ trước</td><td>D-01, D-04</td></tr>
+  <tr><td>Đối tác vận chuyển không có tài khoản</td><td>Nhân viên kho xác nhận bàn giao thay đối tác</td><td>D-02</td></tr>
+  <tr><td>Không bàn giao nhầm đơn vừa bị giữ hoặc hủy</td><td>Kiểm tra trạng thái từng đơn và ghi lô trong cùng một giao dịch</td><td>FR-08</td></tr>
+  <tr><td>Phân quyền không bị vượt qua</td><td>Kiểm tra ma trận quyền ở phía máy chủ cho mọi thao tác, không chỉ ẩn nút</td><td>FR-18</td></tr>
+</table>
+
+<h2 data-optional>5. Khối chức năng (Building blocks)</h2>
+<table>
+  <tr><th>Khối (Module)</th><th>Yêu cầu (Requirements)</th></tr>
+  <tr><td>Tài khoản &amp; phân quyền</td><td>FR-17, FR-18</td></tr>
+  <tr><td>Đơn hàng</td><td>FR-01 → FR-05, FR-16</td></tr>
+  <tr><td>Giữ đơn</td><td>FR-06 → FR-10</td></tr>
+  <tr><td>Bàn giao &amp; tồn kho</td><td>FR-11 → FR-14</td></tr>
+  <tr><td>Thông báo &amp; báo cáo</td><td>FR-15, FR-19</td></tr>
+</table>
+
+<h2>6. Luồng chạy (Runtime view)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Chỉ vẽ 1–3 tình huống dễ sai nhất.</p>
+</div>
+<h3>Xác nhận lô khi có đơn vừa bị giữ (UC-04.EX.1)</h3>
+<pre class="mermaid">
+sequenceDiagram
+  actor NV as Nhân viên kho
+  participant App as Ứng dụng web
+  participant DB as Cơ sở dữ liệu
+  NV->>App: Xác nhận bàn giao DH-1024, DH-1025
+  App->>DB: Mở giao dịch, đọc trạng thái 2 đơn
+  DB-->>App: DH-1024 Chờ giao, DH-1025 Đang giữ
+  App->>DB: Tạo lô với DH-1024, trừ tồn, ghi lưu vết, tạo thông báo
+  App-->>NV: Đã bàn giao 1 đơn. Lấy DH-1025 khỏi xe
+</pre>
+
+<h2 data-optional>7. Khái niệm xuyên suốt (Cross-cutting concepts)</h2>
+<table>
+  <tr><th>Khái niệm (Concept)</th><th>Căn cứ (Basis)</th></tr>
+  <tr><td>Phân quyền phía máy chủ</td><td>FR-18, ma trận ở 06</td></tr>
+  <tr><td>Lưu vết mọi thay đổi</td><td>NFR-05</td></tr>
+  <tr><td>Thời gian và giờ làm việc</td><td>BRL-02, BRL-11; múi giờ ở 06 · Tổng quan</td></tr>
+  <tr><td>Dữ liệu cá nhân</td><td>NFR-06; cột PII ở mục 9</td></tr>
+</table>
+
+<h2>8. Mô hình dữ liệu (Entity-relationship diagram)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mức khái niệm: đối tượng nghiệp vụ và quan hệ. Kiểu dữ liệu ở từ điển (mục 9).</p>
+</div>
+<pre class="mermaid">
+erDiagram
+  SHOWROOM ||--o{ ORDER : "tạo"
+  ORDER ||--|{ ORDER_LINE : "gồm"
+  PRODUCT ||--o{ ORDER_LINE : "có trong"
+  PRODUCT ||--o{ STOCK_MOVEMENT : "biến động"
+  ORDER ||--o{ HOLD : "bị giữ"
+  HANDOVER ||--|{ ORDER : "gồm"
+  CARRIER ||--o{ HANDOVER : "nhận"
+  USER ||--o{ HOLD : "giữ / đóng"
+  USER ||--o{ HANDOVER : "bàn giao"
+  USER ||--o{ NOTIFICATION : "nhận"
+  USER ||--o{ AUDIT_LOG : "thực hiện"
+</pre>
+
+<h2>9. Từ điển dữ liệu (Data dictionary)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Mỗi đối tượng một bảng. Ràng buộc nghiệp vụ trích mã BRL, không ghi lại giá trị. Cột PII đánh dấu trường thuộc NFR-06. Đối tượng chưa viết vẫn liệt kê ở bảng tổng.</p>
+</div>
+<table>
+  <tr><th>Đối tượng (Entity)</th><th>Ý nghĩa (Meaning)</th><th>Từ điển (Dictionary)</th></tr>
+  <tr><td>ORDER</td><td>Đơn hàng</td><td><span class="b b-green">Đã viết (Done)</span></td></tr>
+  <tr><td>HOLD</td><td>Một lần giữ đơn</td><td><span class="b b-green">Đã viết (Done)</span></td></tr>
+  <tr><td>ORDER_LINE, PRODUCT, STOCK_MOVEMENT, HANDOVER, CARRIER, SHOWROOM, USER, NOTIFICATION, AUDIT_LOG</td><td>Dòng đơn, sản phẩm, biến động tồn, lô bàn giao, đối tác, showroom, tài khoản, thông báo, lưu vết</td><td><span class="b b-gray">Chưa viết (To do)</span></td></tr>
+</table>
+
+<h3>ORDER — Đơn hàng</h3>
+<table>
+  <tr><th>Trường (Field)</th><th>Kiểu (Type)</th><th>Bắt buộc (Required)</th><th>Ràng buộc (Constraint)</th><th>Mô tả (Description)</th><th>Ví dụ (Example)</th><th>PII</th></tr>
+  <tr><td class="mono">id</td><td>Mã nội bộ</td><td>Có</td><td>Khóa chính</td><td>Định danh trong hệ thống</td><td>8812</td><td>Không</td></tr>
+  <tr><td class="mono">code</td><td>Chuỗi</td><td>Có</td><td>Duy nhất, dạng DH-####</td><td>Mã đơn hiển thị</td><td>DH-1024</td><td>Không</td></tr>
+  <tr><td class="mono">showroom_id</td><td>Mã</td><td>Có</td><td>Tham chiếu SHOWROOM.id</td><td>Showroom tạo đơn</td><td>3</td><td>Không</td></tr>
+  <tr><td class="mono">customer_name</td><td>Chuỗi</td><td>Có</td><td>≤ 100 ký tự</td><td>Tên khách</td><td>Nguyễn Văn A</td><td><span class="b b-red">Có (Yes)</span></td></tr>
+  <tr><td class="mono">customer_phone</td><td>Chuỗi</td><td>Có</td><td>10 chữ số</td><td>Số điện thoại giao</td><td>0901234567</td><td><span class="b b-red">Có (Yes)</span></td></tr>
+  <tr><td class="mono">address</td><td>Chuỗi</td><td>Có</td><td>≤ 300 ký tự</td><td>Địa chỉ giao</td><td>12 Lê Lợi, Q1</td><td><span class="b b-red">Có (Yes)</span></td></tr>
+  <tr><td class="mono">status</td><td>Liệt kê</td><td>Có</td><td>Theo sơ đồ trạng thái ở 06; "Đang giữ" khi và chỉ khi có HOLD chưa đóng</td><td>Trạng thái hiện tại</td><td>Chờ giao</td><td>Không</td></tr>
+  <tr><td class="mono">handover_id</td><td>Mã</td><td>Không</td><td>Tham chiếu HANDOVER.id; có khi đã bàn giao</td><td>Lô bàn giao</td><td>57</td><td>Không</td></tr>
+  <tr><td class="mono">cancel_reason</td><td>Chuỗi</td><td>Khi hủy</td><td>Bắt buộc khi status = Đã hủy (FR-16)</td><td>Lý do hủy</td><td>Khách yêu cầu hủy</td><td>Không</td></tr>
+  <tr><td class="mono">cancelled_by</td><td>Mã</td><td>Khi hủy</td><td>Tham chiếu USER.id; vai trò trưởng kho (BRL-03)</td><td>Người hủy</td><td>2</td><td>Không</td></tr>
+  <tr><td class="mono">cancelled_at</td><td>Thời điểm</td><td>Khi hủy</td><td></td><td>Giờ hủy</td><td>2026-12-08 10:05</td><td>Không</td></tr>
+  <tr><td class="mono">created_at</td><td>Thời điểm</td><td>Có</td><td></td><td>Giờ tạo đơn</td><td>2026-12-07 09:12</td><td>Không</td></tr>
+</table>
+
+<h3>HOLD — Lần giữ đơn</h3>
+<table>
+  <tr><th>Trường (Field)</th><th>Kiểu (Type)</th><th>Bắt buộc (Required)</th><th>Ràng buộc (Constraint)</th><th>Mô tả (Description)</th><th>Ví dụ (Example)</th><th>PII</th></tr>
+  <tr><td class="mono">id</td><td>Mã nội bộ</td><td>Có</td><td>Khóa chính</td><td>Định danh lần giữ</td><td>301</td><td>Không</td></tr>
+  <tr><td class="mono">order_id</td><td>Mã</td><td>Có</td><td>Tham chiếu ORDER.id; đơn thỏa BRL-01</td><td>Đơn bị giữ</td><td>8812</td><td>Không</td></tr>
+  <tr><td class="mono">reason</td><td>Liệt kê</td><td>Có</td><td>BRL-05; nếu người giữ là showroom thì BRL-06</td><td>Lý do giữ</td><td>Khách đổi thông tin</td><td>Không</td></tr>
+  <tr><td class="mono">note</td><td>Chuỗi</td><td>Không</td><td>≤ 300 ký tự</td><td>Ghi chú thêm</td><td>Khách chuyển nhà</td><td><span class="b b-amber">Có thể (Maybe)</span></td></tr>
+  <tr><td class="mono">proposed_phone</td><td>Chuỗi</td><td>Theo BRL-08</td><td>10 chữ số</td><td>Số điện thoại mới showroom gửi</td><td>0912345678</td><td><span class="b b-red">Có (Yes)</span></td></tr>
+  <tr><td class="mono">proposed_address</td><td>Chuỗi</td><td>Theo BRL-08</td><td>≤ 300 ký tự</td><td>Địa chỉ mới showroom gửi</td><td>45 Hai Bà Trưng, Q1</td><td><span class="b b-red">Có (Yes)</span></td></tr>
+  <tr><td class="mono">proposal_result</td><td>Liệt kê</td><td>Khi đóng, nếu có đề xuất</td><td>Đã áp dụng · Không áp dụng (kèm lý do) — BRL-08</td><td>Kết quả xử lý thông tin mới</td><td>Đã áp dụng</td><td>Không</td></tr>
+  <tr><td class="mono">previous_status</td><td>Liệt kê</td><td>Có</td><td>Mới / Đang soạn / Chờ giao — BRL-07</td><td>Trạng thái để trả về khi bỏ giữ</td><td>Đang soạn</td><td>Không</td></tr>
+  <tr><td class="mono">held_by</td><td>Mã</td><td>Có</td><td>Tham chiếu USER.id</td><td>Người giữ</td><td>15</td><td>Không</td></tr>
+  <tr><td class="mono">held_at</td><td>Thời điểm</td><td>Có</td><td></td><td>Giờ giữ</td><td>2026-12-07 10:30</td><td>Không</td></tr>
+  <tr><td class="mono">last_alerted_at</td><td>Thời điểm</td><td>Không</td><td>Theo BRL-02</td><td>Lần báo quá hạn gần nhất</td><td>2026-12-08 10:45</td><td>Không</td></tr>
+  <tr><td class="mono">close_type</td><td>Liệt kê</td><td>Khi đóng</td><td>Bỏ giữ (FR-09) · Đơn bị hủy (FR-16)</td><td>Cách lần giữ kết thúc</td><td>Bỏ giữ</td><td>Không</td></tr>
+  <tr><td class="mono">closed_by</td><td>Mã</td><td>Khi đóng</td><td>Tham chiếu USER.id; không phải showroom (BRL-06)</td><td>Người đóng</td><td>4</td><td>Không</td></tr>
+  <tr><td class="mono">closed_at</td><td>Thời điểm</td><td>Khi đóng</td><td>&gt; held_at</td><td>Giờ đóng</td><td>2026-12-08 11:20</td><td>Không</td></tr>
+</table>
+
+<h2>10. Rủi ro kỹ thuật (Technical risks)</h2>
+<div class="guide"><span class="gt">Hướng dẫn (Guide)</span>
+  <p>Chỉ rủi ro chưa được hướng giải pháp ở mục 4 xử lý. Rủi ro dự án ghi ở 12.</p>
+</div>
+<table>
+  <tr><th>Rủi ro (Risk)</th><th>Ảnh hưởng (Impact)</th><th>Hướng xử lý (Mitigation)</th></tr>
+  <tr><td>Chưa có chế độ offline</td><td>Kho ngừng thao tác khi mất mạng</td><td>Theo quyết định hoãn ở <a href="03-elicitation.html#hoan-lai">03</a></td></tr>
+  <tr><td>Thông báo trong ứng dụng chỉ thấy khi đang mở ứng dụng</td><td>Kho bỏ lỡ đơn showroom giữ</td><td>Nhóm "Cần xử lý" luôn ở đầu danh sách (FR-02); cảnh báo quá hạn qua email (FR-10)</td></tr>
+</table>
+
+<h2>11. Lịch sử phiên bản &amp; phê duyệt (Revision history &amp; approval)</h2>
+<table class="history">
+  <tr><th>Phiên bản (Version)</th><th>Ngày (Date)</th><th>Thay đổi (Change)</th><th>Người duyệt (Approver)</th><th>Kết quả (Result)</th></tr>
+  <tr><td>0.3</td><td>2026-11-30</td><td>Bản nháp đầu</td><td>—</td><td><span class="b b-gray">Nháp (Draft)</span></td></tr>
+</table>
+
+</main>
+<script src="assets/docs.js"></script>
+</body>
+</html>

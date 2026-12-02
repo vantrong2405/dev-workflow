@@ -16,6 +16,7 @@
       "description": "Giao dịch minh họa HD-271126-0042 · Không có tiền được chuyển.",
       "amount": "850.000₫",
       "recipient": "NGUYỄN MINH AN",
+      "receipt": true,
       "items": [
         {
           "label": "Ngày giao dịch",

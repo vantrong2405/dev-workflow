@@ -30,6 +30,11 @@
 .fx-stage[data-fx="iron-plates"] { --fx-base: #101d1c; border-radius: .6rem; }
 .fx-stage[data-fx="iron-plates"] h1 { text-transform: uppercase; letter-spacing: -.052em; }
 .fx-stage[data-fx="bank-card"] { --fx-base: #071930; }
+.fx-stage[data-fx="bank-card"] .fx-poster,
+.fx-stage[data-fx="bank-card"][data-fx-ready="1"] .fx-poster { opacity: .31; }
+.fx-stage[data-fx="bank-card"] .fx-eyebrow { padding: 0; background: none; backdrop-filter: none; border: 0; letter-spacing: .13em; }
+.fx-stage[data-fx="bank-card"] .fx-btn { border-radius: .45rem; }
+.fx-stage[data-fx="bank-card"] .fx-btn[data-primary="true"] { box-shadow: none; }
 .fx-stage[data-fx="folded-edition"] { --fx-base: #361b26; border-radius: 0; }
 .fx-stage[data-fx="folded-edition"] h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
 
@@ -52,7 +57,19 @@
 .fx-panel { display: grid; gap: .6rem; padding: 1rem 1.1rem; border: 1px solid var(--rule); border-radius: var(--radius, .75rem); background: var(--panel); min-width: 0; }
 .fx-panel header h3 { margin: 0; font-size: 1rem; font-weight: 700; }
 .fx-panel header p { margin: .2rem 0 0; color: var(--muted); font-size: .85rem; }
-.fx-panel-scene { position: relative; overflow: hidden; border-radius: calc(var(--radius, .75rem) - 2px); background: radial-gradient(90% 80% at 50% 40%, color-mix(in oklab, var(--accent-soft) 70%, var(--panel)), var(--panel) 75%); }
+.fx-panel-scene { position: relative; isolation: isolate; height: var(--fx-panel-height); overflow: hidden; border-radius: calc(var(--radius, .75rem) - 2px); background: radial-gradient(90% 80% at 50% 40%, color-mix(in oklab, var(--accent-soft) 70%, var(--panel)), var(--panel) 75%); }
+.fx-panel-scene .fx-poster { opacity: 1; }
+.fx-panel-scene[data-fx-ready="1"] .fx-poster { display: none; }
+.fx-panel[data-layout="feature"] {
+  position: relative;
+  gap: .8rem;
+  padding: clamp(1.1rem, 3vw, 2.25rem);
+  border-radius: .35rem;
+  background: var(--canvas);
+}
+.fx-panel[data-layout="feature"] h2 { margin: 0; font: 700 clamp(1.4rem, 3vw, 2.2rem)/1.18 var(--lst-title, var(--font-family)); }
+.fx-panel[data-layout="feature"] .fx-panel-scene { height: clamp(15rem, 30vw, var(--fx-panel-height)); }
+.fx-panel[data-layout="feature"] .fx-panel-action { padding-block: .45rem; text-decoration: underline; text-underline-offset: .2em; }
 .fx-legend { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin: 0; padding: 0; list-style: none; font-size: .8rem; color: var(--muted); }
 .fx-legend li { display: flex; align-items: center; gap: .4rem; }
 .fx-legend i { width: .6rem; height: .6rem; border-radius: 999px; background: var(--chart-1, var(--accent)); }
@@ -61,6 +78,10 @@
 .fx-legend b { color: var(--ink); font-weight: 650; }
 .fx-panel-action { justify-self: start; color: var(--accent-ink); font-size: .85rem; font-weight: 650; text-decoration: none; }
 @media (max-width: 720px) { .screen-heading[data-effect] { padding-right: 0; } .heading-fx { display: none; } .banner[data-effect] { padding-right: 1rem; } .banner-fx { opacity: .35; } .hero-fx { width: 100%; opacity: .35; } }
+@media (max-width: 720px) {
+  .screen-heading:has(.heading-fx:is([data-fx="pipeline-flow"],[data-fx="team-network"],[data-fx="ticket-envelope"])) { min-height: 5rem; padding-right: 5.4rem; }
+  .screen-heading > .heading-fx:is([data-fx="pipeline-flow"],[data-fx="team-network"],[data-fx="ticket-envelope"]) { display: block; width: 5rem; height: 4rem; }
+}
 
 
 /* Place the product and its copy independently for each hero. */
@@ -75,7 +96,9 @@
 }
 
 @media (max-width: 720px) {
-  .fx-stage[data-fx="bank-card"] { min-height: 690px; }
-  .fx-stage[data-fx="bank-card"] .fx-host { transform: translateY(-6.5rem); }
-  .fx-stage[data-fx="bank-card"] .fx-content { padding-top: 15rem; }
+  .fx-stage[data-fx="bank-card"] { min-height: 590px; }
+  .fx-stage[data-fx="bank-card"] .fx-host { transform: translateY(-5.7rem); }
+  .fx-stage[data-fx="bank-card"] .fx-content { padding: 15rem 1.45rem 1.45rem; }
+  .fx-stage[data-fx="bank-card"] .fx-stats { gap: .7rem 1rem; }
+  .fx-stage[data-fx="bank-card"] .fx-stats dt { font-size: 1.15rem; }
 }

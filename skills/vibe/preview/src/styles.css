@@ -496,3 +496,4 @@ html[data-look="editorial"] .record-table th { text-transform: uppercase; letter
 /* A page whose first block is a heading with the same title: the breadcrumb row shrinks to a small trail instead of repeating it. */
 .crumb-title[data-dup="yes"] { margin-bottom: -.15rem; font-size: .8125rem; font-weight: 500; letter-spacing: 0; color: var(--muted); }
 .crumb-title[data-dup="yes"] * { font-size: inherit; font-weight: inherit; }
+.workspace-main:has(.screen-heading > .heading-fx:is([data-fx="pipeline-flow"],[data-fx="team-network"],[data-fx="ticket-envelope"])) > .crumb-title[data-dup="yes"] { display: none; }

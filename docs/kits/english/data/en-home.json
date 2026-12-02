@@ -11,6 +11,9 @@
       "image": "english-people/cafe-chat.webp",
       "prompt": "Hi! What can I get for you?",
       "reply": "Could I have an iced latte, please?",
+      "effect": {
+        "kind": "lingo-dialogue"
+      },
       "action": {
         "label": "Học thử bài đầu",
         "href": "en-lesson"
@@ -194,6 +197,7 @@
     {
       "block": "testimonials",
       "title": "Người học kể lại",
+      "layout": "editorial",
       "items": [
         {
           "quote": "Tuần đầu mình chỉ dám nói to một mình trong phòng. Đến bài 6 thì đã tự gọi món ở quán cà phê gần công ty với khách nước ngoài ngồi cạnh.",

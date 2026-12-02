@@ -3,19 +3,12 @@
   "blocks": [
     {
       "block": "ln-hero",
-      "eyebrow": "Học kỳ mới, kỹ năng mới",
-      "title": "Học điều bạn cần, ngay khi bạn cần",
-      "description": "Hơn 1.200 khóa học thực hành từ giảng viên đang làm nghề. Học theo lịch của bạn, nhận chứng chỉ khi hoàn thành.",
-      "search": "Bạn muốn học gì hôm nay?",
+      "eyebrow": "Học Hay · Khóa học thực hành",
+      "title": "Học một kỹ năng, làm một dự án.",
+      "description": "Bắt đầu với một bài học mẫu, xem lộ trình và chọn khóa học phù hợp với thời gian của bạn.",
+      "search": "Khám phá khóa học",
       "searchHref": "ln-catalog",
-      "popularLabel": "Phổ biến:",
-      "popular": [
-        "Python",
-        "Figma",
-        "Excel",
-        "Tiếng Anh",
-        "Marketing"
-      ],
+      "layout": "studio",
       "stats": [
         {
           "value": "1.200+",
@@ -32,89 +25,61 @@
       ],
       "image": "classroom/classroom-01.webp",
       "tone": "accent",
-      "floats": [
-        {
-          "icon": "Flame",
-          "title": "Chuỗi 12 ngày",
-          "subtitle": "Giữ vững nhịp học"
-        },
-        {
-          "icon": "CircleCheck",
-          "title": "Hoàn thành 82%",
-          "subtitle": "Python từ con số 0"
-        },
-        {
-          "icon": "Award",
-          "title": "Chứng chỉ mới",
-          "subtitle": "Thiết kế UI/UX"
-        }
-      ],
       "effect": {
         "kind": "study-stack"
       }
     },
     {
-      "block": "category-grid",
-      "title": "Khám phá theo chủ đề",
+      "block": "ln-paths",
+      "title": "Lộ trình học theo nghề",
+      "link": "Tất cả lộ trình",
       "items": [
         {
-          "label": "Lập trình",
-          "image": "course-coding/course-coding-04.webp",
-          "tone": "accent",
+          "title": "Lập trình viên Python",
+          "description": "Từ cú pháp đầu tiên đến dự án web và dữ liệu đầu tiên của bạn.",
+          "image": "course-coding/course-coding-02.webp",
+          "tone": "success",
+          "courses": "6 khóa",
+          "hours": "96 giờ",
+          "level": "Cơ bản đến Trung cấp",
+          "steps": [
+            "Python căn bản",
+            "Cấu trúc dữ liệu",
+            "Web với Flask",
+            "Dự án cuối khóa"
+          ],
           "href": "ln-catalog"
         },
         {
-          "label": "Thiết kế",
+          "title": "Nhà thiết kế sản phẩm",
+          "description": "Học tư duy thiết kế, Figma và cách trình bày dự án với nhà tuyển dụng.",
           "image": "course-design/course-design-03.webp",
           "tone": "chart",
+          "courses": "5 khóa",
+          "hours": "64 giờ",
+          "level": "Cơ bản đến Trung cấp",
+          "steps": [
+            "Nguyên lý thiết kế",
+            "UI với Figma",
+            "UX research",
+            "Portfolio"
+          ],
           "href": "ln-catalog"
         },
         {
-          "label": "Dữ liệu",
-          "image": "course-data/course-data-05.webp",
+          "title": "Chuyên viên phân tích dữ liệu",
+          "description": "Làm sạch, trực quan hóa và kể chuyện bằng dữ liệu thật.",
+          "image": "course-data/course-data-04.webp",
           "tone": "warning",
-          "href": "ln-catalog"
-        },
-        {
-          "label": "Ngoại ngữ",
-          "image": "course-language/course-language-01.webp",
-          "tone": "success",
-          "href": "ln-catalog"
-        },
-        {
-          "label": "Marketing",
-          "image": "course-marketing/course-marketing-04.webp",
-          "tone": "accent",
-          "href": "ln-catalog"
-        },
-        {
-          "label": "Kinh doanh",
-          "image": "course-business/course-business-02.webp",
-          "tone": "chart",
-          "href": "ln-catalog"
-        },
-        {
-          "label": "Kỹ năng mềm",
-          "image": "team/team-03.webp",
-          "tone": "warning",
-          "href": "ln-catalog"
-        },
-        {
-          "label": "Nhiếp ảnh",
-          "image": "course-photo/course-photo-04.webp",
-          "tone": "success",
-          "href": "ln-catalog"
-        },
-        {
-          "label": "Tài chính",
-          "image": "course-finance/course-finance-01.webp",
-          "tone": "accent",
-          "href": "ln-catalog"
-        },
-        {
-          "label": "Âm nhạc",
-          "image": "course-music/course-music-04.webp",
-          "tone": "chart",
+          "courses": "7 khóa",
+          "hours": "110 giờ",
+          "level": "Cơ bản đến Nâng cao",
+          "steps": [
+            "Excel nâng cao",
+            "SQL căn bản",
+            "Power BI",
+            "Báo cáo kinh doanh"
+          ],
           "href": "ln-catalog"
         }
       ]
@@ -248,56 +213,67 @@
       ]
     },
     {
-      "block": "ln-paths",
-      "title": "Lộ trình học theo nghề",
-      "link": "Tất cả lộ trình",
+      "block": "category-grid",
+      "title": "Khám phá theo chủ đề",
       "items": [
         {
-          "title": "Lập trình viên Python",
-          "description": "Từ cú pháp đầu tiên đến dự án web và dữ liệu đầu tiên của bạn.",
-          "image": "course-coding/course-coding-02.webp",
-          "tone": "success",
-          "courses": "6 khóa",
-          "hours": "96 giờ",
-          "level": "Cơ bản đến Trung cấp",
-          "steps": [
-            "Python căn bản",
-            "Cấu trúc dữ liệu",
-            "Web với Flask",
-            "Dự án cuối khóa"
-          ],
+          "label": "Lập trình",
+          "image": "course-coding/course-coding-04.webp",
+          "tone": "accent",
           "href": "ln-catalog"
         },
         {
-          "title": "Nhà thiết kế sản phẩm",
-          "description": "Học tư duy thiết kế, Figma và cách trình bày dự án với nhà tuyển dụng.",
+          "label": "Thiết kế",
           "image": "course-design/course-design-03.webp",
           "tone": "chart",
-          "courses": "5 khóa",
-          "hours": "64 giờ",
-          "level": "Cơ bản đến Trung cấp",
-          "steps": [
-            "Nguyên lý thiết kế",
-            "UI với Figma",
-            "UX research",
-            "Portfolio"
-          ],
           "href": "ln-catalog"
         },
         {
-          "title": "Chuyên viên phân tích dữ liệu",
-          "description": "Làm sạch, trực quan hóa và kể chuyện bằng dữ liệu thật.",
-          "image": "course-data/course-data-04.webp",
+          "label": "Dữ liệu",
+          "image": "course-data/course-data-05.webp",
           "tone": "warning",
-          "courses": "7 khóa",
-          "hours": "110 giờ",
-          "level": "Cơ bản đến Nâng cao",
-          "steps": [
-            "Excel nâng cao",
-            "SQL căn bản",
-            "Power BI",
-            "Báo cáo kinh doanh"
-          ],
+          "href": "ln-catalog"
+        },
+        {
+          "label": "Ngoại ngữ",
+          "image": "course-language/course-language-01.webp",
+          "tone": "success",
+          "href": "ln-catalog"
+        },
+        {
+          "label": "Marketing",
+          "image": "course-marketing/course-marketing-04.webp",
+          "tone": "accent",
+          "href": "ln-catalog"
+        },
+        {
+          "label": "Kinh doanh",
+          "image": "course-business/course-business-02.webp",
+          "tone": "chart",
+          "href": "ln-catalog"
+        },
+        {
+          "label": "Kỹ năng mềm",
+          "image": "team/team-03.webp",
+          "tone": "warning",
+          "href": "ln-catalog"
+        },
+        {
+          "label": "Nhiếp ảnh",
+          "image": "course-photo/course-photo-04.webp",
+          "tone": "success",
+          "href": "ln-catalog"
+        },
+        {
+          "label": "Tài chính",
+          "image": "course-finance/course-finance-01.webp",
+          "tone": "accent",
+          "href": "ln-catalog"
+        },
+        {
+          "label": "Âm nhạc",
+          "image": "course-music/course-music-04.webp",
+          "tone": "chart",
           "href": "ln-catalog"
         }
       ]
@@ -356,28 +332,6 @@
           "courses": "3 khóa",
           "rating": 4.5,
           "href": "ln-instructor"
-        }
-      ]
-    },
-    {
-      "block": "stats",
-      "variant": "plain",
-      "items": [
-        {
-          "label": "Giờ video bài giảng",
-          "value": "18.400"
-        },
-        {
-          "label": "Chứng chỉ đã cấp",
-          "value": "94.000"
-        },
-        {
-          "label": "Doanh nghiệp đối tác",
-          "value": "260"
-        },
-        {
-          "label": "Học viên có việc mới sau khóa",
-          "value": "73%"
         }
       ]
     }

@@ -1,0 +1,24 @@
+{
+  "app": "Mạch Phố",
+  "blocks": [
+    {
+      "block": "press-story",
+      "title": "Buýt đường sông thêm hai bến mới từ tháng 12",
+      "desk": "Đô thị",
+      "summary": "Tuyến Bạch Đằng đến Linh Đông có thêm điểm dừng ở Thanh Đa và Bình An trong ấn bản minh họa.",
+      "time": "24/11/2026 · 3 phút đọc",
+      "author": "Ban biên tập Mạch Phố",
+      "image": "news-photos/water-bus.webp",
+      "caption": "Bến buýt đường sông ở Sài Gòn.",
+      "paragraphs": [
+        "Khi có thêm điểm dừng, người ở gần Thanh Đa và Bình An có thể ra bến mà không phải vòng qua trung tâm. Hai bến nằm trên tuyến từ Bạch Đằng đến Linh Đông.",
+        "Ở mỗi bến, bảng chỉ dẫn nên cho biết giờ tàu, điểm nối với đường bộ và khoảng cách từ cổng vào đến cầu lên tàu. Những thông tin đó giúp hành khách tự tính thời gian, đặc biệt khi mang hành lý hoặc đi cùng trẻ nhỏ.",
+        "Lịch trong bài chỉ là dữ liệu minh họa cho ấn bản Mạch Phố."
+      ],
+      "back": {
+        "label": "Về chuyên mục Đô thị",
+        "href": "news-urban"
+      }
+    }
+  ]
+}

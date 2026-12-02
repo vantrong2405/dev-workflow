@@ -39,16 +39,17 @@ export const PhotoCards = ({ eyebrow, title, description, link, columns = 3, var
   <section className="st-section">
     <Head {...{ eyebrow, title, description, link }} />
     <div className="st-cards" data-variant={variant} style={{ '--st-cols': columns }}>
-      {items.map(item => (
-        <a key={item.title} className="st-card" href={to(item.href)}>
-          <span className="st-card-media"><Img image={item.image} alt={item.title} />{item.tag && <em>{item.tag}</em>}</span>
+      {items.map(item => {
+        const Card = item.href ? 'a' : 'article';
+        return <Card key={item.title} className="st-card" href={item.href ? to(item.href) : undefined}>
+          <span className="st-card-media"><Img image={item.image} alt="" />{item.tag && <em>{item.tag}</em>}</span>
           <span className="st-card-body">
             {item.meta && <small>{item.meta}</small>}
             <b>{item.title}</b>
             {item.text && <span>{item.text}</span>}
           </span>
-        </a>
-      ))}
+        </Card>;
+      })}
     </div>
   </section>
 );
@@ -72,17 +73,18 @@ export const Split = ({ image, images = [], eyebrow, title, text, bullets = [], 
 
 const initials = name => name.split(/\s+/).slice(-2).map(part => part[0]).join('').toUpperCase();
 
-export const Testimonials = ({ title, description, items }) => (
+export const Testimonials = ({ title, description, layout, items }) => (
   <section className="st-section">
     <Head title={title} description={description} />
-    <div className="st-quotes">
+    <div className="st-quotes" data-layout={layout}>
       {items.map(item => (
         <figure key={item.name} className="st-quote">
-          {item.rating !== undefined && <span className="st-stars" aria-label={`${item.rating} / 5`}>{[1, 2, 3, 4, 5].map(n => <Star key={n} aria-hidden="true" data-on={n <= Math.round(item.rating)} />)}</span>}
+          {layout !== 'editorial' && item.rating !== undefined && <span className="st-stars" aria-label={`${item.rating} / 5`}>{[1, 2, 3, 4, 5].map(n => <Star key={n} aria-hidden="true" data-on={n <= Math.round(item.rating)} />)}</span>}
           <blockquote>{item.quote}</blockquote>
           <figcaption>
-            {item.image ? <Img image={item.image} alt="" className="st-face" /> : <span className="st-face st-initials">{initials(item.name)}</span>}
+            {layout !== 'editorial' && (item.image ? <Img image={item.image} alt="" className="st-face" /> : <span className="st-face st-initials">{initials(item.name)}</span>)}
             <span><b>{item.name}</b>{item.role && <small>{item.role}</small>}</span>
+            {layout === 'editorial' && item.rating !== undefined && <small className="st-quote-score"><b>{item.rating}</b> / 5</small>}
           </figcaption>
         </figure>
       ))}

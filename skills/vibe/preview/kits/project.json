@@ -208,41 +208,10 @@
                 "date": "15/02",
                 "state": "todo"
               }
-            ]
-          },
-          {
-            "block": "stats",
-            "variant": "tile",
-            "items": [
-              {
-                "label": "Việc đang mở",
-                "value": "38",
-                "badge": "+5 tuần này",
-                "icon": "ListTodo",
-                "hue": "violet"
-              },
-              {
-                "label": "Xong trong sprint",
-                "value": "22 / 36",
-                "badge": "61% phạm vi",
-                "icon": "CircleCheck",
-                "hue": "green"
-              },
-              {
-                "label": "Điểm còn lại",
-                "value": "14 điểm",
-                "badge": "Lý tưởng: 9,2",
-                "icon": "Target",
-                "hue": "amber"
-              },
-              {
-                "label": "Rủi ro mở",
-                "value": "3",
-                "badge": "1 mức cao",
-                "icon": "Flag",
-                "hue": "red"
-              }
-            ]
+            ],
+            "effect": {
+              "kind": "sprint-path"
+            }
           },
           {
             "block": "row",
@@ -346,6 +315,40 @@
                     "icon": "Rocket"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "block": "stats",
+            "variant": "tile",
+            "items": [
+              {
+                "label": "Việc đang mở",
+                "value": "38",
+                "badge": "+5 tuần này",
+                "icon": "ListTodo",
+                "hue": "violet"
+              },
+              {
+                "label": "Xong trong sprint",
+                "value": "22 / 36",
+                "badge": "61% phạm vi",
+                "icon": "CircleCheck",
+                "hue": "green"
+              },
+              {
+                "label": "Điểm còn lại",
+                "value": "14 điểm",
+                "badge": "Lý tưởng: 9,2",
+                "icon": "Target",
+                "hue": "amber"
+              },
+              {
+                "label": "Rủi ro mở",
+                "value": "3",
+                "badge": "1 mức cao",
+                "icon": "Flag",
+                "hue": "red"
               }
             ]
           },

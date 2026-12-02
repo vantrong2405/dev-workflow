@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { fxBackdropSchema } from './fx.mjs';
 
 const text = z.string().trim().min(1);
 const link = z.strictObject({ label: text, href: text });
@@ -14,6 +15,7 @@ export const lingoBlocks = [
   z.strictObject({
     block: z.literal('li-welcome'), eyebrow: text, title: text, description: text,
     mascot: text, mascotWave: text.optional(), image: text, prompt: text, reply: text,
+    effect: fxBackdropSchema.optional(),
     action: link, secondary: link,
   }),
   // Numbered "how a lesson works": one phone screen per step, built from the lesson's own data.

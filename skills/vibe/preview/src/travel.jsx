@@ -33,8 +33,8 @@ const Barcode = ({ seed }) => {
   return <svg className="tr-barcode" viewBox={`0 0 ${x} 40`} preserveAspectRatio="none" role="img" aria-label="Barcode">{bars}</svg>;
 };
 
-const Search = ({ compact, eyebrow, title, description, tabs, fields, swap, cta, href, chips = [], decor = [], image, effect }) => (
-  <section className="tr-search" data-compact={Boolean(compact)} data-photo={Boolean(image && !compact)}>
+const Search = ({ compact, layout, eyebrow, title, description, tabs, fields, swap, cta, href, chips = [], decor = [], image, effect }) => (
+  <section className="tr-search" data-layout={layout} data-compact={Boolean(compact)} data-photo={Boolean(image && !compact)}>
     {image && !compact && <><Img image={image} alt="" className="tr-hero-img" loading="eager" /><div className="tr-hero-scrim" aria-hidden="true" /></>}
     {!compact && (
       <div className="tr-hero" data-effect={effect ? true : undefined}>

@@ -1,4 +1,5 @@
 import { ArrowRight, Check, Clock, MapPin, icons } from 'lucide-react';
+import { FxBackdrop } from './fx.jsx';
 import { Img } from './pic.jsx';
 
 function Action({ label, href }) {
@@ -36,9 +37,9 @@ function Specialties({ items, ...heading }) {
   </Section>;
 }
 
-function Team({ items, ...heading }) {
+function Team({ items, layout, ...heading }) {
   return <Section {...heading}>
-    <div className="care-grid care-team">
+    <div className="care-grid care-team" data-layout={layout}>
       {items.map(({ name, specialty, schedule, image, href, degree, bio }) => (
         <a key={name} href={`${href}.html`} className="care-profile">
           <Img image={image} />
@@ -56,6 +57,36 @@ function Team({ items, ...heading }) {
 }
 
 // ---------- cx-: clinic ----------
+function FrontDesk({ title, description, image, primary, secondary, effect, bookingTitle, bookingDescription, appointments }) {
+  return <section className="cx-front-desk">
+    <div className="cx-cover">
+      <Img image={image} alt="" loading="eager" />
+      <header className="cx-cover-copy">
+        <h1>{title}</h1><p>{description}</p>
+        <div className="cx-cover-actions">
+          <a className="care-action" data-primary="" href={`${primary.href}.html`}>{primary.label}<ArrowRight aria-hidden="true" /></a>
+          <Action {...secondary} />
+        </div>
+      </header>
+    </div>
+    {effect ? <div className="cx-front-booking">
+      <div className="cx-front-calendar"><FxBackdrop {...effect} className="cx-front-fx" /></div>
+      <div><h2>{bookingTitle}</h2><SpecialtyLinks appointments={appointments} /></div>
+    </div> : <div className="cx-front-booking cx-service-directory">
+      <header><h2>{bookingTitle}</h2>{bookingDescription && <p>{bookingDescription}</p>}</header>
+      <SpecialtyLinks appointments={appointments} />
+    </div>}
+  </section>;
+}
+
+function SpecialtyLinks({ appointments }) {
+  return <ul>{appointments.map(({ label, detail, description, href }) => <li key={href}>
+    <a href={`${href}.html`}>
+      <span><strong>{label}</strong>{description && <span>{description}</span>}<small>{detail}</small></span>
+      <ArrowRight aria-hidden="true" />
+    </a>
+  </li>)}</ul>;
+}
 function Prices({ eyebrow, title, description, action, note, groups }) {
   return <section className="cx-prices">
     <div className="cx-prices-copy">
@@ -72,6 +103,42 @@ function Prices({ eyebrow, title, description, action, note, groups }) {
         </tr>)}</tbody>
       </table>)}
       {note && <p className="cx-note">{note}</p>}
+    </div>
+  </section>;
+}
+
+function VisitGuide({ title, duration, image, caption, items }) {
+  return <section className="cx-visit-guide">
+    <div className="cx-visit-guide-copy">
+      <header>
+        <h2>{title}</h2>
+        <p className="cx-visit-duration"><Clock aria-hidden="true" />{duration}</p>
+      </header>
+      <ol className="cx-visit-steps" role="list">
+        {items.map(item => <li key={item.title}>
+          <h3>{item.title}</h3>
+          <p>{item.text}</p>
+        </li>)}
+      </ol>
+    </div>
+    <figure>
+      <Img image={image} alt="" />
+      <figcaption>{caption}</figcaption>
+    </figure>
+  </section>;
+}
+
+function PatientStories({ title, items }) {
+  return <section className="cx-patient-stories">
+    <h2>{title}</h2>
+    <div className="cx-patient-quotes">
+      {items.map(({ quote, name, role, rating }) => <figure key={name}>
+        <blockquote>{quote}</blockquote>
+        <figcaption>
+          <span><strong>{name}</strong><small>{role}</small></span>
+          <span className="cx-patient-rating" role="img" aria-label={`Đánh giá ${rating} trên 5`}><b>{rating}</b><span>/ 5</span></span>
+        </figcaption>
+      </figure>)}
     </div>
   </section>;
 }
@@ -228,6 +295,9 @@ function Notice({ title, description, icon, action }) {
 }
 
 export const careRenderers = {
+  'cx-front-desk': FrontDesk,
+  'cx-visit-guide': VisitGuide,
+  'cx-patient-stories': PatientStories,
   'care-specialties': Specialties,
   'care-team': Team,
   'cx-prices': Prices,

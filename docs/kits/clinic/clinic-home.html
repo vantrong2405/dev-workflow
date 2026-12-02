@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trang chủ · An Mạch</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -43,83 +44,27 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <section class="st-hero" data-align="left" style="--st-h: 600px;">
-          <img class="pic-img st-hero-bg" data-photo="clinic-care/consult-1.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-care/consult-1.webp" data-bind="$.blocks.0.image">
-          <div class="st-hero-inner">
-            <div class="st-hero-copy">
-              <p class="st-eyebrow" data-bind="$.blocks.0.eyebrow">Phòng khám đa khoa An Mạch · 128 Nguyễn Đình Chiểu, Quận 3
-              </p>
-              <h1 data-bind="$.blocks.0.title">Khám đúng giờ hẹn, bác sĩ có đủ thời gian cho bạn
+        <section class="cx-front-desk">
+          <div class="cx-cover">
+            <img class="pic-img " data-photo="clinic-care/consult-4.webp" alt="" loading="eager" decoding="async" src="assets/photos/clinic-care/consult-4.webp" data-bind="$.blocks.0.image">
+            <header class="cx-cover-copy">
+              <h1 data-bind="$.blocks.0.title">Đặt giờ khám tại An Mạch
               </h1>
-              <p class="st-lead" data-bind="$.blocks.0.description">Đặt giờ khám với bác sĩ bạn chọn, đến đúng giờ và nhận kết quả xét nghiệm trong ngày.
+              <p data-bind="$.blocks.0.description">Chọn bác sĩ và khung giờ trước khi đến. Xem phí khám và địa chỉ ngay trong lịch hẹn.
               </p>
-              <div class="st-actions">
-                <a class="st-btn" data-primary="false" href="clinic-team.html" data-bind="$.blocks.0.actions.0.label">Xem đội ngũ bác sĩ
-                </a>
-              </div>
-              <dl class="st-hero-stats" data-each="$.blocks.0.stats">
-                <div data-item="">
-                  <dt data-bind="value">07:00–20:00
-                  </dt>
-                  <dd data-bind="label">Thứ 2 đến thứ 7, chủ nhật đến 12:00
-                  </dd>
-                </div>
-                <div data-item="">
-                  <dt data-bind="value">Từ 250.000₫
-                  </dt>
-                  <dd data-bind="label">Phí khám chuyên khoa
-                  </dd>
-                </div>
-                <div data-item="">
-                  <dt data-bind="value">2 giờ
-                  </dt>
-                  <dd data-bind="label">Có kết quả xét nghiệm máu cơ bản
-                  </dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-          <div class="st-search" data-each="$.blocks.0.fields">
-            <div data-item="">
-              <small data-bind="label">Chuyên khoa
-              </small>
-              <b data-bind="value">Nội tổng quát
-              </b>
-            </div>
-            <div data-item="">
-              <small data-bind="label">Bác sĩ
-              </small>
-              <b data-bind="value">BS. Lê Minh Dung
-              </b>
-            </div>
-            <div data-item="">
-              <small data-bind="label">Ngày khám
-              </small>
-              <b data-bind="value">Thứ 2, 07/12/2026
-              </b>
-            </div>
-            <div data-item="">
-              <small data-bind="label">Khung giờ
-              </small>
-              <b data-bind="value">08:30
-              </b>
-            </div>
-            <span class="st-btn" data-primary="true" data-bind="$.blocks.0.cta">Tìm lịch khám
-            </span>
-          </div>
-        </section>
-      </div>
-      <div data-block="blocks.1" style="display: contents;">
-        <section class="care-section">
-          <div class="care-section-head">
-            <div>
-              <h2 data-bind="$.blocks.1.title">Khám theo chuyên khoa
-              </h2>
-              <p data-bind="$.blocks.1.description">Đặt trước giờ khám với bác sĩ bạn chọn, không phải chờ bốc số.
-              </p>
-            </div>
+              <div class="cx-cover-actions">
+                <a class="care-action" data-primary="" href="clinic-specialties.html">
+                  <span data-bind="$.blocks.0.primary.label">Chọn chuyên khoa
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+                    <path d="M5 12h14">
+                  </path>
+                  <path d="m12 5 7 7-7 7">
+                </path>
+              </svg>
+            </a>
             <a class="care-action" href="clinic-team.html">
-              <span data-bind="$.blocks.1.action.label">Xem đội ngũ
+              <span data-bind="$.blocks.0.secondary.label">Xem đội ngũ bác sĩ
               </span>
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
                 <path d="M5 12h14">
@@ -129,125 +74,85 @@
           </svg>
         </a>
       </div>
-      <div class="care-grid" data-each="$.blocks.1.items">
-        <a class="care-specialty" data-photo="true" href="clinic-general.html" data-item="">
-          <img class="pic-img " data-photo="clinic-place/bp-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/bp-02.webp" data-bind="image">
-          <div>
-            <small data-bind="meta">250.000₫ · Thứ 2 đến thứ 7
+    </header>
+  </div>
+  <div class="cx-front-booking cx-service-directory">
+    <header>
+      <h2 data-bind="$.blocks.0.bookingTitle">Chọn chuyên khoa
+      </h2>
+      <p data-bind="$.blocks.0.bookingDescription">Xem bác sĩ phụ trách, phí khám và thời gian nhận lịch trước khi đặt.
+      </p>
+    </header>
+    <ul data-each="$.blocks.0.appointments">
+      <li data-item="">
+        <a href="clinic-general.html">
+          <span>
+            <strong data-bind="label">Nội tổng quát
+            </strong>
+            <span data-bind="description">Khám sức khỏe định kỳ và theo dõi sức khỏe người lớn.
+            </span>
+            <small data-bind="detail">250.000₫ · Thứ 2 đến thứ 7
             </small>
-            <h3 data-bind="title">Nội tổng quát
-            </h3>
-            <p data-bind="description">Khám định kỳ, theo dõi huyết áp, tiểu đường và các bệnh mạn tính ở người lớn.
-            </p>
-          </div>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right care-arrow" aria-hidden="true">
+          </span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
             <path d="M5 12h14">
           </path>
           <path d="m12 5 7 7-7 7">
         </path>
       </svg>
     </a>
-    <a class="care-specialty" data-photo="true" href="clinic-cardiology.html" data-item="">
-      <img class="pic-img " data-photo="clinic-place/ecg-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/ecg-01.webp" data-bind="image">
-      <div>
-        <small data-bind="meta">350.000₫ · Chiều thứ 3, thứ 5
+  </li>
+  <li data-item="">
+    <a href="clinic-cardiology.html">
+      <span>
+        <strong data-bind="label">Tim mạch
+        </strong>
+        <span data-bind="description">Tư vấn và theo dõi sức khỏe tim mạch.
+        </span>
+        <small data-bind="detail">350.000₫ · Chiều thứ 3, thứ 5
         </small>
-        <h3 data-bind="title">Tim mạch
-        </h3>
-        <p data-bind="description">Tư vấn sức khỏe tim mạch, đo điện tim, siêu âm tim và theo dõi huyết áp.
-        </p>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right care-arrow" aria-hidden="true">
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
         <path d="M5 12h14">
       </path>
       <path d="m12 5 7 7-7 7">
     </path>
   </svg>
 </a>
-<a class="care-specialty" data-photo="true" href="clinic-pediatrics.html" data-item="">
-  <img class="pic-img " data-photo="clinic-place/pediatric-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/pediatric-01.webp" data-bind="image">
-  <div>
-    <small data-bind="meta">250.000₫ · Sáng thứ 3, 5, 7
-    </small>
-    <h3 data-bind="title">Nhi khoa
-    </h3>
-    <p data-bind="description">Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng.
-    </p>
-  </div>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right care-arrow" aria-hidden="true">
-    <path d="M5 12h14">
+</li>
+<li data-item="">
+  <a href="clinic-pediatrics.html">
+    <span>
+      <strong data-bind="label">Nhi khoa
+      </strong>
+      <span data-bind="description">Khám cho trẻ và trao đổi với phụ huynh.
+      </span>
+      <small data-bind="detail">250.000₫ · Sáng thứ 3, 5, 7
+      </small>
+    </span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+      <path d="M5 12h14">
+    </path>
+    <path d="m12 5 7 7-7 7">
   </path>
-  <path d="m12 5 7 7-7 7">
-</path>
 </svg>
 </a>
+</li>
+</ul>
 </div>
 </section>
 </div>
-<div data-block="blocks.2" style="display: contents;">
-  <section class="st-section">
-    <header class="st-head">
-      <div>
-        <p class="st-kicker" data-bind="$.blocks.2.eyebrow">Một buổi khám
-        </p>
-        <h2 data-bind="$.blocks.2.title">Từ lúc đến tới lúc về, khoảng 60 phút
-        </h2>
-      </div>
-    </header>
-    <div class="st-cards" data-variant="card" data-each="$.blocks.2.items" style="--st-cols: 3;">
-      <a class="st-card" href="#" data-item="">
-        <span class="st-card-media">
-          <img class="pic-img " data-photo="clinic-place/waiting-01.webp" alt="Quét mã check-in tại quầy" loading="lazy" decoding="async" src="assets/photos/clinic-place/waiting-01.webp" data-bind="image">
-        </span>
-        <span class="st-card-body">
-          <small data-bind="meta">Bước 1
-          </small>
-          <b data-bind="title">Quét mã check-in tại quầy
-          </b>
-          <span data-bind="text">Mã có trong tin nhắn xác nhận. Bạn được gọi vào phòng đúng giờ đã hẹn.
-          </span>
-        </span>
-      </a>
-      <a class="st-card" href="#" data-item="">
-        <span class="st-card-media">
-          <img class="pic-img " data-photo="clinic-place/bp-01.webp" alt="Khám với bác sĩ đã chọn" loading="lazy" decoding="async" src="assets/photos/clinic-place/bp-01.webp" data-bind="image">
-        </span>
-        <span class="st-card-body">
-          <small data-bind="meta">Bước 2
-          </small>
-          <b data-bind="title">Khám với bác sĩ đã chọn
-          </b>
-          <span data-bind="text">Bác sĩ khám, đo huyết áp, chỉ định xét nghiệm nếu cần và giải thích rõ từng mục.
-          </span>
-        </span>
-      </a>
-      <a class="st-card" href="#" data-item="">
-        <span class="st-card-media">
-          <img class="pic-img " data-photo="clinic-place/lab-02.webp" alt="Nhận kết quả qua tin nhắn" loading="lazy" decoding="async" src="assets/photos/clinic-place/lab-02.webp" data-bind="image">
-        </span>
-        <span class="st-card-body">
-          <small data-bind="meta">Bước 3
-          </small>
-          <b data-bind="title">Nhận kết quả qua tin nhắn
-          </b>
-          <span data-bind="text">Kết quả máu cơ bản có sau khoảng 2 giờ, kèm đơn thuốc và lịch tái khám.
-          </span>
-        </span>
-      </a>
-    </div>
-  </section>
-</div>
-<div data-block="blocks.3" style="display: contents;">
+<div data-block="blocks.1" style="display: contents;">
   <section class="care-section">
     <div class="care-section-head">
       <div>
-        <h2 data-bind="$.blocks.3.title">Bác sĩ của An Mạch
+        <h2 data-bind="$.blocks.1.title">Bác sĩ của An Mạch
         </h2>
-        <p data-bind="$.blocks.3.description">Mỗi bác sĩ có lịch cố định trong tuần, bạn chọn đúng người theo dõi mình lâu dài.
+        <p data-bind="$.blocks.1.description">Mỗi bác sĩ có lịch cố định trong tuần, bạn chọn đúng người theo dõi mình lâu dài.
         </p>
       </div>
       <a class="care-action" href="clinic-team.html">
-        <span data-bind="$.blocks.3.action.label">Xem cả đội ngũ
+        <span data-bind="$.blocks.1.action.label">Xem cả đội ngũ
         </span>
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
           <path d="M5 12h14">
@@ -257,9 +162,9 @@
     </svg>
   </a>
 </div>
-<div class="care-grid care-team" data-each="$.blocks.3.items">
+<div class="care-grid care-team" data-layout="directory" data-each="$.blocks.1.items">
   <a href="clinic-general.html" class="care-profile" data-item="">
-    <img class="pic-img " data-photo="clinic-doc/doc-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-doc/doc-03.webp" data-bind="image">
+    <img class="pic-img " data-photo="clinic-doc/doc-03.webp" alt="" loading="eager" fetchpriority="high" decoding="async" src="assets/photos/clinic-doc/doc-03.webp" data-bind="image">
     <div>
       <p data-bind="specialty">Nội tổng quát
       </p>
@@ -377,17 +282,17 @@
 </div>
 </section>
 </div>
-<div data-block="blocks.4" style="display: contents;">
+<div data-block="blocks.2" style="display: contents;">
   <section class="cx-prices">
     <div class="cx-prices-copy">
-      <p class="cx-kicker" data-bind="$.blocks.4.eyebrow">Bảng giá
+      <p class="cx-kicker" data-bind="$.blocks.2.eyebrow">Bảng giá
       </p>
-      <h2 data-bind="$.blocks.4.title">Giá khám niêm yết, biết trước khi đến
+      <h2 data-bind="$.blocks.2.title">Giá khám niêm yết, biết trước khi đến
       </h2>
-      <p data-bind="$.blocks.4.description">Phí khám đã gồm tư vấn và đơn thuốc. Xét nghiệm chỉ làm khi bác sĩ chỉ định, báo giá trước khi lấy mẫu.
+      <p data-bind="$.blocks.2.description">Phí khám đã gồm tư vấn và đơn thuốc. Xét nghiệm chỉ làm khi bác sĩ chỉ định, báo giá trước khi lấy mẫu.
       </p>
       <a class="care-action" href="clinic-specialties.html">
-        <span data-bind="$.blocks.4.action.label">Đặt lịch khám
+        <span data-bind="$.blocks.2.action.label">Đặt lịch khám
         </span>
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
           <path d="M5 12h14">
@@ -397,7 +302,7 @@
     </svg>
   </a>
 </div>
-<div class="cx-prices-table" data-each="$.blocks.4.groups">
+<div class="cx-prices-table" data-each="$.blocks.2.groups">
   <table data-item="">
     <caption data-bind="label">Khám chuyên khoa
     </caption>
@@ -482,25 +387,25 @@
       </tr>
     </tbody>
   </table>
-  <p class="cx-note" data-bind="$.blocks.4.note">Giá áp dụng từ 01/11/2026, đã gồm VAT. Phòng khám xuất hóa đơn để bạn gửi bảo hiểm sức khỏe.
+  <p class="cx-note" data-bind="$.blocks.2.note">Giá áp dụng từ 01/11/2026, đã gồm VAT. Phòng khám xuất hóa đơn để bạn gửi bảo hiểm sức khỏe.
   </p>
 </div>
 </section>
 </div>
-<div data-block="blocks.5" style="display: contents;">
+<div data-block="blocks.3" style="display: contents;">
   <section class="st-split" data-reverse="true">
     <div class="st-split-media" data-count="2">
-      <img class="pic-img " data-photo="clinic-place/room-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/room-02.webp" data-bind="$.blocks.5.image">
-      <img class="pic-img " data-photo="clinic-place/waiting-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/waiting-01.webp" data-bind="$.blocks.5.images.0">
+      <img class="pic-img " data-photo="clinic-place/room-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/room-02.webp" data-bind="$.blocks.3.image">
+      <img class="pic-img " data-photo="clinic-place/waiting-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/waiting-01.webp" data-bind="$.blocks.3.images.0">
     </div>
     <div class="st-split-copy">
-      <p class="st-kicker" data-bind="$.blocks.5.eyebrow">Địa chỉ
+      <p class="st-kicker" data-bind="$.blocks.3.eyebrow">Địa chỉ
       </p>
-      <h2 data-bind="$.blocks.5.title">45 Nguyễn Văn Trỗi, Phú Nhuận
+      <h2 data-bind="$.blocks.3.title">45 Nguyễn Văn Trỗi, Phú Nhuận
       </h2>
-      <p data-bind="$.blocks.5.text">Cách sân bay Tân Sơn Nhất 10 phút. Phòng khám ở tầng 2 và 3, có thang máy và lối đi cho xe lăn.
+      <p data-bind="$.blocks.3.text">Cách sân bay Tân Sơn Nhất 10 phút. Phòng khám ở tầng 2 và 3, có thang máy và lối đi cho xe lăn.
       </p>
-      <ul data-each="$.blocks.5.bullets">
+      <ul data-each="$.blocks.3.bullets">
         <li data-bind="." data-item="">Thứ 2 đến thứ 7: 07:00–20:00 · Chủ nhật: 07:00–12:00
         </li>
         <li data-bind="." data-item="">Gửi xe máy miễn phí, ô tô đỗ tại bãi Nguyễn Văn Trỗi
@@ -509,138 +414,128 @@
         </li>
       </ul>
       <div class="st-actions">
-        <a class="st-btn" data-primary="true" href="clinic-specialties.html" data-bind="$.blocks.5.actions.0.label">Đặt lịch khám
+        <a class="st-btn" data-primary="true" href="clinic-specialties.html" data-bind="$.blocks.3.actions.0.label">Đặt lịch khám
         </a>
       </div>
     </div>
   </section>
 </div>
-<div data-block="blocks.6" style="display: contents;">
-  <section class="st-section">
-    <header class="st-head">
-      <div>
-        <h2 data-bind="$.blocks.6.title">Bệnh nhân nói về An Mạch
+<div data-block="blocks.4" style="display: contents;">
+  <section class="cx-visit-guide">
+    <div class="cx-visit-guide-copy">
+      <header>
+        <h2 data-bind="$.blocks.4.title">Một buổi khám diễn ra thế nào?
         </h2>
-      </div>
-    </header>
-    <div class="st-quotes" data-each="$.blocks.6.items">
-      <figure class="st-quote" data-item="">
-        <span class="st-stars" aria-label="5 / 5">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-          </path>
-        </svg>
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-          <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+        <p class="cx-visit-duration">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true">
+            <circle cx="12" cy="12" r="10">
+          </circle>
+          <path d="M12 6v6l4 2">
         </path>
       </svg>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-        <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-      </path>
-    </svg>
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-    </path>
-  </svg>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-  </path>
-</svg>
-</span>
-<blockquote data-bind="quote">Đặt lịch 8:30, 8:35 đã vào phòng. Bác sĩ Dung giải thích kết quả mỡ máu rất kỹ, còn ghi lại lịch tái khám cho tôi.
-</blockquote>
-<figcaption>
-  <img class="pic-img st-face" data-photo="face/man-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-06.webp" data-bind="image">
-  <span>
-    <b data-bind="name">Hoàng Văn Phúc
-    </b>
-    <small data-bind="role">Khám nội tổng quát
-    </small>
-  </span>
-</figcaption>
-</figure>
-<figure class="st-quote" data-item="">
-  <span class="st-stars" aria-label="5 / 5">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-    </path>
-  </svg>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-  </path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-</span>
-<blockquote data-bind="quote">Bé nhà mình sợ bác sĩ, nhưng bác sĩ Nhi kiên nhẫn chơi với bé trước khi khám. Phòng chờ sạch, không đông.
-</blockquote>
-<figcaption>
-  <img class="pic-img st-face" data-photo="face/woman-03.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-03.webp" data-bind="image">
-  <span>
-    <b data-bind="name">Ngô Thảo Vy
-    </b>
-    <small data-bind="role">Mẹ bé Bin, 4 tuổi
-    </small>
-  </span>
-</figcaption>
-</figure>
-<figure class="st-quote" data-item="">
-  <span class="st-stars" aria-label="4 / 5">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-    </path>
-  </svg>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-  </path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="false">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-</span>
-<blockquote data-bind="quote">Làm gói tầm soát tim mạch buổi sáng, trưa đã có kết quả qua tin nhắn. Giá đúng như bảng niêm yết.
-</blockquote>
-<figcaption>
-  <img class="pic-img st-face" data-photo="face/teacher-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/teacher-02.webp" data-bind="image">
-  <span>
-    <b data-bind="name">Trương Thị Lan
-    </b>
-    <small data-bind="role">Gói tầm soát tim mạch
-    </small>
-  </span>
-</figcaption>
-</figure>
+      <span data-bind="$.blocks.4.duration">Khoảng 60 phút tại phòng khám
+      </span>
+    </p>
+  </header>
+  <ol class="cx-visit-steps" role="list" data-each="$.blocks.4.items">
+    <li data-item="">
+      <h3 data-bind="title">Quét mã check-in tại quầy
+      </h3>
+      <p data-bind="text">Mã có trong tin nhắn xác nhận. Bạn được gọi vào phòng đúng giờ đã hẹn.
+      </p>
+    </li>
+    <li data-item="">
+      <h3 data-bind="title">Khám với bác sĩ đã chọn
+      </h3>
+      <p data-bind="text">Bác sĩ khám, đo huyết áp, chỉ định xét nghiệm nếu cần và giải thích rõ từng mục.
+      </p>
+    </li>
+    <li data-item="">
+      <h3 data-bind="title">Nhận kết quả qua tin nhắn
+      </h3>
+      <p data-bind="text">Kết quả máu cơ bản có sau khoảng 2 giờ, kèm đơn thuốc và lịch tái khám.
+      </p>
+    </li>
+  </ol>
 </div>
+<figure>
+  <img class="pic-img " data-photo="clinic-place/waiting-01.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/waiting-01.webp" data-bind="$.blocks.4.image">
+  <figcaption data-bind="$.blocks.4.caption">Khu vực tiếp đón và phòng chờ An Mạch
+  </figcaption>
+</figure>
 </section>
 </div>
-<div data-block="blocks.7" style="display: contents;">
+<div data-block="blocks.5" style="display: contents;">
+  <section class="cx-patient-stories">
+    <h2 data-bind="$.blocks.5.title">Bệnh nhân nói về An Mạch
+    </h2>
+    <div class="cx-patient-quotes" data-each="$.blocks.5.items">
+      <figure data-item="">
+        <blockquote data-bind="quote">Đặt lịch 8:30, 8:35 đã vào phòng. Bác sĩ Dung giải thích kết quả mỡ máu rất kỹ, còn ghi lại lịch tái khám cho tôi.
+        </blockquote>
+        <figcaption>
+          <span>
+            <strong data-bind="name">Hoàng Văn Phúc
+            </strong>
+            <small data-bind="role">Khám nội tổng quát
+            </small>
+          </span>
+          <span class="cx-patient-rating" role="img" aria-label="Đánh giá 5 trên 5">
+            <b data-bind="rating">5
+            </b>
+            <span>/ 5
+            </span>
+          </span>
+        </figcaption>
+      </figure>
+      <figure data-item="">
+        <blockquote data-bind="quote">Bé nhà mình sợ bác sĩ, nhưng bác sĩ Nhi kiên nhẫn chơi với bé trước khi khám. Phòng chờ sạch, không đông.
+        </blockquote>
+        <figcaption>
+          <span>
+            <strong data-bind="name">Ngô Thảo Vy
+            </strong>
+            <small data-bind="role">Mẹ bé Bin, 4 tuổi
+            </small>
+          </span>
+          <span class="cx-patient-rating" role="img" aria-label="Đánh giá 5 trên 5">
+            <b data-bind="rating">5
+            </b>
+            <span>/ 5
+            </span>
+          </span>
+        </figcaption>
+      </figure>
+      <figure data-item="">
+        <blockquote data-bind="quote">Làm gói tầm soát tim mạch buổi sáng, trưa đã có kết quả qua tin nhắn. Giá đúng như bảng niêm yết.
+        </blockquote>
+        <figcaption>
+          <span>
+            <strong data-bind="name">Trương Thị Lan
+            </strong>
+            <small data-bind="role">Gói tầm soát tim mạch
+            </small>
+          </span>
+          <span class="cx-patient-rating" role="img" aria-label="Đánh giá 4 trên 5">
+            <b data-bind="rating">4
+            </b>
+            <span>/ 5
+            </span>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</div>
+<div data-block="blocks.6" style="display: contents;">
   <section class="st-faq">
     <div>
-      <h2 data-bind="$.blocks.7.title">Câu hỏi thường gặp
+      <h2 data-bind="$.blocks.6.title">Câu hỏi thường gặp
       </h2>
-      <p data-bind="$.blocks.7.description">Cần hỗ trợ thêm, gọi 1900 2468 từ 07:00 đến 20:00.
+      <p data-bind="$.blocks.6.description">Cần hỗ trợ thêm, gọi 1900 2468 từ 07:00 đến 20:00.
       </p>
     </div>
-    <div class="st-faq-list" data-each="$.blocks.7.items">
+    <div class="st-faq-list" data-each="$.blocks.6.items">
       <details open="" data-item="">
         <summary>
           <span data-bind="q">Tôi có cần nhịn ăn trước khi khám?
@@ -691,25 +586,6 @@
 </details>
 </div>
 </section>
-</div>
-<div data-block="blocks.8" style="display: contents;">
-  <section class="st-cta" data-photo="yes">
-    <img class="pic-img st-cta-bg" data-photo="clinic-place/bp-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/clinic-place/bp-02.webp" data-bind="$.blocks.8.image">
-    <div>
-      <p class="st-eyebrow" data-bind="$.blocks.8.eyebrow">Đặt lịch trong 1 phút
-      </p>
-      <h2 data-bind="$.blocks.8.title">Chọn bác sĩ, chọn giờ, đến đúng hẹn
-      </h2>
-      <p data-bind="$.blocks.8.text">Lịch tuần này còn chỗ ở cả ba chuyên khoa. Tin nhắn xác nhận gửi ngay sau khi đặt.
-      </p>
-      <div class="st-actions" data-each="$.blocks.8.actions">
-        <a class="st-btn" data-primary="true" href="clinic-specialties.html" data-bind="label" data-item="">Tìm lịch khám
-        </a>
-        <a class="st-btn" data-primary="false" href="clinic-team.html" data-bind="label" data-item="">Xem đội ngũ
-        </a>
-      </div>
-    </div>
-  </section>
 </div>
 </div>
 </div>
@@ -1011,8 +887,8 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"An Mạch","blocks":[{"block":"photo-hero","image":"clinic-care/consult-1.webp","eyebrow":"Phòng khám đa khoa An Mạch · 128 Nguyễn Đình Chiểu, Quận 3","title":"Khám đúng giờ hẹn, bác sĩ có đủ thời gian cho bạn","description":"Đặt giờ khám với bác sĩ bạn chọn, đến đúng giờ và nhận kết quả xét nghiệm trong ngày.","actions":[{"label":"Xem đội ngũ bác sĩ","href":"clinic-team"}],"fields":[{"label":"Chuyên khoa","value":"Nội tổng quát"},{"label":"Bác sĩ","value":"BS. Lê Minh Dung"},{"label":"Ngày khám","value":"Thứ 2, 07/12/2026"},{"label":"Khung giờ","value":"08:30"}],"cta":"Tìm lịch khám","stats":[{"value":"07:00–20:00","label":"Thứ 2 đến thứ 7, chủ nhật đến 12:00"},{"value":"Từ 250.000₫","label":"Phí khám chuyên khoa"},{"value":"2 giờ","label":"Có kết quả xét nghiệm máu cơ bản"}],"height":600},{"block":"care-specialties","title":"Khám theo chuyên khoa","description":"Đặt trước giờ khám với bác sĩ bạn chọn, không phải chờ bốc số.","action":{"label":"Xem đội ngũ","href":"clinic-team"},"items":[{"title":"Nội tổng quát","description":"Khám định kỳ, theo dõi huyết áp, tiểu đường và các bệnh mạn tính ở người lớn.","image":"clinic-place/bp-02.webp","meta":"250.000₫ · Thứ 2 đến thứ 7","href":"clinic-general"},{"title":"Tim mạch","description":"Tư vấn sức khỏe tim mạch, đo điện tim, siêu âm tim và theo dõi huyết áp.","image":"clinic-place/ecg-01.webp","meta":"350.000₫ · Chiều thứ 3, thứ 5","href":"clinic-cardiology"},{"title":"Nhi khoa","description":"Khám cho trẻ từ sơ sinh đến 15 tuổi, theo dõi tăng trưởng và tư vấn dinh dưỡng.","image":"clinic-place/pediatric-01.webp","meta":"250.000₫ · Sáng thứ 3, 5, 7","href":"clinic-pediatrics"}]},{"block":"photo-cards","eyebrow":"Một buổi khám","title":"Từ lúc đến tới lúc về, khoảng 60 phút","columns":3,"items":[{"image":"clinic-place/waiting-01.webp","title":"Quét mã check-in tại quầy","text":"Mã có trong tin nhắn xác nhận. Bạn được gọi vào phòng đúng giờ đã hẹn.","meta":"Bước 1"},{"image":"clinic-place/bp-01.webp","title":"Khám với bác sĩ đã chọn","text":"Bác sĩ khám, đo huyết áp, chỉ định xét nghiệm nếu cần và giải thích rõ từng mục.","meta":"Bước 2"},{"image":"clinic-place/lab-02.webp","title":"Nhận kết quả qua tin nhắn","text":"Kết quả máu cơ bản có sau khoảng 2 giờ, kèm đơn thuốc và lịch tái khám.","meta":"Bước 3"}]},{"block":"care-team","title":"Bác sĩ của An Mạch","description":"Mỗi bác sĩ có lịch cố định trong tuần, bạn chọn đúng người theo dõi mình lâu dài.","action":{"label":"Xem cả đội ngũ","href":"clinic-team"},"items":[{"name":"BS. Lê Minh Dung","specialty":"Nội tổng quát","schedule":"Thứ 2, 4, 6 · 08:00–11:30","image":"clinic-doc/doc-03.webp","href":"clinic-general","degree":"Bác sĩ chuyên khoa I Nội · 12 năm","bio":"Theo dõi bệnh mạn tính cho người đi làm, khám sức khỏe định kỳ."},{"name":"BS. Nguyễn Trần An","specialty":"Tim mạch","schedule":"Thứ 3, 5 · 13:30–17:00","image":"clinic-doc/doc-06.webp","href":"clinic-cardiology","degree":"Thạc sĩ, Bác sĩ Tim mạch · 14 năm","bio":"Tăng huyết áp, rối loạn nhịp tim, đọc điện tim và siêu âm tim."},{"name":"BS. Trần Bảo Nhi","specialty":"Nhi khoa","schedule":"Thứ 3, 5, 7 · 08:00–11:30","image":"clinic-doc/doc-04.webp","href":"clinic-pediatrics","degree":"Bác sĩ chuyên khoa I Nhi · 9 năm","bio":"Khám trẻ sơ sinh, theo dõi tăng trưởng, tư vấn dinh dưỡng cho bé."},{"name":"BS. Đỗ Thanh Hương","specialty":"Nội tổng quát","schedule":"Thứ 2 đến thứ 6 · 17:00–20:00","image":"clinic-doc/doc-02.webp","href":"clinic-general","degree":"Bác sĩ chuyên khoa I Nội · 8 năm","bio":"Khám ngoài giờ hành chính cho người bận rộn, tư vấn xét nghiệm."}]},{"block":"cx-prices","eyebrow":"Bảng giá","title":"Giá khám niêm yết, biết trước khi đến","description":"Phí khám đã gồm tư vấn và đơn thuốc. Xét nghiệm chỉ làm khi bác sĩ chỉ định, báo giá trước khi lấy mẫu.","action":{"label":"Đặt lịch khám","href":"clinic-specialties"},"note":"Giá áp dụng từ 01/11/2026, đã gồm VAT. Phòng khám xuất hóa đơn để bạn gửi bảo hiểm sức khỏe.","groups":[{"label":"Khám chuyên khoa","rows":[{"service":"Khám nội tổng quát","detail":"Khám lâm sàng, đo huyết áp, tư vấn","duration":"20 phút","price":"250.000₫"},{"service":"Khám tim mạch","detail":"Khám, đọc điện tim nếu có","duration":"30 phút","price":"350.000₫"},{"service":"Khám nhi khoa","detail":"Trẻ từ sơ sinh đến 15 tuổi","duration":"20 phút","price":"250.000₫"}]},{"label":"Gói khám và xét nghiệm","rows":[{"service":"Gói khám sức khỏe cơ bản","detail":"Khám nội, 12 chỉ số máu, nước tiểu, X-quang ngực, siêu âm bụng","duration":"2 giờ","price":"1.290.000₫"},{"service":"Gói tầm soát tim mạch","detail":"Khám tim mạch, điện tim, siêu âm tim, mỡ máu, đường huyết","duration":"2,5 giờ","price":"2.490.000₫"},{"service":"Điện tim (ECG)","detail":"Kết quả có ngay sau khi đo","duration":"10 phút","price":"120.000₫"}]}]},{"block":"split","image":"clinic-place/room-02.webp","images":["clinic-place/waiting-01.webp"],"eyebrow":"Địa chỉ","title":"45 Nguyễn Văn Trỗi, Phú Nhuận","text":"Cách sân bay Tân Sơn Nhất 10 phút. Phòng khám ở tầng 2 và 3, có thang máy và lối đi cho xe lăn.","bullets":["Thứ 2 đến thứ 7: 07:00–20:00 · Chủ nhật: 07:00–12:00","Gửi xe máy miễn phí, ô tô đỗ tại bãi Nguyễn Văn Trỗi","Hotline đặt lịch 1900 2468, nhấn phím 1"],"actions":[{"label":"Đặt lịch khám","href":"clinic-specialties","primary":true}],"reverse":true},{"block":"testimonials","title":"Bệnh nhân nói về An Mạch","items":[{"quote":"Đặt lịch 8:30, 8:35 đã vào phòng. Bác sĩ Dung giải thích kết quả mỡ máu rất kỹ, còn ghi lại lịch tái khám cho tôi.","name":"Hoàng Văn Phúc","role":"Khám nội tổng quát","image":"face/man-06.webp","rating":5},{"quote":"Bé nhà mình sợ bác sĩ, nhưng bác sĩ Nhi kiên nhẫn chơi với bé trước khi khám. Phòng chờ sạch, không đông.","name":"Ngô Thảo Vy","role":"Mẹ bé Bin, 4 tuổi","image":"face/woman-03.webp","rating":5},{"quote":"Làm gói tầm soát tim mạch buổi sáng, trưa đã có kết quả qua tin nhắn. Giá đúng như bảng niêm yết.","name":"Trương Thị Lan","role":"Gói tầm soát tim mạch","image":"face/teacher-02.webp","rating":4}]},{"block":"faq","title":"Câu hỏi thường gặp","description":"Cần hỗ trợ thêm, gọi 1900 2468 từ 07:00 đến 20:00.","items":[{"q":"Tôi có cần nhịn ăn trước khi khám?","a":"Chỉ cần nhịn ăn 8 tiếng nếu bạn định xét nghiệm đường huyết hoặc mỡ máu. Bạn vẫn uống nước lọc bình thường."},{"q":"Đổi hoặc hủy lịch thế nào?","a":"Gọi 1900 2468 hoặc vào Lịch của tôi trước giờ khám ít nhất 2 tiếng. Không mất phí đổi lịch."},{"q":"Phòng khám có xuất hóa đơn cho bảo hiểm không?","a":"Có. Bạn nhận hóa đơn điện tử qua email trong ngày để gửi công ty bảo hiểm sức khỏe."},{"q":"Trẻ nhỏ cần mang theo gì?","a":"Sổ tiêm chủng, kết quả khám cũ nếu có và một món đồ chơi quen thuộc để bé bớt lo."}]},{"block":"cta-band","image":"clinic-place/bp-02.webp","eyebrow":"Đặt lịch trong 1 phút","title":"Chọn bác sĩ, chọn giờ, đến đúng hẹn","text":"Lịch tuần này còn chỗ ở cả ba chuyên khoa. Tin nhắn xác nhận gửi ngay sau khi đặt.","actions":[{"label":"Tìm lịch khám","href":"clinic-specialties","primary":true},{"label":"Xem đội ngũ","href":"clinic-team"}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"An Mạch","blocks":[{"block":"cx-front-desk","title":"Đặt giờ khám tại An Mạch","description":"Chọn bác sĩ và khung giờ trước khi đến. Xem phí khám và địa chỉ ngay trong lịch hẹn.","image":"clinic-care/consult-4.webp","primary":{"label":"Chọn chuyên khoa","href":"clinic-specialties"},"secondary":{"label":"Xem đội ngũ bác sĩ","href":"clinic-team"},"bookingTitle":"Chọn chuyên khoa","bookingDescription":"Xem bác sĩ phụ trách, phí khám và thời gian nhận lịch trước khi đặt.","appointments":[{"label":"Nội tổng quát","href":"clinic-general","detail":"250.000₫ · Thứ 2 đến thứ 7","description":"Khám sức khỏe định kỳ và theo dõi sức khỏe người lớn."},{"label":"Tim mạch","href":"clinic-cardiology","detail":"350.000₫ · Chiều thứ 3, thứ 5","description":"Tư vấn và theo dõi sức khỏe tim mạch."},{"label":"Nhi khoa","href":"clinic-pediatrics","detail":"250.000₫ · Sáng thứ 3, 5, 7","description":"Khám cho trẻ và trao đổi với phụ huynh."}]},{"block":"care-team","title":"Bác sĩ của An Mạch","description":"Mỗi bác sĩ có lịch cố định trong tuần, bạn chọn đúng người theo dõi mình lâu dài.","action":{"label":"Xem cả đội ngũ","href":"clinic-team"},"layout":"directory","items":[{"name":"BS. Lê Minh Dung","specialty":"Nội tổng quát","schedule":"Thứ 2, 4, 6 · 08:00–11:30","image":"clinic-doc/doc-03.webp","href":"clinic-general","degree":"Bác sĩ chuyên khoa I Nội · 12 năm","bio":"Theo dõi bệnh mạn tính cho người đi làm, khám sức khỏe định kỳ."},{"name":"BS. Nguyễn Trần An","specialty":"Tim mạch","schedule":"Thứ 3, 5 · 13:30–17:00","image":"clinic-doc/doc-06.webp","href":"clinic-cardiology","degree":"Thạc sĩ, Bác sĩ Tim mạch · 14 năm","bio":"Tăng huyết áp, rối loạn nhịp tim, đọc điện tim và siêu âm tim."},{"name":"BS. Trần Bảo Nhi","specialty":"Nhi khoa","schedule":"Thứ 3, 5, 7 · 08:00–11:30","image":"clinic-doc/doc-04.webp","href":"clinic-pediatrics","degree":"Bác sĩ chuyên khoa I Nhi · 9 năm","bio":"Khám trẻ sơ sinh, theo dõi tăng trưởng, tư vấn dinh dưỡng cho bé."},{"name":"BS. Đỗ Thanh Hương","specialty":"Nội tổng quát","schedule":"Thứ 2 đến thứ 6 · 17:00–20:00","image":"clinic-doc/doc-02.webp","href":"clinic-general","degree":"Bác sĩ chuyên khoa I Nội · 8 năm","bio":"Khám ngoài giờ hành chính cho người bận rộn, tư vấn xét nghiệm."}]},{"block":"cx-prices","eyebrow":"Bảng giá","title":"Giá khám niêm yết, biết trước khi đến","description":"Phí khám đã gồm tư vấn và đơn thuốc. Xét nghiệm chỉ làm khi bác sĩ chỉ định, báo giá trước khi lấy mẫu.","action":{"label":"Đặt lịch khám","href":"clinic-specialties"},"note":"Giá áp dụng từ 01/11/2026, đã gồm VAT. Phòng khám xuất hóa đơn để bạn gửi bảo hiểm sức khỏe.","groups":[{"label":"Khám chuyên khoa","rows":[{"service":"Khám nội tổng quát","detail":"Khám lâm sàng, đo huyết áp, tư vấn","duration":"20 phút","price":"250.000₫"},{"service":"Khám tim mạch","detail":"Khám, đọc điện tim nếu có","duration":"30 phút","price":"350.000₫"},{"service":"Khám nhi khoa","detail":"Trẻ từ sơ sinh đến 15 tuổi","duration":"20 phút","price":"250.000₫"}]},{"label":"Gói khám và xét nghiệm","rows":[{"service":"Gói khám sức khỏe cơ bản","detail":"Khám nội, 12 chỉ số máu, nước tiểu, X-quang ngực, siêu âm bụng","duration":"2 giờ","price":"1.290.000₫"},{"service":"Gói tầm soát tim mạch","detail":"Khám tim mạch, điện tim, siêu âm tim, mỡ máu, đường huyết","duration":"2,5 giờ","price":"2.490.000₫"},{"service":"Điện tim (ECG)","detail":"Kết quả có ngay sau khi đo","duration":"10 phút","price":"120.000₫"}]}]},{"block":"split","image":"clinic-place/room-02.webp","images":["clinic-place/waiting-01.webp"],"eyebrow":"Địa chỉ","title":"45 Nguyễn Văn Trỗi, Phú Nhuận","text":"Cách sân bay Tân Sơn Nhất 10 phút. Phòng khám ở tầng 2 và 3, có thang máy và lối đi cho xe lăn.","bullets":["Thứ 2 đến thứ 7: 07:00–20:00 · Chủ nhật: 07:00–12:00","Gửi xe máy miễn phí, ô tô đỗ tại bãi Nguyễn Văn Trỗi","Hotline đặt lịch 1900 2468, nhấn phím 1"],"actions":[{"label":"Đặt lịch khám","href":"clinic-specialties","primary":true}],"reverse":true},{"block":"cx-visit-guide","title":"Một buổi khám diễn ra thế nào?","duration":"Khoảng 60 phút tại phòng khám","image":"clinic-place/waiting-01.webp","caption":"Khu vực tiếp đón và phòng chờ An Mạch","items":[{"title":"Quét mã check-in tại quầy","text":"Mã có trong tin nhắn xác nhận. Bạn được gọi vào phòng đúng giờ đã hẹn."},{"title":"Khám với bác sĩ đã chọn","text":"Bác sĩ khám, đo huyết áp, chỉ định xét nghiệm nếu cần và giải thích rõ từng mục."},{"title":"Nhận kết quả qua tin nhắn","text":"Kết quả máu cơ bản có sau khoảng 2 giờ, kèm đơn thuốc và lịch tái khám."}]},{"block":"cx-patient-stories","title":"Bệnh nhân nói về An Mạch","items":[{"quote":"Đặt lịch 8:30, 8:35 đã vào phòng. Bác sĩ Dung giải thích kết quả mỡ máu rất kỹ, còn ghi lại lịch tái khám cho tôi.","name":"Hoàng Văn Phúc","role":"Khám nội tổng quát","rating":5},{"quote":"Bé nhà mình sợ bác sĩ, nhưng bác sĩ Nhi kiên nhẫn chơi với bé trước khi khám. Phòng chờ sạch, không đông.","name":"Ngô Thảo Vy","role":"Mẹ bé Bin, 4 tuổi","rating":5},{"quote":"Làm gói tầm soát tim mạch buổi sáng, trưa đã có kết quả qua tin nhắn. Giá đúng như bảng niêm yết.","name":"Trương Thị Lan","role":"Gói tầm soát tim mạch","rating":4}]},{"block":"faq","title":"Câu hỏi thường gặp","description":"Cần hỗ trợ thêm, gọi 1900 2468 từ 07:00 đến 20:00.","items":[{"q":"Tôi có cần nhịn ăn trước khi khám?","a":"Chỉ cần nhịn ăn 8 tiếng nếu bạn định xét nghiệm đường huyết hoặc mỡ máu. Bạn vẫn uống nước lọc bình thường."},{"q":"Đổi hoặc hủy lịch thế nào?","a":"Gọi 1900 2468 hoặc vào Lịch của tôi trước giờ khám ít nhất 2 tiếng. Không mất phí đổi lịch."},{"q":"Phòng khám có xuất hóa đơn cho bảo hiểm không?","a":"Có. Bạn nhận hóa đơn điện tử qua email trong ngày để gửi công ty bảo hiểm sức khỏe."},{"q":"Trẻ nhỏ cần mang theo gì?","a":"Sổ tiêm chủng, kết quả khám cũ nếu có và một món đồ chơi quen thuộc để bé bớt lo."}]}]}</script>
+<details class="kit-toolbar" data-kit="toolbar"><summary>Tùy chọn mẫu</summary><div class="kit-toolbar-controls"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue">Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal" selected>Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div></details>
 <script src="assets/kit.js"></script>
 
 </body>

@@ -22,7 +22,7 @@ Reuse existing schema for unchanged storage.
    indexes for foreign keys and for filters or sorts the screens use. Money is integer minor units or
    `Decimal`. Name tables plural `snake_case`.
 3. **Draft the proposed ORM schema in the worklog** and the ERD in ASCII in
-   the design record. Use `diagram-design` when the user wants a picture. Decide in the schema what the
+   the design record. Draw a Mermaid `erDiagram` when the user wants a picture. Decide in the schema what the
    database can enforce (unique, FK, enum, not null); leave the rest to services and name the spec scenario.
 4. **Ask only what changes the design.** A question names the table or column it affects ("can an order
    have several recipients? it decides a join table"). Resolve routine choices yourself.

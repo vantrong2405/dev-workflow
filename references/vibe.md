@@ -1,12 +1,52 @@
 # Vibe conventions
 
-Use one isolated worklog per request. The business flow, template configuration, reviewed plan
+A Quick look needs only the Mockup catalog, Kits and render command sections below; it keeps no worklog.
+Otherwise use one isolated worklog per request. The business flow, template configuration, reviewed plan
 and test evidence share the same acceptance IDs. Use the document revision plus exact image
 fingerprints in the worklog so an approval refers to a specific set of images.
 For lasting business behavior, read [Vibe business specifications](vibe-specs.md). Use the
 change's checklist for progress and the linked worklog for review and test evidence.
 
 For features with a backend and a database, schema planning, infrastructure setup and the optional trial are in [Vibe fullstack flow](vibe-fullstack.md).
+
+## Agent teams
+
+The active agent coordinates unless the user names another lead. If the requested
+lead runs on a different platform, hand it the brief and team choice through the
+configured dispatcher and retain its handle. If that handoff is unavailable,
+explain which platform can actually lead before proceeding with a changed team.
+Before dispatch,
+define the team in one line per assignment: platform, role, question or owned
+files, and the evidence to return. Choose roles from the task. For example, on a
+checkout redesign Claude could coordinate, Codex could trace duplicate submissions,
+and Antigravity could inspect the mobile confirmation screen once a preview exists.
+
+- **Solo.** The lead does the work. If delivery requires an independent reviewer,
+  surface that dependency and accept a separate human review or an authorized agent.
+- **Native team.** Use the current platform's available subagent tools. Choose a
+  fresh reviewer session for an independent opinion. Delegate only work with a
+  useful result of its own.
+- **Cross-platform team.** Use the host's configured dispatcher, such as Orca
+  orchestration when available. Send each approved platform a task with the same
+  revision and an explicit deliverable. Each platform lead may in turn use its
+  own native subagents when supported and permitted: a Claude worker can split
+  its investigation in Claude, and a Codex worker can do the same in Codex.
+  The platform lead returns one consolidated result to the coordinator. If a
+  host or nested dispatch is unavailable, report it and use a feasible assignment
+  within the user's chosen team. Ask if a required role needs a different host.
+
+Parallelize independent questions. Sequence work that consumes another worker's
+output. Give each writable file one owner at a time. Give the reviewer the
+requirements, revision, and source evidence; let them form an initial judgment
+before seeing the author's rationale or other verdicts. Ask for a concrete
+counterexample or evidence that rules it out.
+
+Keep the team choice and actual dispatch IDs or session handles with the existing
+task record. Reuse active assignments on resume. The coordinator reconciles
+disagreements against a test or the stated requirement and records findings once.
+A timeout leaves the assignment pending. Record `separate-agent` only after a
+separate reviewer returns evidence on the relevant revision. Team selection
+grants delegation within the chosen scope; build and release follow their own approvals.
 
 ## Files in the worklog
 
@@ -16,7 +56,7 @@ selected visuals, pending behavior checks and the user’s decision.
 | Artifact | Source template | Convention |
 |---|---|---|
 | `02-spec.md` | `templates/02-spec.md` with `templates/vibe/business-flow.md` | The flow appendix records actors, prerequisites, conditions, outcomes, and side effects. Keep `FLOW-01` and `AC-01` IDs stable. Each materially different branch gets its own acceptance ID. Mark each unresolved rule and preserve its final decision. |
-| `evidence/vibe/flows/` | `diagram-design` | Name diagrams by flow and revision. Use the same branch IDs as the spec. A new business decision updates the spec, diagram, plan and affected mockup together. |
+| `evidence/vibe/flows/` | Mermaid `flowchart` (or `diagram-design` if installed) | Name diagrams by flow and revision. Use the same branch IDs as the spec. A new business decision updates the spec, diagram, plan and affected mockup together. |
 | `evidence/vibe/<revision>/design.md` | `templates/vibe/design.md` | Use `vibe-design` before rendering. Record product-specific design directions, sourced palette roles and screen state decisions. |
 | `evidence/vibe/<revision>/mockup.json` | `skills/vibe/preview/mockup.example.json` | Every image has a unique screen ID, template variant, scene and mapped acceptance IDs. Set synthetic fixtures, intended viewport and locale explicitly. Use the catalog options below. |
 | `04-plan.md` | `templates/04-plan.md` with `templates/vibe/plan.md` | Keep the required plan fields. Add the mapping for each applicable flow branch, component, scenario and approved image. Review the latest revision. |
@@ -31,7 +71,7 @@ which behavior, scope or test would change. Routine defaults such as a dialog ve
 belong to the agent and can be revised after the user sees the preview. Keep project-wide
 rules in the existing project form and task decisions in this worklog.
 
-For a simple linear rule, record condition and outcome against its AC. Use `diagram-design` when material branches change actors, permissions, states or side effects, and for required UI reproduction diagrams. Keep the happy path easy to follow and
+For a simple linear rule, record condition and outcome against its AC. Draw a Mermaid `flowchart` when material branches change actors, permissions, states or side effects; required UI reproduction diagrams follow `:flow-diagram`. Keep the happy path easy to follow and
 show meaningful branches for permission, state, failure or retry when applicable. A node
 identifies a business action or outcome. Put each branch's condition on its connector. Carry
 the same IDs into the implementation and test mapping. Show the diagram alongside the draft
@@ -70,7 +110,7 @@ The preview UI uses registry components from shadcn/ui under `preview/src/compon
 Use those components and allowed variants for app controls, then apply the Vibe theme tokens
 and compose the screen layout. The four templates above are for a single quick screen; for a
 whole app start from a kit ([Mockup kits](vibe-kits.md)). The site's [Visualize](../docs/visualize.html)
-lists the kits. After changing a kit, block, theme, look or the runtime, run `node build-docs.mjs`
+lists the kits. To change a kit, block, theme or look, read [authoring](vibe-kits-authoring.md); afterwards run `node build-docs.mjs`
 in the preview folder: it rebuilds the exported kit pages, every image and the gallery pages so
 the site never shows stale UI.
 
@@ -92,7 +132,8 @@ insufficient text contrast in the checked pairs. See [Vibe design sources](vibe-
 
 Use the installed skill's `preview/` folder as the renderer source. Copy it to a temporary
 tool directory outside product source, then install the locked dependencies there using the
-Node version in `preview/package.json`. Install Chromium through Playwright if it is missing.
+Node version in `preview/package.json`. Reuse an earlier tool directory whose `package-lock.json`
+matches instead of reinstalling. Install Chromium through Playwright if it is missing.
 Use absolute inputs and outputs:
 
 ```bash

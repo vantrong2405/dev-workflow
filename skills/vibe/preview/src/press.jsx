@@ -1,4 +1,5 @@
-import { ArrowRight, Check, icons } from 'lucide-react';
+import { ArrowRight, Check, ReceiptText, icons } from 'lucide-react';
+import { FxBackdrop } from './fx.jsx';
 import { Img } from './pic.jsx';
 
 function Action({ label, href, primary = false }) {
@@ -35,42 +36,67 @@ function Accounts({ title, description, items, action }) {
   </section>;
 }
 
-function Review({ title, description, amount, recipient, items, action, back }) {
-  return <section className="bank-review">
-    <h2>{title}</h2><p>{description}</p>
+function Review({ title, description, amount, recipient, items, action, back, receipt }) {
+  return <section className="bank-review" data-receipt={receipt || undefined}>
+    <header>
+      {receipt && <ReceiptText aria-hidden="true" />}
+      <h1>{title}</h1><p>{description}</p>
+    </header>
     <div className="bank-transfer"><span>{recipient}</span><strong>{amount}</strong></div>
     <dl>{items.map(({ label, value }) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
     <div className="press-actions">{action && <Action {...action} primary />}{back && <Action {...back} />}</div>
   </section>;
 }
 
-function StoryCard({ title, desk, summary, time, image, href }) {
+function StoryCard({ title, desk, summary, time, image, href, heading = 'h3', lead = false }) {
+  const Heading = heading;
   return <a className="press-card" href={`${href}.html`}>
-    <Img image={image} />
-    <div><small>{desk}</small><h3>{title}</h3><p>{summary}</p><span>{time}</span></div>
+    <div><small>{desk}</small><Heading>{title}</Heading><p>{summary}</p><span>{time}</span></div>
+    <Img image={image} alt="" loading={lead ? 'eager' : 'lazy'} />
   </a>;
 }
 
 function Edition({ title, date, lead, items }) {
   return <section className="press-edition">
-    <div className="press-masthead"><h2>{title}</h2><p>{date}</p></div>
+    <header className="press-masthead"><b>{title}</b><p>{date}</p></header>
     <div className="press-edition-grid">
-      <div className="press-lead"><StoryCard {...lead} /></div>
-      <div className="press-column">{items.map(item => <StoryCard key={item.title} {...item} />)}</div>
+      <div className="press-lead"><StoryCard {...lead} heading="h1" lead /></div>
+      <div className="press-column">{items.map(item => <StoryCard key={item.title} {...item} heading="h2" />)}</div>
     </div>
   </section>;
 }
 
-function StoryList({ title, items }) {
+function StoryList({ title, items, layout }) {
   return <section className="press-edition">
     <div className="press-masthead"><h2>{title}</h2></div>
-    <div className="press-list">{items.map(item => <StoryCard key={item.title} {...item} />)}</div>
+    {layout === 'ranking' ? (
+      <ol className="press-ranking">
+        {items.map(item => <li key={item.title}><small>{item.desk}</small><a href={`${item.href}.html`}>{item.title}</a></li>)}
+      </ol>
+    ) : (
+      <div className="press-list" data-layout={layout}>{items.map(item => <StoryCard key={item.title} {...item} />)}</div>
+    )}
+  </section>;
+}
+
+function Dossier({ eyebrow, title, description, image, items, effect }) {
+  return <section className="press-dossier">
+    <div className="press-dossier-art">
+      <Img image={image} alt="" />
+      {effect && <FxBackdrop {...effect} className="press-dossier-fx" />}
+    </div>
+    <div className="press-dossier-copy">
+      <p className="press-dossier-label">{eyebrow}</p>
+      <h2>{title}</h2>
+      <p>{description}</p>
+      <ol>{items.map(item => <li key={item.label}><Action {...item} /></li>)}</ol>
+    </div>
   </section>;
 }
 
 function Story({ title, desk, summary, time, author, image, caption, paragraphs, quote, back }) {
   return <article className="press-story">
-    <header><small>{desk}</small><h2>{title}</h2><p>{summary}</p><div><strong>{author}</strong><span>{time}</span></div></header>
+    <header><small>{desk}</small><h1>{title}</h1><p>{summary}</p><div><strong>{author}</strong><span>{time}</span></div></header>
     <figure><Img image={image} /><figcaption>{caption}</figcaption></figure>
     <div className="press-body">
       {paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
@@ -163,6 +189,7 @@ export const pressRenderers = {
   'bank-review': Review,
   'press-edition': Edition,
   'press-list': StoryList,
+  'press-dossier': Dossier,
   'press-story': Story,
   'press-notice': Notice,
 };

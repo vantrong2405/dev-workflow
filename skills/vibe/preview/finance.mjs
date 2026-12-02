@@ -14,10 +14,11 @@ export const financeBlocks = [
   z.strictObject({
     block: z.literal('hero-balance'),
     label: text, value: text, delta: text, deltaTone: z.enum(['up', 'down']), note: text.optional(),
+    layout: z.enum(['ledger']).optional(),
     effect: fxBackdropSchema.optional(),
     spark: z.array(z.number()).min(5).max(40),
     accounts: z.array(z.strictObject({ label: text, value: text })).max(4).optional(),
-    actions: z.array(z.strictObject({ label: text, icon })).max(4).optional(),
+    actions: z.array(z.strictObject({ label: text, icon, href: text.optional() })).max(4).optional(),
   }),
   z.strictObject({
     block: z.literal('rank-bars'), title: text, ...header,

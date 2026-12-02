@@ -109,10 +109,9 @@
         "blocks": [
           {
             "block": "photo-hero",
-            "image": "resort/resort-01.webp",
-            "eyebrow": "Mây Stay · Mùa lễ hội cuối năm",
-            "title": "Chỗ nghỉ ấm áp cho mọi chuyến đi",
-            "description": "Hơn 2.000 chỗ nghỉ từ homestay trên đồi đến resort ven biển. Giá đã gồm thuế và phí, phần lớn hủy miễn phí đến 48 giờ trước ngày nhận phòng.",
+            "image": "da-lat/highlands-01.webp",
+            "title": "Cuối tuần ở Đà Lạt",
+            "description": "Tìm phòng giữa rừng thông, ở gần chợ hoặc nhìn ra thung lũng. Xem giá trọn gói cho kỳ nghỉ 5–7/12.",
             "actions": [
               {
                 "label": "Xem chỗ nghỉ ở Đà Lạt",
@@ -124,27 +123,8 @@
                 "href": "ho-deals"
               }
             ],
-            "fields": [
-              {
-                "label": "Điểm đến",
-                "value": "Đà Lạt, Lâm Đồng"
-              },
-              {
-                "label": "Nhận phòng",
-                "value": "T7, 05/12/2026"
-              },
-              {
-                "label": "Trả phòng",
-                "value": "T2, 07/12/2026"
-              },
-              {
-                "label": "Khách",
-                "value": "2 người lớn · 1 phòng"
-              }
-            ],
-            "cta": "Tìm chỗ nghỉ",
-            "height": 640,
-            "inset": "suite/suite-02.webp"
+            "height": 565,
+            "align": "bottom"
           },
           {
             "block": "ho-places",
@@ -303,6 +283,19 @@
             ]
           },
           {
+            "block": "fx-panel",
+            "kind": "resort-miniature",
+            "layout": "feature",
+            "title": "Đồi Thông Retreat & Spa",
+            "description": "Mô hình minh họa khu nghỉ giữa rừng thông. Xem ảnh phòng và vị trí để chọn chỗ ở.",
+            "image": "pool/pool-05.webp",
+            "height": 360,
+            "action": {
+              "label": "Xem phòng và vị trí",
+              "href": "ho-property"
+            }
+          },
+          {
             "block": "photo-cards",
             "eyebrow": "Loại chỗ nghỉ",
             "title": "Ở kiểu nào cho chuyến này",
@@ -311,7 +304,7 @@
               "href": "ho-results"
             },
             "columns": 4,
-            "variant": "tall",
+            "variant": "index",
             "items": [
               {
                 "image": "resort/resort-05.webp",
@@ -344,32 +337,6 @@
             ]
           },
           {
-            "block": "split",
-            "image": "suite/suite-03.webp",
-            "images": [
-              "homestay/homestay-04.webp"
-            ],
-            "eyebrow": "Trước khi lên trang",
-            "title": "Ảnh chụp tại chỗ, giá không đổi ở bước thanh toán",
-            "text": "Đội ngũ Mây Stay đến từng chỗ nghỉ để chụp ảnh phòng, đo khoảng cách tới trung tâm và ghi lại chính sách hủy bằng tiếng Việt.",
-            "bullets": [
-              "Ảnh phòng cập nhật mỗi 6 tháng",
-              "Giá hiển thị đã gồm thuế VAT và phí dịch vụ",
-              "Đánh giá chỉ đến từ khách đã lưu trú",
-              "Đổi phòng khác khi phòng không đúng mô tả"
-            ],
-            "actions": [
-              {
-                "label": "Xem chỗ nghỉ mẫu",
-                "href": "ho-property"
-              }
-            ],
-            "stat": {
-              "value": "9,1/10",
-              "label": "điểm hài lòng trung bình năm 2026"
-            }
-          },
-          {
             "block": "testimonials",
             "title": "Khách đã ở nói gì",
             "description": "Trích từ đánh giá sau lưu trú, tháng 10–11/2026.",
@@ -395,30 +362,8 @@
                 "image": "face/woman-05.webp",
                 "rating": 4
               }
-            ]
-          },
-          {
-            "block": "stats-band",
-            "image": "resort/resort-02.webp",
-            "title": "Mây Stay trong năm 2026",
-            "items": [
-              {
-                "value": "2.140",
-                "label": "chỗ nghỉ đã kiểm tra tận nơi"
-              },
-              {
-                "value": "186.000",
-                "label": "đêm nghỉ đã đặt"
-              },
-              {
-                "value": "9,1",
-                "label": "điểm hài lòng trung bình"
-              },
-              {
-                "value": "24/7",
-                "label": "hỗ trợ bằng tiếng Việt"
-              }
-            ]
+            ],
+            "layout": "editorial"
           },
           {
             "block": "faq",
@@ -441,24 +386,6 @@
               {
                 "q": "Khi nào tôi nhận được tiền hoàn?",
                 "a": "Tiền hoàn về thẻ hoặc ví trong 3–7 ngày làm việc kể từ khi hủy thành công."
-              }
-            ]
-          },
-          {
-            "block": "cta-band",
-            "image": "travel-hero/hero-02.webp",
-            "eyebrow": "Ưu đãi thành viên",
-            "title": "Giảm thêm 10% cho đêm đầu tiên",
-            "text": "Đăng nhập để thấy giá thành viên ở hơn 600 chỗ nghỉ, áp dụng đến hết 31/12/2026.",
-            "actions": [
-              {
-                "label": "Xem ưu đãi",
-                "href": "ho-deals",
-                "primary": true
-              },
-              {
-                "label": "Đặt phòng của tôi",
-                "href": "ho-bookings"
               }
             ]
           }

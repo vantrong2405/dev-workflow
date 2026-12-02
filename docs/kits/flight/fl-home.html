@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trang chủ · Cánh Én</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/kit.css">
 </head>
@@ -65,31 +66,27 @@
   <div class="mk-wrap">
     <div class="page-blocks">
       <div data-block="blocks.0" style="display: contents;">
-        <section class="tr-search" data-compact="false" data-photo="true">
+        <section class="tr-search" data-layout="departure" data-compact="false" data-photo="true">
           <img class="pic-img tr-hero-img" data-photo="travel-hero/hero-02.webp" alt="" loading="eager" decoding="async" src="assets/photos/travel-hero/hero-02.webp" data-bind="$.blocks.0.image">
           <div class="tr-hero-scrim" aria-hidden="true">
           </div>
-          <div class="tr-hero">
+          <div class="tr-hero" data-effect="true">
             <div>
-              <em data-bind="$.blocks.0.eyebrow">Mở bán vé Tết 2027 · giảm đến 30%
+              <em data-bind="$.blocks.0.eyebrow">Chuyến bay nội địa · Một chiều
               </em>
-              <h1 data-bind="$.blocks.0.title">Bay đâu cũng nhẹ, giá minh bạch từng đồng
+              <h1 data-bind="$.blocks.0.title">Từ Sài Gòn ra Hà Nội
               </h1>
-              <p data-bind="$.blocks.0.description">So sánh hàng trăm chuyến bay nội địa, chọn ghế và xuất vé trong vài phút.
+              <p data-bind="$.blocks.0.description">Thứ Bảy, 05/12 · Sân bay Tân Sơn Nhất đến Nội Bài.
               </p>
+            </div>
+            <div data-fx="globe" data-fx-config="{&quot;offsetX&quot;:0,&quot;scale&quot;:1.06,&quot;surface&quot;:&quot;atlas&quot;,&quot;focus&quot;:{&quot;lat&quot;:16,&quot;lon&quot;:107},&quot;speed&quot;:0,&quot;pins&quot;:[{&quot;lat&quot;:10.82,&quot;lon&quot;:106.66,&quot;label&quot;:&quot;SGN&quot;},{&quot;lat&quot;:21.03,&quot;lon&quot;:105.85,&quot;label&quot;:&quot;HAN&quot;}],&quot;arcs&quot;:[[0,1]]}" class="fx-backdrop tr-hero-fx" aria-hidden="true">
+              <div class="fx-host">
+              </div>
             </div>
           </div>
           <div class="tr-searchcard">
-            <div class="tr-tabs" data-each="$.blocks.0.tabs.items">
-              <span data-active="true" data-bind="." data-item="">Một chiều
-              </span>
-              <span data-active="false" data-bind="." data-item="">Khứ hồi
-              </span>
-              <span data-active="false" data-bind="." data-item="">Nhiều chặng
-              </span>
-            </div>
-            <div class="tr-bar" data-each="$.blocks.0.fields" style="--cols: 17;">
-              <div class="tr-field" data-item="" style="grid-column: span 4;">
+            <div class="tr-bar" style="--cols: 14;" data-each="$.blocks.0.fields">
+              <div class="tr-field" style="grid-column: span 4;" data-item="">
                 <span class="tr-field-icon">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plane-takeoff" aria-hidden="true" data-icon-from="icon">
                     <path d="M2 22h20">
@@ -106,51 +103,39 @@
               <em data-bind="sub">SGN · Sân bay Tân Sơn Nhất
               </em>
             </div>
-            <span class="tr-swap">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left-right" aria-hidden="true">
-                <path d="M8 3 4 7l4 4">
+          </div>
+          <div class="tr-field" style="grid-column: span 4;" data-item="">
+            <span class="tr-field-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plane-landing" aria-hidden="true" data-icon-from="icon">
+                <path d="M2 22h20">
               </path>
-              <path d="M4 7h16">
+              <path d="M3.77 10.77 2 9l2-4.5 1.1.55c.55.28.9.84.9 1.45s.35 1.17.9 1.45L8 8.5l3-6 1.05.53a2 2 0 0 1 1.09 1.52l.72 5.4a2 2 0 0 0 1.09 1.52l4.4 2.2c.42.22.78.55 1.01.96l.6 1.03c.49.88-.06 1.98-1.06 2.1l-1.18.15c-.47.06-.95-.02-1.37-.24L4.29 11.15a2 2 0 0 1-.52-.38Z">
             </path>
-            <path d="m16 21 4-4-4-4">
+          </svg>
+        </span>
+        <div>
+          <small data-bind="label">Đến
+          </small>
+          <b data-bind="value">Hà Nội
+          </b>
+          <em data-bind="sub">HAN · Sân bay Nội Bài
+          </em>
+        </div>
+      </div>
+      <div class="tr-field" style="grid-column: span 3;" data-item="">
+        <span class="tr-field-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true" data-icon-from="icon">
+            <path d="M8 2v3">
           </path>
-          <path d="M20 17H4">
+          <path d="M16 2v3">
         </path>
-      </svg>
-    </span>
-  </div>
-  <div class="tr-field" data-item="" style="grid-column: span 4;">
-    <span class="tr-field-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plane-landing" aria-hidden="true" data-icon-from="icon">
-        <path d="M2 22h20">
-      </path>
-      <path d="M3.77 10.77 2 9l2-4.5 1.1.55c.55.28.9.84.9 1.45s.35 1.17.9 1.45L8 8.5l3-6 1.05.53a2 2 0 0 1 1.09 1.52l.72 5.4a2 2 0 0 0 1.09 1.52l4.4 2.2c.42.22.78.55 1.01.96l.6 1.03c.49.88-.06 1.98-1.06 2.1l-1.18.15c-.47.06-.95-.02-1.37-.24L4.29 11.15a2 2 0 0 1-.52-.38Z">
+        <rect x="3" y="3" width="18" height="18" rx="2">
+      </rect>
+      <path d="M3 9h18">
     </path>
-  </svg>
-</span>
-<div>
-  <small data-bind="label">Đến
-  </small>
-  <b data-bind="value">Hà Nội
-  </b>
-  <em data-bind="sub">HAN · Sân bay Nội Bài
-  </em>
-</div>
-</div>
-<div class="tr-field" data-item="" style="grid-column: span 3;">
-  <span class="tr-field-icon">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true" data-icon-from="icon">
-      <path d="M8 2v3">
-    </path>
-    <path d="M16 2v3">
+    <path d="M8 13h.01">
   </path>
-  <rect x="3" y="3" width="18" height="18" rx="2">
-</rect>
-<path d="M3 9h18">
-</path>
-<path d="M8 13h.01">
-</path>
-<path d="M12 13h.01">
+  <path d="M12 13h.01">
 </path>
 <path d="M16 13h.01">
 </path>
@@ -171,41 +156,7 @@
   </em>
 </div>
 </div>
-<div class="tr-field" data-item="" style="grid-column: span 3;">
-  <span class="tr-field-icon">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true" data-icon-from="icon">
-      <path d="M8 2v3">
-    </path>
-    <path d="M16 2v3">
-  </path>
-  <rect x="3" y="3" width="18" height="18" rx="2">
-</rect>
-<path d="M3 9h18">
-</path>
-<path d="M8 13h.01">
-</path>
-<path d="M12 13h.01">
-</path>
-<path d="M16 13h.01">
-</path>
-<path d="M8 17h.01">
-</path>
-<path d="M12 17h.01">
-</path>
-<path d="M16 17h.01">
-</path>
-</svg>
-</span>
-<div>
-  <small data-bind="label">Ngày về
-  </small>
-  <b data-bind="value">Thêm ngày
-  </b>
-  <em data-bind="sub">Tiết kiệm 15%
-  </em>
-</div>
-</div>
-<div class="tr-field" data-item="" style="grid-column: span 3;">
+<div class="tr-field" style="grid-column: span 3;" data-item="">
   <span class="tr-field-icon">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true" data-icon-from="icon">
       <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
@@ -234,7 +185,7 @@
   <circle cx="11" cy="11" r="8">
 </circle>
 </svg>
-<span data-bind="$.blocks.0.cta">Tìm chuyến bay
+<span data-bind="$.blocks.0.cta">Xem chuyến bay mẫu
 </span>
 </a>
 </div>
@@ -276,10 +227,282 @@
 </section>
 </div>
 <div data-block="blocks.1" style="display: contents;">
-  <section class="st-logos">
-    <p data-bind="$.blocks.1.title">So sánh giá vé của 5 hãng bay nội địa
+  <section class="tr-section">
+    <header class="tr-head">
+      <h2 data-bind="$.blocks.1.title">Đường bay được yêu thích
+      </h2>
+      <span class="tr-more">
+        <span data-bind="$.blocks.1.link">Xem tất cả
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+          <path d="m9 18 6-6-6-6">
+        </path>
+      </svg>
+    </span>
+  </header>
+  <div class="tr-route-grid">
+    <a class="tr-route" href="fl-results.html">
+      <div class="tr-route-art has-photo">
+        <img class="pic-img " data-photo="ha-noi/huc-bridge-01.webp" alt="Hà Nội" loading="eager" fetchpriority="high" decoding="async" src="assets/photos/ha-noi/huc-bridge-01.webp" data-bind="$.blocks.1.items.0.image">
+        <i data-bind="$.blocks.1.items.0.tag">Bán chạy
+        </i>
+        <b data-bind="$.blocks.1.items.0.toCode">HAN
+        </b>
+      </div>
+      <div class="tr-route-body">
+        <h3>
+          <span data-bind="$.blocks.1.items.0.from">TP. Hồ Chí Minh
+          </span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+            <path d="m9 18 6-6-6-6">
+          </path>
+        </svg>
+        <span data-bind="$.blocks.1.items.0.to">Hà Nội
+        </span>
+      </h3>
+      <small>
+        <span data-bind="$.blocks.1.items.0.fromCode">SGN
+        </span> -
+        <span data-bind="$.blocks.1.items.2.fromCode">HAN
+        </span> ·
+        <span data-bind="$.blocks.1.items.0.dates">T7, 05/12
+        </span>
+      </small>
+      <p>Từ
+        <strong data-bind="$.blocks.1.items.0.price">1.290.000₫
+        </strong>
+      </p>
+    </div>
+  </a>
+  <a class="tr-route" href="fl-results.html">
+    <div class="tr-route-art has-photo">
+      <img class="pic-img " data-photo="da-nang/golden-bridge-02.webp" alt="Đà Nẵng" loading="lazy" decoding="async" src="assets/photos/da-nang/golden-bridge-02.webp" data-bind="$.blocks.1.items.1.image">
+      <b data-bind="$.blocks.1.items.1.toCode">DAD
+      </b>
+    </div>
+    <div class="tr-route-body">
+      <h3>
+        <span data-bind="$.blocks.1.items.1.from">TP. Hồ Chí Minh
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+          <path d="m9 18 6-6-6-6">
+        </path>
+      </svg>
+      <span data-bind="$.blocks.1.items.1.to">Đà Nẵng
+      </span>
+    </h3>
+    <small>
+      <span data-bind="$.blocks.1.items.1.fromCode">SGN
+      </span> -
+      <span data-bind="$.blocks.1.items.6.toCode">DAD
+      </span> ·
+      <span data-bind="$.blocks.1.items.1.dates">T6, 11/12
+      </span>
+    </small>
+    <p>Từ
+      <strong data-bind="$.blocks.1.items.1.price">790.000₫
+      </strong>
     </p>
-    <ul data-each="$.blocks.1.items">
+  </div>
+</a>
+<a class="tr-route" href="fl-results.html">
+  <div class="tr-route-art has-photo">
+    <img class="pic-img " data-photo="phu-quoc/beach-03.webp" alt="Phú Quốc" loading="lazy" decoding="async" src="assets/photos/phu-quoc/beach-03.webp" data-bind="$.blocks.1.items.2.image">
+    <i data-bind="$.blocks.1.items.2.tag">Giảm 20%
+    </i>
+    <b data-bind="$.blocks.1.items.2.toCode">PQC
+    </b>
+  </div>
+  <div class="tr-route-body">
+    <h3>
+      <span data-bind="$.blocks.1.items.2.from">Hà Nội
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+        <path d="m9 18 6-6-6-6">
+      </path>
+    </svg>
+    <span data-bind="$.blocks.1.items.2.to">Phú Quốc
+    </span>
+  </h3>
+  <small>
+    <span data-bind="$.blocks.1.items.4.fromCode">HAN
+    </span> -
+    <span data-bind="$.blocks.1.items.7.toCode">PQC
+    </span> ·
+    <span data-bind="$.blocks.1.items.2.dates">T2, 14/12
+    </span>
+  </small>
+  <p>Từ
+    <strong data-bind="$.blocks.1.items.2.price">1.590.000₫
+    </strong>
+  </p>
+</div>
+</a>
+<a class="tr-route" href="fl-results.html">
+  <div class="tr-route-art has-photo">
+    <img class="pic-img " data-photo="da-lat/mist-01.webp" alt="Đà Lạt" loading="lazy" decoding="async" src="assets/photos/da-lat/mist-01.webp" data-bind="$.blocks.1.items.3.image">
+    <b data-bind="$.blocks.1.items.3.toCode">DLI
+    </b>
+  </div>
+  <div class="tr-route-body">
+    <h3>
+      <span data-bind="$.blocks.1.items.3.from">TP. Hồ Chí Minh
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+        <path d="m9 18 6-6-6-6">
+      </path>
+    </svg>
+    <span data-bind="$.blocks.1.items.3.to">Đà Lạt
+    </span>
+  </h3>
+  <small>
+    <span data-bind="$.blocks.1.items.3.fromCode">SGN
+    </span> -
+    <span data-bind="$.blocks.1.items.3.toCode">DLI
+    </span> ·
+    <span data-bind="$.blocks.1.items.3.dates">T5, 17/12
+    </span>
+  </small>
+  <p>Từ
+    <strong data-bind="$.blocks.1.items.3.price">590.000₫
+    </strong>
+  </p>
+</div>
+</a>
+<a class="tr-route" href="fl-results.html">
+  <div class="tr-route-art has-photo">
+    <img class="pic-img " data-photo="ho-chi-minh/skyline-01.webp" alt="TP. Hồ Chí Minh" loading="lazy" decoding="async" src="assets/photos/ho-chi-minh/skyline-01.webp" data-bind="$.blocks.1.items.4.image">
+    <b data-bind="$.blocks.1.items.4.toCode">SGN
+    </b>
+  </div>
+  <div class="tr-route-body">
+    <h3>
+      <span data-bind="$.blocks.1.items.4.from">Hà Nội
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+        <path d="m9 18 6-6-6-6">
+      </path>
+    </svg>
+    <span data-bind="$.blocks.1.items.4.to">TP. Hồ Chí Minh
+    </span>
+  </h3>
+  <small>
+    <span data-bind="$.blocks.1.items.6.fromCode">HAN
+    </span> -
+    <span data-bind="$.blocks.1.items.5.fromCode">SGN
+    </span> ·
+    <span data-bind="$.blocks.1.items.4.dates">CN, 13/12
+    </span>
+  </small>
+  <p>Từ
+    <strong data-bind="$.blocks.1.items.4.price">1.190.000₫
+    </strong>
+  </p>
+</div>
+</a>
+<a class="tr-route" href="fl-results.html">
+  <div class="tr-route-art has-photo">
+    <img class="pic-img " data-photo="nha-trang/city-01.webp" alt="Nha Trang" loading="lazy" decoding="async" src="assets/photos/nha-trang/city-01.webp" data-bind="$.blocks.1.items.5.image">
+    <i data-bind="$.blocks.1.items.5.tag">Giá tốt
+    </i>
+    <b data-bind="$.blocks.1.items.5.toCode">CXR
+    </b>
+  </div>
+  <div class="tr-route-body">
+    <h3>
+      <span data-bind="$.blocks.1.items.5.from">TP. Hồ Chí Minh
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+        <path d="m9 18 6-6-6-6">
+      </path>
+    </svg>
+    <span data-bind="$.blocks.1.items.5.to">Nha Trang
+    </span>
+  </h3>
+  <small>
+    <span data-bind="$.blocks.1.items.7.fromCode">SGN
+    </span> -
+    <span data-bind="$.blocks.1.items.5.toCode">CXR
+    </span> ·
+    <span data-bind="$.blocks.1.items.5.dates">T4, 16/12
+    </span>
+  </small>
+  <p>Từ
+    <strong data-bind="$.blocks.1.items.5.price">690.000₫
+    </strong>
+  </p>
+</div>
+</a>
+<a class="tr-route" href="fl-results.html">
+  <div class="tr-route-art has-photo">
+    <img class="pic-img " data-photo="da-nang/dragon-bridge-03.webp" alt="Đà Nẵng" loading="lazy" decoding="async" src="assets/photos/da-nang/dragon-bridge-03.webp" data-bind="$.blocks.1.items.6.image">
+    <b data-bind="$.blocks.1.items.1.toCode">DAD
+    </b>
+  </div>
+  <div class="tr-route-body">
+    <h3>
+      <span data-bind="$.blocks.1.items.6.from">Hà Nội
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+        <path d="m9 18 6-6-6-6">
+      </path>
+    </svg>
+    <span data-bind="$.blocks.1.items.6.to">Đà Nẵng
+    </span>
+  </h3>
+  <small>
+    <span data-bind="$.blocks.1.items.0.toCode">HAN
+    </span> -
+    <span data-bind="$.blocks.1.items.1.toCode">DAD
+    </span> ·
+    <span data-bind="$.blocks.1.items.6.dates">T7, 19/12
+    </span>
+  </small>
+  <p>Từ
+    <strong data-bind="$.blocks.1.items.6.price">650.000₫
+    </strong>
+  </p>
+</div>
+</a>
+<a class="tr-route" href="fl-results.html">
+  <div class="tr-route-art has-photo">
+    <img class="pic-img " data-photo="phu-quoc/sunset-01.webp" alt="Phú Quốc" loading="lazy" decoding="async" src="assets/photos/phu-quoc/sunset-01.webp" data-bind="$.blocks.1.items.7.image">
+    <b data-bind="$.blocks.1.items.2.toCode">PQC
+    </b>
+  </div>
+  <div class="tr-route-body">
+    <h3>
+      <span data-bind="$.blocks.1.items.7.from">TP. Hồ Chí Minh
+      </span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
+        <path d="m9 18 6-6-6-6">
+      </path>
+    </svg>
+    <span data-bind="$.blocks.1.items.7.to">Phú Quốc
+    </span>
+  </h3>
+  <small>
+    <span data-bind="$.blocks.1.items.0.fromCode">SGN
+    </span> -
+    <span data-bind="$.blocks.1.items.2.toCode">PQC
+    </span> ·
+    <span data-bind="$.blocks.1.items.7.dates">T6, 18/12
+    </span>
+  </small>
+  <p>Từ
+    <strong data-bind="$.blocks.1.items.7.price">890.000₫
+    </strong>
+  </p>
+</div>
+</a>
+</div>
+</section>
+</div>
+<div data-block="blocks.2" style="display: contents;">
+  <section class="st-logos">
+    <p data-bind="$.blocks.2.title">So sánh giá vé của 5 hãng bay nội địa
+    </p>
+    <ul data-each="$.blocks.2.items">
       <li data-style="0" data-bind="." data-item="">Sao Việt Air
       </li>
       <li data-style="1" data-bind="." data-item="">Nam Phong Air
@@ -292,278 +515,6 @@
       </li>
     </ul>
   </section>
-</div>
-<div data-block="blocks.2" style="display: contents;">
-  <section class="tr-section">
-    <header class="tr-head">
-      <h2 data-bind="$.blocks.2.title">Đường bay được yêu thích
-      </h2>
-      <span class="tr-more">
-        <span data-bind="$.blocks.2.link">Xem tất cả
-        </span>
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-          <path d="m9 18 6-6-6-6">
-        </path>
-      </svg>
-    </span>
-  </header>
-  <div class="tr-route-grid">
-    <a class="tr-route" href="fl-results.html">
-      <div class="tr-route-art has-photo">
-        <img class="pic-img " data-photo="ha-noi/huc-bridge-01.webp" alt="Hà Nội" loading="lazy" decoding="async" src="assets/photos/ha-noi/huc-bridge-01.webp" data-bind="$.blocks.2.items.0.image">
-        <i data-bind="$.blocks.2.items.0.tag">Bán chạy
-        </i>
-        <b data-bind="$.blocks.2.items.0.toCode">HAN
-        </b>
-      </div>
-      <div class="tr-route-body">
-        <h3>
-          <span data-bind="$.blocks.2.items.0.from">TP. Hồ Chí Minh
-          </span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-            <path d="m9 18 6-6-6-6">
-          </path>
-        </svg>
-        <span data-bind="$.blocks.2.items.0.to">Hà Nội
-        </span>
-      </h3>
-      <small>
-        <span data-bind="$.blocks.2.items.0.fromCode">SGN
-        </span> -
-        <span data-bind="$.blocks.2.items.2.fromCode">HAN
-        </span> ·
-        <span data-bind="$.blocks.2.items.0.dates">T7, 05/12
-        </span>
-      </small>
-      <p>Từ
-        <strong data-bind="$.blocks.2.items.0.price">1.290.000₫
-        </strong>
-      </p>
-    </div>
-  </a>
-  <a class="tr-route" href="fl-results.html">
-    <div class="tr-route-art has-photo">
-      <img class="pic-img " data-photo="da-nang/golden-bridge-02.webp" alt="Đà Nẵng" loading="lazy" decoding="async" src="assets/photos/da-nang/golden-bridge-02.webp" data-bind="$.blocks.2.items.1.image">
-      <b data-bind="$.blocks.2.items.1.toCode">DAD
-      </b>
-    </div>
-    <div class="tr-route-body">
-      <h3>
-        <span data-bind="$.blocks.2.items.1.from">TP. Hồ Chí Minh
-        </span>
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-          <path d="m9 18 6-6-6-6">
-        </path>
-      </svg>
-      <span data-bind="$.blocks.2.items.1.to">Đà Nẵng
-      </span>
-    </h3>
-    <small>
-      <span data-bind="$.blocks.2.items.1.fromCode">SGN
-      </span> -
-      <span data-bind="$.blocks.2.items.6.toCode">DAD
-      </span> ·
-      <span data-bind="$.blocks.2.items.1.dates">T6, 11/12
-      </span>
-    </small>
-    <p>Từ
-      <strong data-bind="$.blocks.2.items.1.price">790.000₫
-      </strong>
-    </p>
-  </div>
-</a>
-<a class="tr-route" href="fl-results.html">
-  <div class="tr-route-art has-photo">
-    <img class="pic-img " data-photo="phu-quoc/beach-03.webp" alt="Phú Quốc" loading="lazy" decoding="async" src="assets/photos/phu-quoc/beach-03.webp" data-bind="$.blocks.2.items.2.image">
-    <i data-bind="$.blocks.2.items.2.tag">Giảm 20%
-    </i>
-    <b data-bind="$.blocks.2.items.2.toCode">PQC
-    </b>
-  </div>
-  <div class="tr-route-body">
-    <h3>
-      <span data-bind="$.blocks.2.items.2.from">Hà Nội
-      </span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-        <path d="m9 18 6-6-6-6">
-      </path>
-    </svg>
-    <span data-bind="$.blocks.2.items.2.to">Phú Quốc
-    </span>
-  </h3>
-  <small>
-    <span data-bind="$.blocks.2.items.4.fromCode">HAN
-    </span> -
-    <span data-bind="$.blocks.2.items.7.toCode">PQC
-    </span> ·
-    <span data-bind="$.blocks.2.items.2.dates">T2, 14/12
-    </span>
-  </small>
-  <p>Từ
-    <strong data-bind="$.blocks.2.items.2.price">1.590.000₫
-    </strong>
-  </p>
-</div>
-</a>
-<a class="tr-route" href="fl-results.html">
-  <div class="tr-route-art has-photo">
-    <img class="pic-img " data-photo="da-lat/mist-01.webp" alt="Đà Lạt" loading="lazy" decoding="async" src="assets/photos/da-lat/mist-01.webp" data-bind="$.blocks.2.items.3.image">
-    <b data-bind="$.blocks.2.items.3.toCode">DLI
-    </b>
-  </div>
-  <div class="tr-route-body">
-    <h3>
-      <span data-bind="$.blocks.2.items.3.from">TP. Hồ Chí Minh
-      </span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-        <path d="m9 18 6-6-6-6">
-      </path>
-    </svg>
-    <span data-bind="$.blocks.2.items.3.to">Đà Lạt
-    </span>
-  </h3>
-  <small>
-    <span data-bind="$.blocks.2.items.3.fromCode">SGN
-    </span> -
-    <span data-bind="$.blocks.2.items.3.toCode">DLI
-    </span> ·
-    <span data-bind="$.blocks.2.items.3.dates">T5, 17/12
-    </span>
-  </small>
-  <p>Từ
-    <strong data-bind="$.blocks.2.items.3.price">590.000₫
-    </strong>
-  </p>
-</div>
-</a>
-<a class="tr-route" href="fl-results.html">
-  <div class="tr-route-art has-photo">
-    <img class="pic-img " data-photo="ho-chi-minh/skyline-01.webp" alt="TP. Hồ Chí Minh" loading="lazy" decoding="async" src="assets/photos/ho-chi-minh/skyline-01.webp" data-bind="$.blocks.2.items.4.image">
-    <b data-bind="$.blocks.2.items.4.toCode">SGN
-    </b>
-  </div>
-  <div class="tr-route-body">
-    <h3>
-      <span data-bind="$.blocks.2.items.4.from">Hà Nội
-      </span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-        <path d="m9 18 6-6-6-6">
-      </path>
-    </svg>
-    <span data-bind="$.blocks.2.items.4.to">TP. Hồ Chí Minh
-    </span>
-  </h3>
-  <small>
-    <span data-bind="$.blocks.2.items.6.fromCode">HAN
-    </span> -
-    <span data-bind="$.blocks.2.items.5.fromCode">SGN
-    </span> ·
-    <span data-bind="$.blocks.2.items.4.dates">CN, 13/12
-    </span>
-  </small>
-  <p>Từ
-    <strong data-bind="$.blocks.2.items.4.price">1.190.000₫
-    </strong>
-  </p>
-</div>
-</a>
-<a class="tr-route" href="fl-results.html">
-  <div class="tr-route-art has-photo">
-    <img class="pic-img " data-photo="nha-trang/city-01.webp" alt="Nha Trang" loading="lazy" decoding="async" src="assets/photos/nha-trang/city-01.webp" data-bind="$.blocks.2.items.5.image">
-    <i data-bind="$.blocks.2.items.5.tag">Giá tốt
-    </i>
-    <b data-bind="$.blocks.2.items.5.toCode">CXR
-    </b>
-  </div>
-  <div class="tr-route-body">
-    <h3>
-      <span data-bind="$.blocks.2.items.5.from">TP. Hồ Chí Minh
-      </span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-        <path d="m9 18 6-6-6-6">
-      </path>
-    </svg>
-    <span data-bind="$.blocks.2.items.5.to">Nha Trang
-    </span>
-  </h3>
-  <small>
-    <span data-bind="$.blocks.2.items.7.fromCode">SGN
-    </span> -
-    <span data-bind="$.blocks.2.items.5.toCode">CXR
-    </span> ·
-    <span data-bind="$.blocks.2.items.5.dates">T4, 16/12
-    </span>
-  </small>
-  <p>Từ
-    <strong data-bind="$.blocks.2.items.5.price">690.000₫
-    </strong>
-  </p>
-</div>
-</a>
-<a class="tr-route" href="fl-results.html">
-  <div class="tr-route-art has-photo">
-    <img class="pic-img " data-photo="da-nang/dragon-bridge-03.webp" alt="Đà Nẵng" loading="lazy" decoding="async" src="assets/photos/da-nang/dragon-bridge-03.webp" data-bind="$.blocks.2.items.6.image">
-    <b data-bind="$.blocks.2.items.1.toCode">DAD
-    </b>
-  </div>
-  <div class="tr-route-body">
-    <h3>
-      <span data-bind="$.blocks.2.items.6.from">Hà Nội
-      </span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-        <path d="m9 18 6-6-6-6">
-      </path>
-    </svg>
-    <span data-bind="$.blocks.2.items.6.to">Đà Nẵng
-    </span>
-  </h3>
-  <small>
-    <span data-bind="$.blocks.2.items.0.toCode">HAN
-    </span> -
-    <span data-bind="$.blocks.2.items.1.toCode">DAD
-    </span> ·
-    <span data-bind="$.blocks.2.items.6.dates">T7, 19/12
-    </span>
-  </small>
-  <p>Từ
-    <strong data-bind="$.blocks.2.items.6.price">650.000₫
-    </strong>
-  </p>
-</div>
-</a>
-<a class="tr-route" href="fl-results.html">
-  <div class="tr-route-art has-photo">
-    <img class="pic-img " data-photo="phu-quoc/sunset-01.webp" alt="Phú Quốc" loading="lazy" decoding="async" src="assets/photos/phu-quoc/sunset-01.webp" data-bind="$.blocks.2.items.7.image">
-    <b data-bind="$.blocks.2.items.2.toCode">PQC
-    </b>
-  </div>
-  <div class="tr-route-body">
-    <h3>
-      <span data-bind="$.blocks.2.items.7.from">TP. Hồ Chí Minh
-      </span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true">
-        <path d="m9 18 6-6-6-6">
-      </path>
-    </svg>
-    <span data-bind="$.blocks.2.items.7.to">Phú Quốc
-    </span>
-  </h3>
-  <small>
-    <span data-bind="$.blocks.2.items.0.fromCode">SGN
-    </span> -
-    <span data-bind="$.blocks.2.items.2.toCode">PQC
-    </span> ·
-    <span data-bind="$.blocks.2.items.7.dates">T6, 18/12
-    </span>
-  </small>
-  <p>Từ
-    <strong data-bind="$.blocks.2.items.7.price">890.000₫
-    </strong>
-  </p>
-</div>
-</a>
-</div>
-</section>
 </div>
 <div data-block="blocks.3" style="display: contents;">
   <section class="mk-card mk-vouchers">
@@ -641,10 +592,10 @@
     </svg>
   </a>
 </header>
-<div class="st-cards" data-variant="card" data-each="$.blocks.4.items" style="--st-cols: 3;">
+<div class="st-cards" data-variant="index" style="--st-cols: 3;" data-each="$.blocks.4.items">
   <a class="st-card" href="fl-seats.html" data-item="">
     <span class="st-card-media">
-      <img class="pic-img " data-photo="airplane-window/window-04.webp" alt="Chọn ghế trước" loading="lazy" decoding="async" src="assets/photos/airplane-window/window-04.webp" data-bind="image">
+      <img class="pic-img " data-photo="airplane-window/window-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/airplane-window/window-04.webp" data-bind="image">
     </span>
     <span class="st-card-body">
       <small data-bind="meta">Từ 60.000₫ / ghế
@@ -657,7 +608,7 @@
   </a>
   <a class="st-card" href="fl-passengers.html" data-item="">
     <span class="st-card-media">
-      <img class="pic-img " data-photo="luggage/luggage-02.webp" alt="Thêm hành lý ký gửi" loading="lazy" decoding="async" src="assets/photos/luggage/luggage-02.webp" data-bind="image">
+      <img class="pic-img " data-photo="luggage/luggage-02.webp" alt="" loading="lazy" decoding="async" src="assets/photos/luggage/luggage-02.webp" data-bind="image">
     </span>
     <span class="st-card-body">
       <small data-bind="meta">20 kg từ 180.000₫
@@ -670,7 +621,7 @@
   </a>
   <a class="st-card" href="fl-trips.html" data-item="">
     <span class="st-card-media">
-      <img class="pic-img " data-photo="airport/terminal-04.webp" alt="Làm thủ tục trực tuyến" loading="lazy" decoding="async" src="assets/photos/airport/terminal-04.webp" data-bind="image">
+      <img class="pic-img " data-photo="airport/terminal-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/airport/terminal-04.webp" data-bind="image">
     </span>
     <span class="st-card-body">
       <small data-bind="meta">Mở trước giờ bay 24 giờ
@@ -730,114 +681,57 @@
         </p>
       </div>
     </header>
-    <div class="st-quotes" data-each="$.blocks.6.items">
+    <div class="st-quotes" data-layout="editorial" data-each="$.blocks.6.items">
       <figure class="st-quote" data-item="">
-        <span class="st-stars" aria-label="5 / 5">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-          </path>
-        </svg>
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-          <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-        </path>
-      </svg>
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-        <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-      </path>
-    </svg>
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-    </path>
-  </svg>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-  </path>
-</svg>
-</span>
-<blockquote data-bind="quote">Đặt vé SGN – HAN cho hai người lúc 11 giờ đêm, năm phút sau vé đã vào email. Giá đúng như trang kết quả.
-</blockquote>
-<figcaption>
-  <img class="pic-img st-face" data-photo="face/woman-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-08.webp" data-bind="image">
-  <span>
-    <b data-bind="name">Lan Anh
-    </b>
-    <small data-bind="role">Đi công tác · SGN – HAN
-    </small>
-  </span>
-</figcaption>
-</figure>
-<figure class="st-quote" data-item="">
-  <span class="st-stars" aria-label="5 / 5">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-    </path>
-  </svg>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-  </path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-</span>
-<blockquote data-bind="quote">Chuyến về Đà Nẵng bị đổi giờ, Cánh Én nhắn tin báo trước và cho đổi sang chuyến sớm hơn không mất phí.
-</blockquote>
-<figcaption>
-  <img class="pic-img st-face" data-photo="face/man-08.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/man-08.webp" data-bind="image">
-  <span>
-    <b data-bind="name">Minh Khôi
-    </b>
-    <small data-bind="role">Về quê · SGN – DAD
-    </small>
-  </span>
-</figcaption>
-</figure>
-<figure class="st-quote" data-item="">
-  <span class="st-stars" aria-label="4 / 5">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-      <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-    </path>
-  </svg>
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-  </path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="true">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true" data-on="false">
-  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
-</path>
-</svg>
-</span>
-<blockquote data-bind="quote">Chọn được ghế cửa sổ cho cả nhà từ lúc đặt vé, bé nhà mình ngắm mây suốt chuyến.
-</blockquote>
-<figcaption>
-  <img class="pic-img st-face" data-photo="face/woman-06.webp" alt="" loading="lazy" decoding="async" src="assets/photos/face/woman-06.webp" data-bind="image">
-  <span>
-    <b data-bind="name">Thanh Hà
-    </b>
-    <small data-bind="role">Gia đình · HAN – PQC
-    </small>
-  </span>
-</figcaption>
-</figure>
-</div>
-</section>
+        <blockquote data-bind="quote">Đặt vé SGN – HAN cho hai người lúc 11 giờ đêm, năm phút sau vé đã vào email. Giá đúng như trang kết quả.
+        </blockquote>
+        <figcaption>
+          <span>
+            <b data-bind="name">Lan Anh
+            </b>
+            <small data-bind="role">Đi công tác · SGN – HAN
+            </small>
+          </span>
+          <small class="st-quote-score">
+            <b data-bind="rating">5
+            </b> / 5
+          </small>
+        </figcaption>
+      </figure>
+      <figure class="st-quote" data-item="">
+        <blockquote data-bind="quote">Chuyến về Đà Nẵng bị đổi giờ, Cánh Én nhắn tin báo trước và cho đổi sang chuyến sớm hơn không mất phí.
+        </blockquote>
+        <figcaption>
+          <span>
+            <b data-bind="name">Minh Khôi
+            </b>
+            <small data-bind="role">Về quê · SGN – DAD
+            </small>
+          </span>
+          <small class="st-quote-score">
+            <b data-bind="rating">5
+            </b> / 5
+          </small>
+        </figcaption>
+      </figure>
+      <figure class="st-quote" data-item="">
+        <blockquote data-bind="quote">Chọn được ghế cửa sổ cho cả nhà từ lúc đặt vé, bé nhà mình ngắm mây suốt chuyến.
+        </blockquote>
+        <figcaption>
+          <span>
+            <b data-bind="name">Thanh Hà
+            </b>
+            <small data-bind="role">Gia đình · HAN – PQC
+            </small>
+          </span>
+          <small class="st-quote-score">
+            <b data-bind="rating">4
+            </b> / 5
+          </small>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
 </div>
 <div data-block="blocks.7" style="display: contents;">
   <section class="st-faq">
@@ -898,23 +792,6 @@
 </details>
 </div>
 </section>
-</div>
-<div data-block="blocks.8" style="display: contents;">
-  <section class="st-cta" data-photo="yes">
-    <img class="pic-img st-cta-bg" data-photo="airplane-window/wing-04.webp" alt="" loading="lazy" decoding="async" src="assets/photos/airplane-window/wing-04.webp" data-bind="$.blocks.8.image">
-    <div>
-      <p class="st-eyebrow" data-bind="$.blocks.8.eyebrow">Săn vé Tết 2027
-      </p>
-      <h2 data-bind="$.blocks.8.title">Nhận báo giá khi vé SGN – HAN xuống dưới 1.000.000₫
-      </h2>
-      <p data-bind="$.blocks.8.text">Bật thông báo giá cho đường bay bạn quan tâm, Cánh Én nhắn khi có giá tốt hơn.
-      </p>
-      <div class="st-actions">
-        <a class="st-btn" data-primary="true" href="fl-results.html" data-bind="$.blocks.8.actions.0.label">Xem ngày bay rẻ
-        </a>
-      </div>
-    </div>
-  </section>
 </div>
 </div>
 </div>
@@ -1222,9 +1099,10 @@
 <template data-icon="Printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></template>
 <template data-icon="Scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></template>
 <template data-icon="Barcode"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></template></div>
-<script type="application/json" id="kit-data">{"app":"Cánh Én","blocks":[{"block":"fl-search","eyebrow":"Mở bán vé Tết 2027 · giảm đến 30%","title":"Bay đâu cũng nhẹ, giá minh bạch từng đồng","description":"So sánh hàng trăm chuyến bay nội địa, chọn ghế và xuất vé trong vài phút.","tabs":{"items":["Một chiều","Khứ hồi","Nhiều chặng"],"active":0},"fields":[{"label":"Từ","value":"Hồ Chí Minh","sub":"SGN · Sân bay Tân Sơn Nhất","icon":"PlaneTakeoff","span":4},{"label":"Đến","value":"Hà Nội","sub":"HAN · Sân bay Nội Bài","icon":"PlaneLanding","span":4},{"label":"Ngày đi","value":"05/12/2026","sub":"Thứ Bảy","icon":"CalendarDays","span":3},{"label":"Ngày về","value":"Thêm ngày","sub":"Tiết kiệm 15%","icon":"CalendarDays","span":3},{"label":"Hành khách","value":"2 người lớn","sub":"Phổ thông","icon":"Users","span":3}],"swap":true,"cta":"Tìm chuyến bay","href":"fl-results","chips":["Bay thẳng","Hành lý 20kg","Hoàn vé linh hoạt","Đã gồm thuế phí"],"image":"travel-hero/hero-02.webp"},{"block":"logo-strip","title":"So sánh giá vé của 5 hãng bay nội địa","items":["Sao Việt Air","Nam Phong Air","Hải Âu Air","Hoa Sen Airlines","Trường Sơn Air"]},{"block":"fl-routes","title":"Đường bay được yêu thích","link":"Xem tất cả","items":[{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Hà Nội","toCode":"HAN","price":"1.290.000₫","dates":"T7, 05/12","tag":"Bán chạy","image":"ha-noi/huc-bridge-01.webp","tone":"warning","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Đà Nẵng","toCode":"DAD","price":"790.000₫","dates":"T6, 11/12","image":"da-nang/golden-bridge-02.webp","tone":"chart","href":"fl-results"},{"from":"Hà Nội","fromCode":"HAN","to":"Phú Quốc","toCode":"PQC","price":"1.590.000₫","dates":"T2, 14/12","tag":"Giảm 20%","image":"phu-quoc/beach-03.webp","tone":"success","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Đà Lạt","toCode":"DLI","price":"590.000₫","dates":"T5, 17/12","image":"da-lat/mist-01.webp","tone":"success","href":"fl-results"},{"from":"Hà Nội","fromCode":"HAN","to":"TP. Hồ Chí Minh","toCode":"SGN","price":"1.190.000₫","dates":"CN, 13/12","image":"ho-chi-minh/skyline-01.webp","tone":"accent","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Nha Trang","toCode":"CXR","price":"690.000₫","dates":"T4, 16/12","tag":"Giá tốt","image":"nha-trang/city-01.webp","tone":"accent","href":"fl-results"},{"from":"Hà Nội","fromCode":"HAN","to":"Đà Nẵng","toCode":"DAD","price":"650.000₫","dates":"T7, 19/12","image":"da-nang/dragon-bridge-03.webp","tone":"warning","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Phú Quốc","toCode":"PQC","price":"890.000₫","dates":"T6, 18/12","image":"phu-quoc/sunset-01.webp","tone":"chart","href":"fl-results"}]},{"block":"vouchers","title":"Mã giảm giá cho chuyến tới","items":[{"value":"Giảm 100.000₫","condition":"Đơn từ 2.000.000₫, mọi chuyến nội địa","expires":"HSD 31/12/2026","action":"Sao chép","tag":"CANHEN100"},{"value":"Giảm 8%","condition":"Chuyến khởi hành trước 07:00","expires":"HSD 15/01/2027","action":"Sao chép","tag":"BAYSOM"},{"value":"Giảm 150.000₫","condition":"Đặt từ 2 khách, khứ hồi","expires":"HSD 28/02/2027","action":"Sao chép","tag":"BANDOI"}]},{"block":"photo-cards","eyebrow":"Trước ngày bay","title":"Chuẩn bị chuyến đi ngay khi đặt vé","link":{"label":"Quản lý chuyến bay","href":"fl-trips"},"columns":3,"variant":"card","items":[{"image":"airplane-window/window-04.webp","title":"Chọn ghế trước","text":"Ghế cửa sổ, lối đi hoặc hàng đầu có chỗ để chân rộng hơn.","meta":"Từ 60.000₫ / ghế","href":"fl-seats"},{"image":"luggage/luggage-02.webp","title":"Thêm hành lý ký gửi","text":"Mua trước khi bay rẻ hơn mua tại quầy sân bay khoảng 40%.","meta":"20 kg từ 180.000₫","href":"fl-passengers"},{"image":"airport/terminal-04.webp","title":"Làm thủ tục trực tuyến","text":"Nhận thẻ lên máy bay trên điện thoại, chỉ ra quầy khi gửi hành lý.","meta":"Mở trước giờ bay 24 giờ","href":"fl-trips"}]},{"block":"split","image":"airplane-sky/plane-1-03.webp","images":["boarding/boarding-02.webp"],"eyebrow":"Đặt vé với Cánh Én","title":"Giá bạn thấy là giá bạn trả","text":"Thuế, phí sân bay và hành lý xách tay đã nằm trong giá ở trang kết quả. Bạn chỉ trả thêm khi tự chọn ghế hoặc hành lý ký gửi.","bullets":["Vé điện tử gửi qua email ngay sau khi thanh toán","Đổi giờ bay hoặc hoàn vé trong mục Chuyến của tôi","Nhắc giờ làm thủ tục trước 24 giờ","Tổng đài 1900 6886 trả lời cả khi chuyến bay bị hoãn"],"actions":[{"label":"Tìm chuyến bay","href":"fl-results","primary":true}],"stat":{"value":"5 phút","label":"thời gian xuất vé trung bình"}},{"block":"testimonials","title":"Hành khách nói gì","description":"Đánh giá sau chuyến bay, tháng 11/2026.","items":[{"quote":"Đặt vé SGN – HAN cho hai người lúc 11 giờ đêm, năm phút sau vé đã vào email. Giá đúng như trang kết quả.","name":"Lan Anh","role":"Đi công tác · SGN – HAN","image":"face/woman-08.webp","rating":5},{"quote":"Chuyến về Đà Nẵng bị đổi giờ, Cánh Én nhắn tin báo trước và cho đổi sang chuyến sớm hơn không mất phí.","name":"Minh Khôi","role":"Về quê · SGN – DAD","image":"face/man-08.webp","rating":5},{"quote":"Chọn được ghế cửa sổ cho cả nhà từ lúc đặt vé, bé nhà mình ngắm mây suốt chuyến.","name":"Thanh Hà","role":"Gia đình · HAN – PQC","image":"face/woman-06.webp","rating":4}]},{"block":"faq","title":"Câu hỏi thường gặp","description":"Cần hỗ trợ ngay? Gọi 1900 6886, mở cả ngày.","open":0,"items":[{"q":"Giá vé đã gồm thuế và phí chưa?","a":"Đã gồm thuế, phí sân bay và 7 kg hành lý xách tay. Ghế chọn trước và hành lý ký gửi được cộng riêng, hiện rõ trước khi thanh toán."},{"q":"Bao lâu thì tôi nhận được vé?","a":"Vé điện tử thường được xuất trong 5 phút sau khi thanh toán và gửi đến email cùng mục Chuyến của tôi."},{"q":"Tôi muốn đổi giờ bay thì làm thế nào?","a":"Vào Chuyến của tôi, chọn chuyến cần đổi và giờ bay mới. Phí đổi tùy hạng vé, hiện trước khi bạn xác nhận."},{"q":"Trẻ em đi máy bay cần giấy tờ gì?","a":"Trẻ dưới 14 tuổi mang giấy khai sinh bản chính hoặc bản sao có chứng thực. Trẻ dưới 2 tuổi ngồi cùng ghế người lớn."}]},{"block":"cta-band","image":"airplane-window/wing-04.webp","eyebrow":"Săn vé Tết 2027","title":"Nhận báo giá khi vé SGN – HAN xuống dưới 1.000.000₫","text":"Bật thông báo giá cho đường bay bạn quan tâm, Cánh Én nhắn khi có giá tốt hơn.","actions":[{"label":"Xem ngày bay rẻ","href":"fl-results","primary":true}]}]}</script>
-<div class="kit-toolbar" data-kit="toolbar"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div>
+<script type="application/json" id="kit-data">{"app":"Cánh Én","blocks":[{"block":"fl-search","layout":"departure","eyebrow":"Chuyến bay nội địa · Một chiều","title":"Từ Sài Gòn ra Hà Nội","description":"Thứ Bảy, 05/12 · Sân bay Tân Sơn Nhất đến Nội Bài.","fields":[{"label":"Từ","value":"Hồ Chí Minh","sub":"SGN · Sân bay Tân Sơn Nhất","icon":"PlaneTakeoff","span":4},{"label":"Đến","value":"Hà Nội","sub":"HAN · Sân bay Nội Bài","icon":"PlaneLanding","span":4},{"label":"Ngày đi","value":"05/12/2026","sub":"Thứ Bảy","icon":"CalendarDays","span":3},{"label":"Hành khách","value":"2 người lớn","sub":"Phổ thông","icon":"Users","span":3}],"cta":"Xem chuyến bay mẫu","href":"fl-results","chips":["Bay thẳng","Hành lý 20kg","Hoàn vé linh hoạt","Đã gồm thuế phí"],"image":"travel-hero/hero-02.webp","effect":{"kind":"globe","config":{"offsetX":0,"scale":1.06,"surface":"atlas","focus":{"lat":16,"lon":107},"speed":0,"pins":[{"lat":10.82,"lon":106.66,"label":"SGN"},{"lat":21.03,"lon":105.85,"label":"HAN"}],"arcs":[[0,1]]}}},{"block":"fl-routes","title":"Đường bay được yêu thích","link":"Xem tất cả","items":[{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Hà Nội","toCode":"HAN","price":"1.290.000₫","dates":"T7, 05/12","tag":"Bán chạy","image":"ha-noi/huc-bridge-01.webp","tone":"warning","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Đà Nẵng","toCode":"DAD","price":"790.000₫","dates":"T6, 11/12","image":"da-nang/golden-bridge-02.webp","tone":"chart","href":"fl-results"},{"from":"Hà Nội","fromCode":"HAN","to":"Phú Quốc","toCode":"PQC","price":"1.590.000₫","dates":"T2, 14/12","tag":"Giảm 20%","image":"phu-quoc/beach-03.webp","tone":"success","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Đà Lạt","toCode":"DLI","price":"590.000₫","dates":"T5, 17/12","image":"da-lat/mist-01.webp","tone":"success","href":"fl-results"},{"from":"Hà Nội","fromCode":"HAN","to":"TP. Hồ Chí Minh","toCode":"SGN","price":"1.190.000₫","dates":"CN, 13/12","image":"ho-chi-minh/skyline-01.webp","tone":"accent","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Nha Trang","toCode":"CXR","price":"690.000₫","dates":"T4, 16/12","tag":"Giá tốt","image":"nha-trang/city-01.webp","tone":"accent","href":"fl-results"},{"from":"Hà Nội","fromCode":"HAN","to":"Đà Nẵng","toCode":"DAD","price":"650.000₫","dates":"T7, 19/12","image":"da-nang/dragon-bridge-03.webp","tone":"warning","href":"fl-results"},{"from":"TP. Hồ Chí Minh","fromCode":"SGN","to":"Phú Quốc","toCode":"PQC","price":"890.000₫","dates":"T6, 18/12","image":"phu-quoc/sunset-01.webp","tone":"chart","href":"fl-results"}]},{"block":"logo-strip","title":"So sánh giá vé của 5 hãng bay nội địa","items":["Sao Việt Air","Nam Phong Air","Hải Âu Air","Hoa Sen Airlines","Trường Sơn Air"]},{"block":"vouchers","title":"Mã giảm giá cho chuyến tới","items":[{"value":"Giảm 100.000₫","condition":"Đơn từ 2.000.000₫, mọi chuyến nội địa","expires":"HSD 31/12/2026","action":"Sao chép","tag":"CANHEN100"},{"value":"Giảm 8%","condition":"Chuyến khởi hành trước 07:00","expires":"HSD 15/01/2027","action":"Sao chép","tag":"BAYSOM"},{"value":"Giảm 150.000₫","condition":"Đặt từ 2 khách, khứ hồi","expires":"HSD 28/02/2027","action":"Sao chép","tag":"BANDOI"}]},{"block":"photo-cards","eyebrow":"Trước ngày bay","title":"Chuẩn bị chuyến đi ngay khi đặt vé","link":{"label":"Quản lý chuyến bay","href":"fl-trips"},"columns":3,"variant":"index","items":[{"image":"airplane-window/window-04.webp","title":"Chọn ghế trước","text":"Ghế cửa sổ, lối đi hoặc hàng đầu có chỗ để chân rộng hơn.","meta":"Từ 60.000₫ / ghế","href":"fl-seats"},{"image":"luggage/luggage-02.webp","title":"Thêm hành lý ký gửi","text":"Mua trước khi bay rẻ hơn mua tại quầy sân bay khoảng 40%.","meta":"20 kg từ 180.000₫","href":"fl-passengers"},{"image":"airport/terminal-04.webp","title":"Làm thủ tục trực tuyến","text":"Nhận thẻ lên máy bay trên điện thoại, chỉ ra quầy khi gửi hành lý.","meta":"Mở trước giờ bay 24 giờ","href":"fl-trips"}]},{"block":"split","image":"airplane-sky/plane-1-03.webp","images":["boarding/boarding-02.webp"],"eyebrow":"Đặt vé với Cánh Én","title":"Giá bạn thấy là giá bạn trả","text":"Thuế, phí sân bay và hành lý xách tay đã nằm trong giá ở trang kết quả. Bạn chỉ trả thêm khi tự chọn ghế hoặc hành lý ký gửi.","bullets":["Vé điện tử gửi qua email ngay sau khi thanh toán","Đổi giờ bay hoặc hoàn vé trong mục Chuyến của tôi","Nhắc giờ làm thủ tục trước 24 giờ","Tổng đài 1900 6886 trả lời cả khi chuyến bay bị hoãn"],"actions":[{"label":"Tìm chuyến bay","href":"fl-results","primary":true}],"stat":{"value":"5 phút","label":"thời gian xuất vé trung bình"}},{"block":"testimonials","title":"Hành khách nói gì","description":"Đánh giá sau chuyến bay, tháng 11/2026.","layout":"editorial","items":[{"quote":"Đặt vé SGN – HAN cho hai người lúc 11 giờ đêm, năm phút sau vé đã vào email. Giá đúng như trang kết quả.","name":"Lan Anh","role":"Đi công tác · SGN – HAN","image":"face/woman-08.webp","rating":5},{"quote":"Chuyến về Đà Nẵng bị đổi giờ, Cánh Én nhắn tin báo trước và cho đổi sang chuyến sớm hơn không mất phí.","name":"Minh Khôi","role":"Về quê · SGN – DAD","image":"face/man-08.webp","rating":5},{"quote":"Chọn được ghế cửa sổ cho cả nhà từ lúc đặt vé, bé nhà mình ngắm mây suốt chuyến.","name":"Thanh Hà","role":"Gia đình · HAN – PQC","image":"face/woman-06.webp","rating":4}]},{"block":"faq","title":"Câu hỏi thường gặp","description":"Cần hỗ trợ ngay? Gọi 1900 6886, mở cả ngày.","open":0,"items":[{"q":"Giá vé đã gồm thuế và phí chưa?","a":"Đã gồm thuế, phí sân bay và 7 kg hành lý xách tay. Ghế chọn trước và hành lý ký gửi được cộng riêng, hiện rõ trước khi thanh toán."},{"q":"Bao lâu thì tôi nhận được vé?","a":"Vé điện tử thường được xuất trong 5 phút sau khi thanh toán và gửi đến email cùng mục Chuyến của tôi."},{"q":"Tôi muốn đổi giờ bay thì làm thế nào?","a":"Vào Chuyến của tôi, chọn chuyến cần đổi và giờ bay mới. Phí đổi tùy hạng vé, hiện trước khi bạn xác nhận."},{"q":"Trẻ em đi máy bay cần giấy tờ gì?","a":"Trẻ dưới 14 tuổi mang giấy khai sinh bản chính hoặc bản sao có chứng thực. Trẻ dưới 2 tuổi ngồi cùng ghế người lớn."}]}]}</script>
+<details class="kit-toolbar" data-kit="toolbar"><summary>Tùy chọn mẫu</summary><div class="kit-toolbar-controls"><a href="index.html">Tất cả màn</a><a href="login.html">Quản trị</a><label>Theme <select data-kit="theme"><option value="orange">Radix Orange</option><option value="blue">Radix Blue</option><option value="slate">Radix Slate</option><option value="hh-sky">Happy Hues 03 · Trời trong</option><option value="hh-lilac">Happy Hues 06 · Tím gọn</option><option value="hh-kraft">Happy Hues 11 · Giấy kraft</option><option value="hh-mint">Happy Hues 14 · Chanh bạc hà</option><option value="flexoki-cyan">Flexoki · Mực xanh két</option><option value="flexoki-orange">Flexoki · Mực cam</option><option value="catppuccin-latte">Catppuccin Latte · Tím mauve</option><option value="nord-snow">Nord · Snow Storm</option><option value="rose-pine-dawn">Rosé Pine Dawn</option><option value="market-indigo">Chợ trực tuyến · Tím chàm</option><option value="modern-minimal">Modern Minimal</option><option value="violet-bloom">Violet Bloom</option><option value="mocha-mousse">Mocha Mousse</option><option value="tangerine">Tangerine</option><option value="nature">Nature</option><option value="amber-minimal">Amber Minimal</option><option value="clean-slate">Clean Slate</option><option value="caffeine">Caffeine</option><option value="ocean-breeze">Ocean Breeze</option><option value="starry-night">Starry Night</option><option value="claude">Claude</option><option value="sage-garden">Sage Garden</option><option value="fin-rose">Tài chính · Rose</option><option value="fin-blue" selected>Tài chính · Blue</option><option value="fin-modern">Tài chính · Modern</option><option value="fin-amber">Tài chính · Amber</option><option value="fin-violet">Tài chính · Violet</option><option value="fin-indigo">Tài chính · Indigo</option><option value="fin-emerald">Tài chính · Emerald</option><option value="fin-teal">Tài chính · Teal</option><option value="fin-orange">Tài chính · Orange</option><option value="fin-fuchsia">Tài chính · Fuchsia</option><option value="fin-slate">Tài chính · Slate</option></select></label><button type="button" data-kit="toggle-mode">Sáng / Tối</button></div></details>
 <script src="assets/kit.js"></script>
 
+<script src="assets/fx.js" defer></script>
 </body>
 </html>

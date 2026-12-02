@@ -87,6 +87,9 @@
             "description": "Luyện tiếng Anh qua những việc bạn sẽ gặp ngoài đời, từ làm quen, hỏi đường đến trò chuyện nơi làm việc.",
             "mascot": "be-mascot/be-chao.png",
             "image": "english-people/cafe-chat.webp",
+            "effect": {
+              "kind": "lingo-dialogue"
+            },
             "prompt": "Hi! What can I get for you?",
             "reply": "Could I have an iced latte, please?",
             "action": {
@@ -295,7 +298,8 @@
                 "image": "portrait-woman/portrait-woman-11.webp",
                 "rating": 4
               }
-            ]
+            ],
+            "layout": "editorial"
           },
           {
             "block": "fitness-passes",
