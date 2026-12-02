@@ -42,4 +42,13 @@ In your project chat, name the reference, the change and the deliverable:
 
 For design work, review the image, request any changes and approve the chosen revision. To implement it, request a build and approve the plan. At handoff, inspect the diff and the checks run on the actual app. [Vibe walkthrough](docs/vibe.html) · [Daily guide](docs/USER-GUIDE.md)
 
+## 5. New project? Write the BA documents first (optional)
+
+Before any code, copy `templates/docs/` into the product repository as `.docs/`. It is an HTML set of twelve business-analysis documents, from the project charter and requirements to wireframes, plus a requirements register and a decision log. Each section has a writing guide and a worked sample. Serve the folder, open `index.html`, and follow its **When copying** checklist.
+
+```bash
+cp -R ak/templates/docs your-product/.docs
+cd your-product/.docs && python3 -m http.server 8000   # open http://localhost:8000
+```
+
 [Command catalog](docs/catalog.html) · [Ten-task benchmark](docs/pilot/README.md) · [Repository layout](STRUCTURE.md) · [MIT license](LICENSE)

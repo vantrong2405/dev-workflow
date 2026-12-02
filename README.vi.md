@@ -42,4 +42,13 @@ Trở lại chat của dự án. Nêu màn tham khảo, thay đổi cần thấy
 
 Với task thiết kế, xem mockup và phản hồi cụ thể, ví dụ “Giữ bố cục, đổi nút thành Xóa tất cả bộ lọc”. Khi đúng ý, xác nhận phiên bản ảnh. Nếu muốn triển khai, yêu cầu build và duyệt kế hoạch; khi bàn giao, xem diff và kết quả kiểm tra trên app. [Luồng Vibe](docs/vibe.html) · [Hướng dẫn dùng AK](docs/USER-GUIDE.vi.md)
 
+## 5. Dự án mới? Viết bộ tài liệu BA trước (tùy chọn)
+
+Trước khi code, chép `templates/docs/` vào repo sản phẩm thành thư mục `.docs/`. Đây là bộ 12 tài liệu phân tích nghiệp vụ dạng HTML, từ điều lệ dự án, yêu cầu đến phác thảo màn hình, kèm sổ đăng ký yêu cầu và nhật ký quyết định. Mỗi mục có hướng dẫn viết và ví dụ mẫu. Mở thư mục qua máy chủ web, vào `index.html` và làm theo checklist **Khi sao chép**.
+
+```bash
+cp -R ak/templates/docs your-product/.docs
+cd your-product/.docs && python3 -m http.server 8000   # mở http://localhost:8000
+```
+
 [Catalog lệnh](docs/catalog.html) · [Benchmark 10 task](docs/pilot/README.md) · [Cấu trúc repo](STRUCTURE.md) · [Giấy phép MIT](LICENSE)

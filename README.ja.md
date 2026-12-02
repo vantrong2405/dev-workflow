@@ -42,4 +42,13 @@ Claude Code、Cursor、Antigravity では、それぞれ `--claude`、`--cursor`
 
 設計では画像を確認し、修正点を伝え、採用する版を承認します。実装も必要ならビルドを依頼して計画を承認し、引き渡し時に差分と実際のアプリの検証結果を確認します。[Vibe の流れ](docs/vibe.html) · [利用ガイド](docs/USER-GUIDE.ja.md)
 
+## 5. 新規プロジェクトでは BA ドキュメントを先に書く（任意）
+
+コードを書く前に、`templates/docs/` をプロダクトのリポジトリへ `.docs/` としてコピーします。プロジェクト憲章や要件から画面ワイヤーフレームまでの業務分析ドキュメント 12 本に、要件台帳と意思決定ログを加えた HTML のセットです。各セクションに書き方ガイドと記入例があります。フォルダーを Web サーバーで開き、`index.html` の **Khi sao chép**（コピー時）チェックリストに従ってください。
+
+```bash
+cp -R ak/templates/docs your-product/.docs
+cd your-product/.docs && python3 -m http.server 8000   # http://localhost:8000 を開く
+```
+
 [コマンド一覧](docs/catalog.html) · [ベンチマーク](docs/pilot/README.md) · [リポジトリ構成](STRUCTURE.md) · [MIT ライセンス](LICENSE)

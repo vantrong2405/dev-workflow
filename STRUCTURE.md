@@ -57,6 +57,7 @@ ak/
 │   ├── 06c-fix-log.md              # Review finding triage / fixes
 │   ├── pilot-metrics.md
 │   ├── CLAUDE.md                    # Optional workspace pointer for product repos
+│   ├── docs/                       # BA inception doc set (HTML + Tailwind) → product repo .docs/
 │   ├── ci/github-actions-ak.yml
 │   ├── domain-knowledge/
 │   └── workspaces/_project|/_repo/
