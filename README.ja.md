@@ -43,6 +43,12 @@ bash install.sh --codex
 
 Claude Code、Cursor、Antigravity では、それぞれ `--claude`、`--cursor`、`--agy` に置き換えます。グローバルインストールはクローンへのリンクを使うため、フォルダはその場所に残してください。→ [インストールと更新](docs/INSTALL.md)
 
+1 つのプロジェクトだけに入れる場合は、プロジェクトのルートで次を実行します。クローンは残りません。
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vantrong2405/dev-workflow/develop/get.sh | bash
+```
+
 ## 2. プロジェクトを開いて依頼する
 
 エージェントで**開発対象のリポジトリ**を開き、新しいセッションのチャットに依頼を入力します。スキル選択式のホストでは AK の `start` を選び、依頼内容を入力します。
@@ -98,7 +104,7 @@ cp -R ak/templates/docs your-product/.docs
 cd your-product/.docs && python3 -m http.server 8000   # http://localhost:8000 を開く
 ```
 
-その後、`index.html` の **Khi sao chép**（コピー時）チェックリストに従ってください。
+その後、`index.html` の **Khi sao chép**（コピー時）チェックリストに従ってください。`.docs/` があれば `/ak` と `/ak:vibe` は要件登録簿を先に読み、`BR-`・`FR-`・`UC-`・`US-` の ID を spec と plan に引用します。`.docs/` のない新規アプリでは `/ak:vibe` がこのセットをコピーするか確認します。
 
 ---
 

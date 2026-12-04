@@ -17,6 +17,20 @@ Check Bash before installing:
 bash --version
 ```
 
+## One command, into one project
+
+From the product repository root, with no clone to keep:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vantrong2405/dev-workflow/develop/get.sh | bash
+```
+
+It installs self-contained into `./.claude` and removes its temporary clone. Pass extra
+installer flags after `bash -s --`, for example `| bash -s -- --only start,vibe`. Rerun it
+to update. To uninstall, run `rm -rf .claude/skills/ak-* .claude/commands/ak*.md .claude/shared .claude/bin`,
+plus `.claude/skills/grilling .claude/skills/tdd` unless those were yours before ak.
+Commit `.claude/` so teammates get the same version. Global installs still use the clone below.
+
 ## Clone and install
 
 ```bash
@@ -42,10 +56,12 @@ exit with status 2 and do not silently fall back to Claude.
 `--all` preflights `agy` before installing any host. If `agy` is missing, it exits without a
 partial Claude/Cursor/Codex installation.
 
-Use `--only spec,build,review` for direct access to selected stages. Selecting `start`
-also includes its delivery stages. Selecting `plan` includes `redteam`. Selecting
-`clarify` or `fix` includes `flow-diagram`. Standalone `build` bundles planning and
-UI reproduction. Selecting `vibe` includes its preview files, the design and render stages (`vibe-design`, `vibe-render`),
+Use `--only spec,build,review` for direct access to selected stages. Every listed stage
+brings the stages it hands off to, transitively, and the installer prints the final list.
+For example `start` includes its delivery stages and `coaching`; `plan` includes `redteam` and
+`confirm`; `review` includes `fix`, `test` and `check`; `ship` includes `check`, `audit`,
+`review` and `clean`; `spec` includes `clarify` and `coaching`. Standalone `build` bundles
+planning, UI reproduction and review. Any `vibe-*` stage brings `vibe`, whose renderer it needs. Selecting `vibe` includes its preview files, the design and render stages (`vibe-design`, `vibe-render`),
 the fullstack stages (`vibe-db`, `vibe-core`, `vibe-poc`, `vibe-live`) with the `frontend/` and `backend/` starter
 projects, and the delivery stages.
 With `--path <dir>`, the installer makes a self-contained
@@ -69,6 +85,8 @@ It does not modify product source. Depending on the host, it creates or refreshe
 All stage skills are installed by default for Cursor/Codex. Shared `references/` and
 `templates/` remain in the clone and are linked into every stage.
 Existing unrelated commands, skills, plugins, and an existing Codex marketplace file are preserved.
+The bundled `grilling` and `tdd` skills are added only when the host has no skill by that name
+(a project install keeps a differing copy); the Antigravity bundle always includes them.
 
 ## Host-specific alternatives
 

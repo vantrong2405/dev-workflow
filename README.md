@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">One command from request to verified handoff</h3>
+<h3 align="center">Tell your coding agent what you want.<br>Get working code, verified on the real app.</h3>
 
 <p align="center">
   <b>English</b> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a>
@@ -19,92 +19,48 @@
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-57534e"></a>
 </p>
 
----
-
-| Command | What you get |
-|---|---|
-| `/ak` | Give a coding agent a task; get the changes plus verification evidence. |
-| `/ak:vibe` | Design or build UI from a reference screen, review mockups before code. |
-| `templates/docs` | A BA document set to write before code: charter, requirements, wireframes, decisions. |
-
 <p align="center">
-  <img src="docs/ak-workflow.gif" alt="ak workflow: understand, redteam, change code, verify, hand off" width="380">
+  <img src="assets/readme/kits.gif" alt="20 ready-made UI kits: bank, helpdesk, shop, clinic, CRM, hotel, music, flight and more" width="720">
 </p>
 
-## 1. Install AK
+## Get started
 
-With Git, Bash and Python 3 available, run these commands for Codex:
+From your project root:
 
 ```bash
-git clone --branch develop https://github.com/vantrong2405/dev-workflow.git ak
-cd ak
-bash install.sh --codex
+curl -fsSL https://raw.githubusercontent.com/vantrong2405/dev-workflow/develop/get.sh | bash
 ```
 
-For Claude Code, Cursor or Antigravity, replace `--codex` with `--claude`, `--cursor` or `--agy`. Keep the clone in place because global installs link to it. → [Installation and updates](docs/INSTALL.md)
+This installs ak into `./.claude` for **Claude Code**. For Codex, Cursor or Antigravity, clone the repo and run
+`bash install.sh --codex`, `--cursor` or `--agy` ([install guide](docs/INSTALL.md)).
 
-## 2. Open your project and give AK a task
-
-Open the **product repository** in your agent and start a fresh session. Enter the request in chat. If your host uses a skill picker, select AK’s `start` skill and enter the description.
+Open the project in your agent and ask:
 
 ```text
-/ak Fix CSV export so it retains the selected filters. Verify with a filtered example.
+/ak Fix CSV export so it keeps the selected filters. Verify with a filtered example.
 ```
 
-AK chooses the review level. Use `--quick` for a small edit, `--standard` for a ticket with a worklog, or `--strict` for hard gates and independent review. P0 and release preparation require Strict.
-
-## 3. For UI work, pick a reference in Visualize
-
-From the AK clone, open `docs/visualize.html` in a browser. Pick a kit, then open a screen, for example **Hỗ Trợ Nhanh → Hộp thư** (helpdesk inbox). If your product already has a theme, ask Vibe to reuse it and skip the gallery.
+## What's inside
 
 <table>
   <tr>
-    <td width="50%"><a href="docs/visualize.html"><img src="assets/readme/visualize.jpg" alt="Visualize gallery with 20 UI kits"></a></td>
-    <td width="50%"><img src="docs/vibe-previews/kits/helpdesk/hd-inbox.webp" alt="Helpdesk inbox screen from the Hỗ Trợ Nhanh kit"></td>
+    <td width="33%" align="center"><img src="docs/ak-workflow.gif" alt="ak workflow" height="260"></td>
+    <td width="33%" align="center"><a href="docs/visualize.html"><img src="assets/readme/visualize.jpg" alt="Visualize gallery" height="260"></a></td>
+    <td width="33%" align="center"><img src="assets/readme/ba-docs-index.jpg" alt="BA document set" height="260"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Visualize gallery · 20 kits</sub></td>
-    <td align="center"><sub>Reference screen: Hỗ Trợ Nhanh → Hộp thư</sub></td>
+    <td valign="top"><b><code>/ak</code></b><br>Understand → challenge the plan → code → verify → hand off with evidence.</td>
+    <td valign="top"><b><code>/ak:vibe</code></b><br>Pick a screen from 20 UI kits, review the mockup, then build it.</td>
+    <td valign="top"><b>BA docs</b><br>12 business documents to write before code: charter to wireframes. Copy to <code>.docs/</code>; <code>/ak</code> and <code>/ak:vibe</code> read it and cite its IDs.</td>
   </tr>
 </table>
-
-In your project chat, name the reference, the change and the deliverable:
-
-```text
-/ak:vibe Use the Hộp thư screen from Hỗ Trợ Nhanh. Design the empty state when filters match no tickets, with a Clear filters button. Mockup only.
-```
-
-## 4. Review the result
-
-For design work, review the image, request any changes and approve the chosen revision. To implement it, request a build and approve the plan. At handoff, inspect the diff and the checks run on the actual app. → [Vibe walkthrough](docs/vibe.html) · [Daily guide](docs/USER-GUIDE.md)
-
-## 5. New project? Write the BA documents first <sub>(optional)</sub>
-
-Before any code, copy `templates/docs/` into the product repository as `.docs/`. It is an HTML set of twelve business-analysis documents, from the project charter and requirements to wireframes, plus a requirements register and a decision log. Each section has a writing guide and a worked sample; every ID links to where it is defined.
-
-<table>
-  <tr>
-    <td width="50%"><img src="assets/readme/ba-docs-index.jpg" alt="BA document set overview page"></td>
-    <td width="50%"><img src="assets/readme/ba-docs-wireframes.jpg" alt="Wireframe page with numbered sketch and notes"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Overview: 12 documents in 5 phases</sub></td>
-    <td align="center"><sub>Wireframes with numbered notes and screen states</sub></td>
-  </tr>
-</table>
-
-```bash
-cp -R ak/templates/docs your-product/.docs
-cd your-product/.docs && python3 -m http.server 8000   # open http://localhost:8000
-```
-
-Then follow the **When copying** checklist on `index.html`.
 
 ---
 
 <p align="center">
+  <a href="docs/INSTALL.md">Install, update &amp; uninstall</a> ·
+  <a href="docs/USER-GUIDE.md">Daily guide</a> ·
+  <a href="docs/vibe.html">Vibe walkthrough</a> ·
   <a href="docs/catalog.html">Command catalog</a> ·
-  <a href="docs/pilot/README.md">Ten-task benchmark</a> ·
-  <a href="STRUCTURE.md">Repository layout</a> ·
-  <a href="LICENSE">MIT license</a>
+  <a href="LICENSE">MIT</a>
 </p>

@@ -24,6 +24,14 @@ For prerequisites, files changed, update steps, and troubleshooting, see
 /reload-plugins
 ```
 
+### One-line project install (Claude Code)
+
+From the product repo root, no clone to keep; installs into `./.claude`:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vantrong2405/dev-workflow/develop/get.sh | bash
+```
+
 ### Local installer
 
 ```bash

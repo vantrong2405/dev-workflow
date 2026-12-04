@@ -96,7 +96,8 @@ confirmation.
 ## Gates and CI
 
 Use the [stage contract](../references/stage-contract.md) and [risk rules](../references/risk.md)
-for the field requirements. Run a check from the appropriate workspace:
+for the field requirements. Run a check from the appropriate workspace. `$AK_PLUGIN` is the ak
+clone for a global install, or `<project>/.claude` for a project install:
 
 ```bash
 "$AK_PLUGIN/bin/check-gates.sh" TICKET-123 --project my-app --min G8

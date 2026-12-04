@@ -43,6 +43,12 @@ bash install.sh --codex
 
 Với Claude Code, Cursor hoặc Antigravity, thay `--codex` bằng `--claude`, `--cursor` hoặc `--agy`. Giữ nguyên thư mục clone vì bản cài toàn cục liên kết tới đó. → [Cài đặt và cập nhật](docs/INSTALL.md)
 
+Muốn cài riêng vào một dự án thì chạy lệnh này ở gốc dự án, không cần giữ thư mục clone:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vantrong2405/dev-workflow/develop/get.sh | bash
+```
+
 ## 2. Mở dự án và giao việc
 
 Mở **repo sản phẩm** trong agent và bắt đầu phiên mới. Nhập yêu cầu trong chat. Nếu host dùng danh sách skill, chọn `start` của AK rồi nhập phần mô tả.
@@ -98,7 +104,7 @@ cp -R ak/templates/docs your-product/.docs
 cd your-product/.docs && python3 -m http.server 8000   # mở http://localhost:8000
 ```
 
-Sau đó làm theo checklist **Khi sao chép** ở `index.html`.
+Sau đó làm theo checklist **Khi sao chép** ở `index.html`. Khi có `.docs/`, `/ak` và `/ak:vibe` đọc sổ đăng ký yêu cầu trước và trích mã `BR-`, `FR-`, `UC-`, `US-` vào spec và plan; với app mới chưa có `.docs/`, `/ak:vibe` sẽ hỏi có chép bộ này không.
 
 ---
 
