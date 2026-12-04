@@ -128,21 +128,36 @@ if [[ -n "$ONLY_RAW" ]]; then
     STAGES+=("$_s")
   done
   [[ "${#STAGES[@]}" -gt 0 ]] || { echo "ERROR: --only matched no stages" >&2; exit 2; }
-  _dependencies=()
-  case " ${STAGES[*]} " in
-    *" vibe "*) _dependencies=(vibe-design vibe-render vibe-db vibe-core vibe-poc vibe-live start "${START_STAGES[@]}") ;;
-    *" start "*) _dependencies=("${START_STAGES[@]}") ;;
-    *" build "*) _dependencies=(spec plan redteam clarify flow-diagram) ;;
-    *" plan "*) _dependencies=(redteam) ;;
-  esac
-  case " ${STAGES[*]} " in
-    *" clarify "*|*" fix "*) _dependencies+=(flow-diagram) ;;
-  esac
-  for _s in ${_dependencies[@]+"${_dependencies[@]}"}; do
-    case " ${STAGES[*]} " in
-      *" $_s "*) ;;
-      *) STAGES+=("$_s") ;;
+  # Each stage pulls in the stages its instructions hand off to; repeat until nothing new is added.
+  stage_deps() {
+    case "$1" in
+      vibe) echo "vibe-design vibe-render vibe-db vibe-core vibe-poc vibe-live start" ;;
+      vibe-design|vibe-render|vibe-db|vibe-core|vibe-poc|vibe-live) echo "vibe" ;;  # renderer and flow live in vibe
+      start) echo "${START_STAGES[*]} coaching" ;;
+      build) echo "spec plan redteam clarify flow-diagram confirm review" ;;
+      spec) echo "clarify coaching" ;;
+      plan) echo "redteam confirm" ;;
+      redteam) echo "plan clarify confirm" ;;
+      confirm) echo "plan" ;;
+      clarify) echo "flow-diagram confirm" ;;
+      decompose) echo "spec clarify" ;;
+      learning|coaching) echo "learning coaching" ;;
+      review) echo "fix test check" ;;
+      fix) echo "flow-diagram review test" ;;
+      test) echo "check" ;;
+      ship) echo "check audit review clarify confirm clean" ;;
+      audit) echo "review clarify confirm" ;;
     esac
+  }
+  _i=0
+  while [[ $_i -lt ${#STAGES[@]} ]]; do
+    for _s in $(stage_deps "${STAGES[$_i]}"); do
+      case " ${STAGES[*]} " in
+        *" $_s "*) ;;
+        *) STAGES+=("$_s") ;;
+      esac
+    done
+    _i=$((_i + 1))
   done
 fi
 
@@ -373,6 +388,11 @@ install_path() {
   local name
   for name in "${VENDORED_SKILLS[@]}"; do
     if [[ -d "$PLUGIN_DIR/skills/_vendor/$name" ]]; then
+      # Never replace a project's own skill of the same name; only (re)copy ak's when absent or unchanged.
+      if [[ -e "$dest/skills/$name" ]] && ! diff -rq "$PLUGIN_DIR/skills/_vendor/$name" "$dest/skills/$name" >/dev/null 2>&1; then
+        echo "  [project-skill] kept existing $name (differs from ak's vendored copy)"
+        continue
+      fi
       rm -rf "$dest/skills/$name"
       cp -R "$PLUGIN_DIR/skills/_vendor/$name" "$dest/skills/$name"
       echo "  [project-skill] vendored $name"

@@ -11,7 +11,8 @@ disable-model-invocation: false
 
 Apply `references/skill-quality.md`; report deterministic structure/provenance only, never semantic correctness.
 
-Run real checker only.
+Run real checker only: `bash "$AK_PLUGIN/bin/check-gates.sh" <Ticket ID> [--project <slug>] --min <gate>`
+(resolve `$AK_PLUGIN` per `references/project-root.md`; flags in `references/enforce.md`).
 Pre-ship: `--min G8`. Pre-merge: `--min G9 --strict`.
 Optional `--verify-net` for CI URL HTTP check.
 For active pre-build checks, use `--min G5 --require-plan-review` to enforce G4 redteam

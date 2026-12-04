@@ -4,5 +4,5 @@ argument-hint: "<task | ticket ID + link> [--quick | --standard | --strict] [--s
 arguments: [ticket_id, url_or_path, extra]
 ---
 
-Invoke `skills/start` with the full request and options. Continue in the same
+Invoke the `start` skill with the full request and options. Continue in the same
 conversation through the selected delivery mode and any requested release preparation.

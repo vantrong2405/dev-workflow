@@ -5,5 +5,5 @@ arguments: [ticket_id]
 ---
 
 Prepare ship output.
-Invoke `skills/ship`.
+Invoke the `ship` skill.
 Continue to `/ak:audit` when required by project or risk policy.

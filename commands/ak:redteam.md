@@ -4,5 +4,5 @@ argument-hint: "<Ticket ID>"
 arguments: [ticket_id]
 ---
 
-Invoke `skills/redteam` on the ticket's current plan.
+Invoke the `redteam` skill on the ticket's current plan.
 Return blockers to `/ak:plan` for revision. A passing review can continue to `/ak:build`.

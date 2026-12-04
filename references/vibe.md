@@ -1,6 +1,9 @@
 # Vibe conventions
 
-A Quick look needs only the Mockup catalog, Kits and render command sections below; it keeps no worklog.
+> Paths: `skills/vibe/preview/…` means the installed Vibe skill's own `preview/` folder, wherever the host put that skill.
+> `../docs/…` pages exist only in the ak repo checkout; after a `--path` install, open them from the repo or skip them.
+
+A Quick look needs only the Kits and Mockup catalog sections below (the render commands are in Mockup catalog); it keeps no worklog.
 Otherwise use one isolated worklog per request. The business flow, template configuration, reviewed plan
 and test evidence share the same acceptance IDs. Use the document revision plus exact image
 fingerprints in the worklog so an approval refers to a specific set of images.
@@ -110,7 +113,7 @@ The preview UI uses registry components from shadcn/ui under `preview/src/compon
 Use those components and allowed variants for app controls, then apply the Vibe theme tokens
 and compose the screen layout. The four templates above are for a single quick screen; for a
 whole app start from a kit ([Mockup kits](vibe-kits.md)). The site's [Visualize](../docs/visualize.html)
-lists the kits. To change a kit, block, theme or look, read [authoring](vibe-kits-authoring.md); afterwards run `node build-docs.mjs`
+lists the kits. To change a kit, block, theme or look, read [authoring](vibe-kits-authoring.md); afterwards, in the ak repo checkout, run `node build-docs.mjs`
 in the preview folder: it rebuilds the exported kit pages, every image and the gallery pages so
 the site never shows stale UI.
 

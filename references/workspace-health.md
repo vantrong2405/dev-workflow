@@ -40,6 +40,8 @@ Exit `0` only if W0–W4 PASS. W5/W6 warn-only.
 
 | Fail | Action |
 |------|--------|
-| W0 | Set `AK_WORKSPACES_ROOT` or add `.ak.json` |
+| W0 | Set `AK_WORKSPACES_ROOT` or add `.ak.json` (from `templates/workspaces/_project/ak.json.example`) |
 | W1–W3 | Re-run `:learning` or copy `templates/workspaces/_project/` |
 | W4 | Move stray files into correct `worklogs/<Ticket>/` |
+
+`$AK_PLUGIN` is resolved per `references/project-root.md`.

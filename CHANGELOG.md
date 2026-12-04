@@ -89,6 +89,20 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- `install.sh --path` no longer deletes a project's own `grilling` or `tdd` skill: it keeps a differing copy and only (re)copies ak's when absent or unchanged. The README says the one-line install targets Claude Code and points other hosts to the install guide.
+
+- `tests/wiring.py` (run by `tests/regression.sh`) fails when a shipped reference or template is never named by an instruction, or when an instruction names a missing path, preview tool, `$AK_PLUGIN/bin` script or unbundled skill. It catches the BA doc set, `_repo`/domain templates and `palettes-gpq.mjs` that slipped through before.
+- BA docs: `/ak` Quick, Standard/Strict and `/ak:vibe` read `.docs/` and cite its requirement IDs.
+- Orphaned templates are wired in: `:learning` creates `repos/<slug>/` from `templates/workspaces/_repo/`, `domain-knowledge/` from its template and `.ak.json` from the example; `:coaching` uses the domain note and `CLAUDE.md` templates; worklogs start from `templates/INDEX.md`.
+- `$AK_PLUGIN` is defined in `references/project-root.md` (resolved from the skill's own directory), and `:check` names `bin/check-gates.sh`.
+- `install.sh --only` resolves dependencies for every listed stage, transitively (`build,review` now brings `fix`, `test`, `check`, `confirm`; `ship` brings `check`, `audit`, `clean`; `spec` brings `clarify`, `coaching`; `vibe-render` brings the Vibe renderer).
+- `/ak:vibe` command lists the Quick look route; commands name skills (`the build skill`) instead of repo paths that change once installed.
+- The Vibe preview declares `lightningcss` (used directly by the kit exporter) instead of relying on a transitive install.
+- Antigravity bundle exposes the vendored `grilling` and `tdd` skills.
+- Plugin manifests and the CI template point at the real repository instead of a 404 URL.
+- Vibe references explain the installed `preview/` path and that `docs/` pages live in the repo checkout.
+- CI runs the Vibe spec flow and renderer tests; the PR template and CONTRIBUTING require naming the skill line that uses any new asset.
+
 - `:coaching` Path A self-close now requires recording exactly which files were
   searched before concluding "no conflict" (`Target` file, `business.md`,
   `glossary.md`) — a bare "none found" with no searched-files trail no longer

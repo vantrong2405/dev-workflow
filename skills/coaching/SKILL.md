@@ -40,11 +40,13 @@ tests, config, copy) and present location, old assumption, follow-up, and owner.
 edit active ticket decisions; route them back to `:spec`/`:clarify`.
 
 If the user wants to change a working convention, update the confirmed rules in the project
-form per `references/project-form.md`. New domain facts can initialize a focused domain note;
+form per `references/project-form.md`. New domain facts can initialize a focused domain note from
+`templates/domain-knowledge/domains/_template.md`;
 route to deeper `:learning` if more research is needed.
 
 If a correction concerns the workspace settings, update their workspace records. On
-explicit request to refresh a managed `CLAUDE.md` pointer, replace only the ak block.
+explicit request to add or refresh a managed `CLAUDE.md` pointer, use `templates/CLAUDE.md` and
+replace only the ak block.
 
 ## Diff, don't overwrite
 

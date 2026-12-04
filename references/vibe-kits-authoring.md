@@ -1,5 +1,8 @@
 # Mockup kits: authoring and extending
 
+> Paths: `skills/vibe/preview/…` means the installed Vibe skill's own `preview/` folder, wherever the host put that skill.
+> `../docs/…` pages exist only in the ak repo checkout; after a `--path` install, open them from the repo or skip them.
+
 Read only when adding or changing a kit, block, theme, look or 3D scene. To use an existing kit, [Mockup kits](vibe-kits.md) is enough.
 
 ## Real pictures and logos (no emoji, no icon-as-logo)
@@ -73,7 +76,7 @@ Studied in the code of [GPQLTCTM4983](https://github.com/Khoa-CNTT/GPQLTCTM4983)
 
 | Area | What the reference does | Where it lives in the kit |
 |---|---|---|
-| Tokens | shadcn HSL tokens, rose primary `346.8 77.2% 49.8%`, radius `0.6rem`, four themes with dark mode, table header tone `bg-table` | `palettes-gpq.mjs`, `kit.css` |
+| Tokens | shadcn HSL tokens, rose primary `346.8 77.2% 49.8%`, radius `0.6rem`, four themes with dark mode, table header tone `bg-table` | `palettes-fin.mjs`, `kit.css` |
 | KPI cards | `h-[100px]`, `p-3`, icon chip (`bg-{hue}-100 p-1.5 rounded-md`), `text-lg font-bold`, tiny `text-[10px]` tinted badge, big faded watermark icon (`opacity-10`, `20` on hover), hover border `{hue}-400/50` | `stats` block, variant `tile`, `.stat-tile` |
 | Card headers | colored chip, `text-xs/sm font-bold`, legend dots, small range select | `PanelHeader`, `.panel-head` |
 | Charts | area gradient `stopOpacity .8 -> .1`, income `hsl(142.1 76.2% 36.3%)`, expense = primary; donut with `padAngle`, rounded segments, total in the hole; categorical colors from the ECharts macarons palette (`#2ec7c9 #b6a2de #5ab1ef #ffb980 #d87a80 ...`) | `chart` block, `--viz-N`, `--series-green`, `--series-red` |
@@ -96,7 +99,7 @@ Gallery: [Kho phong cách](../docs/styles.html), [Kho bộ màu](../docs/palette
   `editorial` serif headings and ruled cards. Each look lists the theme and font it was designed with.
 - New themes come from one main color with the same structure as the app's themes (slate text, tinted near-white
   surfaces, tinted borders, primary plus analogous and complementary chart hues, a dark set). Add one by adding a
-  hue to `family` in `palettes-gpq.mjs`; contrast is fitted and logged like every other theme.
+  hue to `family` in `palettes-fin.mjs`; contrast is fitted and logged like every other theme.
 - Compare in one image with `directions`, each with its own `theme`, `mode` and `look`
   (`node styles-gallery.mjs <dir>` renders every look and every `fin-*` theme on the same screen).
 - The exported HTML kit has theme, look and dark-mode selectors in its toolbar, so the user can try combinations live.

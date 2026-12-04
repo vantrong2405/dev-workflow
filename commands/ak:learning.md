@@ -4,5 +4,5 @@ argument-hint: "[project path] [topic to refresh]"
 arguments: [brief]
 ---
 
-Invoke `skills/learning` for explicit setup, refresh, or a lasting working rule update.
+Invoke the `learning` skill for explicit setup, refresh, or a lasting working rule update.
 The normal `/ak` entry point runs setup itself when needed.

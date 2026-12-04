@@ -5,5 +5,5 @@ arguments: [ticket_id]
 ---
 
 Run tests and record evidence.
-Invoke `skills/test`.
+Invoke the `test` skill.
 Next: `/ak:check`.

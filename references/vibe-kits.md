@@ -1,5 +1,8 @@
 # Mockup kits: real HTML screens by domain
 
+> Paths: `skills/vibe/preview/…` means the installed Vibe skill's own `preview/` folder, wherever the host put that skill.
+> `../docs/…` pages exist only in the ak repo checkout; after a `--path` install, open them from the repo or skip them.
+
 A kit is a complete, themed mockup of one kind of app, delivered as **real HTML pages** that open offline
 in any browser, plus images of the same pages. It has 6 or more screens built from the same UI blocks,
 realistic fixtures, empty and error states, and acceptance IDs. It is a **design source, not app code**:

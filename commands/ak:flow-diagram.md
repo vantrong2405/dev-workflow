@@ -5,7 +5,7 @@ arguments: [input]
 ---
 
 Reconstruct the flow and bug(s) in the input as plain-text Unicode box-drawing diagram(s).
-Invoke `skills/flow-diagram`.
+Invoke the `flow-diagram` skill.
 Read `references/flow-diagram.md`.
 Show one diagram per distinct bug. Inside a ticket, return the diagrams and prepared test data to
 `:clarify` for the human browser run.

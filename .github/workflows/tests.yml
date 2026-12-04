@@ -18,6 +18,28 @@ jobs:
       - name: bin/check-gates.sh + pilot-score.sh regression suite
         run: bash tests/regression.sh
 
+  vibe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: skills/vibe/preview/package-lock.json
+      - name: OpenSpec CLI for the Vibe spec flow
+        run: npm install -g @fission-ai/openspec@1.14.0
+      - name: Vibe spec flow
+        run: bash tests/vibe-specs.sh
+      - name: Renderer and kit tests
+        working-directory: skills/vibe/preview
+        run: |
+          npm ci
+          npx playwright install --with-deps --only-shell chromium
+          npm test
+
   install:
     runs-on: ubuntu-latest
     steps:

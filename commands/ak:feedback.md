@@ -5,4 +5,4 @@ arguments: [description]
 ---
 
 Report ak bugs/pain points as GitHub issue(s).
-Invoke `skills/feedback`.
+Invoke the `feedback` skill.

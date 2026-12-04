@@ -16,10 +16,10 @@ Use `references/vibe-render.md`, `references/vibe.md` and the renderer in the in
 skill's `preview/` folder. Work from the screens, flows and acceptance IDs Vibe already has.
 
 0. **For a new shell or multi-screen design, start from a fitting kit.** For a local change in an established product, reuse its screen directly. `references/vibe-kits.md` lists the kits
-   (`skills/vibe/preview/kits/*.json`): complete, detailed screens for a storefront, expense tracking and
+   (`kits/*.json` in the Vibe skill's `preview/`): complete, detailed screens for a storefront, expense tracking and
    more. Copy the nearest kit, then change only theme, font, shell, text, data and the screen list. Never
    put kit code in the product's `src`. The kit is real HTML (`node export-kit.mjs kits/<kit>.json <dir>`,
-   already exported under `docs/kits/<kit>/`) that the user opens in a browser and that is rebuilt in the
+   already exported under `docs/kits/<kit>/` in the ak repo; export it when that folder is absent) that the user opens in a browser and that is rebuilt in the
    project's framework. Pages are data templates: `data/<screen>.json` is the shape to fill and the API
    contract to mock (see `references/vibe-kits.md`, Fill data).
 1. **Choose what to show.** With an established theme, omit `directions`. Include the affected
@@ -41,5 +41,5 @@ skill's `preview/` folder. Work from the screens, flows and acceptance IDs Vibe 
    plan and implementation use the locally rendered images.
 
 Add palettes by re-running `node import-tweakcn.mjs > palettes-tweakcn.json` and
-`node palette-gallery.mjs > docs/palettes.html`. The importer records every lightness change it
+`node build-docs.mjs` (in the ak repo checkout; it rewrites `docs/palettes.html`). The importer records every lightness change it
 made to reach 4.5:1 contrast.

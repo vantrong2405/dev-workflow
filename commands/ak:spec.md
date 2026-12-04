@@ -5,5 +5,5 @@ arguments: [ticket_id, url_or_path, spec_path]
 ---
 
 Normalize requirements.
-Invoke `skills/spec`.
+Invoke the `spec` skill.
 Next: `/ak:clarify`.

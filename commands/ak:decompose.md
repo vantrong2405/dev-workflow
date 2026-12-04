@@ -5,5 +5,5 @@ arguments: [epic_description]
 ---
 
 Split scope, surface risks/dependencies, one confirm.
-Invoke `skills/decompose`.
+Invoke the `decompose` skill.
 Next: `/ak` on the first unblocked child ticket.

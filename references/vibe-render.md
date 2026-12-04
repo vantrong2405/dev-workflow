@@ -1,5 +1,8 @@
 # Vibe contact sheets and image prompts
 
+> Paths: `skills/vibe/preview/…` means the installed Vibe skill's own `preview/` folder, wherever the host put that skill.
+> `../docs/…` pages exist only in the ak repo checkout; after a `--path` install, open them from the repo or skip them.
+
 ## Local contact sheets
 
 The renderer is the source of truth for mockups. Add `directions` (2-6) to the mockup config to

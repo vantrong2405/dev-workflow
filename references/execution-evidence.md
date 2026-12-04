@@ -29,3 +29,5 @@ by run ID. Preserve the checker fields in the implementation, review and test ar
 For a docs/config-only change, use the relevant lint, parse, link or diff check from the
 project. For a behavioral change with no runnable test surface, document that limitation
 and any observed substitute evidence. Do not convert missing required evidence into PASS.
+
+`$AK_PLUGIN` is resolved per `references/project-root.md`.

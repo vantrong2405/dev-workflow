@@ -1,5 +1,8 @@
 # Vibe design sources and decisions
 
+> Paths: `skills/vibe/preview/…` means the installed Vibe skill's own `preview/` folder, wherever the host put that skill.
+> `../docs/…` pages exist only in the ak repo checkout; after a `--path` install, open them from the repo or skip them.
+
 Use the product's own brand and existing design system first. Read the actual token values
 and screen patterns. For a new direction, use these sources by purpose:
 

@@ -5,4 +5,4 @@ arguments: [ticket_id]
 ---
 
 Show current status.
-Invoke `skills/status`.
+Invoke the `status` skill.

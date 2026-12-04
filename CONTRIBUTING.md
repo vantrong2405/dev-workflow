@@ -36,6 +36,20 @@ Edit files, then rerun the installer for the specific host being tested.
 
 ---
 
+## Adding a template, reference, kit or tool
+
+A file is only a feature once an instruction uses it. In the same commit:
+
+1. Add the line to the `skills/*/SKILL.md` or `references/*.md` step that uses it, naming its path
+   (`templates/...`, `references/...`). A README or docs mention does not count.
+2. If an installed agent needs it, check that `install.sh` ships it for every host and `--path`,
+   and that `--only` pulls in the stage that owns it.
+3. Run `python3 tests/wiring.py` (also part of `tests/regression.sh`). Add a file to its allowlist
+   only when it is genuinely maintainer- or manual-copy-only, with a reason.
+4. Put regenerated kits and previews (`node build-docs.mjs`) in their own commit.
+
+---
+
 ## Adding a new stage
 
 1. Create `skills/<stage>/SKILL.md` (see existing stages for structure).
@@ -118,6 +132,7 @@ Scope: stage name or component (e.g. `spec`, `check-gates`, `install`).
 - [ ] `bin/pilot-score.sh fixtures/workspaces/demo/pilot/PILOT-v0.4.md` exits 0
 - [ ] `CHANGELOG.md` updated under `[Unreleased]` (or new version section)
 - [ ] Docs still match gates (README + `docs/USER-GUIDE.md` + STRUCTURE)
+- [ ] Every new template, reference, kit or tool is named by a skill or reference step (`python3 tests/wiring.py` exits 0)
 - [ ] No hardcoded project names or absolute paths in plugin source
 
 ---

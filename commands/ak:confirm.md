@@ -5,5 +5,5 @@ arguments: [ticket_id]
 ---
 
 User confirms clarify decisions and spec changes.
-Invoke `skills/confirm`.
+Invoke the `confirm` skill.
 Next: `/ak:plan`.

@@ -5,5 +5,5 @@ arguments: [ticket_id, confirm_text]
 ---
 
 Clarify open questions.
-Invoke `skills/clarify`.
+Invoke the `clarify` skill.
 Next: `/ak:confirm`.

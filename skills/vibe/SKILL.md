@@ -16,8 +16,8 @@ Ask about the user journey or desired output only where the answer would change 
 work. Answer simple usage questions directly.
 
 Choose the delivery mode for implementation using the installed AK `start` skill.
-Route an isolated Quick edit through its short path. Keep one worklog for a Vibe
-design or formal implementation. Reassess delivery risk when scope changes.
+Route an isolated Quick edit through its short path. Beyond a Quick look, keep one worklog for
+a Vibe design or formal implementation. Reassess delivery risk when scope changes.
 
 **Team: solo by default.** Work solo unless the brief names a team or agents, or the
 task is a new app or cross-system change with independent parts. Only then offer, in
@@ -43,6 +43,14 @@ fixtures and send the PNG. Iterate on feedback the same way. Make no product edi
 When the user asks to build, keep a handoff, or the request touches money,
 authorization or PII, switch to the matching route below and reuse the accepted
 image as its visual input.
+
+**BA docs.** Beyond a Quick look, if the product has `.docs/` (the BA set from `templates/docs/`), read it first:
+`11-requirements-register.html` for scope, then the BRD/SRS, use cases, user stories, data and
+wireframes the task touches, and `12-decision-log.html`. Cite their IDs (`BR-`, `FR-`, `NFR-`,
+`UC-`, `US-`) in the spec and plan instead of restating them; a conflict between code and
+`.docs/` is a clarify question. For a New app without `.docs/`, offer once to copy
+`templates/docs/` there and fill it before the spec; copy only on the user's yes, otherwise continue.
+A new business decision goes into `12-decision-log.html` and the register as well as the worklog.
 
 **Discover once.** Use existing project conventions and spec/clarify evidence. Keep the rule at
 its source and cite its scenario/AC in the worklog. For lasting behavior changes use

@@ -643,5 +643,12 @@ assert_output "paired pilot computes actual token delta" '^tokens,120,90,-30$' \
 echo "one,$sha,ak,30,90,0,1,0,another.log" >>"$paired"
 assert_failure "paired pilot rejects duplicate observations" "$ROOT/bin/pilot-score.sh" --compare "$paired"
 
+if python3 "$ROOT/tests/wiring.py" >/tmp/ak-test.out 2>&1; then
+  ok "every shipped reference and template is wired into an instruction, and every named path exists"
+else
+  cat /tmp/ak-test.out
+  bad "every shipped reference and template is wired into an instruction, and every named path exists"
+fi
+
 printf 'RESULT: %s passed, %s failed\n' "$PASS" "$FAIL"
 [[ "$FAIL" -eq 0 ]]

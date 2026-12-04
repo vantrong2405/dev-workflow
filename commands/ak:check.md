@@ -4,7 +4,7 @@ argument-hint: "<Ticket ID> [slug] [tests|ready|final]"
 arguments: [ticket_id, project_slug, min_gate]
 ---
 Run checker and report PASS/FAIL.
-Invoke `skills/check`.
+Invoke the `check` skill.
 Never claim PASS without real checker run.
 Stop-point: `tests` = test evidence recorded, `ready` = ship checklist done, `final` = coherence
 read-through passed. (The script also accepts its internal G-codes directly if you already know them.)

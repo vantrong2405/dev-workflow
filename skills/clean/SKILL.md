@@ -20,7 +20,7 @@ Free memory after a finished ticket by removing **that ticket’s worklog only**
 
 1. Read `references/task-isolation.md` + `references/locale.md` (reply in user language).
 2. Resolve `project=` / `worklog=` via `references/project-root.md`.
-3. Run real cleaner (do not invent delete):
+3. Run real cleaner (do not invent delete; resolve `$AK_PLUGIN` per `references/project-root.md`):
 
 ```bash
 "$AK_PLUGIN/bin/clean-worklog.sh" <Ticket_ID> [--project slug] [--force] [--purge]

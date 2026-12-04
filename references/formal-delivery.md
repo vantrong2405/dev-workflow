@@ -17,12 +17,14 @@ for release preparation. It does not authorize a Git or deployment action.
   conversation about working conventions. Once confirmed or skipped, resume this
   task in place. If the form already exists, read its relevant entries and refresh
   only missing/stale facts needed now.
-- Resolve or derive the ticket ID using `references/task-isolation.md`.
+- Resolve or derive the ticket ID using `references/task-isolation.md`. Create each worklog
+  file from the same-named file in `templates/`, starting with `templates/INDEX.md`.
   Reuse the existing worklog and inspect current evidence before repeating a stage.
 - Do one investigation for spec, clarify and plan. Establish Type, Risk, concrete
   acceptance criteria, constraints, touched surfaces, duplicate occurrences and
   the relevant checks. Use the Type strategy in `references/stage-contract.md`.
-  Read the relevant code and independent sources of intent. Preserve the applicable
+  Read the relevant code and independent sources of intent, including the product's BA set in
+  `.docs/` when present (requirements register first; cite its `BR-`/`FR-`/`UC-`/`US-` IDs). Preserve the applicable
   stage artifacts, sharing the same claim and acceptance IDs.
 - If `references/epic-signal.md` applies, run `:decompose` in this flow to present
   the split for confirmation. After confirmation, run the first unblocked child in

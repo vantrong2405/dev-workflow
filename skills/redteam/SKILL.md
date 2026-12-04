@@ -59,7 +59,7 @@ challenge can be sufficient for a small change.
   if they change a requirement or require a decision. The reviewer does not edit
   product code. Recheck the revised plan before returning PASS.
 - On PASS, record `Plan review state` from
-  `bash "$AK_PLUGIN/bin/plan-review-state.sh" "<worklog>"`. This includes the plan,
+  `bash "$AK_PLUGIN/bin/plan-review-state.sh" "<worklog>"` (`$AK_PLUGIN` per `references/project-root.md`). This includes the plan,
   spec and clarified decisions. G3 checks signatures separately. All recorded
   challenges need a grounded resolution. Run the installed
   `bin/check-gates.sh <Ticket> --project <slug> --min G4 --require-plan-review`

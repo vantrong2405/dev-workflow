@@ -24,7 +24,8 @@ rule. Resume formal tickets at their recorded mode or higher.
    effects, public contracts, requested independent review or required UI verification. Also
    use Standard for routine work that does not qualify for Quick.
 3. **Quick.** Select automatically for a clear isolated P2 edit or on `--quick` for a bounded
-   low-risk change. Establish the expected result. For behavior changes run a focused test
+   low-risk change. Establish the expected result; if the product has `.docs/`, check the
+   requirements register for the affected rule and cite its ID. For behavior changes run a focused test
    before editing and confirm the expected failure. Build, run the relevant check on the
    changed source, and report the command and result in chat. Quick needs no onboarding,
    stage templates or worklog and produces no G8 verdict.

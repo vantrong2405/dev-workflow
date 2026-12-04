@@ -5,5 +5,5 @@ arguments: [ticket_id]
 ---
 
 Implement from plan.
-Invoke `skills/build`.
+Invoke the `build` skill.
 Next: `/ak:review`.

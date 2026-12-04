@@ -5,5 +5,5 @@ arguments: [ticket_id]
 ---
 
 Cross-check worklog coherence.
-Invoke `skills/audit`.
+Invoke the `audit` skill.
 Next: none — this is the last stop. PASS here means it's really ready to ship.

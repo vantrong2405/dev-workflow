@@ -5,7 +5,7 @@ arguments: [ticket_id]
 ---
 
 Clean one ticket worklog to free memory.
-Invoke `skills/clean`.
+Invoke the `clean` skill.
 Run `bin/clean-worklog.sh`.
 Never touch domain-knowledge or other tickets.
 Next: `/ak` or `/ak:status` to start the next ticket.
